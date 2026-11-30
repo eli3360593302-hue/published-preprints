@@ -14,3 +14,10 @@ The paper proves the all-degree Laguerre inequality at 2 and establishes the sha
 - [Original question in *Witnessing Wigner Negativity*, Section 5.3, footnote 5](https://arxiv.org/html/2102.06193v6#S5.SS3.p9)
 
 The files are the published Zenodo versions and are distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Equality in the graph triangle-up Laplacian bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-11-30. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24669275](https://doi.org/10.5281/zenodo.24669275)
+- [Equality in the graph triangle-up Laplacian bound.pdf](papers/g2-1304/v1.0/Equality%20in%20the%20graph%20triangle-up%20Laplacian%20bound.pdf)
