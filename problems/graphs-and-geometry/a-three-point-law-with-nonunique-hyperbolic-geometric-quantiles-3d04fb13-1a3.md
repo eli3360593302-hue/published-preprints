@@ -1,5 +1,7 @@
 # A three-point law with nonunique hyperbolic geometric quantiles
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/a-three-point-law-with-nonunique-hyperbolic-geometric-quantiles-3d04fb13-1a3.md)
+
 **Independently checked answer**
 
 ## Original problem

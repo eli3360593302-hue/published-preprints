@@ -1,5 +1,7 @@
 # Parabolic-only control needs two transport derivatives for zeroth-order coupling
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/parabolic-only-control-needs-two-transport-derivatives-for-zeroth-order-coupling-563013f8-287.md)
+
 **Independently checked answer**
 
 ## Original problem

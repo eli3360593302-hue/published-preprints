@@ -1,5 +1,7 @@
 # Adaptive generalized alternating projections can lose the Friedrichs block
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/adaptive-generalized-alternating-projections-can-lose-the-friedrichs-block-2f192e91-7b5.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # full local structural identifiability of the clipped Stommel-box experiment
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/full-local-structural-identifiability-of-the-clipped-stommel-box-experiment-662c156e-89b.md)
+
 **Independently checked answer**
 
 ## Original problem

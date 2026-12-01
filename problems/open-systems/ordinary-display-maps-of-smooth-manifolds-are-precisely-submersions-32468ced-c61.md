@@ -1,5 +1,7 @@
 # Ordinary display maps of smooth manifolds are precisely submersions
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/ordinary-display-maps-of-smooth-manifolds-are-precisely-submersions-32468ced-c61.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # Closed reachable range for finitely many point sources at short times
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/closed-reachable-range-for-finitely-many-point-sources-at-short-times-27d5fc61-f29.md)
+
 **Independently checked answer**
 
 ## Original problem

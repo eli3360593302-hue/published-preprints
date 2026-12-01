@@ -1,5 +1,7 @@
 # A decomposable recurrent one-to-one plane ray
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-decomposable-recurrent-one-to-one-plane-ray-d7550de1-498.md)
+
 **Independently checked answer**
 
 ## Original problem

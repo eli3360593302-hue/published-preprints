@@ -1,5 +1,7 @@
 # A distance budget changes the fast-reset first-passage race
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-distance-budget-changes-the-fast-reset-first-passage-race-14912430-532.md)
+
 **Independently checked answer**
 
 ## Original problem

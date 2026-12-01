@@ -1,5 +1,7 @@
 # A pre-regular real mixed lattice vector space whose specific cone fails quasi-regularity
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-pre-regular-real-mixed-lattice-vector-space-whose-specific-cone-fails-quasi-regularity-5e72a14d-951.md)
+
 **Independently checked answer**
 
 ## Original problem

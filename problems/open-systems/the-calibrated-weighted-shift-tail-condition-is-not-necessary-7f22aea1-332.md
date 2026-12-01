@@ -1,5 +1,7 @@
 # The calibrated weighted-shift tail condition is not necessary
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-calibrated-weighted-shift-tail-condition-is-not-necessary-7f22aea1-332.md)
+
 **Independently checked answer**
 
 ## Original problem

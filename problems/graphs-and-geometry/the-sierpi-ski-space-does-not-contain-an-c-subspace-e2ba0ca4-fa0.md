@@ -1,5 +1,7 @@
 # The Sierpiński space does not contain an ℓ₁(c₀) subspace
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/the-sierpi-ski-space-does-not-contain-an-c-subspace-e2ba0ca4-fa0.md)
+
 **Independently checked answer**
 
 ## Original problem

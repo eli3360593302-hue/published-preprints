@@ -1,5 +1,7 @@
 # Triangular matrix coefficient assignment fails to imply full assignment over R
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/triangular-matrix-coefficient-assignment-fails-to-imply-full-assignment-over-r-dc99cf8c-8d9.md)
+
 **Independently checked answer**
 
 ## Original problem

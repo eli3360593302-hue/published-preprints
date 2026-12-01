@@ -1,5 +1,7 @@
 # All-order asymptotics for bidirectionally confined lattice walks
 
+[Read the full proof](../../proof-notes/2026-12-01/enumeration/all-order-asymptotics-for-bidirectionally-confined-lattice-walks-7ff8f5e1-6a7.md)
+
 **Independently checked answer**
 
 ## Original problem

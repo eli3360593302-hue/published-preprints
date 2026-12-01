@@ -1,5 +1,7 @@
 # Deleting the minimum in the marked record-biased permutation
 
+[Read the full proof](../../proof-notes/2026-12-01/enumeration/deleting-the-minimum-in-the-marked-record-biased-permutation-5df8636b-dbd.md)
+
 **Independently checked answer**
 
 ## Original problem

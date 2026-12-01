@@ -1,5 +1,7 @@
 # Ahlbach's maximal permutation stabilization conjecture
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/ahlbach-s-maximal-permutation-stabilization-conjecture-f8332a29-e52.md)
+
 **Independently checked answer**
 
 ## Original problem

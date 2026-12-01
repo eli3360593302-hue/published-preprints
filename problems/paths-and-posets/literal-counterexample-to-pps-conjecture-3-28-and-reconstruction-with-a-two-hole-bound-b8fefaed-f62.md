@@ -1,5 +1,7 @@
 # Literal counterexample to PPS Conjecture 3.28 and reconstruction with a two-hole bound
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/literal-counterexample-to-pps-conjecture-3-28-and-reconstruction-with-a-two-hole-bound-b8fefaed-f62.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # Csáki–Földes Entropy 2024 Question 1: an exact recurrence criterion for general anisotropic walks
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/cs-ki-f-ldes-entropy-2024-question-1-an-exact-recurrence-criterion-for-general-anisotrop-a04a3680-c18.md)
+
 **Independently checked answer**
 
 ## Original problem 1

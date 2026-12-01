@@ -1,5 +1,7 @@
 # arbitrary-width circular Möbius enumeration
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/arbitrary-width-circular-m-bius-enumeration-87e9a488-e3c.md)
+
 **Independently checked answer**
 
 ## Original problem

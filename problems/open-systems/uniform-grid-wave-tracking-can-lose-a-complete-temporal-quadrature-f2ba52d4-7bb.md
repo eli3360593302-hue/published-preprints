@@ -1,5 +1,7 @@
 # Uniform-grid wave tracking can lose a complete temporal quadrature
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/uniform-grid-wave-tracking-can-lose-a-complete-temporal-quadrature-f2ba52d4-7bb.md)
+
 **Independently checked answer**
 
 ## Original problem

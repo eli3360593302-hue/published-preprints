@@ -1,5 +1,7 @@
 # Near-linear dimension for the original Woodworth–Srebro Haar-frame family
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/near-linear-dimension-for-the-original-woodworth-srebro-haar-frame-family-c169a3bc-046.md)
+
 **Independently checked answer**
 
 ## Original problem

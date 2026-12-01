@@ -1,5 +1,7 @@
 # The image of promotion permutations for rectangular fluctuating tableaux
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/the-image-of-promotion-permutations-for-rectangular-fluctuating-tableaux-9d1e96b5-00b.md)
+
 **Independently checked answer**
 
 ## Original problem

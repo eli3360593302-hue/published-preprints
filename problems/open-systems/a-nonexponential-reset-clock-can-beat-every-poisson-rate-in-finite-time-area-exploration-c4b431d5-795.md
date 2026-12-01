@@ -1,5 +1,7 @@
 # A nonexponential reset clock can beat every Poisson rate in finite-time area exploration
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-nonexponential-reset-clock-can-beat-every-poisson-rate-in-finite-time-area-exploration-c4b431d5-795.md)
+
 **Independently checked answer**
 
 ## Original problem

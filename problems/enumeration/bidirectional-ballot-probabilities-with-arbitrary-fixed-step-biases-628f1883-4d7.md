@@ -1,5 +1,7 @@
 # Bidirectional ballot probabilities with arbitrary fixed step biases
 
+[Read the full proof](../../proof-notes/2026-12-01/enumeration/bidirectional-ballot-probabilities-with-arbitrary-fixed-step-biases-628f1883-4d7.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # Prescribing the first arrival at an iso-rigid compact metric space
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/prescribing-the-first-arrival-at-an-iso-rigid-compact-metric-space-8d7acb5e-651.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # Boolean majority gives a cube map outside the cubical site with connections
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/boolean-majority-gives-a-cube-map-outside-the-cubical-site-with-connections-73ea0b5e-e95.md)
+
 **Independently checked answer**
 
 ## Original problem

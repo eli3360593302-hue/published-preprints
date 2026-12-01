@@ -1,5 +1,7 @@
 # Noncongruent embedded spheres with identical Gauss data
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/noncongruent-embedded-spheres-with-identical-gauss-data-52017fe7-6ee.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # The index-plot fraction under diverging contamination, and efficiency of the LTS refit
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-index-plot-fraction-under-diverging-contamination-and-efficiency-of-the-lts-refit-437ce8c4-0cf.md)
+
 **Independently checked answer**
 
 ## Original problem

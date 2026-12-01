@@ -1,5 +1,7 @@
 # A framed bicategory with a square of vertical length two
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-framed-bicategory-with-a-square-of-vertical-length-two-c2b93c36-6f4.md)
+
 **Independently checked answer**
 
 ## Original problem

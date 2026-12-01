@@ -1,5 +1,7 @@
 # Sun C42, both original identities
 
+[Read the full proof](../../proof-notes/2026-12-01/arithmetic/sun-c42-both-original-identities-58d8ad83-c3e.md)
+
 **Independently checked answer**
 
 ## Original problem

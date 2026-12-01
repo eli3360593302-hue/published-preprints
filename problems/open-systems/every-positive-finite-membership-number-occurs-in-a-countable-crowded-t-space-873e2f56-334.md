@@ -1,5 +1,7 @@
 # Every positive finite membership number occurs in a countable crowded T₀ space
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/every-positive-finite-membership-number-occurs-in-a-countable-crowded-t-space-873e2f56-334.md)
+
 **Independently checked answer**
 
 ## Original problem

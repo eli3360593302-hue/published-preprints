@@ -1,5 +1,7 @@
 # Sun C51, a counterexample to the printed finite index
 
+[Read the full proof](../../proof-notes/2026-12-01/arithmetic/sun-c51-a-counterexample-to-the-printed-finite-index-c642a9eb-7f9.md)
+
 **Independently checked answer**
 
 ## Original problem

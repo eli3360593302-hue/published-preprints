@@ -1,5 +1,7 @@
 # An explicit everywhere local-surjectivity threshold for real CP factors
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/an-explicit-everywhere-local-surjectivity-threshold-for-real-cp-factors-28296974-3b6.md)
+
 **Independently checked answer**
 
 ## Original problem

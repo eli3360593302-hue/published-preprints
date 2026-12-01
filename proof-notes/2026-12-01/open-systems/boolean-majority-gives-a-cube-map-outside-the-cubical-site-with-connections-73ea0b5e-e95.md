@@ -1,0 +1,39 @@
+# Boolean majority gives a cube map outside the cubical site with connections
+
+[Research question card](../../../problems/open-systems/boolean-majority-gives-a-cube-map-outside-the-cubical-site-with-connections-73ea0b5e-e95.md)
+
+## Original problem
+
+For every n >= 0 let cube^0 be the point 1 and cube^n = arrow Gray-product cube^(n-1), regarded as an object of RDCpx_downarrow, the category of regular directed complexes and their maps. Let C be the category whose objects are the cube^n and whose morphisms are generated under composition by: for every n > 0, 0 <= i <= n-1, and alpha in {+,-}, the coface delta_i^alpha: cube^(n-1) -> cube^n inserting 0^alpha in the (i+1)-st cubical coordinate; for every n >= 0 and 0 <= i <= n, the codegeneracy sigma_i: cube^(n+1) -> cube^n deleting the (i+1)-st coordinate; and for every n > 0, 0 <= i <= n-1, and alpha in {+,-}, the coconnection gamma_i^alpha: cube^(n+1) -> cube^n replacing the adjacent coordinates in positions i+1 and i+2 by the operation gamma^alpha determined by gamma^alpha(0^alpha,c)=gamma^alpha(c,0^alpha)=0^alpha, gamma^alpha(1,1)=1, and gamma^alpha(0^{-alpha},c)=gamma^alpha(c,0^{-alpha})=c for c in {0^-,0^+,1}. The resulting functor C -> RDCpx_downarrow is known to be faithful. Is it full; equivalently, for all n,m >= 0, is every map of regular directed complexes cube^n -> cube^m a composite of these coface, codegeneracy, and coconnection maps?
+
+[Section 9.3](https://arxiv.org/abs/2404.07273)
+
+## Result
+
+, Hadzihasanovic [arXiv:2404.07273](https://arxiv.org/html/2404.07273), Comment 9.3.14. The intermediate cubical site is not full in $\mathbf{RDCpx}_{\downarrow}$. The counterexample is a map $\vec{\square}^3\to\vec{\square}^1$. It pays finality on each signed boundary as required by Definition 6.2.1 and Remark 6.2.2.
+
+## Proof and verification
+
+**Scope.** Hadzihasanovic [arXiv:2404.07273](https://arxiv.org/html/2404.07273), Comment 9.3.14. The intermediate cubical site is not full in $\mathbf{RDCpx}_{\downarrow}$. The counterexample is a map $\vec{\square}^3\to\vec{\square}^1$. It pays finality on each signed boundary as required by Definition 6.2.1 and Remark 6.2.2.
+
+## Map of oriented face posets
+
+Write the cube cells as words on $\{0,1,*\}$, renaming the author's $0^-,0^+,1$ respectively. The face order replaces stars by bits. On the vertices of the three-cube let $m(b)=1$ iff $b$ has at least two ones. For a cell $x$, let $x_-$ be its all-zero filling and $x_+$ its all-one filling of the wildcards. Send $x$ to the constant bit if $m(x_-)=m(x_+)$, and to the target arrow $*$ if they differ. Because majority increases in each bit, $x$ maps to the single bit exactly when its whole vertex set has that single majority. Hence the cell map is order-preserving. The image of a closure is a closure: if the cell maps to $*$ it includes the arrow as image of the cell itself, and both bits as images of the extremal vertices. This proves closedness.
+
+## Signed boundaries and finality
+
+For a cube cell in its closure, its signed 0-boundary is the vertex with its free coordinates all equal to the selected sign. Case $k=0$ therefore follows from the definition of the map, including constant cells. We verify at each higher boundary that the image and the required final map onto it are correct. By Definition 6.1.1, finality onto a subposet of the target arrow amounts to connected nonempty sets of source elements mapping above each target element in the image; connected means connected via upward and downward comparisons.
+
+- If $k$ is at least the dimension of the cell, the whole closure is the signed boundary. Every nonempty upper preimage condition contains the cell, which is its greatest element. Both image and finality then follow.
+- If $k=1$ is below the cell dimension, the signed boundary is one of the two directed monotone coordinate paths from $x_-$ to $x_+$. More explicitly, Lemma 9.3.9 says the sign of a cover replacing a free coordinate by a bit is the bit's sign times the parity of the preceding stars in its parent. For an edge to lie in $\Delta_1^\alpha$ in the closure, every immediate coface of it must assign it sign $\alpha$. Thus the fixed free-coordinates of the original cell before the edge's star have bit $\alpha$, and those after it have bit $-\alpha$. Closing these edges gives the path switching coordinates in their forward order for $\alpha=+$ and in reverse order for $\alpha=-$, from all zero to all one in either case. If the vertex majority is constant on this path, its image is one bit and the whole connected path gives finality. Otherwise the vertex sequence changes exactly once from $0$ to $1$, so there is exactly one edge mapping to $*$. Each upper preimage is that single edge or one of the two connected path portions reaching that edge. The image is the whole target arrow, as required.
+- The only remaining case is $k=2$ for the full three-cell. Each signed 2-boundary is the closure of three square facets with fixed bits alternating by coordinate, $(0,1,0)$ or $(1,0,1)$ by Lemma 9.3.9. All three square facets map to $*$, since majority below and above differ on every square. Two of those facets with different fixed bits intersect along an edge with one fixed zero and one fixed one, which also maps to $*$. Their intersection edges connect the three facets through the middle one, which has opposite fixed bit to the other two. Every cell in this signed boundary lies below a selected square facet. Thus every nonempty upper preimage (for the arrow or either bit) is connected: each of its cells is joined to one of the three squares, and those squares are joined through their arrow-labelled edges. The image is the full target arrow, proving the boundary identity and finality.
+
+The two target faces have the complete signed boundaries used here: for $k\ge1$ the whole target cell closure, and for $k=0$ the indicated endpoint when the image is the arrow and the same vertex when it is a point. These checks cover every $(x,k,\alpha)$ of Remark 6.2.2, so the displayed cell map is indeed a morphism in $\mathbf{RDCpx}_{\downarrow}$, not merely a monotone map of Boolean vertex lists.
+
+## Non-generation
+
+On Boolean vertices the generators insert constants, delete coordinates, and replace a pair of coordinates by their AND or OR; this is exactly their restriction by Definitions 9.3.10–13. Throughout any such composite, regard each output coordinate as an AND/OR tree with constants and variables as leaves. Each input variable can occur in at most one leaf across all trees: the initial list uses each once, insertion adds a constant, deletion removes a tree, and connection joins two disjoint trees with one binary operation. Simplify constants using the Boolean identities. A nonconstant one-coordinate output is therefore computed by a read-once AND/OR tree. Majority depends on each of the three variables. A read-once tree using exactly three distinct leaves has at the root a one-variable child and a two-variable child. Fixing the one-variable child to $0$ for AND or $1$ for OR would force a constant output, whereas no fixing of a single input to either bit makes majority constant. This contradiction rules out the requested composite.
+
+## Scope of precedence
+
+[Original §9.3 Comment 9.3.14](https://arxiv.org/html/2404.07273#S9.SS3) explicitly conjectures fullness, and [§6.2](https://arxiv.org/html/2404.07273#S6.SS2) defines the category including boundary finality. [Grandis–Mauri's cubical sites](https://www.jmilne.org/math/Documents/GrandisMauri.pdf) are the original comparison for the generator side; the vertex read-once fact is direct. A monotone Boolean function on vertices is not automatically a morphism in this directed-complex category. Exact locator, author, cubical majority, and GitHub/Lean searches found no previously stated map with this checked incidence in the inspected sources.

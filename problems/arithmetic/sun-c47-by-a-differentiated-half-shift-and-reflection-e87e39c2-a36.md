@@ -1,5 +1,7 @@
 # Sun C47 by a differentiated half-shift and reflection
 
+[Read the full proof](../../proof-notes/2026-12-01/arithmetic/sun-c47-by-a-differentiated-half-shift-and-reflection-e87e39c2-a36.md)
+
 **Independently checked answer**
 
 ## Original problem

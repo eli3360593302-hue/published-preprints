@@ -1,5 +1,7 @@
 # The pointwise two-diffusion heat cascade has equal Hautus and true control times
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-pointwise-two-diffusion-heat-cascade-has-equal-hautus-and-true-control-times-8c8402d4-a2f.md)
+
 **Independently checked answer**
 
 ## Original problem

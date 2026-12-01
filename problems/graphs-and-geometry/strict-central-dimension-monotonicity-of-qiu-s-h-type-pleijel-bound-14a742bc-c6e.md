@@ -1,5 +1,7 @@
 # Strict central-dimension monotonicity of Qiu's H-type Pleijel bound
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/strict-central-dimension-monotonicity-of-qiu-s-h-type-pleijel-bound-14a742bc-c6e.md)
+
 **Independently checked answer**
 
 ## Original problem

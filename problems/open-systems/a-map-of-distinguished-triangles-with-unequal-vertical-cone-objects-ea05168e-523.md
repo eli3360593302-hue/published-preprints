@@ -1,5 +1,7 @@
 # A map of distinguished triangles with unequal vertical cone objects
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-map-of-distinguished-triangles-with-unequal-vertical-cone-objects-ea05168e-523.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # A proper small-time diffusion mean limit on the circle
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/a-proper-small-time-diffusion-mean-limit-on-the-circle-725b0642-330.md)
+
 **Independently checked answer**
 
 ## Original problem

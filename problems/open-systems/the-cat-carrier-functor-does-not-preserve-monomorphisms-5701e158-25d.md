@@ -1,5 +1,7 @@
 # The Cat♯ carrier functor does not preserve monomorphisms
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-cat-carrier-functor-does-not-preserve-monomorphisms-5701e158-25d.md)
+
 **Independently checked answer**
 
 ## Original problem

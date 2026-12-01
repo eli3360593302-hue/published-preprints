@@ -1,5 +1,7 @@
 # A scalar quantitative Hautus estimate does not bound spectral condensation
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-scalar-quantitative-hautus-estimate-does-not-bound-spectral-condensation-80b75f50-8db.md)
+
 **Independently checked answer**
 
 ## Original problem

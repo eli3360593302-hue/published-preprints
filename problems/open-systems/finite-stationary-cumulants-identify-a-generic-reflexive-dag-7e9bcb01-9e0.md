@@ -1,5 +1,7 @@
 # Finite stationary cumulants identify a generic reflexive DAG
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/finite-stationary-cumulants-identify-a-generic-reflexive-dag-7e9bcb01-9e0.md)
+
 **Independently checked answer**
 
 ## Original problem

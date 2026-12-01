@@ -1,5 +1,7 @@
 # Equal diffusivities can prevent wave and Schrödinger boundary control
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/equal-diffusivities-can-prevent-wave-and-schr-dinger-boundary-control-fd08967e-7a1.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -2,6 +2,8 @@
 
 Browse original questions, exact results and the conditions under which they hold. The index includes proofs, counterexamples, sharp bounds and results with limited scope.
 
+[Full proof notes for the 1 December 2026 results](../proof-notes/2026-12-01/README.md)
+
 The cards report the scope of each mathematical result and the review it has received. Version DOIs are shown where a citable paper is available. A card records its own evidence status.
 
 | Area | Cards |

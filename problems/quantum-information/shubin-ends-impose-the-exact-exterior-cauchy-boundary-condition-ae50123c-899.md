@@ -1,5 +1,7 @@
 # Shubin ends impose the exact exterior Cauchy boundary condition
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/shubin-ends-impose-the-exact-exterior-cauchy-boundary-condition-ae50123c-899.md)
+
 **Independently checked answer**
 
 ## Original problem

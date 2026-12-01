@@ -1,5 +1,7 @@
 # A rational obstruction to three-step unit conjugate-gradient termination
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-rational-obstruction-to-three-step-unit-conjugate-gradient-termination-3acfafb3-008.md)
+
 **Independently checked answer**
 
 ## Original problem

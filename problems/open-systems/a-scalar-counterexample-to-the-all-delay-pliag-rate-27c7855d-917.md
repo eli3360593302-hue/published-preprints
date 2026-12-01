@@ -1,5 +1,7 @@
 # A scalar counterexample to the all-delay PLIAG rate
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-scalar-counterexample-to-the-all-delay-pliag-rate-27c7855d-917.md)
+
 **Independently checked answer**
 
 ## Original problem

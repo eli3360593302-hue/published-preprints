@@ -1,5 +1,7 @@
 # Adjoint Leibniz cohomology of the two-dimensional nilpotent algebra
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/adjoint-leibniz-cohomology-of-the-two-dimensional-nilpotent-algebra-5b2ee81b-468.md)
+
 **Independently checked answer**
 
 ## Original problem

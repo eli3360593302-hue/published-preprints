@@ -1,5 +1,7 @@
 # Schur squares in the nonexceptional H-Toeplitz family are never subnormal
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/schur-squares-in-the-nonexceptional-h-toeplitz-family-are-never-subnormal-fc2f1c68-1c4.md)
+
 **Independently checked answer**
 
 ## Original problem

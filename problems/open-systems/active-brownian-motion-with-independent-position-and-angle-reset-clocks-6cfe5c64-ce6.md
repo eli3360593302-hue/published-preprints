@@ -1,5 +1,7 @@
 # Active Brownian motion with independent position and angle reset clocks
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/active-brownian-motion-with-independent-position-and-angle-reset-clocks-6cfe5c64-ce6.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # algebraic generating function for circular vertical-strip diagrams
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/algebraic-generating-function-for-circular-vertical-strip-diagrams-214a4b01-5ca.md)
+
 **Independently checked answer**
 
 ## Original problem

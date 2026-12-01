@@ -1,0 +1,66 @@
+# The Braunling and Clausen cofiber sequences agree
+
+[Research question card](../../../problems/open-systems/the-braunling-and-clausen-cofiber-sequences-agree-ae62a063-bca.md)
+
+## Original problem
+
+For every localizing invariant K: Cat_infinity^ex -> A with values in a stable infinity-category A, let LCA be the exact category of locally compact abelian groups. In the specialization F = Q and O = Z of the exact-category construction, one obtains the canonical fiber sequence K(Z) -> K(R) -> K(LCA), whose first map is induced by the ring homomorphism Z -> R (the Minkowski embedding in this case). Is this fiber sequence actually the same fiber sequence as the canonical fiber sequence K(Z) -> K(R) -> K(LCA) constructed by Clausen?
+
+[Section 4](https://arxiv.org/abs/1710.10819)
+
+## Result
+
+Braunling, arXiv:1710.10819v1, end of §4, $O=\mathbb Z$. The comparison works for each localizing invariant taking values in a stable infinity-category. The left and middle identifications are the original perfect-complex and real-vector-space identifications. The right identification is induced by inclusion of second-countable locally compact abelian groups into all such groups. The comparison identifies the cofiber cocones, and hence their boundary maps with the same stable-category convention.
+
+## Proof and verification
+
+**Scope.** Braunling, arXiv:1710.10819v1, end of §4, \(O=\mathbb Z\). The comparison works for each localizing invariant taking values in a stable infinity-category. The left and middle identifications are the original perfect-complex and real-vector-space identifications. The right identification is induced by inclusion of second-countable locally compact abelian groups into all such groups. The comparison identifies the cofiber cocones, and hence their boundary maps with the same stable-category convention.
+
+## The two constructions
+
+[Source B, Braunling, §4, Diagram (4.1), Theorems 4.5–4.7 and the question after Theorem 4.7](https://arxiv.org/pdf/1710.10819#page=18); [journal record](https://doi.org/10.1093/imrn/rny083). [Source C, Clausen, §3.1 and Theorem 3.26](https://arxiv.org/pdf/1703.07842v2#page=32).
+
+Write \(C=\operatorname{Perf}(\mathbb Z)\), \(D=\operatorname{Perf}(\mathbb R)\), and \(F:C\to D\) for base change. We use bounded derived stable infinity-categories for exact categories, as both sources do, and idempotent-complete where appropriate for the localizing invariant. Let \(M=D^b(\operatorname{Mod}\mathbb Z)\), \(G=D^b(\mathrm{LCA}_{cg})\), \(L=D^b(\mathrm{LCA})\) and \(L_\aleph=D^b(\mathrm{LCA}_\aleph)\). These categories and their functors may all be taken in a sufficiently large fixed universe. Put \(\mathcal P=\operatorname{precone}(F)\), with \(\iota:C\to\mathcal P\) as in C, and let \(\nu:D\to\mathcal P\) be its real-vector inclusion. Write \(E\) for the localizing invariant. The quotient \(\mathcal P/\iota C\), followed by idempotent completion, is \(\operatorname{cone}(F)\). The map from \(D\) to \(\mathcal P\) induces an equivalence on \(E\), inverse to \(E\) of projection to the real-vector coordinate, by C Proposition 3.21. Source C Theorem 3.26 identifies \(\operatorname{cone}(F)\) with \(L_\aleph\) by realizing the Minkowski sequence. Its canonical nullhomotopy comes from the exactness defect on \(\mathcal P\) and its specified vanishing on \(\iota C\).
+
+On the B side, the bounded derived category of finitely generated abelian groups identifies with \(C\) by finite projective resolutions. Write \(d:C\to M\) for inclusion, \(j:C\to G\) for the same groups with discrete topology, and \(d_{\rm top}:M\to L\) for discrete realization on all groups. Write \(G\to L\) for inclusion. Braunling's bicartesian square is
+\[
+ \begin{matrix}
+ E(C)&\xrightarrow{d}&E(M)\\
+ \downarrow j &&\downarrow d_{\rm top}\\
+ E(G)&\longrightarrow&E(L).
+ \end{matrix} \tag{1}
+\]
+This is precisely the square before the swindle and the first-map comparison in B Theorems 4.5–4.6. The two legs of (1) and the coherent equality on \(C\) come from the commuting exact functors of Diagram (4.1). Here \(E(M)=0\) canonically in the sense that the maps from or to a zero object have contractible choice. The vector inclusion \(D\to G\) induces the inverse of the equivalence in B Lemma 4.3. It remains to compare the cocone (1) with the one obtained from C, since agreement of the two arrows alone leaves the nullhomotopy unspecified.
+
+## A comparison of all the cocone data
+
+For an object \((I,V,P,\alpha,\beta)\) of \(\mathcal P\), let \(I_{\rm disc}\) denote its discrete realization, \(V_{\rm vec}\) its real-vector realization and \(P_{\rm cpt}\) its compact realization. These are the three functors defining the exactness-defect construction in C Proposition 3.17 and Theorem 3.26. In the discrete coordinate the functor first realizes the bounded ind object in \(M\) by exact filtered colimits of abelian groups, before giving it the discrete topology. The compact coordinate lies in the stable subcategory generated by bounded complexes of compact groups: the coefficient object is a torus, its product powers are compact, and the defining category \(\operatorname{pro}(C)\) is generated from these using finite stable operations and retracts. Bounded complexes of compact groups form such a stable subcategory inside \(G\); they can equivalently be handled by exact Pontryagin duality with discrete groups. In \(L\) the C null-composite sequence has the form
+\[
+ I_{\rm disc}\longrightarrow V_{\rm vec}\longrightarrow P_{\rm cpt}.
+\]
+Retain the nullhomotopy in this sequence. Form
+\[
+ J=\operatorname{fib}(V_{\rm vec}\to P_{\rm cpt}),\qquad
+ H=\operatorname{cofib}(I_{\rm disc}\to J). \tag{2}
+\]
+The arrow defining \(J\) lies in \(G\): both objects do, and \(G\to L\) is fully faithful by the left s-filtering inclusion and B Theorem 4.1. Its derived full faithfulness gives full faithfulness of the stable infinity-category functor, since all homotopy groups of mapping spectra can be checked by shifts in the derived category. The required retracts may be taken in the idempotent completion. Thus \(J:\mathcal P\to G\) is exact. The factorization of \(I_{\rm disc}\to J\) is functorial by the retained nullhomotopy in (2). On \(\iota X\), the original Minkowski sequence of \(X\) in B Theorem 4.6 and C Theorem 3.26 identifies \(I_{\rm disc}\to J\) with the identity on \(jX\). In particular, \(J\iota\simeq j\); also \(J\nu\) is the vector inclusion, since the compact coordinate of \(\nu V\) is zero. On all of \(\mathcal P\), \(H\) is exactly Clausen's defect functor, composed with the inclusion into \(L\).
+
+Consider the formal span \(C\to\mathcal P,\ C\to M\), with arrows \(\iota,d\). Apply \(E\) and take its pushout \(Q\) in the target stable category. Since \(E(M)=0\), this is the canonical cofiber of \(E(\iota)\), equipped with its cocone. The maps \(1_C,J,1_M\) from the span to the upper-left, lower-left and upper-right corners of (1) give a coherent pushout map \(Q\to E(L)\). It is an equivalence: \(E(J)\) is an equivalence because \(J\nu\) is the vector inclusion and both the vector inclusion and \(E(\nu)\) are equivalences. On the left the map is the identity, and on both middle terms it is the vector identification.
+
+To verify that the right-hand equivalence is the integration of the two actual constructions, consider two coherent cocones of exact functors from the same span to \(L\). The first is \(I_{\rm disc}\) on \(\mathcal P\) and \(d_{\rm top}\) on \(M\). Their restrictions to \(C\) agree by discrete realization. This entire cocone factors through \(M\) by the discrete-coordinate functor to \(M\), the identity on \(M\), and the corresponding equality on \(C\); its map out of \(Q\) is zero through \(E(M)\). The second cocone is \(J\) followed by \(G\to L\) on \(\mathcal P\), and \(d_{\rm top}\) on \(M\), identified on \(C\) by the exact Minkowski sequence. This is the cocone inducing the pushout comparison just constructed.
+
+There is a morphism of these cocones from the first to the second: the arrow \(I_{\rm disc}\to J\) on \(\mathcal P\) and identities on \(C,M\). Its cofiber is \(H\) on \(\mathcal P\) and zero on \(C,M\), with the inherited trivialization \(H\iota\simeq0\) from that same Minkowski sequence. The resulting map out of \(Q\) is the composite
+\[
+ Q\simeq E(\operatorname{cone}(F))
+   \xrightarrow{E(\alpha_{\mathbb Z})} E(L_\aleph)
+   \longrightarrow E(L). \tag{3}
+\]
+This uses the actual quotient universal property, since (2) supplies its zero restriction and specified nullhomotopy, rather than a choice of an abstract isomorphism between stable objects.
+
+For clarity, the additivity used on these cocones is homotopy coherent. A compatible arrow of cocones is a cocone to the stable arrow category \(\operatorname{Fun}(\Delta^1,L)\). A localizing invariant of that category is the direct sum of two copies of \(E(L)\), by the split exact decomposition with sections \(X\mapsto(X\xrightarrow{1}X)\) and \(Y\mapsto(0\to Y)\). In these coordinates source and cofiber are the two projections and target is addition, as follows by applying all three evaluations to the two sections. The splitting is an equivalence of objects in the stable target, so it also gives addition on the induced maps out of \(Q\), including all cocone homotopies. The first cocone has zero map through \(E(M)\). Therefore the second cocone and its cofiber induce the same map out of \(Q\) by this additivity. This proves that the pushout comparison furnished by (1) is (3), including its coherent nullhomotopy on the original left vertex.
+
+One can also transport the middle-vertex comparison through the exact triangle \(J\to V_{\rm vec}\to P_{\rm cpt}\) inside \(G\). The compact-coordinate functor factors through the bounded derived category of compact abelian groups, whose invariant vanishes by the product swindle. On \(\iota C\) this exact triangle is the original \(X_{\rm disc}\to F(X)_{\rm vec}\to X_{\rm torus}\). The resulting identification of the first arrow with \(E(F)\) is exactly B Theorem 4.6, and C Proposition 3.21 uses the same projection to \(D\). Consequently the comparison is the one with the specified first and middle arrows. The equivalence in (3) proves the second-countable-to-all comparison needed here for every \(E\) in the original contract. No dimension or cardinal approximation of \(L\) has been assumed.
+
+## Sources and prior scope
+
+Braunling's [author bibliography and erratum](https://www.braunling.org/errata.html) correct a statement in Lemma 2.12 used only for the compact-generation structure proof. For \(\mathbb Z\), compact generation gives the classical decomposition as vector, compact and finitely generated discrete factors, and the original localization diagram used here is unaffected. The author's later [orders paper, arXiv:2006.10878 §1 and §4](https://arxiv.org/pdf/2006.10878) gives another localizing-invariant computation, with compact and vector quotients, but does not identify the two original cocones. [arXiv:2611.29825v1 §6.1 and §6.4](https://arxiv.org/pdf/2611.29825v1#page=95) checks second countability for different \(K\)-theoretic comparison and Artin-map purposes and does not compare these precone and Schlichting cocones. Exact question, author-page, arXiv, later-literature, GitHub and Lean searches did not locate this coherent comparison. The original open sentence is in the full public author preprint; the publisher metadata is confirmed and its full text was not available in this check.

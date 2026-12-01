@@ -1,5 +1,7 @@
 # Pol–Pol §5.5: no uniform dimension bound for perfect images
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/pol-pol-5-5-no-uniform-dimension-bound-for-perfect-images-c3cdb657-09f.md)
+
 **Independently checked answer**
 
 ## Original problem

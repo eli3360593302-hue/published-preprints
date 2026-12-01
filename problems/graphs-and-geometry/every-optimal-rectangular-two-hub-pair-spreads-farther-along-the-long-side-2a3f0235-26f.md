@@ -1,5 +1,7 @@
 # Every optimal rectangular two-hub pair spreads farther along the long side
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/every-optimal-rectangular-two-hub-pair-spreads-farther-along-the-long-side-2a3f0235-26f.md)
+
 **Independently checked answer**
 
 ## Original problem

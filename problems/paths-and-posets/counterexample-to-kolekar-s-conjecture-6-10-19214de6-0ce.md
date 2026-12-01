@@ -1,5 +1,7 @@
 # Counterexample to Kolekar's Conjecture 6.10
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/counterexample-to-kolekar-s-conjecture-6-10-19214de6-0ce.md)
+
 **Independently checked answer**
 
 ## Original problem

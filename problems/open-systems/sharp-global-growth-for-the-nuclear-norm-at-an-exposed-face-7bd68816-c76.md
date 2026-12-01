@@ -1,5 +1,7 @@
 # Sharp global growth for the nuclear norm at an exposed face
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/sharp-global-growth-for-the-nuclear-norm-at-an-exposed-face-7bd68816-c76.md)
+
 **Independently checked answer**
 
 ## Original problem

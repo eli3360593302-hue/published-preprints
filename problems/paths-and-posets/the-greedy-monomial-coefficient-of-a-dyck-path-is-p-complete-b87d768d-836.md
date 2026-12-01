@@ -1,5 +1,7 @@
 # The greedy monomial coefficient of a Dyck path is #P-complete
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/the-greedy-monomial-coefficient-of-a-dyck-path-is-p-complete-b87d768d-836.md)
+
 **Independently checked answer**
 
 ## Original problem

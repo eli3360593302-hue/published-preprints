@@ -1,5 +1,7 @@
 # A cubic whose second critical stem first appears in generation two
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-cubic-whose-second-critical-stem-first-appears-in-generation-two-1e110c80-09c.md)
+
 **Independently checked answer**
 
 ## Original problem

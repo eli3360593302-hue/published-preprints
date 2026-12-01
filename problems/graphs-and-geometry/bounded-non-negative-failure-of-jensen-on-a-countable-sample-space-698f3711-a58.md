@@ -1,5 +1,7 @@
 # Bounded non-negative failure of Jensen on a countable sample space
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/bounded-non-negative-failure-of-jensen-on-a-countable-sample-space-698f3711-a58.md)
+
 **Independently checked answer**
 
 ## Original problem

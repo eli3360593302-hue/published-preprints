@@ -1,5 +1,7 @@
 # The positive Euclidean sphere has hitting ratio of order $n^{-1/4}$ at polynomial budget
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-positive-euclidean-sphere-has-hitting-ratio-of-order-n-1-4-at-polynomial-budget-85f2f6cb-882.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # Exact zeroth-order asynchronous games have geometric last-iterate convergence
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/exact-zeroth-order-asynchronous-games-have-geometric-last-iterate-convergence-14056d4e-fda.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # The path entropy of a semipermeable membrane is a forward–reverse likelihood ratio
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-path-entropy-of-a-semipermeable-membrane-is-a-forward-reverse-likelihood-ratio-8744c07a-a31.md)
+
 **Independently checked answer**
 
 ## Original problem

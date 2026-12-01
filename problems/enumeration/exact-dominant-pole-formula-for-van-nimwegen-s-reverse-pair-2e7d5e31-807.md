@@ -1,5 +1,7 @@
 # Exact dominant-pole formula for Van Nimwegen's reverse pair
 
+[Read the full proof](../../proof-notes/2026-12-01/enumeration/exact-dominant-pole-formula-for-van-nimwegen-s-reverse-pair-2e7d5e31-807.md)
+
 **Independently checked answer**
 
 ## Original problem

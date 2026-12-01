@@ -1,5 +1,7 @@
 # A plastically rigid dense subgroup of the taxicab plane
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-plastically-rigid-dense-subgroup-of-the-taxicab-plane-ca300a3e-692.md)
+
 **Independently checked answer**
 
 ## Original problem

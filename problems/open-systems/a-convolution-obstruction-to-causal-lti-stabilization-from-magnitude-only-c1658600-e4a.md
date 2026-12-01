@@ -1,5 +1,7 @@
 # A convolution obstruction to causal LTI stabilization from magnitude only
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-convolution-obstruction-to-causal-lti-stabilization-from-magnitude-only-c1658600-e4a.md)
+
 **Independently checked answer**
 
 ## Original problem

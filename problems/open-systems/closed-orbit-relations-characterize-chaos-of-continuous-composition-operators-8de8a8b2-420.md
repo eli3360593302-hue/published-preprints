@@ -1,5 +1,7 @@
 # Closed orbit relations characterize chaos of continuous composition operators
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/closed-orbit-relations-characterize-chaos-of-continuous-composition-operators-8de8a8b2-420.md)
+
 **Independently checked answer**
 
 ## Original problem

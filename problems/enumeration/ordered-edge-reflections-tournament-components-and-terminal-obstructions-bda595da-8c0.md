@@ -1,5 +1,7 @@
 # Ordered edge reflections, tournament components and terminal obstructions
 
+[Read the full proof](../../proof-notes/2026-12-01/enumeration/ordered-edge-reflections-tournament-components-and-terminal-obstructions-bda595da-8c0.md)
+
 **Independently checked answer**
 
 ## Original problem

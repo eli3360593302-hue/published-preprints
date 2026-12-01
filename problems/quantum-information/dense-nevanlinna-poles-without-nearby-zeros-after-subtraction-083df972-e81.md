@@ -1,5 +1,7 @@
 # dense Nevanlinna poles without nearby zeros after subtraction
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/dense-nevanlinna-poles-without-nearby-zeros-after-subtraction-083df972-e81.md)
+
 **Independently checked answer**
 
 ## Original problem

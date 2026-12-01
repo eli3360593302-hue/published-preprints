@@ -1,5 +1,7 @@
 # Both critical-time outcomes occur for the arithmetic two-heat cascade
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/both-critical-time-outcomes-occur-for-the-arithmetic-two-heat-cascade-ee953a9e-eb2.md)
+
 **Independently checked answer**
 
 ## Original problem

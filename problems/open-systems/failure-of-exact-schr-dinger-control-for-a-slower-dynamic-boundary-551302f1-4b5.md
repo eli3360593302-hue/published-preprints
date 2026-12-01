@@ -1,5 +1,7 @@
 # Failure of exact Schrödinger control for a slower dynamic boundary
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/failure-of-exact-schr-dinger-control-for-a-slower-dynamic-boundary-551302f1-4b5.md)
+
 **Independently checked answer**
 
 ## Original problem

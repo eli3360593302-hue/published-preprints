@@ -1,5 +1,7 @@
 # Which Lindblad generators give PQ-channel semigroups?
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/which-lindblad-generators-give-pq-channel-semigroups-57652bcf-6f1.md)
+
 **Independently checked answer**
 
 ## Original problem

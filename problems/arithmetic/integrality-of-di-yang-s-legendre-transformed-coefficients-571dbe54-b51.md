@@ -1,5 +1,7 @@
 # Integrality of Di Yang's Legendre-transformed coefficients
 
+[Read the full proof](../../proof-notes/2026-12-01/arithmetic/integrality-of-di-yang-s-legendre-transformed-coefficients-571dbe54-b51.md)
+
 **Independently checked answer**
 
 ## Original problem

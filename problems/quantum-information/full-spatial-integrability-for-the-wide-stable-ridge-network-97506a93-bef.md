@@ -1,5 +1,7 @@
 # Full spatial integrability for the wide stable ridge network
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/full-spatial-integrability-for-the-wide-stable-ridge-network-97506a93-bef.md)
+
 **Independently checked answer**
 
 ## Original problem

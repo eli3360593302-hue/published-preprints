@@ -1,5 +1,7 @@
 # A spherical obstruction to agreement of the weak and strict Gray products
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/a-spherical-obstruction-to-agreement-of-the-weak-and-strict-gray-products-ce69cee4-de7.md)
+
 **Independently checked answer**
 
 ## Original problem

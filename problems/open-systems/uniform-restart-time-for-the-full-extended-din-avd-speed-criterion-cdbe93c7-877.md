@@ -1,5 +1,7 @@
 # Uniform restart time for the full extended DIN–AVD speed criterion
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/uniform-restart-time-for-the-full-extended-din-avd-speed-criterion-cdbe93c7-877.md)
+
 **Independently checked answer**
 
 ## Original problem

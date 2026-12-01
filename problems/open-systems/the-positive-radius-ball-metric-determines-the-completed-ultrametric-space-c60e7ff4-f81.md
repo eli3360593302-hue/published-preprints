@@ -1,5 +1,7 @@
 # The positive-radius ball metric determines the completed ultrametric space
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-positive-radius-ball-metric-determines-the-completed-ultrametric-space-c60e7ff4-f81.md)
+
 **Independently checked answer**
 
 ## Original problem

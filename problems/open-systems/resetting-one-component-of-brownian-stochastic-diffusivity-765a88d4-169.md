@@ -1,5 +1,7 @@
 # Resetting one component of Brownian stochastic diffusivity
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/resetting-one-component-of-brownian-stochastic-diffusivity-765a88d4-169.md)
+
 **Independently checked answer**
 
 ## Original problem

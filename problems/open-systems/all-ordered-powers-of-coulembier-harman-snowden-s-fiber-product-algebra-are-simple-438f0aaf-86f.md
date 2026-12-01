@@ -1,5 +1,7 @@
 # All ordered powers of Coulembier–Harman–Snowden's fiber-product algebra are simple
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/all-ordered-powers-of-coulembier-harman-snowden-s-fiber-product-algebra-are-simple-438f0aaf-86f.md)
+
 **Independently checked answer**
 
 ## Original problem

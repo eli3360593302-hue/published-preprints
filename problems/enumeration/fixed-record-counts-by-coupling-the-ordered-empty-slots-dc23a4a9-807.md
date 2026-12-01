@@ -1,5 +1,7 @@
 # Fixed record counts by coupling the ordered empty slots
 
+[Read the full proof](../../proof-notes/2026-12-01/enumeration/fixed-record-counts-by-coupling-the-ordered-empty-slots-dc23a4a9-807.md)
+
 **Independently checked answer**
 
 ## Original problem

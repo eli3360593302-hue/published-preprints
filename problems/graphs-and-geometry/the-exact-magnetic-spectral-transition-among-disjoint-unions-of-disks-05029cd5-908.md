@@ -1,5 +1,7 @@
 # The exact magnetic spectral transition among disjoint unions of disks
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/the-exact-magnetic-spectral-transition-among-disjoint-unions-of-disks-05029cd5-908.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # A constant Shor relaxation gap for random Gaussian-spectrum QCQPs
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-constant-shor-relaxation-gap-for-random-gaussian-spectrum-qcqps-e11d434b-65c.md)
+
 **Independently checked answer**
 
 ## Original problem

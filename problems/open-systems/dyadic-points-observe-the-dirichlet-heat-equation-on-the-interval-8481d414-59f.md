@@ -1,5 +1,7 @@
 # Dyadic points observe the Dirichlet heat equation on the interval
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/dyadic-points-observe-the-dirichlet-heat-equation-on-the-interval-8481d414-59f.md)
+
 **Independently checked answer**
 
 ## Original problem

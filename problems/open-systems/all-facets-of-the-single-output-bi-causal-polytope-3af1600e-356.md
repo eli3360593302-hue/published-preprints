@@ -1,5 +1,7 @@
 # All facets of the single-output bi-causal polytope
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/all-facets-of-the-single-output-bi-causal-polytope-3af1600e-356.md)
+
 **Independently checked answer**
 
 ## Original problem

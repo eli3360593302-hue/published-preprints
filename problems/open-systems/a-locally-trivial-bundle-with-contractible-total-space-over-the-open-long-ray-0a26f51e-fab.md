@@ -1,5 +1,7 @@
 # A locally trivial bundle with contractible total space over the open long ray
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-locally-trivial-bundle-with-contractible-total-space-over-the-open-long-ray-0a26f51e-fab.md)
+
 **Independently checked answer**
 
 ## Original problem

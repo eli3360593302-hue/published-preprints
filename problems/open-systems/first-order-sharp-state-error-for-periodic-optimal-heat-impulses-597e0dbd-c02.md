@@ -1,5 +1,7 @@
 # First-order sharp state error for periodic optimal heat impulses
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/first-order-sharp-state-error-for-periodic-optimal-heat-impulses-597e0dbd-c02.md)
+
 **Independently checked answer**
 
 ## Original problem

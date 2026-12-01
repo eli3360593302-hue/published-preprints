@@ -1,5 +1,7 @@
 # Ahlbach's stabilization index by signatures on the recording rows
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/ahlbach-s-stabilization-index-by-signatures-on-the-recording-rows-d37628d4-0e1.md)
+
 **Independently checked answer**
 
 ## Original problem

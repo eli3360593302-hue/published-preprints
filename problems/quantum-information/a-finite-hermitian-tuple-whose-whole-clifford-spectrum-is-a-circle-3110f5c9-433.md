@@ -1,5 +1,7 @@
 # a finite Hermitian tuple whose whole Clifford spectrum is a circle
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/a-finite-hermitian-tuple-whose-whole-clifford-spectrum-is-a-circle-3110f5c9-433.md)
+
 **Independently checked answer**
 
 ## Original problem

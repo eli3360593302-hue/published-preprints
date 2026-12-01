@@ -1,5 +1,7 @@
 # Three-period sums do not identify an AR(4) process
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/three-period-sums-do-not-identify-an-ar-4-process-77abd979-5d6.md)
+
 **Independently checked answer**
 
 ## Original problem

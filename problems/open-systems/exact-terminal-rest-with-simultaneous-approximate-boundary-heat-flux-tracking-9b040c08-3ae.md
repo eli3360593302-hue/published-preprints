@@ -1,5 +1,7 @@
 # Exact terminal rest with simultaneous approximate boundary heat flux tracking
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/exact-terminal-rest-with-simultaneous-approximate-boundary-heat-flux-tracking-9b040c08-3ae.md)
+
 **Independently checked answer**
 
 ## Original problem

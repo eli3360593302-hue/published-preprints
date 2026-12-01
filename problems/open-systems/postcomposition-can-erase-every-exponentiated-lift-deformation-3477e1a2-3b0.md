@@ -1,5 +1,7 @@
 # Postcomposition can erase every exponentiated lift deformation
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/postcomposition-can-erase-every-exponentiated-lift-deformation-3477e1a2-3b0.md)
+
 **Independently checked answer**
 
 ## Original problem

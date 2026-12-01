@@ -1,5 +1,7 @@
 # All promotion orbits for the ribbon (1,1,k,1)
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/all-promotion-orbits-for-the-ribbon-1-1-k-1-2a8e0621-a3d.md)
+
 **Independently checked answer**
 
 ## Original problem

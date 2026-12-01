@@ -1,5 +1,7 @@
 # When a Frobenius ball represents the chance epigraph
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/when-a-frobenius-ball-represents-the-chance-epigraph-ac498ab7-2da.md)
+
 **Independently checked answer**
 
 ## Original problem

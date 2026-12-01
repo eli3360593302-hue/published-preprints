@@ -1,5 +1,7 @@
 # The DCA p4 sublinear bounds are not sharp even at two steps
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-dca-p4-sublinear-bounds-are-not-sharp-even-at-two-steps-c08ad291-dd8.md)
+
 **Independently checked answer**
 
 ## Original problem

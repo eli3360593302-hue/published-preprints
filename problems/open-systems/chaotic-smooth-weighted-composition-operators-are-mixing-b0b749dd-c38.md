@@ -1,5 +1,7 @@
 # Chaotic smooth weighted composition operators are mixing
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/chaotic-smooth-weighted-composition-operators-are-mixing-b0b749dd-c38.md)
+
 **Independently checked answer**
 
 ## Original problem

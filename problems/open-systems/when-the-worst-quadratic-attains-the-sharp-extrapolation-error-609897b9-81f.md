@@ -1,5 +1,7 @@
 # when the worst quadratic attains the sharp extrapolation error
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/when-the-worst-quadratic-attains-the-sharp-extrapolation-error-609897b9-81f.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # one Dyck/permutation bijection that sends Möbius paths to double avoidance
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/one-dyck-permutation-bijection-that-sends-m-bius-paths-to-double-avoidance-aa079c98-08b.md)
+
 **Independently checked answer**
 
 ## Original problem

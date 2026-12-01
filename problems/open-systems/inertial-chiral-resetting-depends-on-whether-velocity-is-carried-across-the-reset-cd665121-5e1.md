@@ -1,5 +1,7 @@
 # Inertial chiral resetting depends on whether velocity is carried across the reset
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/inertial-chiral-resetting-depends-on-whether-velocity-is-carried-across-the-reset-cd665121-5e1.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # Scale-uniform Cheeger bounds fail at (1,10), but grow exponentially on regular trees
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/scale-uniform-cheeger-bounds-fail-at-1-10-but-grow-exponentially-on-regular-trees-41730382-51e.md)
+
 **Independently checked answer**
 
 ## Original problem

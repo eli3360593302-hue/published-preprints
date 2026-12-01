@@ -1,5 +1,7 @@
 # A real joint-spectral-radius maximizing word contains 12121122
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-real-joint-spectral-radius-maximizing-word-contains-12121122-dce8e232-784.md)
+
 **Independently checked answer**
 
 ## Original problem

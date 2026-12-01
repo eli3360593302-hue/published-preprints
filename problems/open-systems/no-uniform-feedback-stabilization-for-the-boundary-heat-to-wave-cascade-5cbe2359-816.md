@@ -1,5 +1,7 @@
 # No uniform feedback stabilization for the boundary heat-to-wave cascade
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/no-uniform-feedback-stabilization-for-the-boundary-heat-to-wave-cascade-5cbe2359-816.md)
+
 **Independently checked answer**
 
 ## Original problem

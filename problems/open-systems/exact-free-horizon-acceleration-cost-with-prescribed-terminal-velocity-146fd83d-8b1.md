@@ -1,5 +1,7 @@
 # Exact free-horizon acceleration cost with prescribed terminal velocity
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/exact-free-horizon-acceleration-cost-with-prescribed-terminal-velocity-146fd83d-8b1.md)
+
 **Independently checked answer**
 
 ## Original problem

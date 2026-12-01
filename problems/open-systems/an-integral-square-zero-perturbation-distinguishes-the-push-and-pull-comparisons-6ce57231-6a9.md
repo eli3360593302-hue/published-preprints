@@ -1,5 +1,7 @@
 # An integral square-zero perturbation distinguishes the push and pull comparisons
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/an-integral-square-zero-perturbation-distinguishes-the-push-and-pull-comparisons-6ce57231-6a9.md)
+
 **Independently checked answer**
 
 ## Original problem

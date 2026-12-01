@@ -1,5 +1,7 @@
 # Exact horizontal chords of the initial sine sum
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/exact-horizontal-chords-of-the-initial-sine-sum-cbebbb55-2f5.md)
+
 **Independently checked answer**
 
 ## Original problem

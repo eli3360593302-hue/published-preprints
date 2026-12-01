@@ -1,5 +1,7 @@
 # Exact observational equivalence in a spatial interference model
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/exact-observational-equivalence-in-a-spatial-interference-model-750ad9c8-4e3.md)
+
 **Independently checked answer**
 
 ## Original problem

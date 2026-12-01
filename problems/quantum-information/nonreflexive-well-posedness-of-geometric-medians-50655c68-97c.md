@@ -1,5 +1,7 @@
 # Nonreflexive well-posedness of geometric medians
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/nonreflexive-well-posedness-of-geometric-medians-50655c68-97c.md)
+
 **Independently checked answer**
 
 ## Original problem

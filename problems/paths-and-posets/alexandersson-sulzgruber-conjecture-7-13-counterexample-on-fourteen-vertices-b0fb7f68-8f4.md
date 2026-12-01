@@ -1,5 +1,7 @@
 # Alexandersson–Sulzgruber Conjecture 7.13 · counterexample on fourteen vertices
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/alexandersson-sulzgruber-conjecture-7-13-counterexample-on-fourteen-vertices-b0fb7f68-8f4.md)
+
 **Independently checked answer**
 
 ## Original problem

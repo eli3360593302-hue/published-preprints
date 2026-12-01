@@ -1,5 +1,7 @@
 # The specified Gurski walking biadjoint biequivalence is contractible
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/the-specified-gurski-walking-biadjoint-biequivalence-is-contractible-12525f04-07f.md)
+
 **Independently checked answer**
 
 ## Original problem

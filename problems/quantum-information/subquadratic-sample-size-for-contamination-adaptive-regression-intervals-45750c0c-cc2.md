@@ -1,5 +1,7 @@
 # Subquadratic sample size for contamination-adaptive regression intervals
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/subquadratic-sample-size-for-contamination-adaptive-regression-intervals-45750c0c-cc2.md)
+
 **Independently checked answer**
 
 ## Original problem

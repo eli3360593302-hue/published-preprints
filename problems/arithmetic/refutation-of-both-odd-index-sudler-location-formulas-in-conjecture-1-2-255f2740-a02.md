@@ -1,5 +1,7 @@
 # Refutation of both odd-index Sudler location formulas in Conjecture 1.2
 
+[Read the full proof](../../proof-notes/2026-12-01/arithmetic/refutation-of-both-odd-index-sudler-location-formulas-in-conjecture-1-2-255f2740-a02.md)
+
 **Independently checked answer**
 
 ## Original problem

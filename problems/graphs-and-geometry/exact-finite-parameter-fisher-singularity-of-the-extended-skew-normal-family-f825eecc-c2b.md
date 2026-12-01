@@ -1,5 +1,7 @@
 # Exact finite-parameter Fisher singularity of the extended skew-normal family
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/exact-finite-parameter-fisher-singularity-of-the-extended-skew-normal-family-f825eecc-c2b.md)
+
 **Independently checked answer**
 
 ## Original problem

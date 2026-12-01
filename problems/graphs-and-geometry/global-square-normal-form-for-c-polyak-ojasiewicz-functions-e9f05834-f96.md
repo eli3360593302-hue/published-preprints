@@ -1,5 +1,7 @@
 # Global square normal form for C² Polyak–Łojasiewicz functions
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/global-square-normal-form-for-c-polyak-ojasiewicz-functions-e9f05834-f96.md)
+
 **Independently checked answer**
 
 ## Original problem

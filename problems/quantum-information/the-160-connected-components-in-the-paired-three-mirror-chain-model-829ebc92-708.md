@@ -1,5 +1,7 @@
 # The 160 connected components in the paired three-mirror chain model
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/the-160-connected-components-in-the-paired-three-mirror-chain-model-829ebc92-708.md)
+
 **Independently checked answer**
 
 ## Original problem

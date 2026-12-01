@@ -1,5 +1,7 @@
 # Sambin basic-pair morphisms and compatible polarity relations have different hom-set sizes
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/sambin-basic-pair-morphisms-and-compatible-polarity-relations-have-different-hom-set-siz-5da9709a-aa5.md)
+
 **Independently checked answer**
 
 ## Original problem

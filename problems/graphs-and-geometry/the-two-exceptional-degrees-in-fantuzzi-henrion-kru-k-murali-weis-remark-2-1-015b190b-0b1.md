@@ -1,5 +1,7 @@
 # The two exceptional degrees in Fantuzzi–Henrion–Kružík–Murali–Weis Remark 2.1
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/the-two-exceptional-degrees-in-fantuzzi-henrion-kru-k-murali-weis-remark-2-1-015b190b-0b1.md)
+
 **Independently checked answer**
 
 ## Original problem

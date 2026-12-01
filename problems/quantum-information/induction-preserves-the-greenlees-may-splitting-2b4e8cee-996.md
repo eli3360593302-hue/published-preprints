@@ -1,5 +1,7 @@
 # Induction preserves the Greenlees–May splitting
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/induction-preserves-the-greenlees-may-splitting-2b4e8cee-996.md)
+
 **Independently checked answer**
 
 ## Original problem

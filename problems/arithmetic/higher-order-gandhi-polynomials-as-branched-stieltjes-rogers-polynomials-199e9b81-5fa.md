@@ -1,5 +1,7 @@
 # Higher-order Gandhi polynomials as branched Stieltjes–Rogers polynomials
 
+[Read the full proof](../../proof-notes/2026-12-01/arithmetic/higher-order-gandhi-polynomials-as-branched-stieltjes-rogers-polynomials-199e9b81-5fa.md)
+
 **Independently checked answer**
 
 ## Original problem

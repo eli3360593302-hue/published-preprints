@@ -1,5 +1,7 @@
 # Chen–Santangelo’s branch count for triangulated origami with four boundary vertices
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/chen-santangelo-s-branch-count-for-triangulated-origami-with-four-boundary-vertices-5b3a3f69-b0a.md)
+
 **Independently checked answer**
 
 ## Original problem

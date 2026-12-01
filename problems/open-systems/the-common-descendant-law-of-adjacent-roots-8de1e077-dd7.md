@@ -1,5 +1,7 @@
 # The common-descendant law of adjacent roots
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-common-descendant-law-of-adjacent-roots-8de1e077-dd7.md)
+
 **Independently checked answer**
 
 ## Original problem

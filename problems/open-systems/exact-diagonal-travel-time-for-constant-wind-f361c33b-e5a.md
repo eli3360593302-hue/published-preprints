@@ -1,5 +1,7 @@
 # Exact diagonal travel time for constant wind
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/exact-diagonal-travel-time-for-constant-wind-f361c33b-e5a.md)
+
 **Independently checked answer**
 
 ## Original problem

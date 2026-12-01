@@ -1,5 +1,7 @@
 # The factorization upper bound is at most the Hadamard bound for D-optimal data fusion
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-factorization-upper-bound-is-at-most-the-hadamard-bound-for-d-optimal-data-fusion-fde8a9c3-280.md)
+
 **Independently checked answer**
 
 ## Original problem

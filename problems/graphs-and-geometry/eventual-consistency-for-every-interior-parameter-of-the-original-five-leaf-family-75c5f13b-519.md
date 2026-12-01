@@ -1,5 +1,7 @@
 # Eventual consistency for every interior parameter of the original five-leaf family
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/eventual-consistency-for-every-interior-parameter-of-the-original-five-leaf-family-75c5f13b-519.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # Direct path bijections for $(231,\boxed{123})$-avoiders
 
+[Read the full proof](../../proof-notes/2026-12-01/enumeration/direct-path-bijections-for-231-boxed-123-avoiders-e901115e-e34.md)
+
 **Independently checked answer**
 
 ## Original problem

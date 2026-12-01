@@ -1,5 +1,7 @@
 # circular ribbon LLT transpose reciprocity and its exact cycle term
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/circular-ribbon-llt-transpose-reciprocity-and-its-exact-cycle-term-71304745-eba.md)
+
 **Independently checked answer**
 
 ## Original problem

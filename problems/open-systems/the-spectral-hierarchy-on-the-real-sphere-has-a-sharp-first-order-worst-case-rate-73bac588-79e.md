@@ -1,5 +1,7 @@
 # The spectral hierarchy on the real sphere has a sharp first-order worst-case rate
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-spectral-hierarchy-on-the-real-sphere-has-a-sharp-first-order-worst-case-rate-73bac588-79e.md)
+
 **Independently checked answer**
 
 ## Original problem

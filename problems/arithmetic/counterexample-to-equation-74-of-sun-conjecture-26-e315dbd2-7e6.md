@@ -1,5 +1,7 @@
 # Counterexample to equation (74) of Sun Conjecture 26
 
+[Read the full proof](../../proof-notes/2026-12-01/arithmetic/counterexample-to-equation-74-of-sun-conjecture-26-e315dbd2-7e6.md)
+
 **Independently checked answer**
 
 ## Original problem

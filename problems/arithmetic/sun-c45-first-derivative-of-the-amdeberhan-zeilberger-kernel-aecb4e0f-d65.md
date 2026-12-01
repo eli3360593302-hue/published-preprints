@@ -1,5 +1,7 @@
 # Sun C45, first derivative of the Amdeberhan–Zeilberger kernel
 
+[Read the full proof](../../proof-notes/2026-12-01/arithmetic/sun-c45-first-derivative-of-the-amdeberhan-zeilberger-kernel-aecb4e0f-d65.md)
+
 **Independently checked answer**
 
 ## Original problem

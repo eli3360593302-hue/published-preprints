@@ -1,5 +1,7 @@
 # All six ordinal patterns, positive marginal variance, zero limit variance
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/all-six-ordinal-patterns-positive-marginal-variance-zero-limit-variance-911fe8fd-06c.md)
+
 **Independently checked answer**
 
 ## Original problem

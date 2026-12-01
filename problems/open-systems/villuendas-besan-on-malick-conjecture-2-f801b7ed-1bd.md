@@ -1,5 +1,7 @@
 # Villuendas–Besançon–Malick, Conjecture 2
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/villuendas-besan-on-malick-conjecture-2-f801b7ed-1bd.md)
+
 **Independently checked answer**
 
 ## Original problem

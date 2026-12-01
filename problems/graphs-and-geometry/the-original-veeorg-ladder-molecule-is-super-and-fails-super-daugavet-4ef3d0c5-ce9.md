@@ -1,5 +1,7 @@
 # The original Veeorg ladder molecule is super Δ and fails super Daugavet
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/the-original-veeorg-ladder-molecule-is-super-and-fails-super-daugavet-4ef3d0c5-ce9.md)
+
 **Independently checked answer**
 
 ## Original problem

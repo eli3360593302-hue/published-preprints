@@ -1,5 +1,7 @@
 # Sun C5.5: two Chu–Zhang coefficients and the reflected boundary congruences
 
+[Read the full proof](../../proof-notes/2026-12-01/arithmetic/sun-c5-5-two-chu-zhang-coefficients-and-the-reflected-boundary-congruences-11a4aed9-1e1.md)
+
 **Independently checked answer**
 
 ## Original problem

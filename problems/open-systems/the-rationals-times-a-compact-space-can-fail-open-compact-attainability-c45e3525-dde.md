@@ -1,5 +1,7 @@
 # The rationals times a compact space can fail open-compact attainability
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-rationals-times-a-compact-space-can-fail-open-compact-attainability-c45e3525-dde.md)
+
 **Independently checked answer**
 
 ## Original problem

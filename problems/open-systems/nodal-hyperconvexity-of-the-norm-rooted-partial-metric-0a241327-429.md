@@ -1,5 +1,7 @@
 # Nodal hyperconvexity of the norm-rooted partial metric
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/nodal-hyperconvexity-of-the-norm-rooted-partial-metric-0a241327-429.md)
+
 **Independently checked answer**
 
 ## Original problem

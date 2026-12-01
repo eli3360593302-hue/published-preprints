@@ -1,5 +1,7 @@
 # a negatively curved counterexample to the attractor-hull conjecture
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/a-negatively-curved-counterexample-to-the-attractor-hull-conjecture-5355e15e-656.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # A compact Tychonoff nowhere almost P-space of uncountable pseudocharacter
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-compact-tychonoff-nowhere-almost-p-space-of-uncountable-pseudocharacter-be66f0bc-286.md)
+
 **Independently checked answer**
 
 ## Original problem

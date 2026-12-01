@@ -1,5 +1,7 @@
 # Odd-square contamination via exact dilation of rectangle closures
 
+[Read the full proof](../../proof-notes/2026-12-01/enumeration/odd-square-contamination-via-exact-dilation-of-rectangle-closures-95c84382-791.md)
+
 **Independently checked answer**
 
 ## Original problem

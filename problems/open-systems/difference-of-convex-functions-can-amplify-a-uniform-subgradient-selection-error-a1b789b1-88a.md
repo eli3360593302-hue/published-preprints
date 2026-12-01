@@ -1,5 +1,7 @@
 # Difference-of-convex functions can amplify a uniform subgradient selection error
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/difference-of-convex-functions-can-amplify-a-uniform-subgradient-selection-error-a1b789b1-88a.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # Uniform Fenchel detachment from a Hölder gradient on a bounded convex pair
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/uniform-fenchel-detachment-from-a-h-lder-gradient-on-a-bounded-convex-pair-17c27a95-dc2.md)
+
 **Independently checked answer**
 
 ## Original problem

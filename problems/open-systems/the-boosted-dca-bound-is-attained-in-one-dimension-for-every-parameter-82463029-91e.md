@@ -1,5 +1,7 @@
 # The boosted DCA bound is attained in one dimension for every parameter
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-boosted-dca-bound-is-attained-in-one-dimension-for-every-parameter-82463029-91e.md)
+
 **Independently checked answer**
 
 ## Original problem

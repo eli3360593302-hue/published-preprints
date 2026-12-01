@@ -1,5 +1,7 @@
 # Preservers of unbounded proper ultrametrics
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/preservers-of-unbounded-proper-ultrametrics-fdf79935-37f.md)
+
 **Independently checked answer**
 
 ## Original problem

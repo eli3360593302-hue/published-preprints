@@ -1,5 +1,7 @@
 # WNT 024:18, subquestion 1. An early maximal non-coprime window for odd thin moduli
 
+[Read the full proof](../../proof-notes/2026-12-01/arithmetic/wnt-024-18-subquestion-1-an-early-maximal-non-coprime-window-for-odd-thin-moduli-0dffc070-396.md)
+
 **Independently checked answer**
 
 ## Original problem

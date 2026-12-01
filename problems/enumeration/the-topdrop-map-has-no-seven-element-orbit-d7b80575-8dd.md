@@ -1,5 +1,7 @@
 # The topdrop map has no seven-element orbit
 
+[Read the full proof](../../proof-notes/2026-12-01/enumeration/the-topdrop-map-has-no-seven-element-orbit-d7b80575-8dd.md)
+
 **Independently checked answer**
 
 ## Original problem

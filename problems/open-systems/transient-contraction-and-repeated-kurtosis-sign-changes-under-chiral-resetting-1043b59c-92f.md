@@ -1,5 +1,7 @@
 # Transient contraction and repeated kurtosis sign changes under chiral resetting
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/transient-contraction-and-repeated-kurtosis-sign-changes-under-chiral-resetting-1043b59c-92f.md)
+
 **Independently checked answer**
 
 ## Original problem

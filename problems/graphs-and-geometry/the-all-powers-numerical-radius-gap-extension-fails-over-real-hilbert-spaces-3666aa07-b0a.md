@@ -1,5 +1,7 @@
 # The all-powers numerical-radius gap extension fails over real Hilbert spaces
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/the-all-powers-numerical-radius-gap-extension-fails-over-real-hilbert-spaces-3666aa07-b0a.md)
+
 **Independently checked answer**
 
 ## Original problem

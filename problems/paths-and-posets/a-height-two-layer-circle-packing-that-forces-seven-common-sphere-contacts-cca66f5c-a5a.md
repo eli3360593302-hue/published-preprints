@@ -1,5 +1,7 @@
 # A height-two-layer circle packing that forces seven common sphere contacts
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/a-height-two-layer-circle-packing-that-forces-seven-common-sphere-contacts-cca66f5c-a5a.md)
+
 **Independently checked answer**
 
 ## Original problem

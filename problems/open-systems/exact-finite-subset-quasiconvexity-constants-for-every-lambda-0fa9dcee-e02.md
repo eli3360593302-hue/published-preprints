@@ -1,5 +1,7 @@
 # Exact finite-subset quasiconvexity constants for every $\lambda$
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/exact-finite-subset-quasiconvexity-constants-for-every-lambda-0fa9dcee-e02.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # Sharp all-time positivity for one-step delayed scalar feedback
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/sharp-all-time-positivity-for-one-step-delayed-scalar-feedback-d2f661b5-2ed.md)
+
 **Independently checked answer**
 
 ## Original problem

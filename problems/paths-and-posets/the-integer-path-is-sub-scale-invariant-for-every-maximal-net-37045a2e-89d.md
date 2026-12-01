@@ -1,5 +1,7 @@
 # The integer path is sub-scale invariant for every maximal net
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/the-integer-path-is-sub-scale-invariant-for-every-maximal-net-37045a2e-89d.md)
+
 **Independently checked answer**
 
 ## Original problem

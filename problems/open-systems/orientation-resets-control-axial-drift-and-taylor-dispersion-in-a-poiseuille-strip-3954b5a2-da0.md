@@ -1,5 +1,7 @@
 # Orientation resets control axial drift and Taylor dispersion in a Poiseuille strip
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/orientation-resets-control-axial-drift-and-taylor-dispersion-in-a-poiseuille-strip-3954b5a2-da0.md)
+
 **Independently checked answer**
 
 ## Original problem

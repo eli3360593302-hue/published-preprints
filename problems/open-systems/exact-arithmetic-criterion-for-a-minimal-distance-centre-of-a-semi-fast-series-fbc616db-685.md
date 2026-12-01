@@ -1,5 +1,7 @@
 # Exact arithmetic criterion for a minimal distance centre of a semi-fast series
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/exact-arithmetic-criterion-for-a-minimal-distance-centre-of-a-semi-fast-series-fbc616db-685.md)
+
 **Independently checked answer**
 
 ## Original problem

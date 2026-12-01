@@ -1,5 +1,7 @@
 # Strict odd sign of one-dimensional fractional Morrey extremals
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/strict-odd-sign-of-one-dimensional-fractional-morrey-extremals-4bd9e4b1-477.md)
+
 **Independently checked answer**
 
 ## Original problem

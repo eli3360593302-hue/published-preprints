@@ -1,5 +1,7 @@
 # Irreducible Gaussian CLTs at every intermediate combinatorial dimension
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/irreducible-gaussian-clts-at-every-intermediate-combinatorial-dimension-9901c5f4-c5d.md)
+
 **Independently checked answer**
 
 ## Original problem

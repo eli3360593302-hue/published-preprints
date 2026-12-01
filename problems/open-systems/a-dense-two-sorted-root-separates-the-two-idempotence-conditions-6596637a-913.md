@@ -1,5 +1,7 @@
 # A dense two-sorted root separates the two idempotence conditions
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-dense-two-sorted-root-separates-the-two-idempotence-conditions-6596637a-913.md)
+
 **Independently checked answer**
 
 ## Original problem

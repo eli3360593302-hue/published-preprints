@@ -1,5 +1,7 @@
 # The unit-phase removal inequality fails in every H^p other than H^2
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/the-unit-phase-removal-inequality-fails-in-every-h-p-other-than-h-2-873a3a38-a34.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # Physical component critical times in a finite heat cascade
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/physical-component-critical-times-in-a-finite-heat-cascade-a1dbd09c-20d.md)
+
 **Independently checked answer**
 
 ## Original problem

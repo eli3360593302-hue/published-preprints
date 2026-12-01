@@ -1,5 +1,7 @@
 # Scholtes regularization can add a sublevel component at infinity
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/scholtes-regularization-can-add-a-sublevel-component-at-infinity-984ebf77-f0d.md)
+
 **Independently checked answer**
 
 ## Original problem

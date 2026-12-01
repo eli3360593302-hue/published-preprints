@@ -1,5 +1,7 @@
 # A super Daugavet point in an equivalent norm on real ℓ₁
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/a-super-daugavet-point-in-an-equivalent-norm-on-real-fbf09abf-076.md)
+
 **Independently checked answer**
 
 ## Original problem

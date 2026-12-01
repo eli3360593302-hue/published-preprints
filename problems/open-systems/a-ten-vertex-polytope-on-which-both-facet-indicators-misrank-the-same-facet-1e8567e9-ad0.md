@@ -1,5 +1,7 @@
 # A ten-vertex polytope on which both facet indicators misrank the same facet
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-ten-vertex-polytope-on-which-both-facet-indicators-misrank-the-same-facet-1e8567e9-ad0.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # The asymptotically typical Kuratowski local collapse is type 57
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-asymptotically-typical-kuratowski-local-collapse-is-type-57-827df96a-1e1.md)
+
 **Independently checked answer**
 
 ## Original problem

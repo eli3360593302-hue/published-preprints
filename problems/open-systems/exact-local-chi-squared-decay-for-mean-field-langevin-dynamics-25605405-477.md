@@ -1,5 +1,7 @@
 # Exact local chi-squared decay for mean-field Langevin dynamics
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/exact-local-chi-squared-decay-for-mean-field-langevin-dynamics-25605405-477.md)
+
 **Independently checked answer**
 
 ## Original problem

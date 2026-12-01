@@ -1,5 +1,7 @@
 # A realized absolute weight without a right adjoint in a proarrow equipment
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-realized-absolute-weight-without-a-right-adjoint-in-a-proarrow-equipment-d634c8d1-c7a.md)
+
 **Independently checked answer**
 
 ## Original problem

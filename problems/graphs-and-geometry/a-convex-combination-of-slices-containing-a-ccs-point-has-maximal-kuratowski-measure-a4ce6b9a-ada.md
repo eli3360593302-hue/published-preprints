@@ -1,5 +1,7 @@
 # A convex combination of slices containing a ccs Δ-point has maximal Kuratowski measure
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/a-convex-combination-of-slices-containing-a-ccs-point-has-maximal-kuratowski-measure-a4ce6b9a-ada.md)
+
 **Independently checked answer**
 
 ## Original problem

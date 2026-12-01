@@ -1,5 +1,7 @@
 # A homogeneous cone can fail orthogonal projectional exposedness for every inner product
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-homogeneous-cone-can-fail-orthogonal-projectional-exposedness-for-every-inner-product-c6d1b0f6-f36.md)
+
 **Independently checked answer**
 
 ## Original problem

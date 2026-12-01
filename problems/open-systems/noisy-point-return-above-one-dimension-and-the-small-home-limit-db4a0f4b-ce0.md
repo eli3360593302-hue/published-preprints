@@ -1,5 +1,7 @@
 # Noisy point return above one dimension and the small-home limit
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/noisy-point-return-above-one-dimension-and-the-small-home-limit-db4a0f4b-ce0.md)
+
 **Independently checked answer**
 
 ## Original problem

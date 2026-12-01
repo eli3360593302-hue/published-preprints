@@ -1,5 +1,7 @@
 # Independent blow-ups answer Milanič–Mitrović Problem 5
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/independent-blow-ups-answer-milani-mitrovi-problem-5-c752ee5e-a4a.md)
+
 **Independently checked answer**
 
 ## Original problem

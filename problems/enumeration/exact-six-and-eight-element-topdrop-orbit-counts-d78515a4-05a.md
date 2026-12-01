@@ -1,5 +1,7 @@
 # Exact six- and eight-element topdrop orbit counts
 
+[Read the full proof](../../proof-notes/2026-12-01/enumeration/exact-six-and-eight-element-topdrop-orbit-counts-d78515a4-05a.md)
+
 **Independently checked answer**
 
 ## Original problem

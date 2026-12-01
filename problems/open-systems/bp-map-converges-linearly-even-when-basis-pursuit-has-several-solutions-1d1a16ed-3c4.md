@@ -1,5 +1,7 @@
 # BP-MAP converges linearly even when basis pursuit has several solutions
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/bp-map-converges-linearly-even-when-basis-pursuit-has-several-solutions-1d1a16ed-3c4.md)
+
 **Independently checked answer**
 
 ## Original problem

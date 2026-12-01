@@ -1,5 +1,7 @@
 # Sun C50 by the symmetric deformation of the terminating Watson row
 
+[Read the full proof](../../proof-notes/2026-12-01/arithmetic/sun-c50-by-the-symmetric-deformation-of-the-terminating-watson-row-2cf0a7c4-d66.md)
+
 **Independently checked answer**
 
 ## Original problem

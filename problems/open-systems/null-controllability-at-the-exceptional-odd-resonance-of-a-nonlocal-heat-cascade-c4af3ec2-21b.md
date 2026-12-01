@@ -1,5 +1,7 @@
 # Null controllability at the exceptional odd resonance of a nonlocal heat cascade
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/null-controllability-at-the-exceptional-odd-resonance-of-a-nonlocal-heat-cascade-c4af3ec2-21b.md)
+
 **Independently checked answer**
 
 ## Original problem

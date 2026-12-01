@@ -1,5 +1,7 @@
 # Generic Kronecker covariance likelihood degree exceeds one
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/generic-kronecker-covariance-likelihood-degree-exceeds-one-86e9c2b8-f3e.md)
+
 **Independently checked answer**
 
 ## Original problem

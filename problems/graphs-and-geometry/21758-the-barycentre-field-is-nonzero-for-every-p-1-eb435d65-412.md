@@ -1,5 +1,7 @@
 # 21758 — The barycentre field is nonzero for every p≥1
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/21758-the-barycentre-field-is-nonzero-for-every-p-1-eb435d65-412.md)
+
 **Independently checked answer**
 
 ## Original problem

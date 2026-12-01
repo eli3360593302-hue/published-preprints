@@ -1,5 +1,7 @@
 # Infinite summation obstructs a one-arrow extension of contramodules
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/infinite-summation-obstructs-a-one-arrow-extension-of-contramodules-10e97be9-4ba.md)
+
 **Independently checked answer**
 
 ## Original problem

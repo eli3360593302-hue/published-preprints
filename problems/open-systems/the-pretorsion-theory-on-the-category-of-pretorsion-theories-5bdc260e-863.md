@@ -1,5 +1,7 @@
 # The pretorsion theory on the category of pretorsion theories
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-pretorsion-theory-on-the-category-of-pretorsion-theories-5bdc260e-863.md)
+
 **Independently checked answer**
 
 ## Original problem

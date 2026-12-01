@@ -1,5 +1,7 @@
 # Identical subcritical drift parameters admit all recurrence pairs
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/identical-subcritical-drift-parameters-admit-all-recurrence-pairs-13d66d9a-3db.md)
+
 **Independently checked answer**
 
 ## Original problem

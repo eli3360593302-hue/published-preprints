@@ -1,5 +1,7 @@
 # The parity restriction in the order-zero Bessel–Fourier endpoint conjecture fails
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-parity-restriction-in-the-order-zero-bessel-fourier-endpoint-conjecture-fails-6b91d3a7-cbf.md)
+
 **Independently checked answer**
 
 ## Original problem

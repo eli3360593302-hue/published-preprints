@@ -1,5 +1,7 @@
 # Every countable ordinal is a point-separating number
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/every-countable-ordinal-is-a-point-separating-number-47c71a75-ca7.md)
+
 **Independently checked answer**
 
 ## Original problem

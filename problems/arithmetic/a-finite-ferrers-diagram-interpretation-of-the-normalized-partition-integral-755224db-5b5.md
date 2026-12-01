@@ -1,5 +1,7 @@
 # A finite Ferrers-diagram interpretation of the normalized partition integral
 
+[Read the full proof](../../proof-notes/2026-12-01/arithmetic/a-finite-ferrers-diagram-interpretation-of-the-normalized-partition-integral-755224db-5b5.md)
+
 **Independently checked answer**
 
 ## Original problem

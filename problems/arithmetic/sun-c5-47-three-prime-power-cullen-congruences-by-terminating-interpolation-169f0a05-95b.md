@@ -1,5 +1,7 @@
 # Sun C5.47: three prime-power Cullen congruences by terminating interpolation
 
+[Read the full proof](../../proof-notes/2026-12-01/arithmetic/sun-c5-47-three-prime-power-cullen-congruences-by-terminating-interpolation-169f0a05-95b.md)
+
 **Independently checked answer**
 
 ## Original problem

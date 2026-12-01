@@ -1,5 +1,7 @@
 # The seven-point maximum of ordinal balls is 41
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-seven-point-maximum-of-ordinal-balls-is-41-8a54566b-c24.md)
+
 **Independently checked answer**
 
 ## Original problem

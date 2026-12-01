@@ -1,5 +1,7 @@
 # A unique one-dimensional Gromov–Wasserstein optimizer that splits every source point
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-unique-one-dimensional-gromov-wasserstein-optimizer-that-splits-every-source-point-69eeb5fc-fb8.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # Generic continuous orthogonal ambiguity for the three-vertex path
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/generic-continuous-orthogonal-ambiguity-for-the-three-vertex-path-d339bccc-a70.md)
+
 **Independently checked answer**
 
 ## Original problem

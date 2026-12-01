@@ -1,5 +1,7 @@
 # A bounded dense simplex has quasi-relative interior but no face relative interior
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-bounded-dense-simplex-has-quasi-relative-interior-but-no-face-relative-interior-65cc41c4-0fe.md)
+
 **Independently checked answer**
 
 ## Original problem

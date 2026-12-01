@@ -1,5 +1,7 @@
 # A fixed law with arbitrarily slow empirical Orlicz norm convergence
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/a-fixed-law-with-arbitrarily-slow-empirical-orlicz-norm-convergence-2b409628-fc8.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # Interior null controllability can fail without surface diffusion
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/interior-null-controllability-can-fail-without-surface-diffusion-bed62de5-872.md)
+
 **Independently checked answer**
 
 ## Original problem

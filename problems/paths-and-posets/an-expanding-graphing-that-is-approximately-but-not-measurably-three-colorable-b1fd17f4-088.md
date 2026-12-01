@@ -1,5 +1,7 @@
 # An expanding graphing that is approximately but not measurably three-colorable
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/an-expanding-graphing-that-is-approximately-but-not-measurably-three-colorable-b1fd17f4-088.md)
+
 **Independently checked answer**
 
 ## Original problem

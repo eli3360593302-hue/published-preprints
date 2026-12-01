@@ -1,5 +1,7 @@
 # Nonisomorphic nontrivial compact subideals on the same Z_p
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/nonisomorphic-nontrivial-compact-subideals-on-the-same-z-p-9021fc7d-9e5.md)
+
 **Independently checked answer**
 
 ## Original problem

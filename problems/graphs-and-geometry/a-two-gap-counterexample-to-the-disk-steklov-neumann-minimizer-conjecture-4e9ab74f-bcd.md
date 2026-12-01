@@ -1,5 +1,7 @@
 # A two-gap counterexample to the disk Steklov–Neumann minimizer conjecture
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/a-two-gap-counterexample-to-the-disk-steklov-neumann-minimizer-conjecture-4e9ab74f-bcd.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # Bindini–Bouchitté's vanishing gap conjecture is false on three sites
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/bindini-bouchitt-s-vanishing-gap-conjecture-is-false-on-three-sites-17bab002-6c7.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # A non-Liouville cyclic cover with recurrent translates of a connected fundamental domain
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/a-non-liouville-cyclic-cover-with-recurrent-translates-of-a-connected-fundamental-domain-01aff9ba-115.md)
+
 **Independently checked answer**
 
 ## Original problem

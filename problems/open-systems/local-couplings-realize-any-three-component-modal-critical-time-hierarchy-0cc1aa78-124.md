@@ -1,5 +1,7 @@
 # Local couplings realize any three-component modal critical-time hierarchy
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/local-couplings-realize-any-three-component-modal-critical-time-hierarchy-0cc1aa78-124.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # A narrow observation cusp disproves the proposed critical-time cost
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-narrow-observation-cusp-disproves-the-proposed-critical-time-cost-b3f2458b-dfb.md)
+
 **Independently checked answer**
 
 ## Original problem

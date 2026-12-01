@@ -1,5 +1,7 @@
 # Pointwise spectral Silverman–Meadows rank suffices for null controllability
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/pointwise-spectral-silverman-meadows-rank-suffices-for-null-controllability-adbe6d7e-add.md)
+
 **Independently checked answer**
 
 ## Original problem

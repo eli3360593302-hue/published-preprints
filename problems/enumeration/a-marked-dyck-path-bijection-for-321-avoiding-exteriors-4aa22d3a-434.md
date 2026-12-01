@@ -1,5 +1,7 @@
 # A marked Dyck-path bijection for 321-avoiding exteriors
 
+[Read the full proof](../../proof-notes/2026-12-01/enumeration/a-marked-dyck-path-bijection-for-321-avoiding-exteriors-4aa22d3a-434.md)
+
 **Independently checked answer**
 
 ## Original problem

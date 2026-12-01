@@ -1,5 +1,7 @@
 # A strongly connected cylindrical network with a shorter endpoint recurrence
 
+[Read the full proof](../../proof-notes/2026-12-01/arithmetic/a-strongly-connected-cylindrical-network-with-a-shorter-endpoint-recurrence-3aabb306-1d8.md)
+
 **Independently checked answer**
 
 ## Original problem

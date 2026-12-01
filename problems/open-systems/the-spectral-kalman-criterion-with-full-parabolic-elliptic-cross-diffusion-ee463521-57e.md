@@ -1,5 +1,7 @@
 # The spectral Kalman criterion with full parabolic–elliptic cross diffusion
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-spectral-kalman-criterion-with-full-parabolic-elliptic-cross-diffusion-ee463521-57e.md)
+
 **Independently checked answer**
 
 ## Original problem

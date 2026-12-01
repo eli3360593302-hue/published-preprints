@@ -1,5 +1,7 @@
 # A common Perron vector gives convergence of the switched self-appraisal dynamics
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-common-perron-vector-gives-convergence-of-the-switched-self-appraisal-dynamics-8ed312f9-b6d.md)
+
 **Independently checked answer**
 
 ## Original problem

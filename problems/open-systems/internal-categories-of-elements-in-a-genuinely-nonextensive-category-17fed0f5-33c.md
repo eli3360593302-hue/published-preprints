@@ -1,5 +1,7 @@
 # Internal categories of elements in a genuinely nonextensive category
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/internal-categories-of-elements-in-a-genuinely-nonextensive-category-17fed0f5-33c.md)
+
 **Independently checked answer**
 
 ## Original problem

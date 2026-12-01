@@ -1,5 +1,7 @@
 # Transition support and absence of invariant probability for finite-mode stochastic Cahn–Hilliard
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/transition-support-and-absence-of-invariant-probability-for-finite-mode-stochastic-cahn-b4e0c5d7-985.md)
+
 **Independently checked answer**
 
 ## Original problem

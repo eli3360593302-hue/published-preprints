@@ -1,5 +1,7 @@
 # Codimension bound for two disjoint monotone blow-ups
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/codimension-bound-for-two-disjoint-monotone-blow-ups-1fd37638-acb.md)
+
 **Independently checked answer**
 
 ## Original problem

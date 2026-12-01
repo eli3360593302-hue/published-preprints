@@ -1,5 +1,7 @@
 # The original DCA subproblem makes the $p_6$ one-step coefficient strictly nonsharp
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-original-dca-subproblem-makes-the-p-6-one-step-coefficient-strictly-nonsharp-bf74e467-e2d.md)
+
 **Independently checked answer**
 
 ## Original problem

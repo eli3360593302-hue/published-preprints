@@ -1,5 +1,7 @@
 # Both second factors give the same $C_p$-Tambara $K$-theory away from $p$
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/both-second-factors-give-the-same-c-p-tambara-k-theory-away-from-p-37b5f9d9-e8a.md)
+
 **Independently checked answer**
 
 ## Original problem

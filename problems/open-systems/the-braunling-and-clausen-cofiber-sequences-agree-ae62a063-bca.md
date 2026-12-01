@@ -1,5 +1,7 @@
 # The Braunling and Clausen cofiber sequences agree
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-braunling-and-clausen-cofiber-sequences-agree-ae62a063-bca.md)
+
 **Independently checked answer**
 
 ## Original problem

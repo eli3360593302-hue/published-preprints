@@ -1,5 +1,7 @@
 # A strongly convex drift whose Brownian GCM slope is not unimodal at zero
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/a-strongly-convex-drift-whose-brownian-gcm-slope-is-not-unimodal-at-zero-e7e0a04b-7a0.md)
+
 **Independently checked answer**
 
 ## Original problem

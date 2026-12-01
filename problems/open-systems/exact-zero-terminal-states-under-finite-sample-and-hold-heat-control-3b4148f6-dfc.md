@@ -1,5 +1,7 @@
 # Exact zero terminal states under finite sample-and-hold heat control
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/exact-zero-terminal-states-under-finite-sample-and-hold-heat-control-3b4148f6-dfc.md)
+
 **Independently checked answer**
 
 ## Original problem

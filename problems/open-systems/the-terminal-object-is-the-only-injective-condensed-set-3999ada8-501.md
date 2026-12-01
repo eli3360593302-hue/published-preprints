@@ -1,5 +1,7 @@
 # The terminal object is the only injective condensed set
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-terminal-object-is-the-only-injective-condensed-set-3999ada8-501.md)
+
 **Independently checked answer**
 
 ## Original problem

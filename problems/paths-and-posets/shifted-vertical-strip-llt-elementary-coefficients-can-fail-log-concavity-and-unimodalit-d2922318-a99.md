@@ -1,5 +1,7 @@
 # Shifted vertical-strip LLT elementary coefficients can fail log-concavity and unimodality
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/shifted-vertical-strip-llt-elementary-coefficients-can-fail-log-concavity-and-unimodalit-d2922318-a99.md)
+
 **Independently checked answer**
 
 ## Original problem

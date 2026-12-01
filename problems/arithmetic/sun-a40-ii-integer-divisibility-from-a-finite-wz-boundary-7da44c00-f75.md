@@ -1,5 +1,7 @@
 # Sun A40(ii), integer divisibility from a finite WZ boundary
 
+[Read the full proof](../../proof-notes/2026-12-01/arithmetic/sun-a40-ii-integer-divisibility-from-a-finite-wz-boundary-7da44c00-f75.md)
+
 **Independently checked answer**
 
 ## Original problem

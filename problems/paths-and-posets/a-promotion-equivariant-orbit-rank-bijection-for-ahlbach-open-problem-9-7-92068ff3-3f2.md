@@ -1,5 +1,7 @@
 # A promotion-equivariant orbit-rank bijection for Ahlbach Open Problem 9.7
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/a-promotion-equivariant-orbit-rank-bijection-for-ahlbach-open-problem-9-7-92068ff3-3f2.md)
+
 **Independently checked answer**
 
 ## Original problem

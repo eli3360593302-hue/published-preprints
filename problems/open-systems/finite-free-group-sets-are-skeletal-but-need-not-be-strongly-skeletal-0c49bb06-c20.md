@@ -1,5 +1,7 @@
 # Finite free group-sets are skeletal but need not be strongly skeletal
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/finite-free-group-sets-are-skeletal-but-need-not-be-strongly-skeletal-0c49bb06-c20.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # First eigenvalues with harmonic conductivity can fail quasiconcavity
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/first-eigenvalues-with-harmonic-conductivity-can-fail-quasiconcavity-4c86bf6a-4bf.md)
+
 **Independently checked answer**
 
 ## Original problem

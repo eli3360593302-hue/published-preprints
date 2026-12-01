@@ -1,5 +1,7 @@
 # Hypercyclic algebras in $F$-algebras with a continuous norm
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/hypercyclic-algebras-in-f-algebras-with-a-continuous-norm-b7621eaf-314.md)
+
 **Independently checked answer**
 
 ## Original problem

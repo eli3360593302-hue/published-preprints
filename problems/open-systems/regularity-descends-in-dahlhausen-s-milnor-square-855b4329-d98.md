@@ -1,5 +1,7 @@
 # Regularity descends in Dahlhausen's Milnor square
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/regularity-descends-in-dahlhausen-s-milnor-square-855b4329-d98.md)
+
 **Independently checked answer**
 
 ## Original problem

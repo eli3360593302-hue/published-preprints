@@ -1,5 +1,7 @@
 # Three points witness failure of composition for reconstructed open-cone relations
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/three-points-witness-failure-of-composition-for-reconstructed-open-cone-relations-eb0495e1-542.md)
+
 **Independently checked answer**
 
 ## Original problem

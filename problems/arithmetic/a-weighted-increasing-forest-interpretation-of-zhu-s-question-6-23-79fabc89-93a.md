@@ -1,5 +1,7 @@
 # A weighted increasing-forest interpretation of Zhu’s Question 6.23
 
+[Read the full proof](../../proof-notes/2026-12-01/arithmetic/a-weighted-increasing-forest-interpretation-of-zhu-s-question-6-23-79fabc89-93a.md)
+
 **Mathematics checked, prior coverage under review**
 
 ## Original problem

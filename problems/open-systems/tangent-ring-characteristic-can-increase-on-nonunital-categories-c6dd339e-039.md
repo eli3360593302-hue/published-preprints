@@ -1,5 +1,7 @@
 # Tangent ring characteristic can increase on nonunital categories
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/tangent-ring-characteristic-can-increase-on-nonunital-categories-c6dd339e-039.md)
+
 **Independently checked answer**
 
 ## Original problem

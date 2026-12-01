@@ -1,5 +1,7 @@
 # A root-scale counterexample to frequent universality of weighted derivatives
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-root-scale-counterexample-to-frequent-universality-of-weighted-derivatives-d1fa5a99-c6a.md)
+
 **Independently checked answer**
 
 ## Original problem

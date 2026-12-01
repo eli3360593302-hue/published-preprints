@@ -1,5 +1,7 @@
 # All-order signs for the zero-$\tau$ delay Painlevé polynomials
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/all-order-signs-for-the-zero-tau-delay-painlev-polynomials-54a116ff-f9d.md)
+
 **Independently checked answer**
 
 ## Original problem

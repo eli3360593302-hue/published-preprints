@@ -1,5 +1,7 @@
 # The all-budget almost-square permutation generating functions
 
+[Read the full proof](../../proof-notes/2026-12-01/enumeration/the-all-budget-almost-square-permutation-generating-functions-62074512-350.md)
+
 **Independently checked answer**
 
 ## Original problem

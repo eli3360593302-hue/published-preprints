@@ -1,5 +1,7 @@
 # Sharp single-edge control budgets for first-passage moments
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/sharp-single-edge-control-budgets-for-first-passage-moments-72ec7e52-1ff.md)
+
 **Independently checked answer**
 
 ## Original problem

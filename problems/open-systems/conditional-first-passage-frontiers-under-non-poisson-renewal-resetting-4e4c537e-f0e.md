@@ -1,5 +1,7 @@
 # Conditional first-passage frontiers under non-Poisson renewal resetting
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/conditional-first-passage-frontiers-under-non-poisson-renewal-resetting-4e4c537e-f0e.md)
+
 **Independently checked answer**
 
 ## Original problem

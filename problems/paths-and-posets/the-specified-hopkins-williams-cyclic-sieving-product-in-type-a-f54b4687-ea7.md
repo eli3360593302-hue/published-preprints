@@ -1,5 +1,7 @@
 # The specified Hopkins–Williams cyclic sieving product in type A
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/the-specified-hopkins-williams-cyclic-sieving-product-in-type-a-f54b4687-ea7.md)
+
 **Independently checked answer**
 
 ## Original problem

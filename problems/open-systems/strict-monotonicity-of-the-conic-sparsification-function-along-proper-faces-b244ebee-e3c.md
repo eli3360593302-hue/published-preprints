@@ -1,5 +1,7 @@
 # Strict monotonicity of the conic sparsification function along proper faces
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/strict-monotonicity-of-the-conic-sparsification-function-along-proper-faces-b244ebee-e3c.md)
+
 **Independently checked answer**
 
 ## Original problem

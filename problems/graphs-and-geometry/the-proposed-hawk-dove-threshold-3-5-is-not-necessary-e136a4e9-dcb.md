@@ -1,5 +1,7 @@
 # the proposed Hawk–Dove threshold $3/5$ is not necessary
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/the-proposed-hawk-dove-threshold-3-5-is-not-necessary-e136a4e9-dcb.md)
+
 **Independently checked answer**
 
 ## Original problem

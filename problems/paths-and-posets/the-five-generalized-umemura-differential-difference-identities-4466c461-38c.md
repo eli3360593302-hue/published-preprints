@@ -1,5 +1,7 @@
 # The five generalized Umemura differential–difference identities
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/the-five-generalized-umemura-differential-difference-identities-4466c461-38c.md)
+
 **Independently checked answer**
 
 ## Original problem

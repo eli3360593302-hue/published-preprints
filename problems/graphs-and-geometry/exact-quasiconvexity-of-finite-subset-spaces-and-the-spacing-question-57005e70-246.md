@@ -1,5 +1,7 @@
 # Exact quasiconvexity of finite-subset spaces and the spacing question
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/exact-quasiconvexity-of-finite-subset-spaces-and-the-spacing-question-57005e70-246.md)
+
 **Independently checked answer**
 
 ## Original problem

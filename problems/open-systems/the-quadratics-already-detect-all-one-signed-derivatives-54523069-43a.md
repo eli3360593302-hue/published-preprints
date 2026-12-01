@@ -1,5 +1,7 @@
 # The quadratics already detect all one-signed derivatives
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-quadratics-already-detect-all-one-signed-derivatives-54523069-43a.md)
+
 **Independently checked answer**
 
 ## Original problem

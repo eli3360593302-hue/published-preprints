@@ -1,5 +1,7 @@
 # Uniform transient bound for a symmetric vehicle string
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/uniform-transient-bound-for-a-symmetric-vehicle-string-0f1afbc1-a5e.md)
+
 **Independently checked answer**
 
 ## Original problem

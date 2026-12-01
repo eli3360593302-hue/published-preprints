@@ -1,5 +1,7 @@
 # Periodic impulse and held tracking for analytic semigroups
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/periodic-impulse-and-held-tracking-for-analytic-semigroups-07e3b99c-460.md)
+
 **Independently checked answer**
 
 ## Original problem

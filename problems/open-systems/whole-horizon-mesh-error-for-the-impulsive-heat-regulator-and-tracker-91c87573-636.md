@@ -1,5 +1,7 @@
 # Whole-horizon mesh error for the impulsive heat regulator and tracker
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/whole-horizon-mesh-error-for-the-impulsive-heat-regulator-and-tracker-91c87573-636.md)
+
 **Independently checked answer**
 
 ## Original problem

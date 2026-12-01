@@ -1,5 +1,7 @@
 # The exact Hölder modulus loss posed by Cuong is false
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-exact-h-lder-modulus-loss-posed-by-cuong-is-false-9a788fc1-948.md)
+
 **Independently checked answer**
 
 ## Original problem

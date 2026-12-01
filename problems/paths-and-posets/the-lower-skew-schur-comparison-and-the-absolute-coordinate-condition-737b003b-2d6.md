@@ -1,5 +1,7 @@
 # The lower skew Schur comparison and the absolute-coordinate condition
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/the-lower-skew-schur-comparison-and-the-absolute-coordinate-condition-737b003b-2d6.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # A third independent first integral for the fourth-order max recurrence
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-third-independent-first-integral-for-the-fourth-order-max-recurrence-e0ab6aa0-32d.md)
+
 **Independently checked answer**
 
 ## Original problem

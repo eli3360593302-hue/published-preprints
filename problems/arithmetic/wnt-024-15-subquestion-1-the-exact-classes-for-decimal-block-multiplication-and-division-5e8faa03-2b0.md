@@ -1,5 +1,7 @@
 # WNT 024:15, subquestion 1. The exact classes for decimal block multiplication and division by three
 
+[Read the full proof](../../proof-notes/2026-12-01/arithmetic/wnt-024-15-subquestion-1-the-exact-classes-for-decimal-block-multiplication-and-division-5e8faa03-2b0.md)
+
 **Independently checked answer**
 
 ## Original problem

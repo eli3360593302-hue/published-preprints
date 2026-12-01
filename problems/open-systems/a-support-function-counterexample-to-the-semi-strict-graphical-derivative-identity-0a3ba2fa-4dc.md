@@ -1,5 +1,7 @@
 # A support-function counterexample to the semi-strict graphical derivative identity
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-support-function-counterexample-to-the-semi-strict-graphical-derivative-identity-0a3ba2fa-4dc.md)
+
 **Independently checked answer**
 
 ## Original problem

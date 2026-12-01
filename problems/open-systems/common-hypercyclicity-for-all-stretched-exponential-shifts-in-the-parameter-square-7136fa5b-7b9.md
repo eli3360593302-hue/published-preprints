@@ -1,5 +1,7 @@
 # Common hypercyclicity for all stretched-exponential shifts in the parameter square
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/common-hypercyclicity-for-all-stretched-exponential-shifts-in-the-parameter-square-7136fa5b-7b9.md)
+
 **Independently checked answer**
 
 ## Original problem

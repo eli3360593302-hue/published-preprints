@@ -1,5 +1,7 @@
 # Positive V-state spectral-gap kernel on the full conjectured interval
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/positive-v-state-spectral-gap-kernel-on-the-full-conjectured-interval-b96e12c0-ab7.md)
+
 **Independently checked answer**
 
 ## Original problem

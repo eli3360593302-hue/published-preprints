@@ -1,5 +1,7 @@
 # A smooth run-away diffeomorphism with returns at square times
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-smooth-run-away-diffeomorphism-with-returns-at-square-times-d71a733a-fef.md)
+
 **Independently checked answer**
 
 ## Original problem

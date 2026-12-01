@@ -1,5 +1,7 @@
 # Classification of quadratic brackets with log-normal corner minors
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/classification-of-quadratic-brackets-with-log-normal-corner-minors-c4260fb8-0e3.md)
+
 **Independently checked answer**
 
 ## Original problem

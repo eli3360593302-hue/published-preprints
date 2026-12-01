@@ -1,5 +1,7 @@
 # Fixed-horizon null-controllable data for the Dirichlet-controlled two-heat cascade
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/fixed-horizon-null-controllable-data-for-the-dirichlet-controlled-two-heat-cascade-bacbd626-7e3.md)
+
 **Independently checked answer**
 
 ## Original problem

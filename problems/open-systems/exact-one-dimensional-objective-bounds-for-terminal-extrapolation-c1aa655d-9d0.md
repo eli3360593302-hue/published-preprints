@@ -1,5 +1,7 @@
 # Exact one-dimensional objective bounds for terminal extrapolation
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/exact-one-dimensional-objective-bounds-for-terminal-extrapolation-c1aa655d-9d0.md)
+
 **Independently checked answer**
 
 ## Original problem

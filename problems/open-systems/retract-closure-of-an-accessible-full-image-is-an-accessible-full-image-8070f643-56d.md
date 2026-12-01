@@ -1,5 +1,7 @@
 # Retract closure of an accessible full image is an accessible full image
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/retract-closure-of-an-accessible-full-image-is-an-accessible-full-image-8070f643-56d.md)
+
 **Independently checked answer**
 
 ## Original problem

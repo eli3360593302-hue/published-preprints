@@ -1,5 +1,7 @@
 # The sine-power test objective is outside the nearly convex class
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-sine-power-test-objective-is-outside-the-nearly-convex-class-457d2ace-508.md)
+
 **Independently checked answer**
 
 ## Original problem

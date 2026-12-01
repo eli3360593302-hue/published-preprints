@@ -1,5 +1,7 @@
 # Expected maximum percentage drawdown has nonconvex sublevels
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/expected-maximum-percentage-drawdown-has-nonconvex-sublevels-c81c7c26-c69.md)
+
 **Independently checked answer**
 
 ## Original problem

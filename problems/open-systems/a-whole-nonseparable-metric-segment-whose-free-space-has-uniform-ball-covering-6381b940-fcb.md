@@ -1,5 +1,7 @@
 # A whole nonseparable metric segment whose free space has uniform ball covering
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-whole-nonseparable-metric-segment-whose-free-space-has-uniform-ball-covering-6381b940-fcb.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # The quantitative Hautus time can be strictly below the null-control time
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-quantitative-hautus-time-can-be-strictly-below-the-null-control-time-d0a51ea6-b83.md)
+
 **Independently checked answer**
 
 ## Original problem

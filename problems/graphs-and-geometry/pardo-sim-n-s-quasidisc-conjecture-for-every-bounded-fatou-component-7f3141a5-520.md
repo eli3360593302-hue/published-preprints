@@ -1,5 +1,7 @@
 # Pardo-Simón's quasidisc conjecture for every bounded Fatou component
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/pardo-sim-n-s-quasidisc-conjecture-for-every-bounded-fatou-component-7f3141a5-520.md)
+
 **Independently checked answer**
 
 ## Original problem

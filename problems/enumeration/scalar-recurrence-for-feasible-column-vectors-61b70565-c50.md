@@ -1,5 +1,7 @@
 # Scalar recurrence for feasible column vectors
 
+[Read the full proof](../../proof-notes/2026-12-01/enumeration/scalar-recurrence-for-feasible-column-vectors-61b70565-c50.md)
+
 **Independently checked answer**
 
 ## Original problem

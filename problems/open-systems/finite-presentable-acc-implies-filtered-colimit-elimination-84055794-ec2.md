@@ -1,5 +1,7 @@
 # Finite-presentable ACC implies filtered colimit elimination
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/finite-presentable-acc-implies-filtered-colimit-elimination-84055794-ec2.md)
+
 **Independently checked answer**
 
 ## Original problem

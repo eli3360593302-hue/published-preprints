@@ -1,5 +1,7 @@
 # The uniform permuton limit for superlinearly many interior points
 
+[Read the full proof](../../proof-notes/2026-12-01/enumeration/the-uniform-permuton-limit-for-superlinearly-many-interior-points-a185764c-0a2.md)
+
 **Independently checked answer**
 
 ## Original problem

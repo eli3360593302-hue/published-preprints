@@ -1,5 +1,7 @@
 # Fixed Fréchet means and nonconvergent inductive discrepancy on a tripod
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/fixed-fr-chet-means-and-nonconvergent-inductive-discrepancy-on-a-tripod-88b935cb-37a.md)
+
 **Independently checked answer**
 
 ## Original problem

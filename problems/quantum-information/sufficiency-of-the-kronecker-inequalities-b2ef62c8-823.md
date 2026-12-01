@@ -1,5 +1,7 @@
 # Sufficiency of the Kronecker inequalities
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/sufficiency-of-the-kronecker-inequalities-b2ef62c8-823.md)
+
 **Independently checked answer**
 
 ## Original problem

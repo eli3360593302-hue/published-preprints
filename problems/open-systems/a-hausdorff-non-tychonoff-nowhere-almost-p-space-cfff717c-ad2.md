@@ -1,5 +1,7 @@
 # A Hausdorff, non-Tychonoff nowhere almost P-space
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-hausdorff-non-tychonoff-nowhere-almost-p-space-cfff717c-ad2.md)
+
 **Independently checked answer**
 
 ## Original problem

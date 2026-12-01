@@ -1,5 +1,7 @@
 # A positive explicit correction for iterated rascal numbers
 
+[Read the full proof](../../proof-notes/2026-12-01/enumeration/a-positive-explicit-correction-for-iterated-rascal-numbers-39bdef72-6f9.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # Counterexample to Peng–Shlossberg Question 4.1
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/counterexample-to-peng-shlossberg-question-4-1-4eac48e1-742.md)
+
 **Independently checked answer**
 
 ## Original problem

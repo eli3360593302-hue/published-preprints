@@ -1,5 +1,7 @@
 # nonemptiness of every finite-dimensional Clifford spectrum
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/nonemptiness-of-every-finite-dimensional-clifford-spectrum-1152e175-0c4.md)
+
 **Independently checked answer**
 
 ## Original problem

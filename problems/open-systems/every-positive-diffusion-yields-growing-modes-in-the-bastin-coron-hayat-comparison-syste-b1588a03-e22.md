@@ -1,5 +1,7 @@
 # Every positive diffusion yields growing modes in the Bastin–Coron–Hayat comparison system
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/every-positive-diffusion-yields-growing-modes-in-the-bastin-coron-hayat-comparison-syste-b1588a03-e22.md)
+
 **Independently checked answer**
 
 ## Original problem

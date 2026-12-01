@@ -1,5 +1,7 @@
 # Dirichlet boundary tracking along interior curves in dimension at least two
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/dirichlet-boundary-tracking-along-interior-curves-in-dimension-at-least-two-933f7bb0-794.md)
+
 **Independently checked answer**
 
 ## Original problem

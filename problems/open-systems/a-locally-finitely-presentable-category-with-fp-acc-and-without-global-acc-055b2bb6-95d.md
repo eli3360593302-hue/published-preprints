@@ -1,5 +1,7 @@
 # A locally finitely presentable category with FP ACC and without global ACC
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-locally-finitely-presentable-category-with-fp-acc-and-without-global-acc-055b2bb6-95d.md)
+
 **Independently checked answer**
 
 ## Original problem

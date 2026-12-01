@@ -1,5 +1,7 @@
 # Two distinct positive distances identify the parsimonious Matérn confounding model
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/two-distinct-positive-distances-identify-the-parsimonious-mat-rn-confounding-model-1211b3a9-13f.md)
+
 **Independently checked answer**
 
 ## Original problem

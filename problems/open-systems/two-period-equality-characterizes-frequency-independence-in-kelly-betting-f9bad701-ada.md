@@ -1,5 +1,7 @@
 # Two-period equality characterizes frequency-independence in Kelly betting
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/two-period-equality-characterizes-frequency-independence-in-kelly-betting-f9bad701-ada.md)
+
 **Independently checked answer**
 
 ## Original problem

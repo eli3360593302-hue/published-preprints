@@ -1,5 +1,7 @@
 # Symmetric data give nonunique constrained optimal transport maps
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/symmetric-data-give-nonunique-constrained-optimal-transport-maps-035a8b4e-52a.md)
+
 **Independently checked answer**
 
 ## Original problem

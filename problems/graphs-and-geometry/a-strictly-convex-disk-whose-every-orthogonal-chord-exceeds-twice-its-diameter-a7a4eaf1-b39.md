@@ -1,5 +1,7 @@
 # a strictly convex disk whose every orthogonal chord exceeds twice its diameter
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/a-strictly-convex-disk-whose-every-orthogonal-chord-exceeds-twice-its-diameter-a7a4eaf1-b39.md)
+
 **Independently checked answer**
 
 ## Original problem

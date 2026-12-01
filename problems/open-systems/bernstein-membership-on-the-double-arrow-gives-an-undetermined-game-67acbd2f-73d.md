@@ -1,5 +1,7 @@
 # Bernstein membership on the double arrow gives an undetermined game
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/bernstein-membership-on-the-double-arrow-gives-an-undetermined-game-67acbd2f-73d.md)
+
 **Independently checked answer**
 
 ## Original problem

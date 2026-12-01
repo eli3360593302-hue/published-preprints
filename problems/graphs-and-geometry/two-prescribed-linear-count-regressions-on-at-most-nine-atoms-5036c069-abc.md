@@ -1,5 +1,7 @@
 # Two prescribed linear count regressions on at most nine atoms
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/two-prescribed-linear-count-regressions-on-at-most-nine-atoms-5036c069-abc.md)
+
 **Independently checked answer**
 
 ## Original problem

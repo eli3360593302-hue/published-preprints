@@ -1,5 +1,7 @@
 # 27371 · The fixed-deficiency law of the four q-Stirling coefficient families
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/27371-the-fixed-deficiency-law-of-the-four-q-stirling-coefficient-families-2c9407af-620.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # A sharp lower threshold for every online permutation-embedding strategy
 
+[Read the full proof](../../proof-notes/2026-12-01/enumeration/a-sharp-lower-threshold-for-every-online-permutation-embedding-strategy-fc7a1e74-73b.md)
+
 **Independently checked answer**
 
 ## Original problem

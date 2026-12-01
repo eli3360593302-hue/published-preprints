@@ -1,5 +1,7 @@
 # All-positive-degree adjoint vanishing for the solvable 2D Leibniz algebra
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/all-positive-degree-adjoint-vanishing-for-the-solvable-2d-leibniz-algebra-305603ae-bee.md)
+
 **Independently checked answer**
 
 ## Original problem

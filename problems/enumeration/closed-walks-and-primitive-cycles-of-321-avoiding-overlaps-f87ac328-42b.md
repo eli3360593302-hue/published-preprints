@@ -1,5 +1,7 @@
 # Closed walks and primitive cycles of 321-avoiding overlaps
 
+[Read the full proof](../../proof-notes/2026-12-01/enumeration/closed-walks-and-primitive-cycles-of-321-avoiding-overlaps-f87ac328-42b.md)
+
 **Independently checked answer**
 
 ## Original problem

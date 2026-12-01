@@ -1,5 +1,7 @@
 # A Hopf–Galois object without a unital semi-colinear twisted trace
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-hopf-galois-object-without-a-unital-semi-colinear-twisted-trace-53a71320-ef4.md)
+
 **Independently checked answer**
 
 ## Original problem

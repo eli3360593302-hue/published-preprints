@@ -1,5 +1,7 @@
 # Square binary extreme-direction Sperner is PPAD-complete
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/square-binary-extreme-direction-sperner-is-ppad-complete-4558b33c-783.md)
+
 **Independently checked answer**
 
 ## Original problem

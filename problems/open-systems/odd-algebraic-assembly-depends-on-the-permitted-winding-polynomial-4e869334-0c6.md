@@ -1,5 +1,7 @@
 # Odd algebraic assembly depends on the permitted winding polynomial
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/odd-algebraic-assembly-depends-on-the-permitted-winding-polynomial-4e869334-0c6.md)
+
 **Independently checked answer**
 
 ## Original problem

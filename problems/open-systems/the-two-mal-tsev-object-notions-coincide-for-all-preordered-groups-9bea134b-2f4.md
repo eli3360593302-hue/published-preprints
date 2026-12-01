@@ -1,5 +1,7 @@
 # The two Mal'tsev object notions coincide for all preordered groups
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-two-mal-tsev-object-notions-coincide-for-all-preordered-groups-9bea134b-2f4.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # The critical exponent for strong tracking in quadratic systems
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-critical-exponent-for-strong-tracking-in-quadratic-systems-6e9e8f3f-094.md)
+
 **Independently checked answer**
 
 ## Original problem

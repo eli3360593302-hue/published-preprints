@@ -1,5 +1,7 @@
 # A conic concave tent retaining an arbitrary closed concave term
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-conic-concave-tent-retaining-an-arbitrary-closed-concave-term-c1aee64e-e02.md)
+
 **Independently checked answer**
 
 ## Original problem

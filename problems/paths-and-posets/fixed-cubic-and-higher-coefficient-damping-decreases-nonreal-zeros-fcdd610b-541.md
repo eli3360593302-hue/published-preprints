@@ -1,5 +1,7 @@
 # Fixed cubic and higher coefficient damping decreases nonreal zeros
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/fixed-cubic-and-higher-coefficient-damping-decreases-nonreal-zeros-fcdd610b-541.md)
+
 **Independently checked answer**
 
 ## Original problem

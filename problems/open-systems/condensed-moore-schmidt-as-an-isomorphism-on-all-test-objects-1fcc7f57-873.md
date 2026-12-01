@@ -1,5 +1,7 @@
 # Condensed Moore–Schmidt as an isomorphism on all test objects
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/condensed-moore-schmidt-as-an-isomorphism-on-all-test-objects-1fcc7f57-873.md)
+
 **Independently checked answer**
 
 ## Original problem

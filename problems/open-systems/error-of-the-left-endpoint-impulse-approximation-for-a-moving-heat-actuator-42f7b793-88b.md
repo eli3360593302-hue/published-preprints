@@ -1,5 +1,7 @@
 # Error of the left-endpoint impulse approximation for a moving heat actuator
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/error-of-the-left-endpoint-impulse-approximation-for-a-moving-heat-actuator-42f7b793-88b.md)
+
 **Independently checked answer**
 
 ## Original problem

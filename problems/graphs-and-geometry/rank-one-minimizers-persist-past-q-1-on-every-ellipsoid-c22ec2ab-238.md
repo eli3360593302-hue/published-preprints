@@ -1,5 +1,7 @@
 # Rank-one minimizers persist past q=1 on every ellipsoid
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/rank-one-minimizers-persist-past-q-1-on-every-ellipsoid-c22ec2ab-238.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # Subfit and coatomic lattices are strongly subfit
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/subfit-and-coatomic-lattices-are-strongly-subfit-7cd66f28-514.md)
+
 **Independently checked answer**
 
 ## Original problem

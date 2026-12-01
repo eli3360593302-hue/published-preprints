@@ -1,5 +1,7 @@
 # Compact ordered spaces with monotone closure-preserving refinements are metrizable
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/compact-ordered-spaces-with-monotone-closure-preserving-refinements-are-metrizable-ac0450c8-927.md)
+
 **Independently checked answer**
 
 ## Original problem

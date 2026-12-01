@@ -1,5 +1,7 @@
 # Peak distributions in shuffles of identical permutation cycles
 
+[Read the full proof](../../proof-notes/2026-12-01/enumeration/peak-distributions-in-shuffles-of-identical-permutation-cycles-b0187206-62a.md)
+
 **Independently checked answer**
 
 ## Original problem

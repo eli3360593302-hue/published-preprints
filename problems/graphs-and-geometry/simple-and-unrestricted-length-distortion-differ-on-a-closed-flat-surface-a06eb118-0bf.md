@@ -1,5 +1,7 @@
 # Simple and unrestricted length distortion differ on a closed flat surface
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/simple-and-unrestricted-length-distortion-differ-on-a-closed-flat-surface-a06eb118-0bf.md)
+
 **Independently checked answer**
 
 ## Original problem

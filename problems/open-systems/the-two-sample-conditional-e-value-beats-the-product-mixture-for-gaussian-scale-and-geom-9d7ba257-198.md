@@ -1,5 +1,7 @@
 # The two-sample conditional e-value beats the product mixture for Gaussian scale and geometric families
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-two-sample-conditional-e-value-beats-the-product-mixture-for-gaussian-scale-and-geom-9d7ba257-198.md)
+
 **Independently checked answer**
 
 ## Original problem

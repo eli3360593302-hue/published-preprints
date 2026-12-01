@@ -1,5 +1,7 @@
 # Sharp long-time coercivity exponent for arbitrary acoustic point-source configurations
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/sharp-long-time-coercivity-exponent-for-arbitrary-acoustic-point-source-configurations-15e20aba-8c0.md)
+
 **Independently checked answer**
 
 ## Original problem

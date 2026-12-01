@@ -1,5 +1,7 @@
 # The dimension-four cutoff for the truncated multiscale Poisson test
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-dimension-four-cutoff-for-the-truncated-multiscale-poisson-test-0baf85f1-4bb.md)
+
 **Independently checked answer**
 
 ## Original problem

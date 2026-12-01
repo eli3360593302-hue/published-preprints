@@ -1,5 +1,7 @@
 # explicit polarized weights from two finite collision trees
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/explicit-polarized-weights-from-two-finite-collision-trees-94d161ed-68e.md)
+
 **Independently checked answer**
 
 ## Original problem

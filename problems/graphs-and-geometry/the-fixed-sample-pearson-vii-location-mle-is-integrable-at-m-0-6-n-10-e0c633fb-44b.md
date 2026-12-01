@@ -1,5 +1,7 @@
 # The fixed-sample Pearson VII location MLE is integrable at m=0.6, n=10
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/the-fixed-sample-pearson-vii-location-mle-is-integrable-at-m-0-6-n-10-e0c633fb-44b.md)
+
 **Independently checked answer**
 
 ## Original problem

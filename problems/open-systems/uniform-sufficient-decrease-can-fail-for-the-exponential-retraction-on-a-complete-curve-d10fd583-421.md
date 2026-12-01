@@ -1,5 +1,7 @@
 # Uniform sufficient decrease can fail for the exponential retraction on a complete curve
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/uniform-sufficient-decrease-can-fail-for-the-exponential-retraction-on-a-complete-curve-d10fd583-421.md)
+
 **Independently checked answer**
 
 ## Original problem

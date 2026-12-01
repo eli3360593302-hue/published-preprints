@@ -1,5 +1,7 @@
 # A minus-one-connective counterexample to the laced theorem of the heart
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/a-minus-one-connective-counterexample-to-the-laced-theorem-of-the-heart-40a97fa7-083.md)
+
 **Independently checked answer**
 
 ## Original problem

@@ -1,5 +1,7 @@
 # The midpoint reduction gives flat Darboux coordinates for any layer count
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/the-midpoint-reduction-gives-flat-darboux-coordinates-for-any-layer-count-69992064-12b.md)
+
 **Independently checked answer**
 
 ## Original problem

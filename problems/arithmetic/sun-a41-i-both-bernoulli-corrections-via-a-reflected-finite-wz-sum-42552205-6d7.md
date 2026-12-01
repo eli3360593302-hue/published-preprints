@@ -1,5 +1,7 @@
 # Sun A41(i), both Bernoulli corrections via a reflected finite WZ sum
 
+[Read the full proof](../../proof-notes/2026-12-01/arithmetic/sun-a41-i-both-bernoulli-corrections-via-a-reflected-finite-wz-sum-42552205-6d7.md)
+
 **Independently checked answer**
 
 ## Original problem
