@@ -1,5 +1,7 @@
 # Idempotent cones do not imply interpolation of the reconstructed relation
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/idempotent-cones-do-not-imply-interpolation-of-the-reconstructed-relation-88dc18e0-c60.md)
+
 **Independently checked answer**
 
 ## Original problem

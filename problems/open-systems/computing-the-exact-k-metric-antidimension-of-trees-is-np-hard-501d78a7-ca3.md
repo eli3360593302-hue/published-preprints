@@ -1,5 +1,7 @@
 # Computing the exact $k$-metric antidimension of trees is NP-hard
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/computing-the-exact-k-metric-antidimension-of-trees-is-np-hard-501d78a7-ca3.md)
+
 **Independently checked answer**
 
 ## Original problem

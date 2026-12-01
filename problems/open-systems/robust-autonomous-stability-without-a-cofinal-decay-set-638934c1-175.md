@@ -1,5 +1,7 @@
 # Robust autonomous stability without a cofinal decay set
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/robust-autonomous-stability-without-a-cofinal-decay-set-638934c1-175.md)
+
 **Independently checked answer**
 
 ## Original problem

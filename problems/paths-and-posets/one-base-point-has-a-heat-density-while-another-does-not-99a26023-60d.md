@@ -1,5 +1,7 @@
 # One base point has a heat density while another does not
 
+[Read the full proof](../../proof-notes/2026-12-01/paths-and-posets/one-base-point-has-a-heat-density-while-another-does-not-99a26023-60d.md)
+
 **Independently checked answer**
 
 ## Original problem

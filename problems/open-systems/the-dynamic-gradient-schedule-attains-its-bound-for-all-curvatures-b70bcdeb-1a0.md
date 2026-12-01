@@ -1,5 +1,7 @@
 # The dynamic gradient schedule attains its bound for all curvatures
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/the-dynamic-gradient-schedule-attains-its-bound-for-all-curvatures-b70bcdeb-1a0.md)
+
 **Independently checked answer**
 
 ## Original problem

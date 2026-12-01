@@ -1,5 +1,7 @@
 # Escape from the square-root scale for almost-square 321-avoiding exteriors
 
+[Read the full proof](../../proof-notes/2026-12-01/enumeration/escape-from-the-square-root-scale-for-almost-square-321-avoiding-exteriors-67485c98-e97.md)
+
 **Independently checked answer**
 
 ## Original problem

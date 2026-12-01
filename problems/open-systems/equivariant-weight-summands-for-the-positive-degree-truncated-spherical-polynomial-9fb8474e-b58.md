@@ -1,5 +1,7 @@
 # Equivariant weight summands for the positive-degree truncated spherical polynomial
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/equivariant-weight-summands-for-the-positive-degree-truncated-spherical-polynomial-9fb8474e-b58.md)
+
 **Independently checked answer**
 
 ## Original problem

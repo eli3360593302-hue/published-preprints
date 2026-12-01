@@ -1,5 +1,7 @@
 # One relax-and-split step recovers an exact real phase-retrieval solution locally
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/one-relax-and-split-step-recovers-an-exact-real-phase-retrieval-solution-locally-9704c599-635.md)
+
 **Independently checked answer**
 
 ## Original problem

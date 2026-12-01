@@ -1,5 +1,7 @@
 # Tomkins inequalities on a sigma-lattice
 
+[Read the full proof](../../proof-notes/2026-12-01/quantum-information/tomkins-inequalities-on-a-sigma-lattice-377fc6be-682.md)
+
 **Independently checked answer**
 
 ## Original problem

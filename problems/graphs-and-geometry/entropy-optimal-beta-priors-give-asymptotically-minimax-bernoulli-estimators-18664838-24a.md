@@ -1,5 +1,7 @@
 # Entropy-optimal beta priors give asymptotically minimax Bernoulli estimators
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/entropy-optimal-beta-priors-give-asymptotically-minimax-bernoulli-estimators-18664838-24a.md)
+
 **Independently checked answer**
 
 ## Original problem

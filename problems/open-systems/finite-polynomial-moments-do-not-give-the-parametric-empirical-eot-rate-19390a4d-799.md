@@ -1,5 +1,7 @@
 # Finite polynomial moments do not give the parametric empirical EOT rate
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/finite-polynomial-moments-do-not-give-the-parametric-empirical-eot-rate-19390a4d-799.md)
+
 **Independently checked answer**
 
 ## Original problem

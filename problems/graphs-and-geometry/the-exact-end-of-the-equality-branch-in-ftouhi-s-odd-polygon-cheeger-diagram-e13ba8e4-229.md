@@ -1,5 +1,7 @@
 # The exact end of the equality branch in Ftouhi's odd polygon Cheeger diagram
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/the-exact-end-of-the-equality-branch-in-ftouhi-s-odd-polygon-cheeger-diagram-e13ba8e4-229.md)
+
 **Independently checked answer**
 
 ## Original problem

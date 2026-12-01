@@ -1,5 +1,7 @@
 # Sharpness of unconstrained two-factor entrywise ℓ₁ loss
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/sharpness-of-unconstrained-two-factor-entrywise-loss-3a3f8ce7-fe3.md)
+
 **Independently checked answer**
 
 ## Original problem

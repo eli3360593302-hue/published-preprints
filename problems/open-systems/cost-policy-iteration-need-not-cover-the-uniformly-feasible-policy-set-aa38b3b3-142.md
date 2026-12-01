@@ -1,5 +1,7 @@
 # Cost policy iteration need not cover the uniformly feasible policy set
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/cost-policy-iteration-need-not-cover-the-uniformly-feasible-policy-set-aa38b3b3-142.md)
+
 **Independently checked answer**
 
 ## Original problem

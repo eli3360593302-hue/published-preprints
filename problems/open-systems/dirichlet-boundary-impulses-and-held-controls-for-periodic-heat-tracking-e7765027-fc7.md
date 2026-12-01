@@ -1,5 +1,7 @@
 # Dirichlet boundary impulses and held controls for periodic heat tracking
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/dirichlet-boundary-impulses-and-held-controls-for-periodic-heat-tracking-e7765027-fc7.md)
+
 **Independently checked answer**
 
 ## Original problem

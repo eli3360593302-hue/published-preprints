@@ -1,5 +1,7 @@
 # Unique optimal coloring of $G(n,1/2)$ does not hold a.a.s.
 
+[Read the full proof](../../proof-notes/2026-12-01/graphs-and-geometry/unique-optimal-coloring-of-g-n-1-2-does-not-hold-a-a-s-a96f3bcb-9cf.md)
+
 **Independently checked answer**
 
 ## Original problem

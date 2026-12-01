@@ -1,5 +1,7 @@
 # Predictive recursion can miss the conjectured rate at the reciprocal-step endpoint
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/predictive-recursion-can-miss-the-conjectured-rate-at-the-reciprocal-step-endpoint-0fa9428d-a2d.md)
+
 **Independently checked answer**
 
 ## Original problem

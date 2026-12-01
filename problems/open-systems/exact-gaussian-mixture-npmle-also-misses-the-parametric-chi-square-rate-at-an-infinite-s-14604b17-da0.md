@@ -1,5 +1,7 @@
 # Exact Gaussian mixture NPMLE also misses the parametric chi-square rate at an infinite-support truth
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/exact-gaussian-mixture-npmle-also-misses-the-parametric-chi-square-rate-at-an-infinite-s-14604b17-da0.md)
+
 **Independently checked answer**
 
 ## Original problem

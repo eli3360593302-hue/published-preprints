@@ -1,5 +1,7 @@
 # Hurwitz stability of the linear-programming flow
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/hurwitz-stability-of-the-linear-programming-flow-c18f5b62-968.md)
+
 **Independently checked answer**
 
 ## Original problem

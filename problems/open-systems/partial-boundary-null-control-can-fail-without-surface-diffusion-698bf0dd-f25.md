@@ -1,5 +1,7 @@
 # Partial-boundary null control can fail without surface diffusion
 
+[Read the full proof](../../proof-notes/2026-12-01/open-systems/partial-boundary-null-control-can-fail-without-surface-diffusion-698bf0dd-f25.md)
+
 **Independently checked answer**
 
 ## Original problem
