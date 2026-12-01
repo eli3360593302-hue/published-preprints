@@ -1,5 +1,7 @@
 # Published preprints
 
+[Research answers to conjectures and open problems](problems/README.md) · [Download the problem index](problems/index.csv)
+
 Papers by Zixuan He with public Zenodo records. Use the version DOI when citing a paper.
 
 ## The sharp two-photon probability bound for Wigner-positive states

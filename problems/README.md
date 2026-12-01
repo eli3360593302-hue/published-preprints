@@ -1,0 +1,18 @@
+# Research answers to conjectures and open problems
+
+Browse original questions, exact results and the conditions under which they hold. The index includes proofs, counterexamples, sharp bounds and results with limited scope.
+
+The cards report the scope of each mathematical result and the review it has received. Version DOIs are shown where a citable paper is available. A card records its own evidence status.
+
+| Area | Cards |
+| --- | ---: |
+| [Open systems and quantum dynamics](open-systems/README.md) | 275 |
+| [Pattern avoidance and enumeration](enumeration/README.md) | 291 |
+| [Quantum information, error correction and optics](quantum-information/README.md) | 166 |
+| [Graph theory, geometry and sharp bounds](graphs-and-geometry/README.md) | 162 |
+| [Number theory and arithmetic](arithmetic/README.md) | 113 |
+| [Lattice paths, posets and combinatorial dynamics](paths-and-posets/README.md) | 71 |
+
+[Download the CSV](index.csv) · [Machine-readable question cards](cards.jsonl)
+
+This release records results through 1 December 2026, 14:44 UTC.
