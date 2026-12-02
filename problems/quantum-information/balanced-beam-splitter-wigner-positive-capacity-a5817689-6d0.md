@@ -1,0 +1,37 @@
+# Can a strictly Wigner-positive environment enable quantum communication at balance?
+
+**Published theorem** · Question version **c5b561e512d4**
+
+## Research question
+
+Can a fixed environment with a strictly positive Wigner function give positive unassisted quantum capacity at a 50:50 beam splitter, and how small can its Fock support and rank be?
+
+The incident environment is prepared independently and identically at each use and is inaccessible to the receiver. The mean input photon budget is imposed per use. Strict Wigner positivity is pointwise at every finite phase-space point.
+
+[Question in the paper · Introduction, question about the incident environment](https://zenodo.org/records/24737020/files/Quantum%20communication%20through%20a%20balanced%20beam%20splitter%20with%20strictly%20Wigner-positive%20environments.pdf#page=1)
+
+## Result
+
+Yes. An environment supported on vacuum and one photon attains positive capacity with the minimum possible Fock cutoff (one) and rank (two). Mix the two-level state with one-photon population $e=1/10$ and real coherence $c=\sqrt{2}/5$ with a vacuum fraction $10^{-12}$. The resulting environment is strictly Wigner positive and achieves $Q_E>6.2\times10^{-8}$ qubits per use at $E=25653/(5249\cdot10^6)$.
+
+For a faithful two-level environment let $d=e(1-e)-|c|^2>0$. For $e>0$, strict Wigner positivity is certified by $1-2e-|c|^2/e>0$. The population–coherence polynomial is
+
+$$
+G(e,|c|)=|c|^2(e-|c|^2)^2-ed^2.
+$$
+
+If $G>0$, then $Q_E>0$ for every $E>0$. The same condition is necessary and sufficient for a mixture of two coherent states to have positive coherent information. At $e=1/10$ and $c=7/25$, put probability $1/10000$ on the coherent state of amplitude $10$ and the rest on vacuum. The average signal has a positive Glauber–Sudarshan measure and gives $Q_{1/100}>4.665\times10^{-24}$ qubits per use.
+
+## Scope
+
+The rates are achievable lower bounds for two different fixed channels. The necessity of the sign test concerns mixtures of two coherent states. The sign at or below zero leaves the capacity with general inputs undetermined.
+
+## Paper version
+
+§§3–6, Theorems 1–3 and the positive Glauber–Sudarshan example. [Version DOI 10.5281/zenodo.24737020](https://doi.org/10.5281/zenodo.24737020)
+
+## Related work
+
+- [Lami et al., Supplement Example S10, a balanced-channel precursor](https://arxiv.org/html/2003.08895v2#Thmthm10)
+
+[Browse topics](../README.md)

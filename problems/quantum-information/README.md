@@ -170,3 +170,9 @@
 | [Exact cut criterion for the even-degree model count](exact-cut-criterion-for-the-even-degree-model-count-b9af8913-dbd.md) | Result with limited scope |
 | [Ivanyos–Massar–Nagy zero-momentum ring: a fixed interaction for every prime length](ivanyos-massar-nagy-zero-momentum-ring-a-fixed-interaction-for-every-prime-length-81e1e96f-0f4.md) | Result with limited scope |
 | [Reverse semigroup and the exceptional initial set](reverse-semigroup-and-the-exceptional-initial-set-2e389375-377.md) | Result with limited scope |
+| [Can a strictly Wigner-positive environment enable quantum communication at balance?](balanced-beam-splitter-wigner-positive-capacity-a5817689-6d0.md) | Published theorem |
+| [Is receiver purity always at least full-complement purity at balance?](balanced-beam-splitter-universal-purity-order-8056d23b-c8c.md) | Published theorem |
+| [Which environments make a balanced bosonic channel antidegradable?](balanced-beam-splitter-environment-symmetry-91eef737-597.md) | Published theorem |
+| [Can a balanced bosonic channel have zero capacities beyond the antidegradability cutoff?](balanced-beam-splitter-finite-cutoff-separation-f3007e37-711.md) | Published theorem |
+| [When does the environmental purifier add no conditional information?](beam-splitter-purifier-zero-information-gain-885177ce-d1e.md) | Published theorem |
+| [Can the purifier’s information gain vanish quadratically at low energy?](beam-splitter-purifier-quadratic-information-gain-c235f9b0-a41.md) | Published theorem |

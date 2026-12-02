@@ -10166,6 +10166,7 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-02. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24737020](https://doi.org/10.5281/zenodo.24737020)
 - [Quantum communication through a balanced beam splitter with strictly Wigner-positive environments.pdf](papers/wigner-positive-balanced-capacity/v1.0/Quantum%20communication%20through%20a%20balanced%20beam%20splitter%20with%20strictly%20Wigner-positive%20environments.pdf)
+- [Question card · Can a strictly Wigner-positive environment enable quantum communication at balance?](problems/quantum-information/balanced-beam-splitter-wigner-positive-capacity-a5817689-6d0.md)
 
 ## A universal purity law for balanced bosonic channels and their full complements
 
@@ -10173,6 +10174,7 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-02. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24737022](https://doi.org/10.5281/zenodo.24737022)
 - [A universal purity law for balanced bosonic channels and their full complements.pdf](papers/balanced-bosonic-complementary-purity/v1.0/A%20universal%20purity%20law%20for%20balanced%20bosonic%20channels%20and%20their%20full%20complements.pdf)
+- [Question card · Is receiver purity always at least full-complement purity at balance?](problems/quantum-information/balanced-beam-splitter-universal-purity-order-8056d23b-c8c.md)
 
 ## Antidegradability and observable shadows of balanced bosonic channels
 
@@ -10180,6 +10182,8 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-02. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24737024](https://doi.org/10.5281/zenodo.24737024)
 - [Antidegradability and observable shadows of balanced bosonic channels.pdf](papers/balanced-bosonic-antidegradability-shadows/v1.0/Antidegradability%20and%20observable%20shadows%20of%20balanced%20bosonic%20channels.pdf)
+- [Question card · Which environments make a balanced bosonic channel antidegradable?](problems/quantum-information/balanced-beam-splitter-environment-symmetry-91eef737-597.md)
+- [Question card · Can a balanced bosonic channel have zero capacities beyond the antidegradability cutoff?](problems/quantum-information/balanced-beam-splitter-finite-cutoff-separation-f3007e37-711.md)
 
 ## Information carried by the environmental purifier in bosonic beam-splitter channels
 
@@ -10187,3 +10191,5 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-02. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24737028](https://doi.org/10.5281/zenodo.24737028)
 - [Information carried by the environmental purifier in bosonic beam-splitter channels.pdf](papers/bosonic-environmental-purifier-information/v1.0/Information%20carried%20by%20the%20environmental%20purifier%20in%20bosonic%20beam-splitter%20channels.pdf)
+- [Question card · When does the environmental purifier add no conditional information?](problems/quantum-information/beam-splitter-purifier-zero-information-gain-885177ce-d1e.md)
+- [Question card · Can the purifier’s information gain vanish quadratically at low energy?](problems/quantum-information/beam-splitter-purifier-quadratic-information-gain-c235f9b0-a41.md)
