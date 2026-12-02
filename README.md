@@ -10193,3 +10193,24 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-02. License: cc-by-4.0.
 - [Information carried by the environmental purifier in bosonic beam-splitter channels.pdf](papers/bosonic-environmental-purifier-information/v1.0/Information%20carried%20by%20the%20environmental%20purifier%20in%20bosonic%20beam-splitter%20channels.pdf)
 - [Question card · When does the environmental purifier add no conditional information?](problems/quantum-information/beam-splitter-purifier-zero-information-gain-885177ce-d1e.md)
 - [Question card · Can the purifier’s information gain vanish quadratically at low energy?](problems/quantum-information/beam-splitter-purifier-quadratic-information-gain-c235f9b0-a41.md)
+
+## Sharp Multiaffine Fourier Contraction on Product Tori and GCD-Damped Multiplicative Toeplitz Operators
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-02. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24745287](https://doi.org/10.5281/zenodo.24745287)
+- [Sharp Multiaffine Fourier Contraction on Product Tori and GCD-Damped Multiplicative Toeplitz Operators.pdf](papers/multiaffine-fourier-gcd-toeplitz/v1.0/Sharp%20Multiaffine%20Fourier%20Contraction%20on%20Product%20Tori%20and%20GCD-Damped%20Multiplicative%20Toeplitz%20Operators.pdf)
+
+## A Sharp Schatten-Four Nehari Inequality for Bilinear Polynomials and Its Near-Extremizers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-02. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24745320](https://doi.org/10.5281/zenodo.24745320)
+- [A Sharp Schatten-Four Nehari Inequality for Bilinear Polynomials and Its Near-Extremizers.pdf](papers/bilinear-nehari-schatten-four/v1.0/A%20Sharp%20Schatten-Four%20Nehari%20Inequality%20for%20Bilinear%20Polynomials%20and%20Its%20Near-Extremizers.pdf)
+
+## Sharp Purity-Controlled Fractional-Moment Deficits for Complex Gaussian Trilinear Chaoses
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-02. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24745515](https://doi.org/10.5281/zenodo.24745515)
+- [Sharp Purity-Controlled Fractional-Moment Deficits for Complex Gaussian Trilinear Chaoses.pdf](papers/gaussian-trilinear-fractional-moments/v1.0/Sharp%20Purity-Controlled%20Fractional-Moment%20Deficits%20for%20Complex%20Gaussian%20Trilinear%20Chaoses.pdf)
