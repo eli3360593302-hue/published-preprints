@@ -10711,3 +10711,213 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24766219](https://doi.org/10.5281/zenodo.24766219)
 - [A coordinate proof of the quadratic invariant-subspace obstruction.pdf](papers/s6-bnd-projective-plane-invariance/v1.0/A%20coordinate%20proof%20of%20the%20quadratic%20invariant-subspace%20obstruction.pdf)
+
+## An expanding graphing with arbitrarily accurate but no measurable three-coloring
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766263](https://doi.org/10.5281/zenodo.24766263)
+- [An expanding graphing with arbitrarily accurate but no measurable three-coloring.pdf](papers/reserve-expanding-graphing/v1.0/An%20expanding%20graphing%20with%20arbitrarily%20accurate%20but%20no%20measurable%20three-coloring.pdf)
+
+## Minimum separators in uniform permutation graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766269](https://doi.org/10.5281/zenodo.24766269)
+- [Minimum separators in uniform permutation graphs.pdf](papers/reserve-permutation-graph-connectivity/v1.0/Minimum%20separators%20in%20uniform%20permutation%20graphs.pdf)
+
+## Exact support criteria for permutons via dyadic matchings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766277](https://doi.org/10.5281/zenodo.24766277)
+- [Exact support criteria for permutons via dyadic matchings.pdf](papers/reserve-permuton-support/v1.0/Exact%20support%20criteria%20for%20permutons%20via%20dyadic%20matchings.pdf)
+
+## Exceptional translated zero counts for odd Eisenstein series
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766279](https://doi.org/10.5281/zenodo.24766279)
+- [Exceptional translated zero counts for odd Eisenstein series.pdf](papers/s6-b2-rp-1994/v1.0/Exceptional%20translated%20zero%20counts%20for%20odd%20Eisenstein%20series.pdf)
+
+## Positive radial convolution realizes unrestricted order-zero Bessel–Fourier endpoint domination
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766282](https://doi.org/10.5281/zenodo.24766282)
+- [Positive radial convolution realizes unrestricted order-zero Bessel–Fourier endpoint domination.pdf](papers/s6-bessel-unrestricted/v1.0/Positive%20radial%20convolution%20realizes%20unrestricted%20order-zero%20Bessel%E2%80%93Fourier%20endpoint%20domination.pdf)
+
+## Finite factors and bounded-generator embeddings of a forced circle flow
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766284](https://doi.org/10.5281/zenodo.24766284)
+- [Finite factors and bounded-generator embeddings of a forced circle flow.pdf](papers/s6-bnd-adler-linear-realisations/v1.0/Finite%20factors%20and%20bounded-generator%20embeddings%20of%20a%20forced%20circle%20flow.pdf)
+
+## An Artin–Hasse proof of a power-sum divisibility criterion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766286](https://doi.org/10.5281/zenodo.24766286)
+- [An Artin–Hasse proof of a power-sum divisibility criterion.pdf](papers/s6-bnd-artin-hasse-power-sum/v1.0/An%20Artin%E2%80%93Hasse%20proof%20of%20a%20power-sum%20divisibility%20criterion.pdf)
+
+## An explicit polydisc test for weighted reflected divisor sums
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766288](https://doi.org/10.5281/zenodo.24766288)
+- [An explicit polydisc test for weighted reflected divisor sums.pdf](papers/s6-bnd-dirichlet-lee-yang/v1.0/An%20explicit%20polydisc%20test%20for%20weighted%20reflected%20divisor%20sums.pdf)
+
+## An open failure of generic KKT nondegeneracy in generalised semi-infinite programming
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766290](https://doi.org/10.5281/zenodo.24766290)
+- [An open failure of generic KKT nondegeneracy in generalised semi-infinite programming.pdf](papers/s6-bnd-gsip-open-nondegeneracy-failure/v1.0/An%20open%20failure%20of%20generic%20KKT%20nondegeneracy%20in%20generalised%20semi-infinite%20programming.pdf)
+
+## An exact amplitude for Dyck paths avoiding UDUUDU
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766293](https://doi.org/10.5281/zenodo.24766293)
+- [An exact amplitude for Dyck paths avoiding UDUUDU.pdf](papers/s6-bnd-marked-dyck-amplitude/v1.0/An%20exact%20amplitude%20for%20Dyck%20paths%20avoiding%20UDUUDU.pdf)
+
+## A four-dimensional P-matrix counterexample to D-stability
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766295](https://doi.org/10.5281/zenodo.24766295)
+- [A four-dimensional P-matrix counterexample to D-stability.pdf](papers/s6-bnd-p-positive-stable/v1.0/A%20four-dimensional%20P-matrix%20counterexample%20to%20D-stability.pdf)
+
+## Exact amplitudes for shifted weighted binomial sums
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766297](https://doi.org/10.5281/zenodo.24766297)
+- [Exact amplitudes for shifted weighted binomial sums.pdf](papers/s6-bnd-weighted-binomial-amplitudes/v1.0/Exact%20amplitudes%20for%20shifted%20weighted%20binomial%20sums.pdf)
+
+## Degeneration bounds and homaloidal classification for extremal likelihood degrees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766299](https://doi.org/10.5281/zenodo.24766299)
+- [Degeneration bounds and homaloidal classification for extremal likelihood degrees.pdf](papers/s6-extremal-likelihood-degrees/v1.0/Degeneration%20bounds%20and%20homaloidal%20classification%20for%20extremal%20likelihood%20degrees.pdf)
+
+## Exact queen capacity of side-four hypercubes in dimensions d ≥4
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766303](https://doi.org/10.5281/zenodo.24766303)
+- [Exact queen capacity of side-four hypercubes in dimensions d ≥4.pdf](papers/s6-hypercube-queens-side-four/v1.0/Exact%20queen%20capacity%20of%20side-four%20hypercubes%20in%20dimensions%20d%20%E2%89%A54.pdf)
+
+## Largest gall in uniform simplex galled trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766305](https://doi.org/10.5281/zenodo.24766305)
+- [Largest gall in uniform simplex galled trees.pdf](papers/s6-i1230-19910/v1.0/Largest%20gall%20in%20uniform%20simplex%20galled%20trees.pdf)
+
+## EL-labelings for permutohedral and rank-selected ordered-partition lattices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766309](https://doi.org/10.5281/zenodo.24766309)
+- [EL-labelings for permutohedral and rank-selected ordered-partition lattices.pdf](papers/s6-i1230-28267/v1.0/EL-labelings%20for%20permutohedral%20and%20rank-selected%20ordered-partition%20lattices.pdf)
+
+## A signed-combinatorial proof of the Motzkin Hankel backward shift
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766314](https://doi.org/10.5281/zenodo.24766314)
+- [A signed-combinatorial proof of the Motzkin Hankel backward shift.pdf](papers/s6-i1230-28278/v1.0/A%20signed-combinatorial%20proof%20of%20the%20Motzkin%20Hankel%20backward%20shift.pdf)
+
+## Analyticity of the signed Gauss–Markov product growth rate
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766317](https://doi.org/10.5281/zenodo.24766317)
+- [Analyticity of the signed Gauss–Markov product growth rate.pdf](papers/s6-i1230-28286/v1.0/Analyticity%20of%20the%20signed%20Gauss%E2%80%93Markov%20product%20growth%20rate.pdf)
+
+## Contour bijections for two Dyck and alternating-Motzkin identities
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766320](https://doi.org/10.5281/zenodo.24766320)
+- [Contour bijections for two Dyck and alternating-Motzkin identities.pdf](papers/s6-i1230-28290/v1.0/Contour%20bijections%20for%20two%20Dyck%20and%20alternating-Motzkin%20identities.pdf)
+
+## Stanley–Deutsch 6.19(c4): the hill-free Catalan bijection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766322](https://doi.org/10.5281/zenodo.24766322)
+- [Stanley–Deutsch 6.19(c4) - the hill-free Catalan bijection.pdf](papers/s6-i1230-28300/v1.0/Stanley%E2%80%93Deutsch%206.19%28c4%29%20-%20the%20hill-free%20Catalan%20bijection.pdf)
+
+## Prodinger’s periodic peakless Motzkin S-fraction: a reversible interpretation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766324](https://doi.org/10.5281/zenodo.24766324)
+- [Prodinger’s periodic peakless Motzkin S-fraction - a reversible interpretation.pdf](papers/s6-i1230-28309/v1.0/Prodinger%E2%80%99s%20periodic%20peakless%20Motzkin%20S-fraction%20-%20a%20reversible%20interpretation.pdf)
+
+## Pairing two ordered forests gives the Baril–Barry bijection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766326](https://doi.org/10.5281/zenodo.24766326)
+- [Pairing two ordered forests gives the Baril–Barry bijection.pdf](papers/s6-i1230-28324/v1.0/Pairing%20two%20ordered%20forests%20gives%20the%20Baril%E2%80%93Barry%20bijection.pdf)
+
+## Weighted cyclic sieving for interval-closed rowmotion on ordinal sums
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766331](https://doi.org/10.5281/zenodo.24766331)
+- [Weighted cyclic sieving for interval-closed rowmotion on ordinal sums.pdf](papers/s6-i1230-28430/v1.0/Weighted%20cyclic%20sieving%20for%20interval-closed%20rowmotion%20on%20ordinal%20sums.pdf)
+
+## A connected six-point counterexample to Striker’s relaxed toggle-group conjecture
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766335](https://doi.org/10.5281/zenodo.24766335)
+- [A connected six-point counterexample to Striker’s relaxed toggle-group conjecture.pdf](papers/s6-i1230-28462/v1.0/A%20connected%20six-point%20counterexample%20to%20Striker%E2%80%99s%20relaxed%20toggle-group%20conjecture.pdf)
+
+## Defant–Propp Conjecture 14: the Bulgarian solitaire limit and every finite degree
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766338](https://doi.org/10.5281/zenodo.24766338)
+- [Defant–Propp Conjecture 14 - the Bulgarian solitaire limit and every finite degree.pdf](papers/s6-i1230-28471/v1.0/Defant%E2%80%93Propp%20Conjecture%2014%20-%20the%20Bulgarian%20solitaire%20limit%20and%20every%20finite%20degree.pdf)
+
+## Harris–Nguyen Conjecture 1.1: the common denominator for all primitive periods at least three
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766341](https://doi.org/10.5281/zenodo.24766341)
+- [Harris–Nguyen Conjecture 1.1 - the common denominator for all primitive periods at least three.pdf](papers/s6-i1230-28508/v1.0/Harris%E2%80%93Nguyen%20Conjecture%201.1%20-%20the%20common%20denominator%20for%20all%20primitive%20periods%20at%20least%20three.pdf)
+
+## Circular parking and the unique cut of a gap word
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766345](https://doi.org/10.5281/zenodo.24766345)
+- [Circular parking and the unique cut of a gap word.pdf](papers/s6-i1230-28518/v1.0/Circular%20parking%20and%20the%20unique%20cut%20of%20a%20gap%20word.pdf)
+
+## A marked-rise bijection for higher torsion meet-irreducibles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766347](https://doi.org/10.5281/zenodo.24766347)
+- [A marked-rise bijection for higher torsion meet-irreducibles.pdf](papers/s6-i1230-28576/v1.0/A%20marked-rise%20bijection%20for%20higher%20torsion%20meet-irreducibles.pdf)
+
+## Join-extremal lower-bounded lattices need not be shellable
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766349](https://doi.org/10.5281/zenodo.24766349)
+- [Join-extremal lower-bounded lattices need not be shellable.pdf](papers/s6-i1230-28593/v1.0/Join-extremal%20lower-bounded%20lattices%20need%20not%20be%20shellable.pdf)
+
+## Left-modularity and characteristic roots of ordered face lattices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766351](https://doi.org/10.5281/zenodo.24766351)
+- [Left-modularity and characteristic roots of ordered face lattices.pdf](papers/s6-i1230-28669/v1.0/Left-modularity%20and%20characteristic%20roots%20of%20ordered%20face%20lattices.pdf)
