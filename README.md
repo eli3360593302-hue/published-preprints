@@ -18332,3 +18332,136 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24801459](https://doi.org/10.5281/zenodo.24801459)
 - [Sharp mean center-distance excess and stability without four-cycles.pdf](papers/abc-p-29508/v1.0/Sharp%20mean%20center-distance%20excess%20and%20stability%20without%20four-cycles.pdf)
+
+## A super Daugavet point in an equivalent norm on real ℓ₁
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800488](https://doi.org/10.5281/zenodo.24800488)
+- [A super Daugavet point in an equivalent norm on real ℓ₁.pdf](papers/s6-r2-original-8088/v1.0/A%20super%20Daugavet%20point%20in%20an%20equivalent%20norm%20on%20real%20%E2%84%93%E2%82%81.pdf)
+
+## Global square normal form for C² Polyak–Łojasiewicz functions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800663](https://doi.org/10.5281/zenodo.24800663)
+- [Global square normal form for C² Polyak–Łojasiewicz functions.pdf](papers/s6-r2-original-21668/v1.0/Global%20square%20normal%20form%20for%20C%C2%B2%20Polyak%E2%80%93%C5%81ojasiewicz%20functions.pdf)
+
+## The original Veeorg ladder molecule is super Δ and fails super Daugavet
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800490](https://doi.org/10.5281/zenodo.24800490)
+- [The original Veeorg ladder molecule is super Δ and fails super Daugavet.pdf](papers/s6-r2-original-27535/v1.0/The%20original%20Veeorg%20ladder%20molecule%20is%20super%20%CE%94%20and%20fails%20super%20Daugavet.pdf)
+
+## Renewal phases and optimal clock laws for bistable coherent amplification
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800967](https://doi.org/10.5281/zenodo.24800967)
+- [Renewal phases and optimal clock laws for bistable coherent amplification.pdf](papers/p2-4970/v1.1/Renewal%20phases%20and%20optimal%20clock%20laws%20for%20bistable%20coherent%20amplification.pdf)
+
+## Resetting position and boundary local time asynchronously
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800998](https://doi.org/10.5281/zenodo.24800998)
+- [Resetting position and boundary local time asynchronously.pdf](papers/p2-5275/v1.1/Resetting%20position%20and%20boundary%20local%20time%20asynchronously.pdf)
+
+## Residue classes in permutation–necklace correspondences
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24801153](https://doi.org/10.5281/zenodo.24801153)
+- [Residue classes in permutation–necklace correspondences.pdf](papers/c2-5524/v1.1/Residue%20classes%20in%20permutation%E2%80%93necklace%20correspondences.pdf)
+
+## Genealogical clocks for nested resetting: correlations, dimensions, and accumulation
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24801164](https://doi.org/10.5281/zenodo.24801164)
+- [Genealogical clocks for nested resetting - correlations, dimensions, and accumulation.pdf](papers/p2-5163/v1.1/Genealogical%20clocks%20for%20nested%20resetting%20-%20correlations%2C%20dimensions%2C%20and%20accumulation.pdf)
+
+## Sign-balanced rare communities refute a signed-count conjecture for stochastic block models
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793375](https://doi.org/10.5281/zenodo.24793375)
+- [Sign-balanced rare communities refute a signed-count conjecture for stochastic block models.pdf](papers/abc-p-10844/v1.0/Sign-balanced%20rare%20communities%20refute%20a%20signed-count%20conjecture%20for%20stochastic%20block%20models.pdf)
+
+## An Intrinsic Distance Criterion for Hypercyclic Lipschitz-Free Linearizations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793743](https://doi.org/10.5281/zenodo.24793743)
+- [An Intrinsic Distance Criterion for Hypercyclic Lipschitz-Free Linearizations.pdf](papers/abc-p-2049/v1.0/An%20Intrinsic%20Distance%20Criterion%20for%20Hypercyclic%20Lipschitz-Free%20Linearizations.pdf)
+
+## The second class at the first extinction of the tournament ratchet
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793775](https://doi.org/10.5281/zenodo.24793775)
+- [The second class at the first extinction of the tournament ratchet.pdf](papers/abc-p-20612/v1.0/The%20second%20class%20at%20the%20first%20extinction%20of%20the%20tournament%20ratchet.pdf)
+
+## Local dimensions and elliptic quotients at the cubic four-monopole
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793792](https://doi.org/10.5281/zenodo.24793792)
+- [Local dimensions and elliptic quotients at the cubic four-monopole.pdf](papers/abc-p-21032/v1.0/Local%20dimensions%20and%20elliptic%20quotients%20at%20the%20cubic%20four-monopole.pdf)
+
+## Schottky period transformations and integral Nielsen matrices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793852](https://doi.org/10.5281/zenodo.24793852)
+- [Schottky period transformations and integral Nielsen matrices.pdf](papers/abc-p-21052/v1.0/Schottky%20period%20transformations%20and%20integral%20Nielsen%20matrices.pdf)
+
+## First encounters of two confined particles with independent subdiffusive clocks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794136](https://doi.org/10.5281/zenodo.24794136)
+- [First encounters of two confined particles with independent subdiffusive clocks.pdf](papers/s6-b2-independent-clock-encounters/v1.0/First%20encounters%20of%20two%20confined%20particles%20with%20independent%20subdiffusive%20clocks.pdf)
+
+## A spherical shell counterexample to a maximum-curvature first-crossing asymptotic
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794280](https://doi.org/10.5281/zenodo.24794280)
+- [A spherical shell counterexample to a maximum-curvature first-crossing asymptotic.pdf](papers/s6-b2-rp-27580/v1.0/A%20spherical%20shell%20counterexample%20to%20a%20maximum-curvature%20first-crossing%20asymptotic.pdf)
+
+## Effective migration does not uniformly control nonlinear equilibrium range
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794309](https://doi.org/10.5281/zenodo.24794309)
+- [Effective migration does not uniformly control nonlinear equilibrium range.pdf](papers/s6-b2-rp-20595/v1.0/Effective%20migration%20does%20not%20uniformly%20control%20nonlinear%20equilibrium%20range.pdf)
+
+## Two failed necessities for consecutive-pattern equivalence in Coxeter groups
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794427](https://doi.org/10.5281/zenodo.24794427)
+- [Two failed necessities for consecutive-pattern equivalence in Coxeter groups.pdf](papers/s6-b2-rp-27652/v1.0/Two%20failed%20necessities%20for%20consecutive-pattern%20equivalence%20in%20Coxeter%20groups.pdf)
+
+## Prime-square divisibility and isolated Delange contact points
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24795261](https://doi.org/10.5281/zenodo.24795261)
+- [Prime-square divisibility and isolated Delange contact points.pdf](papers/s6-b2-rp-27760/v1.0/Prime-square%20divisibility%20and%20isolated%20Delange%20contact%20points.pdf)
+
+## Difference-of-convex functions can amplify a uniform subgradient selection error
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24795465](https://doi.org/10.5281/zenodo.24795465)
+- [Difference-of-convex functions can amplify a uniform subgradient selection error.pdf](papers/s6-r2-original-23642/v1.0/Difference-of-convex%20functions%20can%20amplify%20a%20uniform%20subgradient%20selection%20error.pdf)
+
+## Exact free-horizon acceleration cost with prescribed terminal velocity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24795611](https://doi.org/10.5281/zenodo.24795611)
+- [Exact free-horizon acceleration cost with prescribed terminal velocity.pdf](papers/s6-r5-original-23716/v1.0/Exact%20free-horizon%20acceleration%20cost%20with%20prescribed%20terminal%20velocity.pdf)
