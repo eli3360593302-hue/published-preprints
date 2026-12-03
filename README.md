@@ -20243,3 +20243,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24803168](https://doi.org/10.5281/zenodo.24803168)
 - [Exact policy improvements for Type-I fusion of open optical grids.pdf](papers/s6-i1230-type-i-fusion-policies/v1.0/Exact%20policy%20improvements%20for%20Type-I%20fusion%20of%20open%20optical%20grids.pdf)
+
+## Singularity cycles and exact degrees for the directly deautonomised Lyness recurrence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802337](https://doi.org/10.5281/zenodo.24802337)
+- [Singularity cycles and exact degrees for the directly deautonomised Lyness recurrence.pdf](papers/abc-p-20675/v1.0/Singularity%20cycles%20and%20exact%20degrees%20for%20the%20directly%20deautonomised%20Lyness%20recurrence.pdf)
