@@ -10214,3 +10214,17 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-02. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24745515](https://doi.org/10.5281/zenodo.24745515)
 - [Sharp Purity-Controlled Fractional-Moment Deficits for Complex Gaussian Trilinear Chaoses.pdf](papers/gaussian-trilinear-fractional-moments/v1.0/Sharp%20Purity-Controlled%20Fractional-Moment%20Deficits%20for%20Complex%20Gaussian%20Trilinear%20Chaoses.pdf)
+
+## Holomorphic moving tangents and the reciprocal of Assouad dimension
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765466](https://doi.org/10.5281/zenodo.24765466)
+- [Holomorphic moving tangents and the reciprocal of Assouad dimension.pdf](papers/s6-b2-holomorphic-assouad/v1.0/Holomorphic%20moving%20tangents%20and%20the%20reciprocal%20of%20Assouad%20dimension.pdf)
+
+## Bernoulli local limits for uniform translational tiles in every dimension
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765468](https://doi.org/10.5281/zenodo.24765468)
+- [Bernoulli local limits for uniform translational tiles in every dimension.pdf](papers/s6-b2-tile-bernoulli-local-limit/v1.0/Bernoulli%20local%20limits%20for%20uniform%20translational%20tiles%20in%20every%20dimension.pdf)
