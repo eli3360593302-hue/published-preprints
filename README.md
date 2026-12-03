@@ -12445,3 +12445,213 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24767238](https://doi.org/10.5281/zenodo.24767238)
 - [Exact cycle-size recovery distinguishes stationary lattice and complete-graph histories.pdf](papers/abc-p-1745/v1.0/Exact%20cycle-size%20recovery%20distinguishes%20stationary%20lattice%20and%20complete-graph%20histories.pdf)
+
+## The infinitesimal polylogarithm kernel without a skew-symmetry hypothesis
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767299](https://doi.org/10.5281/zenodo.24767299)
+- [The infinitesimal polylogarithm kernel without a skew-symmetry hypothesis.pdf](papers/s6-b2-polylog-kernel/v1.0/The%20infinitesimal%20polylogarithm%20kernel%20without%20a%20skew-symmetry%20hypothesis.pdf)
+
+## Sharp enumeration and the common limit of fixed-height multidimensional permutations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767303](https://doi.org/10.5281/zenodo.24767303)
+- [Sharp enumeration and the common limit of fixed-height multidimensional permutations.pdf](papers/s6-b2-bounded-height-permutons/v1.0/Sharp%20enumeration%20and%20the%20common%20limit%20of%20fixed-height%20multidimensional%20permutations.pdf)
+
+## A logarithmic singularity in pattern-avoiding rooted forests
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767307](https://doi.org/10.5281/zenodo.24767307)
+- [A logarithmic singularity in pattern-avoiding rooted forests.pdf](papers/s6-b2-forest-log-singularity/v1.0/A%20logarithmic%20singularity%20in%20pattern-avoiding%20rooted%20forests.pdf)
+
+## Rooted vertex forests characterize nestohedral normal fans
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767309](https://doi.org/10.5281/zenodo.24767309)
+- [Rooted vertex forests characterize nestohedral normal fans.pdf](papers/s6-b2-nestohedral-rooted-forests/v1.0/Rooted%20vertex%20forests%20characterize%20nestohedral%20normal%20fans.pdf)
+
+## Connected shells enclosing larger holes in two Archimedean tilings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767313](https://doi.org/10.5281/zenodo.24767313)
+- [Connected shells enclosing larger holes in two Archimedean tilings.pdf](papers/s6-b2-rp-27595/v1.0/Connected%20shells%20enclosing%20larger%20holes%20in%20two%20Archimedean%20tilings.pdf)
+
+## Polynomial output growth eliminates unbounded last-pebble recursion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767315](https://doi.org/10.5281/zenodo.24767315)
+- [Polynomial output growth eliminates unbounded last-pebble recursion.pdf](papers/s6-b2-last-pebble-elimination/v1.0/Polynomial%20output%20growth%20eliminates%20unbounded%20last-pebble%20recursion.pdf)
+
+## Linear revealment bounds for dependent fields without sparse reconstruction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767317](https://doi.org/10.5281/zenodo.24767317)
+- [Linear revealment bounds for dependent fields without sparse reconstruction.pdf](papers/s6-b2-linear-revealment/v1.0/Linear%20revealment%20bounds%20for%20dependent%20fields%20without%20sparse%20reconstruction.pdf)
+
+## Shy reflected Brownian couplings without a rigid symmetry
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767323](https://doi.org/10.5281/zenodo.24767323)
+- [Shy reflected Brownian couplings without a rigid symmetry.pdf](papers/s6-b2-shy-folded-domain/v1.0/Shy%20reflected%20Brownian%20couplings%20without%20a%20rigid%20symmetry.pdf)
+
+## Local limits and failure of boundary universality for integer Lipschitz functions on trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767325](https://doi.org/10.5281/zenodo.24767325)
+- [Local limits and failure of boundary universality for integer Lipschitz functions on trees.pdf](papers/s6-b2-rp-1697/v1.0/Local%20limits%20and%20failure%20of%20boundary%20universality%20for%20integer%20Lipschitz%20functions%20on%20trees.pdf)
+
+## Uniform partition majorants and a failure at the asymptotic floor modulus
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767327](https://doi.org/10.5281/zenodo.24767327)
+- [Uniform partition majorants and a failure at the asymptotic floor modulus.pdf](papers/s6-b2-rp-27592/v1.0/Uniform%20partition%20majorants%20and%20a%20failure%20at%20the%20asymptotic%20floor%20modulus.pdf)
+
+## Universal positive-Borda drafts: exact words, spectra and removal budgets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767333](https://doi.org/10.5281/zenodo.24767333)
+- [Universal positive-Borda drafts - exact words, spectra and removal budgets.pdf](papers/s6-b2-rp-28153/v1.0/Universal%20positive-Borda%20drafts%20-%20exact%20words%2C%20spectra%20and%20removal%20budgets.pdf)
+
+## Regularity of distance profiles of conditioned trees and the Brownian continuum tree
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767337](https://doi.org/10.5281/zenodo.24767337)
+- [Regularity of distance profiles of conditioned trees and the Brownian continuum tree.pdf](papers/s6-b2-rp-27973/v1.0/Regularity%20of%20distance%20profiles%20of%20conditioned%20trees%20and%20the%20Brownian%20continuum%20tree.pdf)
+
+## A cross-edge obstruction to geodesic support in loop-erased reinforcement
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767340](https://doi.org/10.5281/zenodo.24767340)
+- [A cross-edge obstruction to geodesic support in loop-erased reinforcement.pdf](papers/s6-b2-rp-1713/v1.0/A%20cross-edge%20obstruction%20to%20geodesic%20support%20in%20loop-erased%20reinforcement.pdf)
+
+## Divisor search over non-Euclidean imaginary quadratic principal ideal domains
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767342](https://doi.org/10.5281/zenodo.24767342)
+- [Divisor search over non-Euclidean imaginary quadratic principal ideal domains.pdf](papers/s6-b2-rp-1984/v1.0/Divisor%20search%20over%20non-Euclidean%20imaginary%20quadratic%20principal%20ideal%20domains.pdf)
+
+## A full nodal spectrum for weighted multipoint p-Laplacian problems
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767344](https://doi.org/10.5281/zenodo.24767344)
+- [A full nodal spectrum for weighted multipoint p-Laplacian problems.pdf](papers/s6-b2-rp-4980/v1.0/A%20full%20nodal%20spectrum%20for%20weighted%20multipoint%20p-Laplacian%20problems.pdf)
+
+## The split–join partition median problem is NP-complete
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767346](https://doi.org/10.5281/zenodo.24767346)
+- [The split–join partition median problem is NP-complete.pdf](papers/s6-b2-rp-19079/v1.0/The%20split%E2%80%93join%20partition%20median%20problem%20is%20NP-complete.pdf)
+
+## Almost-sure constancy of conformal upper box dimension in fractal percolation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767348](https://doi.org/10.5281/zenodo.24767348)
+- [Almost-sure constancy of conformal upper box dimension in fractal percolation.pdf](papers/s6-b2-rp-27727/v1.0/Almost-sure%20constancy%20of%20conformal%20upper%20box%20dimension%20in%20fractal%20percolation.pdf)
+
+## An off-centroid Monge–Ampère atom of averaged tropical distance
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767351](https://doi.org/10.5281/zenodo.24767351)
+- [An off-centroid Monge–Ampère atom of averaged tropical distance.pdf](papers/s6-b2-rp-28032/v1.0/An%20off-centroid%20Monge%E2%80%93Amp%C3%A8re%20atom%20of%20averaged%20tropical%20distance.pdf)
+
+## A positive square-root mean for integer-radius circle discrepancy
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767353](https://doi.org/10.5281/zenodo.24767353)
+- [A positive square-root mean for integer-radius circle discrepancy.pdf](papers/s6-b2-rp-28059/v1.0/A%20positive%20square-root%20mean%20for%20integer-radius%20circle%20discrepancy.pdf)
+
+## The sharp quadratic degree-sum threshold for consecutive star decompositions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767355](https://doi.org/10.5281/zenodo.24767355)
+- [The sharp quadratic degree-sum threshold for consecutive star decompositions.pdf](papers/s6-b2-rp-28080/v1.0/The%20sharp%20quadratic%20degree-sum%20threshold%20for%20consecutive%20star%20decompositions.pdf)
+
+## An explicit cyclic rank on tuples of designated partitions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767359](https://doi.org/10.5281/zenodo.24767359)
+- [An explicit cyclic rank on tuples of designated partitions.pdf](papers/s6-b2-rp-28140/v1.0/An%20explicit%20cyclic%20rank%20on%20tuples%20of%20designated%20partitions.pdf)
+
+## A support-function counterexample to the semi-strict graphical derivative identity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767361](https://doi.org/10.5281/zenodo.24767361)
+- [A support-function counterexample to the semi-strict graphical derivative identity.pdf](papers/s6-r2-original-23645/v1.0/A%20support-function%20counterexample%20to%20the%20semi-strict%20graphical%20derivative%20identity.pdf)
+
+## Boolean majority gives a cube map outside the cubical site with connections
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767365](https://doi.org/10.5281/zenodo.24767365)
+- [Boolean majority gives a cube map outside the cubical site with connections.pdf](papers/s6-r2-original-23584/v1.0/Boolean%20majority%20gives%20a%20cube%20map%20outside%20the%20cubical%20site%20with%20connections.pdf)
+
+## The sine-power test objective is outside the nearly convex class
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767367](https://doi.org/10.5281/zenodo.24767367)
+- [The sine-power test objective is outside the nearly convex class.pdf](papers/s6-r2-original-23470/v1.0/The%20sine-power%20test%20objective%20is%20outside%20the%20nearly%20convex%20class.pdf)
+
+## One relax-and-split step recovers an exact real phase-retrieval solution locally
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767369](https://doi.org/10.5281/zenodo.24767369)
+- [One relax-and-split step recovers an exact real phase-retrieval solution locally.pdf](papers/s6-r2-original-23576/v1.0/One%20relax-and-split%20step%20recovers%20an%20exact%20real%20phase-retrieval%20solution%20locally.pdf)
+
+## A dense two-sorted root separates the two idempotence conditions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767373](https://doi.org/10.5281/zenodo.24767373)
+- [A dense two-sorted root separates the two idempotence conditions.pdf](papers/s6-r2-original-23679/v1.0/A%20dense%20two-sorted%20root%20separates%20the%20two%20idempotence%20conditions.pdf)
+
+## A three-site counterexample to the vanishing gap conjecture
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767375](https://doi.org/10.5281/zenodo.24767375)
+- [A three-site counterexample to the vanishing gap conjecture.pdf](papers/s6-r2-original-21783/v1.0/A%20three-site%20counterexample%20to%20the%20vanishing%20gap%20conjecture.pdf)
+
+## Composition and interpolation can fail for reconstructed open-cone relations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767377](https://doi.org/10.5281/zenodo.24767377)
+- [Composition and interpolation can fail for reconstructed open-cone relations.pdf](papers/s6-locale-cone-relations/v1.0/Composition%20and%20interpolation%20can%20fail%20for%20reconstructed%20open-cone%20relations.pdf)
+
+## Internal categories of elements in a nonextensive category
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767379](https://doi.org/10.5281/zenodo.24767379)
+- [Internal categories of elements in a nonextensive category.pdf](papers/s6-r2-original-23557/v1.0/Internal%20categories%20of%20elements%20in%20a%20nonextensive%20category.pdf)
+
+## When a Frobenius ball represents the chance epigraph
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767381](https://doi.org/10.5281/zenodo.24767381)
+- [When a Frobenius ball represents the chance epigraph.pdf](papers/s6-r2-original-21773/v1.0/When%20a%20Frobenius%20ball%20represents%20the%20chance%20epigraph.pdf)
