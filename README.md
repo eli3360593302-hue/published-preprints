@@ -13320,3 +13320,45 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24776338](https://doi.org/10.5281/zenodo.24776338)
 - [Affine spanning by semi-bent components of quadratic APN maps in even dimension.pdf](papers/abc-p-29016/v1.0/Affine%20spanning%20by%20semi-bent%20components%20of%20quadratic%20APN%20maps%20in%20even%20dimension.pdf)
+
+## A locally trivial bundle with contractible total space over the open long ray
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767801](https://doi.org/10.5281/zenodo.24767801)
+- [A locally trivial bundle with contractible total space over the open long ray.pdf](papers/s6-r2-original-23433/v1.0/A%20locally%20trivial%20bundle%20with%20contractible%20total%20space%20over%20the%20open%20long%20ray.pdf)
+
+## Chaotic smooth weighted composition operators are mixing
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767828](https://doi.org/10.5281/zenodo.24767828)
+- [Chaotic smooth weighted composition operators are mixing.pdf](papers/s6-r5-original-27036/v1.0/Chaotic%20smooth%20weighted%20composition%20operators%20are%20mixing.pdf)
+
+## Strong consistency of Gaussian pseudo-likelihood under stationary ergodic emissions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767886](https://doi.org/10.5281/zenodo.24767886)
+- [Strong consistency of Gaussian pseudo-likelihood under stationary ergodic emissions.pdf](papers/s6-r2-original-11459/v1.0/Strong%20consistency%20of%20Gaussian%20pseudo-likelihood%20under%20stationary%20ergodic%20emissions.pdf)
+
+## Every countable ordinal is a point-separating number
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767919](https://doi.org/10.5281/zenodo.24767919)
+- [Every countable ordinal is a point-separating number.pdf](papers/s6-r5-original-23390/v1.0/Every%20countable%20ordinal%20is%20a%20point-separating%20number.pdf)
+
+## Uniform-grid wave tracking can lose a complete temporal quadrature
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767929](https://doi.org/10.5281/zenodo.24767929)
+- [Uniform-grid wave tracking can lose a complete temporal quadrature.pdf](papers/s6-r3-original-27279/v1.0/Uniform-grid%20wave%20tracking%20can%20lose%20a%20complete%20temporal%20quadrature.pdf)
+
+## Identical subcritical drift parameters admit all recurrence pairs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767970](https://doi.org/10.5281/zenodo.24767970)
+- [Identical subcritical drift parameters admit all recurrence pairs.pdf](papers/s6-r5-original-27452/v1.0/Identical%20subcritical%20drift%20parameters%20admit%20all%20recurrence%20pairs.pdf)
