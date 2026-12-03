@@ -10256,3 +10256,31 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24765528](https://doi.org/10.5281/zenodo.24765528)
 - [A geodesic metric space with a free space that is not weakly almost square.pdf](papers/s6-b2-rp-2103/v1.0/A%20geodesic%20metric%20space%20with%20a%20free%20space%20that%20is%20not%20weakly%20almost%20square.pdf)
+
+## Algebraic logarithmic projections of Fuchsian solution bases in positive characteristic
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765565](https://doi.org/10.5281/zenodo.24765565)
+- [Algebraic logarithmic projections of Fuchsian solution bases in positive characteristic.pdf](papers/s6-b2-fuchsian-algebraic-projections/v1.0/Algebraic%20logarithmic%20projections%20of%20Fuchsian%20solution%20bases%20in%20positive%20characteristic.pdf)
+
+## Non-tree maximally superintegrable Lotka–Volterra systems in every higher dimension
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765569](https://doi.org/10.5281/zenodo.24765569)
+- [Non-tree maximally superintegrable Lotka–Volterra systems in every higher dimension.pdf](papers/s6-b2-nontree-lotka-volterra/v1.0/Non-tree%20maximally%20superintegrable%20Lotka%E2%80%93Volterra%20systems%20in%20every%20higher%20dimension.pdf)
+
+## A quadratic nonnegativity Sturm bound for level-one modular forms
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765571](https://doi.org/10.5281/zenodo.24765571)
+- [A quadratic nonnegativity Sturm bound for level-one modular forms.pdf](papers/s6-b2-quadratic-nonnegativity-sturm/v1.0/A%20quadratic%20nonnegativity%20Sturm%20bound%20for%20level-one%20modular%20forms.pdf)
+
+## Topological Turán lower bounds for arbitrary two-complexes without free edges
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765573](https://doi.org/10.5281/zenodo.24765573)
+- [Topological Turán lower bounds for arbitrary two-complexes without free edges.pdf](papers/s6-b2-topological-turan/v1.0/Topological%20Tur%C3%A1n%20lower%20bounds%20for%20arbitrary%20two-complexes%20without%20free%20edges.pdf)
