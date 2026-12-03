@@ -20810,3 +20810,45 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24803675](https://doi.org/10.5281/zenodo.24803675)
 - [Strict Pólya bounds on the disk for every Aharonov–Bohm pole.pdf](papers/abc-p-9326/v1.0/Strict%20P%C3%B3lya%20bounds%20on%20the%20disk%20for%20every%20Aharonov%E2%80%93Bohm%20pole.pdf)
+
+## Capacity and normalized determinants of homogeneous GUE block matrices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24803944](https://doi.org/10.5281/zenodo.24803944)
+- [Capacity and normalized determinants of homogeneous GUE block matrices.pdf](papers/abc-p-9327/v1.0/Capacity%20and%20normalized%20determinants%20of%20homogeneous%20GUE%20block%20matrices.pdf)
+
+## Sharp unweighted quartic Fourier extension on spheres in every dimension
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24803946](https://doi.org/10.5281/zenodo.24803946)
+- [Sharp unweighted quartic Fourier extension on spheres in every dimension.pdf](papers/abc-p-9340/v1.0/Sharp%20unweighted%20quartic%20Fourier%20extension%20on%20spheres%20in%20every%20dimension.pdf)
+
+## Triangular support of the formal strong-coupling expansion of the tilted Bessel determinant
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24803949](https://doi.org/10.5281/zenodo.24803949)
+- [Triangular support of the formal strong-coupling expansion of the tilted Bessel determinant.pdf](papers/abc-p-9399/v1.0/Triangular%20support%20of%20the%20formal%20strong-coupling%20expansion%20of%20the%20tilted%20Bessel%20determinant.pdf)
+
+## Shock lifespan and onset for a sinusoidal perturbation of FLRW fluids
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24803953](https://doi.org/10.5281/zenodo.24803953)
+- [Shock lifespan and onset for a sinusoidal perturbation of FLRW fluids.pdf](papers/abc-p-9415/v1.0/Shock%20lifespan%20and%20onset%20for%20a%20sinusoidal%20perturbation%20of%20FLRW%20fluids.pdf)
+
+## The limiting speed of a TASEP impurity at the full-to-empty step
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24803955](https://doi.org/10.5281/zenodo.24803955)
+- [The limiting speed of a TASEP impurity at the full-to-empty step.pdf](papers/abc-p-9889/v1.0/The%20limiting%20speed%20of%20a%20TASEP%20impurity%20at%20the%20full-to-empty%20step.pdf)
+
+## Isotropic affine levels of the Feingold–Frenkel algebra
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24803957](https://doi.org/10.5281/zenodo.24803957)
+- [Isotropic affine levels of the Feingold–Frenkel algebra.pdf](papers/abc-p-9901/v1.0/Isotropic%20affine%20levels%20of%20the%20Feingold%E2%80%93Frenkel%20algebra.pdf)
