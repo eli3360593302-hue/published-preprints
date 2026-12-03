@@ -13229,3 +13229,94 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24775726](https://doi.org/10.5281/zenodo.24775726)
 - [Counterexamples to directed path partitions at interior quotas.pdf](papers/abc-p-29271/v1.0/Counterexamples%20to%20directed%20path%20partitions%20at%20interior%20quotas.pdf)
+
+## The one-third threshold for a critical pair of Hardy adjoint products
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776280](https://doi.org/10.5281/zenodo.24776280)
+- [The one-third threshold for a critical pair of Hardy adjoint products.pdf](papers/abc-p-2159/v1.0/The%20one-third%20threshold%20for%20a%20critical%20pair%20of%20Hardy%20adjoint%20products.pdf)
+
+## A concentric annulus violates the sharp Landau-level counting bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776282](https://doi.org/10.5281/zenodo.24776282)
+- [A concentric annulus violates the sharp Landau-level counting bound.pdf](papers/abc-p-2721/v1.0/A%20concentric%20annulus%20violates%20the%20sharp%20Landau-level%20counting%20bound.pdf)
+
+## A nonregular planar rational algebra with natural and regular maximal antisymmetric restrictions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776286](https://doi.org/10.5281/zenodo.24776286)
+- [A nonregular planar rational algebra with natural and regular maximal antisymmetric restrictions.pdf](papers/abc-p-2085/v1.0/A%20nonregular%20planar%20rational%20algebra%20with%20natural%20and%20regular%20maximal%20antisymmetric%20restrictions.pdf)
+
+## Inner amenability and eventual exact commutation in a CSS∗group
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776290](https://doi.org/10.5281/zenodo.24776290)
+- [Inner amenability and eventual exact commutation in a CSS∗group.pdf](papers/abc-p-2093/v1.0/Inner%20amenability%20and%20eventual%20exact%20commutation%20in%20a%20CSS%E2%88%97group.pdf)
+
+## Separating the Bishop–Phelps–Bollobás Property for Numerical Radius from Property (ν)
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776294](https://doi.org/10.5281/zenodo.24776294)
+- [Separating the Bishop–Phelps–Bollobás Property for Numerical Radius from Property (ν).pdf](papers/abc-p-2139/v1.0/Separating%20the%20Bishop%E2%80%93Phelps%E2%80%93Bollob%C3%A1s%20Property%20for%20Numerical%20Radius%20from%20Property%20%28%CE%BD%29.pdf)
+
+## A linear lower bound for the largest product overlap of complex tensors
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776300](https://doi.org/10.5281/zenodo.24776300)
+- [A linear lower bound for the largest product overlap of complex tensors.pdf](papers/abc-p-2774/v1.0/A%20linear%20lower%20bound%20for%20the%20largest%20product%20overlap%20of%20complex%20tensors.pdf)
+
+## Existence and uniqueness of positive Butterworth Runge–Kutta matrices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776306](https://doi.org/10.5281/zenodo.24776306)
+- [Existence and uniqueness of positive Butterworth Runge–Kutta matrices.pdf](papers/abc-p-28959/v1.0/Existence%20and%20uniqueness%20of%20positive%20Butterworth%20Runge%E2%80%93Kutta%20matrices.pdf)
+
+## Failure of Constant Potential Optimality for a Weighted Dirichlet Spectral Gap
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776311](https://doi.org/10.5281/zenodo.24776311)
+- [Failure of Constant Potential Optimality for a Weighted Dirichlet Spectral Gap.pdf](papers/abc-p-29010/v1.0/Failure%20of%20Constant%20Potential%20Optimality%20for%20a%20Weighted%20Dirichlet%20Spectral%20Gap.pdf)
+
+## Negative support units in a 25-term ternary decomposition of the 3 × 3 matrix multiplication tensor
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776315](https://doi.org/10.5281/zenodo.24776315)
+- [Negative support units in a 25-term ternary decomposition of the 3 × 3 matrix multiplication tensor.pdf](papers/abc-p-29062/v1.0/Negative%20support%20units%20in%20a%2025-term%20ternary%20decomposition%20of%20the%203%20%C3%97%203%20matrix%20multiplication%20tensor.pdf)
+
+## Short-scale positive definiteness of geodesic Matérn kernels on the full real positive-definite cone
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776321](https://doi.org/10.5281/zenodo.24776321)
+- [Short-scale positive definiteness of geodesic Matérn kernels on the full real positive-definite cone.pdf](papers/abc-p-28946/v1.0/Short-scale%20positive%20definiteness%20of%20geodesic%20Mat%C3%A9rn%20kernels%20on%20the%20full%20real%20positive-definite%20cone.pdf)
+
+## Asplund local Banach completions imply the Asplund property
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776329](https://doi.org/10.5281/zenodo.24776329)
+- [Asplund local Banach completions imply the Asplund property.pdf](papers/abc-p-29313/v1.0/Asplund%20local%20Banach%20completions%20imply%20the%20Asplund%20property.pdf)
+
+## Stationary Form Criteria for Eventual Invariance of Closed Convex Sets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776331](https://doi.org/10.5281/zenodo.24776331)
+- [Stationary Form Criteria for Eventual Invariance of Closed Convex Sets.pdf](papers/abc-p-29384/v1.0/Stationary%20Form%20Criteria%20for%20Eventual%20Invariance%20of%20Closed%20Convex%20Sets.pdf)
+
+## Affine spanning by semi-bent components of quadratic APN maps in even dimension
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776338](https://doi.org/10.5281/zenodo.24776338)
+- [Affine spanning by semi-bent components of quadratic APN maps in even dimension.pdf](papers/abc-p-29016/v1.0/Affine%20spanning%20by%20semi-bent%20components%20of%20quadratic%20APN%20maps%20in%20even%20dimension.pdf)
