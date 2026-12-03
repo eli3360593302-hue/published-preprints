@@ -17660,3 +17660,115 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24800684](https://doi.org/10.5281/zenodo.24800684)
 - [Exact bounded-support dimension of independent ranking laws.pdf](papers/s6-ranking-support-dimension/v1.0/Exact%20bounded-support%20dimension%20of%20independent%20ranking%20laws.pdf)
+
+## Incomparable forward and backward symbol-count tails in a mixing process
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800703](https://doi.org/10.5281/zenodo.24800703)
+- [Incomparable forward and backward symbol-count tails in a mixing process.pdf](papers/abc-p-12850/v1.0/Incomparable%20forward%20and%20backward%20symbol-count%20tails%20in%20a%20mixing%20process.pdf)
+
+## Generating all trees with a prescribed number of maximal independent sets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800705](https://doi.org/10.5281/zenodo.24800705)
+- [Generating all trees with a prescribed number of maximal independent sets.pdf](papers/abc-p-13241/v1.0/Generating%20all%20trees%20with%20a%20prescribed%20number%20of%20maximal%20independent%20sets.pdf)
+
+## Fourier fluctuations at the freezing threshold on the real interval
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800708](https://doi.org/10.5281/zenodo.24800708)
+- [Fourier fluctuations at the freezing threshold on the real interval.pdf](papers/abc-p-1748/v1.0/Fourier%20fluctuations%20at%20the%20freezing%20threshold%20on%20the%20real%20interval.pdf)
+
+## The Super Alternative Daugavet Property Excludes Strong Regularity in Infinite Dimensions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800712](https://doi.org/10.5281/zenodo.24800712)
+- [The Super Alternative Daugavet Property Excludes Strong Regularity in Infinite Dimensions.pdf](papers/abc-p-2073/v1.0/The%20Super%20Alternative%20Daugavet%20Property%20Excludes%20Strong%20Regularity%20in%20Infinite%20Dimensions.pdf)
+
+## The fixed-order SYK chord-cavity saddle at all temperatures
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800714](https://doi.org/10.5281/zenodo.24800714)
+- [The fixed-order SYK chord-cavity saddle at all temperatures.pdf](papers/abc-p-20964/v1.0/The%20fixed-order%20SYK%20chord-cavity%20saddle%20at%20all%20temperatures.pdf)
+
+## A correction to the Macdonald time operators in the DIM Fock module
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800719](https://doi.org/10.5281/zenodo.24800719)
+- [A correction to the Macdonald time operators in the DIM Fock module.pdf](papers/abc-p-21036/v1.0/A%20correction%20to%20the%20Macdonald%20time%20operators%20in%20the%20DIM%20Fock%20module.pdf)
+
+## What binary observations can hide in latent causal models
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800724](https://doi.org/10.5281/zenodo.24800724)
+- [What binary observations can hide in latent causal models.pdf](papers/s6-b2-causal-binary-limits/v1.0/What%20binary%20observations%20can%20hide%20in%20latent%20causal%20models.pdf)
+
+## Circle graph states cannot prepare arbitrary quantum states
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800726](https://doi.org/10.5281/zenodo.24800726)
+- [Circle graph states cannot prepare arbitrary quantum states.pdf](papers/s6-b2-circle-graph-nonuniversality/v1.0/Circle%20graph%20states%20cannot%20prepare%20arbitrary%20quantum%20states.pdf)
+
+## The Witt group of graded braided fusion categories with trivial syllepsis
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800730](https://doi.org/10.5281/zenodo.24800730)
+- [The Witt group of graded braided fusion categories with trivial syllepsis.pdf](papers/s6-b2-trivial-syllepsis-witt/v1.0/The%20Witt%20group%20of%20graded%20braided%20fusion%20categories%20with%20trivial%20syllepsis.pdf)
+
+## Einstein metrics on irreducible quantum flag manifolds for all positive deformation parameters
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800735](https://doi.org/10.5281/zenodo.24800735)
+- [Einstein metrics on irreducible quantum flag manifolds for all positive deformation parameters.pdf](papers/s6-b2-quantum-flag-einstein/v1.0/Einstein%20metrics%20on%20irreducible%20quantum%20flag%20manifolds%20for%20all%20positive%20deformation%20parameters.pdf)
+
+## Strict free compression and exact unbalanced moment-PPT thresholds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800737](https://doi.org/10.5281/zenodo.24800737)
+- [Strict free compression and exact unbalanced moment-PPT thresholds.pdf](papers/s6-b2-unbalanced-moment-ppt-thresholds/v1.0/Strict%20free%20compression%20and%20exact%20unbalanced%20moment-PPT%20thresholds.pdf)
+
+## Translation and dilation counterexamples for symmetric lattice counts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800741](https://doi.org/10.5281/zenodo.24800741)
+- [Translation and dilation counterexamples for symmetric lattice counts.pdf](papers/s6-b2-rp-27815/v1.0/Translation%20and%20dilation%20counterexamples%20for%20symmetric%20lattice%20counts.pdf)
+
+## A finite arithmetic test for terminal tropical polygons in three dimensions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800743](https://doi.org/10.5281/zenodo.24800743)
+- [A finite arithmetic test for terminal tropical polygons in three dimensions.pdf](papers/s6-b2-rp-28013/v1.0/A%20finite%20arithmetic%20test%20for%20terminal%20tropical%20polygons%20in%20three%20dimensions.pdf)
+
+## Recovering ultrametric spaces and their isometries from the metric of closed balls
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800745](https://doi.org/10.5281/zenodo.24800745)
+- [Recovering ultrametric spaces and their isometries from the metric of closed balls.pdf](papers/s6-ultrametric-balls/v1.0/Recovering%20ultrametric%20spaces%20and%20their%20isometries%20from%20the%20metric%20of%20closed%20balls.pdf)
+
+## A ten-vertex polytope on which both facet indicators misrank the same facet
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800751](https://doi.org/10.5281/zenodo.24800751)
+- [A ten-vertex polytope on which both facet indicators misrank the same facet.pdf](papers/s6-r2-original-23673/v1.0/A%20ten-vertex%20polytope%20on%20which%20both%20facet%20indicators%20misrank%20the%20same%20facet.pdf)
+
+## A counterexample to exact Hölder regularity loss under perturbation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800753](https://doi.org/10.5281/zenodo.24800753)
+- [A counterexample to exact Hölder regularity loss under perturbation.pdf](papers/s6-r2-original-23513/v1.0/A%20counterexample%20to%20exact%20H%C3%B6lder%20regularity%20loss%20under%20perturbation.pdf)
