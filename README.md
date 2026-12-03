@@ -11941,3 +11941,213 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24766755](https://doi.org/10.5281/zenodo.24766755)
 - [An explicit everywhere local-surjectivity threshold for real CP factors.pdf](papers/s6-r2-original-23424/v1.0/An%20explicit%20everywhere%20local-surjectivity%20threshold%20for%20real%20CP%20factors.pdf)
+
+## Counterexample to Peng–Shlossberg Question 4.1
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766822](https://doi.org/10.5281/zenodo.24766822)
+- [Counterexample to Peng–Shlossberg Question 4.1.pdf](papers/s6-r2-original-23438/v1.0/Counterexample%20to%20Peng%E2%80%93Shlossberg%20Question%204.1.pdf)
+
+## The equal-characteristic Schur-multiplier pattern fails at n = 7
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766826](https://doi.org/10.5281/zenodo.24766826)
+- [The equal-characteristic Schur-multiplier pattern fails at n = 7.pdf](papers/s6-r2-original-23449/v1.0/The%20equal-characteristic%20Schur-multiplier%20pattern%20fails%20at%20n%20%3D%207.pdf)
+
+## Universal rigidity forces Cauchy completeness
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766828](https://doi.org/10.5281/zenodo.24766828)
+- [Universal rigidity forces Cauchy completeness.pdf](papers/s6-r2-original-23463/v1.0/Universal%20rigidity%20forces%20Cauchy%20completeness.pdf)
+
+## Computing the exact k-metric antidimension of trees is NP-hard
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766832](https://doi.org/10.5281/zenodo.24766832)
+- [Computing the exact k-metric antidimension of trees is NP-hard.pdf](papers/s6-r2-original-23522/v1.0/Computing%20the%20exact%20k-metric%20antidimension%20of%20trees%20is%20NP-hard.pdf)
+
+## The exact magnetic spectral transition among disjoint unions of disks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766834](https://doi.org/10.5281/zenodo.24766834)
+- [The exact magnetic spectral transition among disjoint unions of disks.pdf](papers/s6-r2-original-23548/v1.0/The%20exact%20magnetic%20spectral%20transition%20among%20disjoint%20unions%20of%20disks.pdf)
+
+## The quadratics already detect all one-signed derivatives
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766838](https://doi.org/10.5281/zenodo.24766838)
+- [The quadratics already detect all one-signed derivatives.pdf](papers/s6-r2-original-23568/v1.0/The%20quadratics%20already%20detect%20all%20one-signed%20derivatives.pdf)
+
+## Shifted vertical-strip LLT elementary coefficients can fail log-concavity and unimodality
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766840](https://doi.org/10.5281/zenodo.24766840)
+- [Shifted vertical-strip LLT elementary coefficients can fail log-concavity and unimodality.pdf](papers/s6-r2-original-27073/v1.0/Shifted%20vertical-strip%20LLT%20elementary%20coefficients%20can%20fail%20log-concavity%20and%20unimodality.pdf)
+
+## A positive explicit correction for iterated rascal numbers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766842](https://doi.org/10.5281/zenodo.24766842)
+- [A positive explicit correction for iterated rascal numbers.pdf](papers/s6-r2-original-27109/v1.0/A%20positive%20explicit%20correction%20for%20iterated%20rascal%20numbers.pdf)
+
+## Deleting the minimum in the marked record-biased permutation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766844](https://doi.org/10.5281/zenodo.24766844)
+- [Deleting the minimum in the marked record-biased permutation.pdf](papers/s6-r2-original-27181/v1.0/Deleting%20the%20minimum%20in%20the%20marked%20record-biased%20permutation.pdf)
+
+## Boundary limits of bounded entire hyperbolic minimal graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766848](https://doi.org/10.5281/zenodo.24766848)
+- [Boundary limits of bounded entire hyperbolic minimal graphs.pdf](papers/s6-r2-original-3050/v1.0/Boundary%20limits%20of%20bounded%20entire%20hyperbolic%20minimal%20graphs.pdf)
+
+## A height-two-layer circle packing that forces seven common sphere contacts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766854](https://doi.org/10.5281/zenodo.24766854)
+- [A height-two-layer circle packing that forces seven common sphere contacts.pdf](papers/s6-r3-original-20124/v1.0/A%20height-two-layer%20circle%20packing%20that%20forces%20seven%20common%20sphere%20contacts.pdf)
+
+## A projected gain orbit can converge weak-star and stay a fixed norm distance away
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766856](https://doi.org/10.5281/zenodo.24766856)
+- [A projected gain orbit can converge weak-star and stay a fixed norm distance away.pdf](papers/s6-r3-original-26945/v1.0/A%20projected%20gain%20orbit%20can%20converge%20weak-star%20and%20stay%20a%20fixed%20norm%20distance%20away.pdf)
+
+## Odd ladders under the power-contamination rules
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766860](https://doi.org/10.5281/zenodo.24766860)
+- [Odd ladders under the power-contamination rules.pdf](papers/s6-r3-original-27082/v1.0/Odd%20ladders%20under%20the%20power-contamination%20rules.pdf)
+
+## A Dyck Path Bijection Sending Möbius Paths to Double Avoidance
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766863](https://doi.org/10.5281/zenodo.24766863)
+- [A Dyck Path Bijection Sending Möbius Paths to Double Avoidance.pdf](papers/s6-r3-original-27118/v1.0/A%20Dyck%20Path%20Bijection%20Sending%20M%C3%B6bius%20Paths%20to%20Double%20Avoidance.pdf)
+
+## The uniform-child leaf depth in the limiting fixed-point forest
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766870](https://doi.org/10.5281/zenodo.24766870)
+- [The uniform-child leaf depth in the limiting fixed-point forest.pdf](papers/s6-r3-original-27211/v1.0/The%20uniform-child%20leaf%20depth%20in%20the%20limiting%20fixed-point%20forest.pdf)
+
+## Cubic logarithmic growth of realizable gaussoids
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766872](https://doi.org/10.5281/zenodo.24766872)
+- [Cubic logarithmic growth of realizable gaussoids.pdf](papers/s6-r3-original-27454/v1.0/Cubic%20logarithmic%20growth%20of%20realizable%20gaussoids.pdf)
+
+## Gaussian realizability with one negated conditional independence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766874](https://doi.org/10.5281/zenodo.24766874)
+- [Gaussian realizability with one negated conditional independence.pdf](papers/s6-r3-original-27464/v1.0/Gaussian%20realizability%20with%20one%20negated%20conditional%20independence.pdf)
+
+## Boege Conjecture 6.37 holds for complex principally regular gaussoids
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766884](https://doi.org/10.5281/zenodo.24766884)
+- [Boege Conjecture 6.37 holds for complex principally regular gaussoids.pdf](papers/s6-r3-original-27473/v1.0/Boege%20Conjecture%206.37%20holds%20for%20complex%20principally%20regular%20gaussoids.pdf)
+
+## An obstruction for an omitted augmented trichord in a near-row
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766886](https://doi.org/10.5281/zenodo.24766886)
+- [An obstruction for an omitted augmented trichord in a near-row.pdf](papers/s6-r3-original-27563/v1.0/An%20obstruction%20for%20an%20omitted%20augmented%20trichord%20in%20a%20near-row.pdf)
+
+## Distinct projected images of unrestricted binary strips
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766888](https://doi.org/10.5281/zenodo.24766888)
+- [Distinct projected images of unrestricted binary strips.pdf](papers/s6-r5-free-determinant-images/v1.0/Distinct%20projected%20images%20of%20unrestricted%20binary%20strips.pdf)
+
+## A stationary Gaussian specification with bounded noncompact transfer operator
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766890](https://doi.org/10.5281/zenodo.24766890)
+- [A stationary Gaussian specification with bounded noncompact transfer operator.pdf](papers/s6-r5-original-10838/v1.0/A%20stationary%20Gaussian%20specification%20with%20bounded%20noncompact%20transfer%20operator.pdf)
+
+## Full spatial integrability for the wide stable ridge network
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766894](https://doi.org/10.5281/zenodo.24766894)
+- [Full spatial integrability for the wide stable ridge network.pdf](papers/s6-r5-original-10977/v1.0/Full%20spatial%20integrability%20for%20the%20wide%20stable%20ridge%20network.pdf)
+
+## A finite-sample counterexample to the heterogeneous barycenter risk bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766898](https://doi.org/10.5281/zenodo.24766898)
+- [A finite-sample counterexample to the heterogeneous barycenter risk bound.pdf](papers/s6-r5-original-11017/v1.0/A%20finite-sample%20counterexample%20to%20the%20heterogeneous%20barycenter%20risk%20bound.pdf)
+
+## A positive-density family that defeats the first player in the transversal game
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766900](https://doi.org/10.5281/zenodo.24766900)
+- [A positive-density family that defeats the first player in the transversal game.pdf](papers/s6-r5-original-1688/v1.0/A%20positive-density%20family%20that%20defeats%20the%20first%20player%20in%20the%20transversal%20game.pdf)
+
+## Periodic Teichmüller rays with oscillating normalized drift
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766902](https://doi.org/10.5281/zenodo.24766902)
+- [Periodic Teichmüller rays with oscillating normalized drift.pdf](papers/s6-r5-original-1894/v1.0/Periodic%20Teichm%C3%BCller%20rays%20with%20oscillating%20normalized%20drift.pdf)
+
+## Eventual consistency of maximum parsimony for tuple sites in a five-taxon family
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766906](https://doi.org/10.5281/zenodo.24766906)
+- [Eventual consistency of maximum parsimony for tuple sites in a five-taxon family.pdf](papers/s6-r5-original-20580/v1.0/Eventual%20consistency%20of%20maximum%20parsimony%20for%20tuple%20sites%20in%20a%20five-taxon%20family.pdf)
+
+## The diagonal spherical extension norm is attained throughout its strict range
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766910](https://doi.org/10.5281/zenodo.24766910)
+- [The diagonal spherical extension norm is attained throughout its strict range.pdf](papers/s6-r5-original-2076/v1.0/The%20diagonal%20spherical%20extension%20norm%20is%20attained%20throughout%20its%20strict%20range.pdf)
+
+## A strictly convex disk whose every orthogonal chord exceeds twice its diameter
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766912](https://doi.org/10.5281/zenodo.24766912)
+- [A strictly convex disk whose every orthogonal chord exceeds twice its diameter.pdf](papers/s6-r5-original-21518/v1.0/A%20strictly%20convex%20disk%20whose%20every%20orthogonal%20chord%20exceeds%20twice%20its%20diameter.pdf)
+
+## Positive finite duality gap with Douglas–Rachford shadow objective converging to the primal value
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766914](https://doi.org/10.5281/zenodo.24766914)
+- [Positive finite duality gap with Douglas–Rachford shadow objective converging to the primal value.pdf](papers/s6-r5-original-21671/v1.0/Positive%20finite%20duality%20gap%20with%20Douglas%E2%80%93Rachford%20shadow%20objective%20converging%20to%20the%20primal%20value.pdf)
+
+## One-cycle convergence of inconsistent alternating projections without subtransversality
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766916](https://doi.org/10.5281/zenodo.24766916)
+- [One-cycle convergence of inconsistent alternating projections without subtransversality.pdf](papers/s6-r5-original-21827/v1.0/One-cycle%20convergence%20of%20inconsistent%20alternating%20projections%20without%20subtransversality.pdf)
