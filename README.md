@@ -11731,3 +11731,213 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24766597](https://doi.org/10.5281/zenodo.24766597)
 - [An exact finite criterion for multiset Eulerian modes.pdf](papers/s6-multiset-eulerian-modes/v1.0/An%20exact%20finite%20criterion%20for%20multiset%20Eulerian%20modes.pdf)
+
+## The 160 connected components in the paired three-mirror chain model
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766682](https://doi.org/10.5281/zenodo.24766682)
+- [The 160 connected components in the paired three-mirror chain model.pdf](papers/s6-r2-original-10669/v1.0/The%20160%20connected%20components%20in%20the%20paired%20three-mirror%20chain%20model.pdf)
+
+## Diagonal stability gives global asymptotic stability of the firing-rate ODE
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766685](https://doi.org/10.5281/zenodo.24766685)
+- [Diagonal stability gives global asymptotic stability of the firing-rate ODE.pdf](papers/s6-r2-original-10713/v1.0/Diagonal%20stability%20gives%20global%20asymptotic%20stability%20of%20the%20firing-rate%20ODE.pdf)
+
+## A fixed law with arbitrarily slow empirical Orlicz norm convergence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766687](https://doi.org/10.5281/zenodo.24766687)
+- [A fixed law with arbitrarily slow empirical Orlicz norm convergence.pdf](papers/s6-r2-original-10835/v1.0/A%20fixed%20law%20with%20arbitrarily%20slow%20empirical%20Orlicz%20norm%20convergence.pdf)
+
+## Generic continuous orthogonal ambiguity for the three-vertex path
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766689](https://doi.org/10.5281/zenodo.24766689)
+- [Generic continuous orthogonal ambiguity for the three-vertex path.pdf](papers/s6-r2-original-10855/v1.0/Generic%20continuous%20orthogonal%20ambiguity%20for%20the%20three-vertex%20path.pdf)
+
+## A strongly convex drift whose Brownian GCM slope is not unimodal at zero
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766691](https://doi.org/10.5281/zenodo.24766691)
+- [A strongly convex drift whose Brownian GCM slope is not unimodal at zero.pdf](papers/s6-r2-original-10861/v1.0/A%20strongly%20convex%20drift%20whose%20Brownian%20GCM%20slope%20is%20not%20unimodal%20at%20zero.pdf)
+
+## A reversal of A-optimality under dualisation and singleton padding
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766693](https://doi.org/10.5281/zenodo.24766693)
+- [A reversal of A-optimality under dualisation and singleton padding.pdf](papers/s6-r2-original-11419/v1.0/A%20reversal%20of%20A-optimality%20under%20dualisation%20and%20singleton%20padding.pdf)
+
+## Entropy-optimal beta priors give asymptotically minimax Bernoulli estimators
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766695](https://doi.org/10.5281/zenodo.24766695)
+- [Entropy-optimal beta priors give asymptotically minimax Bernoulli estimators.pdf](papers/s6-r2-original-11466/v1.0/Entropy-optimal%20beta%20priors%20give%20asymptotically%20minimax%20Bernoulli%20estimators.pdf)
+
+## A unique simple small-angle Alexander root for the Borodzik–Teragaito family
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766697](https://doi.org/10.5281/zenodo.24766697)
+- [A unique simple small-angle Alexander root for the Borodzik–Teragaito family.pdf](papers/s6-r2-original-11615/v1.0/A%20unique%20simple%20small-angle%20Alexander%20root%20for%20the%20Borodzik%E2%80%93Teragaito%20family.pdf)
+
+## Strict concentration monotonicity of the coupled stick-breaking divergence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766700](https://doi.org/10.5281/zenodo.24766700)
+- [Strict concentration monotonicity of the coupled stick-breaking divergence.pdf](papers/s6-r2-original-11659/v1.0/Strict%20concentration%20monotonicity%20of%20the%20coupled%20stick-breaking%20divergence.pdf)
+
+## Bounded non-negative failure of Jensen on a countable sample space
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766702](https://doi.org/10.5281/zenodo.24766702)
+- [Bounded non-negative failure of Jensen on a countable sample space.pdf](papers/s6-r2-original-11827/v1.0/Bounded%20non-negative%20failure%20of%20Jensen%20on%20a%20countable%20sample%20space.pdf)
+
+## Independent blow-ups answer Milanič–Mitrović Problem 5
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766704](https://doi.org/10.5281/zenodo.24766704)
+- [Independent blow-ups answer Milanič–Mitrović Problem 5.pdf](papers/s6-r2-original-13167/v1.0/Independent%20blow-ups%20answer%20Milani%C4%8D%E2%80%93Mitrovi%C4%87%20Problem%205.pdf)
+
+## Both coordinate monotonicities of induced poset saturation fail
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766706](https://doi.org/10.5281/zenodo.24766706)
+- [Both coordinate monotonicities of induced poset saturation fail.pdf](papers/s6-r2-original-1659/v1.0/Both%20coordinate%20monotonicities%20of%20induced%20poset%20saturation%20fail.pdf)
+
+## A simple flat-cone-sphere ray whose ambient closure is pinched at a cone point
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766708](https://doi.org/10.5281/zenodo.24766708)
+- [A simple flat-cone-sphere ray whose ambient closure is pinched at a cone point.pdf](papers/s6-r2-original-1922/v1.0/A%20simple%20flat-cone-sphere%20ray%20whose%20ambient%20closure%20is%20pinched%20at%20a%20cone%20point.pdf)
+
+## A zero-area metric Jordan curve with no finite-area isometric disk filling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766710](https://doi.org/10.5281/zenodo.24766710)
+- [A zero-area metric Jordan curve with no finite-area isometric disk filling.pdf](papers/s6-r2-original-1933/v1.0/A%20zero-area%20metric%20Jordan%20curve%20with%20no%20finite-area%20isometric%20disk%20filling.pdf)
+
+## Approaching geodesics can coexist with nonapproaching almost-geodesics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766712](https://doi.org/10.5281/zenodo.24766712)
+- [Approaching geodesics can coexist with nonapproaching almost-geodesics.pdf](papers/s6-r2-original-1936/v1.0/Approaching%20geodesics%20can%20coexist%20with%20nonapproaching%20almost-geodesics.pdf)
+
+## Seven generic anchor readings determine the ambiguous unordered pair
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766716](https://doi.org/10.5281/zenodo.24766716)
+- [Seven generic anchor readings determine the ambiguous unordered pair.pdf](papers/s6-r2-original-19895/v1.0/Seven%20generic%20anchor%20readings%20determine%20the%20ambiguous%20unordered%20pair.pdf)
+
+## Unit-ball counterexample to the radial high-dimensional maximal-norm conjecture
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766718](https://doi.org/10.5281/zenodo.24766718)
+- [Unit-ball counterexample to the radial high-dimensional maximal-norm conjecture.pdf](papers/s6-r2-original-2074/v1.0/Unit-ball%20counterexample%20to%20the%20radial%20high-dimensional%20maximal-norm%20conjecture.pdf)
+
+## The Sierpiński space does not contain an ℓ1(c0) subspace
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766720](https://doi.org/10.5281/zenodo.24766720)
+- [The Sierpiński space does not contain an ℓ1(c0) subspace.pdf](papers/s6-r2-original-2091/v1.0/The%20Sierpi%C5%84ski%20space%20does%20not%20contain%20an%20%E2%84%931%28c0%29%20subspace.pdf)
+
+## Di Yang’s S3(QH(P2)) coefficient integrality
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766724](https://doi.org/10.5281/zenodo.24766724)
+- [Di Yang’s S3(QH(P2)) coefficient integrality.pdf](papers/s6-r2-original-21516/v1.0/Di%20Yang%E2%80%99s%20S3%28QH%28P2%29%29%20coefficient%20integrality.pdf)
+
+## A three-mode counterexample to both average dwell-time converses
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766728](https://doi.org/10.5281/zenodo.24766728)
+- [A three-mode counterexample to both average dwell-time converses.pdf](papers/s6-r2-original-21548/v1.0/A%20three-mode%20counterexample%20to%20both%20average%20dwell-time%20converses.pdf)
+
+## Exact minimum pencil size for the first PSD derivative cone
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766730](https://doi.org/10.5281/zenodo.24766730)
+- [Exact minimum pencil size for the first PSD derivative cone.pdf](papers/s6-r2-original-21655/v1.0/Exact%20minimum%20pencil%20size%20for%20the%20first%20PSD%20derivative%20cone.pdf)
+
+## Adaptive generalized alternating projections can lose the Friedrichs block
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766734](https://doi.org/10.5281/zenodo.24766734)
+- [Adaptive generalized alternating projections can lose the Friedrichs block.pdf](papers/s6-r2-original-21694/v1.0/Adaptive%20generalized%20alternating%20projections%20can%20lose%20the%20Friedrichs%20block.pdf)
+
+## Sharpness of unconstrained two-factor entrywise ℓ1 loss
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766736](https://doi.org/10.5281/zenodo.24766736)
+- [Sharpness of unconstrained two-factor entrywise ℓ1 loss.pdf](papers/s6-r2-original-21712/v1.0/Sharpness%20of%20unconstrained%20two-factor%20entrywise%20%E2%84%931%20loss.pdf)
+
+## Quadratic equality and a quartic obstruction for SOS polyconvexity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766738](https://doi.org/10.5281/zenodo.24766738)
+- [Quadratic equality and a quartic obstruction for SOS polyconvexity.pdf](papers/s6-r2-original-21897/v1.0/Quadratic%20equality%20and%20a%20quartic%20obstruction%20for%20SOS%20polyconvexity.pdf)
+
+## Product factors giving Khintchin sequences are meager
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766740](https://doi.org/10.5281/zenodo.24766740)
+- [Product factors giving Khintchin sequences are meager.pdf](papers/s6-r2-original-2196/v1.0/Product%20factors%20giving%20Khintchin%20sequences%20are%20meager.pdf)
+
+## Friedman–Hoşten’s heterogeneous quadratic critical count for two Stiefel columns
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766744](https://doi.org/10.5281/zenodo.24766744)
+- [Friedman–Hoşten’s heterogeneous quadratic critical count for two Stiefel columns.pdf](papers/s6-r2-original-21966/v1.0/Friedman%E2%80%93Ho%C5%9Ften%E2%80%99s%20heterogeneous%20quadratic%20critical%20count%20for%20two%20Stiefel%20columns.pdf)
+
+## Nonuniform hyperbolicity of the disjointness-only balanced sphere graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766749](https://doi.org/10.5281/zenodo.24766749)
+- [Nonuniform hyperbolicity of the disjointness-only balanced sphere graphs.pdf](papers/s6-r2-original-22091/v1.0/Nonuniform%20hyperbolicity%20of%20the%20disjointness-only%20balanced%20sphere%20graphs.pdf)
+
+## Equivariant weight summands for the positive-degree truncated spherical polynomial
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766751](https://doi.org/10.5281/zenodo.24766751)
+- [Equivariant weight summands for the positive-degree truncated spherical polynomial.pdf](papers/s6-r2-original-22160/v1.0/Equivariant%20weight%20summands%20for%20the%20positive-degree%20truncated%20spherical%20polynomial.pdf)
+
+## A framed bicategory with a square of vertical length two
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766753](https://doi.org/10.5281/zenodo.24766753)
+- [A framed bicategory with a square of vertical length two.pdf](papers/s6-r2-original-23379/v1.0/A%20framed%20bicategory%20with%20a%20square%20of%20vertical%20length%20two.pdf)
+
+## An explicit everywhere local-surjectivity threshold for real CP factors
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766755](https://doi.org/10.5281/zenodo.24766755)
+- [An explicit everywhere local-surjectivity threshold for real CP factors.pdf](papers/s6-r2-original-23424/v1.0/An%20explicit%20everywhere%20local-surjectivity%20threshold%20for%20real%20CP%20factors.pdf)
