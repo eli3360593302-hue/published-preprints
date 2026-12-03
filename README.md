@@ -10683,3 +10683,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24766062](https://doi.org/10.5281/zenodo.24766062)
 - [Exact Dawson amplitude for the Toeplitz hafnian of A356481.pdf](papers/s6-i1230-original-28378/v1.0/Exact%20Dawson%20amplitude%20for%20the%20Toeplitz%20hafnian%20of%20A356481.pdf)
+
+## All equality intervals in the ternary Delange midpoint inequality
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765772](https://doi.org/10.5281/zenodo.24765772)
+- [All equality intervals in the ternary Delange midpoint inequality.pdf](papers/s6-b2-rp-27753/v1.0/All%20equality%20intervals%20in%20the%20ternary%20Delange%20midpoint%20inequality.pdf)
