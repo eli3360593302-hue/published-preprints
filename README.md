@@ -12333,3 +12333,73 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24767075](https://doi.org/10.5281/zenodo.24767075)
 - [Sharp sum-of-squares rank under independent S3 symmetries.pdf](papers/s6-symmetric-biquadratic-sos/v1.0/Sharp%20sum-of-squares%20rank%20under%20independent%20S3%20symmetries.pdf)
+
+## Adaptive purification of fourteen IonQ-model Bell pairs at joint fidelity 0.999
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767148](https://doi.org/10.5281/zenodo.24767148)
+- [Adaptive purification of fourteen IonQ-model Bell pairs at joint fidelity 0.999.pdf](papers/s6-i1230-original-6668/v1.0/Adaptive%20purification%20of%20fourteen%20IonQ-model%20Bell%20pairs%20at%20joint%20fidelity%200.999.pdf)
+
+## Unique optimal coloring of G(n, 0.5) does not hold a.a.s.
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767151](https://doi.org/10.5281/zenodo.24767151)
+- [Unique optimal coloring of G(n, 0.5) does not hold a.a.s..pdf](papers/s6-r2-original-20168/v1.0/Unique%20optimal%20coloring%20of%20G%28n%2C%200.5%29%20does%20not%20hold%20a.a.s..pdf)
+
+## The proposed Hawk–Dove threshold three-fifths is not necessary
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767155](https://doi.org/10.5281/zenodo.24767155)
+- [The proposed Hawk–Dove threshold three-fifths is not necessary.pdf](papers/s6-r5-original-21593/v1.0/The%20proposed%20Hawk%E2%80%93Dove%20threshold%20three-fifths%20is%20not%20necessary.pdf)
+
+## The double-dimer loop density of the uniform honeycomb is one twenty-seventh
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767157](https://doi.org/10.5281/zenodo.24767157)
+- [The double-dimer loop density of the uniform honeycomb is one twenty-seventh.pdf](papers/s6-r5-original-22069/v1.0/The%20double-dimer%20loop%20density%20of%20the%20uniform%20honeycomb%20is%20one%20twenty-seventh.pdf)
+
+## A linear threshold recurrence for the bivariate Entringer polynomials
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767159](https://doi.org/10.5281/zenodo.24767159)
+- [A linear threshold recurrence for the bivariate Entringer polynomials.pdf](papers/s6-i1230-28868/v1.0/A%20linear%20threshold%20recurrence%20for%20the%20bivariate%20Entringer%20polynomials.pdf)
+
+## Negative-distance acceleration with a convex set of minimizers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767163](https://doi.org/10.5281/zenodo.24767163)
+- [Negative-distance acceleration with a convex set of minimizers.pdf](papers/s6-i1230-original-28706/v1.0/Negative-distance%20acceleration%20with%20a%20convex%20set%20of%20minimizers.pdf)
+
+## The first-negative-coefficient threshold for higher-dimensional Reeve simplices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767166](https://doi.org/10.5281/zenodo.24767166)
+- [The first-negative-coefficient threshold for higher-dimensional Reeve simplices.pdf](papers/s6-i1230-original-28758/v1.0/The%20first-negative-coefficient%20threshold%20for%20higher-dimensional%20Reeve%20simplices.pdf)
+
+## Gaussian fluctuations of transported empirical profiles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767168](https://doi.org/10.5281/zenodo.24767168)
+- [Gaussian fluctuations of transported empirical profiles.pdf](papers/s6-i1230-original-28822/v1.0/Gaussian%20fluctuations%20of%20transported%20empirical%20profiles.pdf)
+
+## Distance-five CSS CCZ pulse at 99 atoms per output
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767172](https://doi.org/10.5281/zenodo.24767172)
+- [Distance-five CSS CCZ pulse at 99 atoms per output.pdf](papers/s6-i1230-original-6715/v1.0/Distance-five%20CSS%20CCZ%20pulse%20at%2099%20atoms%20per%20output.pdf)
+
+## A promotion-equivariant orbit-rank bijection for Ahlbach’s Open Problem 9.7
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767174](https://doi.org/10.5281/zenodo.24767174)
+- [A promotion-equivariant orbit-rank bijection for Ahlbach’s Open Problem 9.7.pdf](papers/s6-r3-original-27284/v1.0/A%20promotion-equivariant%20orbit-rank%20bijection%20for%20Ahlbach%E2%80%99s%20Open%20Problem%209.7.pdf)
