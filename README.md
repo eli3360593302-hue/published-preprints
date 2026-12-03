@@ -10921,3 +10921,603 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24766351](https://doi.org/10.5281/zenodo.24766351)
 - [Left-modularity and characteristic roots of ordered face lattices.pdf](papers/s6-i1230-28669/v1.0/Left-modularity%20and%20characteristic%20roots%20of%20ordered%20face%20lattices.pdf)
+
+## Finite-blocklength limits of the pure-loss bosonic channel
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-09-22. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.22893615](https://doi.org/10.5281/zenodo.22893615)
+- [PURE_LOSS_ZENODO_RELEASE.zip](papers/zenodo-22893614/record-22893615/PURE_LOSS_ZENODO_RELEASE.zip)
+
+## Limits to Gaussian concentration of non-Gaussian light
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-09-22. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.22896006](https://doi.org/10.5281/zenodo.22896006)
+- [Limits_to_Gaussian_concentration_of_non-Gaussian_light_LaTeX.zip](papers/zenodo-22896005/record-22896006/Limits_to_Gaussian_concentration_of_non-Gaussian_light_LaTeX.zip)
+- [Limits_to_Gaussian_concentration_of_non-Gaussian_light.pdf](papers/zenodo-22896005/record-22896006/Limits_to_Gaussian_concentration_of_non-Gaussian_light.pdf)
+
+## High-confidence certification separates quantum memory from spatial coherence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-09-22. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.22897842](https://doi.org/10.5281/zenodo.22897842)
+- [High-confidence_certification_separates_quantum_memory_from_spatial_coherence.pdf](papers/zenodo-22897841/record-22897842/High-confidence_certification_separates_quantum_memory_from_spatial_coherence.pdf)
+- [High-confidence_certification_separates_quantum_memory_from_spatial_coherence_LaTeX.zip](papers/zenodo-22897841/record-22897842/High-confidence_certification_separates_quantum_memory_from_spatial_coherence_LaTeX.zip)
+
+## Symmetry sets the dimensional limits of Gaussian rigidity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-09-23. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.22908266](https://doi.org/10.5281/zenodo.22908266)
+- [QR_Symmetry_Gaussian_Rigidity_V2.pdf](papers/zenodo-22908265/record-22908266/QR_Symmetry_Gaussian_Rigidity_V2.pdf)
+
+## Distinct stability laws for Wigner entropy and non-Gaussian structure
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-09-23. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.22908412](https://doi.org/10.5281/zenodo.22908412)
+- [Wigner_stability_numerical_certificates.zip](papers/zenodo-22908411/record-22908412/Wigner_stability_numerical_certificates.zip)
+- [Distinct_stability_laws_QR_DOI.pdf](papers/zenodo-22908411/record-22908412/Distinct_stability_laws_QR_DOI.pdf)
+
+## Distinct stability laws for Wigner entropy and non-Gaussian structure
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-09-23. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.22922464](https://doi.org/10.5281/zenodo.22922464)
+- [Distinct_stability_laws_V3.pdf](papers/zenodo-22908411/record-22922464/Distinct_stability_laws_V3.pdf)
+
+## Wigner entropy below vacuum: physical counterexamples and stability limits
+
+He, Zixuan. Version 2026-09-24 revised manuscript, published on Zenodo on 2026-09-24. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.22941099](https://doi.org/10.5281/zenodo.22941099)
+- [Wigner_entropy_below_vacuum.pdf](papers/zenodo-22941098/record-22941099/Wigner_entropy_below_vacuum.pdf)
+
+## Distinct stability laws for Wigner entropy and non-Gaussian structure
+
+He, Zixuan. Version 1.2, published on Zenodo on 2026-09-24. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.22941464](https://doi.org/10.5281/zenodo.22941464)
+- [Distinct_stability_laws_V4.pdf](papers/zenodo-22908411/record-22941464/Distinct_stability_laws_V4.pdf)
+
+## Distinct stability laws for Wigner entropy and non-Gaussian structure
+
+He, Zixuan. Version 1.3, published on Zenodo on 2026-09-28. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23003365](https://doi.org/10.5281/zenodo.23003365)
+- [Distinct_stability_laws_20260928.pdf](papers/zenodo-22908411/record-23003365/Distinct_stability_laws_20260928.pdf)
+
+## Finite models of quantum light that preserve Wigner positivity and the energy budget
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-09-28. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23022268](https://doi.org/10.5281/zenodo.23022268)
+- [Finite_models_of_Wigner_positive_light.pdf](papers/zenodo-23022267/record-23022268/Finite_models_of_Wigner_positive_light.pdf)
+
+## How concentrated can a photon-number distribution be without Wigner negativity?
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-09-28. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23022321](https://doi.org/10.5281/zenodo.23022321)
+- [Photon_number_concentration_and_noise_costs.pdf](papers/zenodo-23022320/record-23022321/Photon_number_concentration_and_noise_costs.pdf)
+
+## The least measurement uncertainty compatible with the fluctuations and correlations of quantum light
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-09-28. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23022356](https://doi.org/10.5281/zenodo.23022356)
+- [Covariance_constrained_measurement_uncertainty.pdf](papers/zenodo-23022355/record-23022356/Covariance_constrained_measurement_uncertainty.pdf)
+
+## Distinct stability laws for Wigner entropy and non-Gaussian structure
+
+He, Zixuan. Version 1.4, published on Zenodo on 2026-09-28. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23024261](https://doi.org/10.5281/zenodo.23024261)
+- [Distinct_stability_laws_20260928.pdf](papers/zenodo-22908411/record-23024261/Distinct_stability_laws_20260928.pdf)
+
+## Uniform Wehrl stability across all bosonic mode numbers: total entropy deficit controls full trace-norm distance to coherent states
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-06. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23175889](https://doi.org/10.5281/zenodo.23175889)
+- [mode uniform wehrl.pdf](papers/zenodo-23175888/record-23175889/mode%20uniform%20wehrl.pdf)
+
+## Arbitrarily large link key, zero repeater key: two PPT barriers in quantum networks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23200366](https://doi.org/10.5281/zenodo.23200366)
+- [Arbitrarily_large_link_key_zero_repeater_key.pdf](papers/zenodo-23200365/record-23200366/Arbitrarily_large_link_key_zero_repeater_key.pdf)
+
+## The active entropy photon-number inequality: Gaussian channel entropy minima without entanglement
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23201026](https://doi.org/10.5281/zenodo.23201026)
+- [Active_EPnI_minima_allocation_stability_v1_0.pdf](papers/zenodo-23201025/record-23201026/Active_EPnI_minima_allocation_stability_v1_0.pdf)
+
+## Persistent quantum memory outperforms growing measurement blocks in squeezing detection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23203390](https://doi.org/10.5281/zenodo.23203390)
+- [Persistent_quantum_memory_squeezing_detection.pdf](papers/zenodo-23203389/record-23203390/Persistent_quantum_memory_squeezing_detection.pdf)
+
+## The active entropy photon-number inequality: exact Gaussian-channel minima and thermal input rigidity
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-10-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23205414](https://doi.org/10.5281/zenodo.23205414)
+- [Active_EPnI_minima_allocation_stability_v1_1.pdf](papers/zenodo-23201025/record-23205414/Active_EPnI_minima_allocation_stability_v1_1.pdf)
+
+## Choosing optical inputs under Gaussian noise: non-Gaussian advantage and competing optima
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23216944](https://doi.org/10.5281/zenodo.23216944)
+- [Choosing_optical_inputs_under_Gaussian_noise.pdf](papers/zenodo-23216943/record-23216944/Choosing_optical_inputs_under_Gaussian_noise.pdf)
+
+## What limits local entropy change? A static spectral criterion for quantum chains
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23223735](https://doi.org/10.5281/zenodo.23223735)
+- [What_limits_local_entropy_change_A_static_spectral_criterion_for_quantum_chains.pdf](papers/zenodo-23223734/record-23223735/What_limits_local_entropy_change_A_static_spectral_criterion_for_quantum_chains.pdf)
+
+## Coherence beyond Gaussian mixtures at low energy: sharp Wigner-positive bounds and phase-noise thresholds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23224420](https://doi.org/10.5281/zenodo.23224420)
+- [Coherence_beyond_Gaussian_mixtures.pdf](papers/zenodo-23224419/record-23224420/Coherence_beyond_Gaussian_mixtures.pdf)
+
+## The active entropy photon-number inequality: exact Gaussian-channel minima and rigidity of near-optimal inputs
+
+He, Zixuan. Version 1.2, published on Zenodo on 2026-10-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23228543](https://doi.org/10.5281/zenodo.23228543)
+- [Active_EPnI_minima_and_input_rigidity_v1_2.pdf](papers/zenodo-23201025/record-23228543/Active_EPnI_minima_and_input_rigidity_v1_2.pdf)
+
+## Sidorenko&#x27;s property and edge retention in deep lower tails
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23231375](https://doi.org/10.5281/zenodo.23231375)
+- [Sidorenko_property_and_deep_lower_tail_scaling.pdf](papers/zenodo-23231374/record-23231375/Sidorenko_property_and_deep_lower_tail_scaling.pdf)
+
+## Strong endpoint continuity of planar centered maximal gradients
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23231389](https://doi.org/10.5281/zenodo.23231389)
+- [Strong_endpoint_gradient_continuity_for_the_planar_centered_maximal_operator.pdf](papers/zenodo-23231388/record-23231389/Strong_endpoint_gradient_continuity_for_the_planar_centered_maximal_operator.pdf)
+
+## Exact Hausdorff measure of SLE boundary contacts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23233357](https://doi.org/10.5281/zenodo.23233357)
+- [Exact_Hausdorff_measure_of_SLE_boundary_contacts.pdf](papers/zenodo-23233356/record-23233357/Exact_Hausdorff_measure_of_SLE_boundary_contacts.pdf)
+
+## What limits local entropy change? A static spectral criterion for quantum chains
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-10-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23242216](https://doi.org/10.5281/zenodo.23242216)
+- [What_limits_local_entropy_change_A_static_spectral_criterion_for_quantum_chains.pdf](papers/zenodo-23223734/record-23242216/What_limits_local_entropy_change_A_static_spectral_criterion_for_quantum_chains.pdf)
+
+## From phase-space entropy to coherent-state error: mode-uniform Rényi–Wehrl stability
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-10-09. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23250853](https://doi.org/10.5281/zenodo.23250853)
+- [Wehrl_stability_and_coherent_state_approximation.pdf](papers/zenodo-23175888/record-23250853/Wehrl_stability_and_coherent_state_approximation.pdf)
+
+## Gaussian-Packet Mixtures Attain Asymptotic Capacity in a Resource-Constrained Gaussian Channel
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-09. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23266021](https://doi.org/10.5281/zenodo.23266021)
+- [Gaussian_packet_mixtures_and_classical_capacity.pdf](papers/zenodo-23266020/record-23266021/Gaussian_packet_mixtures_and_classical_capacity.pdf)
+
+## Phase records control the conversion cost of non-Gaussian light
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-09. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23266097](https://doi.org/10.5281/zenodo.23266097)
+- [Phase_records_control_the_conversion_cost_of_non-Gaussian_light.pdf](papers/zenodo-23266096/record-23266097/Phase_records_control_the_conversion_cost_of_non-Gaussian_light.pdf)
+
+## When Unknown Mode Layouts Cost Quantum Memory: A Sharp Reliability Threshold
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-09. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23266102](https://doi.org/10.5281/zenodo.23266102)
+- [Reliability_threshold_for_unknown_mode_layouts.pdf](papers/zenodo-23266101/record-23266102/Reliability_threshold_for_unknown_mode_layouts.pdf)
+
+## Certifying quantum non-Gaussianity with an unknown common phase
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-09. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23269551](https://doi.org/10.5281/zenodo.23269551)
+- [Certifying_quantum_non_Gaussianity_with_an_unknown_common_phase.pdf](papers/zenodo-23269550/record-23269551/Certifying_quantum_non_Gaussianity_with_an_unknown_common_phase.pdf)
+
+## Distinct stability laws for Wigner entropy and non-Gaussian structure
+
+He, Zixuan. Version 1.5, published on Zenodo on 2026-10-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23286539](https://doi.org/10.5281/zenodo.23286539)
+- [Distinct_stability_laws_v1.5.pdf](papers/zenodo-22908411/record-23286539/Distinct_stability_laws_v1.5.pdf)
+
+## Distinct stability laws for Wigner entropy and non-Gaussian structure
+
+He, Zixuan. Version 1.6, published on Zenodo on 2026-10-11. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23293863](https://doi.org/10.5281/zenodo.23293863)
+- [Distinct_stability_laws_v1.6.pdf](papers/zenodo-22908411/record-23293863/Distinct_stability_laws_v1.6.pdf)
+
+## Classical capacity of squeezed-noise channels: optimal photon allocation without entangled encoding
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-13. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23334447](https://doi.org/10.5281/zenodo.23334447)
+- [Classical_capacity_of_squeezed_noise_channels.pdf](papers/zenodo-23334446/record-23334447/Classical_capacity_of_squeezed_noise_channels.pdf)
+
+## Classical communication with an exact photon budget: finite-block limits and optimal input ensembles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-13. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23349986](https://doi.org/10.5281/zenodo.23349986)
+- [Classical_communication_with_an_exact_photon_budget.pdf](papers/zenodo-23349985/record-23349986/Classical_communication_with_an_exact_photon_budget.pdf)
+
+## The active entropy photon-number inequality: exact minima, energy budgets and input rigidity
+
+He, Zixuan. Version 1.3, published on Zenodo on 2026-10-13. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23352232](https://doi.org/10.5281/zenodo.23352232)
+- [The Active Entropy Photon-Number Inequality - Exact Minima, Energy Budgets and Input Rigidity.pdf](papers/zenodo-23201025/record-23352232/The%20Active%20Entropy%20Photon-Number%20Inequality%20-%20Exact%20Minima%2C%20Energy%20Budgets%20and%20Input%20Rigidity.pdf)
+
+## A universal energy–entanglement capacity frontier for Gaussian optical channels
+
+He, Zixuan. Published on Zenodo on 2026-10-19. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23479869](https://doi.org/10.5281/zenodo.23479869)
+- [Energy_and_entanglement_limits.pdf](papers/zenodo-23479868/record-23479869/Energy_and_entanglement_limits.pdf)
+
+## Beyond noise variance: capacity gains and photon costs in non-Gaussian optical detection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-19. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23484680](https://doi.org/10.5281/zenodo.23484680)
+- [Noise_floors_and_capacity_convergence.pdf](papers/zenodo-23484679/record-23484680/Noise_floors_and_capacity_convergence.pdf)
+
+## The memory cost of quantum illumination
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-20. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23485508](https://doi.org/10.5281/zenodo.23485508)
+- [The_memory_cost_of_quantum_illumination_v2_1.pdf](papers/zenodo-23485507/record-23485508/The_memory_cost_of_quantum_illumination_v2_1.pdf)
+
+## A certified non-Gaussian encoding advantage in single-photon phase-space detection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-24. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23607694](https://doi.org/10.5281/zenodo.23607694)
+- [Certified_non_Gaussian_encoding_advantage_single_photon_detection.pdf](papers/zenodo-23607693/record-23607694/Certified_non_Gaussian_encoding_advantage_single_photon_detection.pdf)
+
+## The energy cost of optical noise
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-25. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23629201](https://doi.org/10.5281/zenodo.23629201)
+- [The_energy_cost_of_optical_noise.pdf](papers/zenodo-23629200/record-23629201/The_energy_cost_of_optical_noise.pdf)
+
+## Distinct stability laws for Wigner entropy and non-Gaussian structure
+
+He, Zixuan. Version 1.7, published on Zenodo on 2026-10-25. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23630636](https://doi.org/10.5281/zenodo.23630636)
+- [Distinct_stability_laws_v1.7.pdf](papers/zenodo-22908411/record-23630636/Distinct_stability_laws_v1.7.pdf)
+
+## Brightness limits in quantum channel certification with coherent light
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-25. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23644816](https://doi.org/10.5281/zenodo.23644816)
+- [Brightness_limits_PRL_integrated_v8.pdf](papers/zenodo-23644815/record-23644816/Brightness_limits_PRL_integrated_v8.pdf)
+
+## Optimal entanglement weights for heterodyne uncertainty with finite quantum memory
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-25. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23647071](https://doi.org/10.5281/zenodo.23647071)
+- [Optimal_entanglement_weights_for_heterodyne_uncertainty_v3.pdf](papers/zenodo-23647070/record-23647071/Optimal_entanglement_weights_for_heterodyne_uncertainty_v3.pdf)
+
+## Quantum limits and one-qubit advantage in optical predictive compression
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-25. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23650027](https://doi.org/10.5281/zenodo.23650027)
+- [Optical_predictive_compression.pdf](papers/zenodo-23650026/record-23650027/Optical_predictive_compression.pdf)
+
+## Memory capacity and lifetime thresholds for testing pure Gaussianity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-25. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23651220](https://doi.org/10.5281/zenodo.23651220)
+- [Memory_capacity_and_lifetime_thresholds_for_testing_pure_Gaussianity.pdf](papers/zenodo-23651219/record-23651220/Memory_capacity_and_lifetime_thresholds_for_testing_pure_Gaussianity.pdf)
+
+## Photon-number hierarchies in the quantum memory cost of heterodyne uncertainty
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-25. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23652590](https://doi.org/10.5281/zenodo.23652590)
+- [Photon_number_hierarchies_in_the_quantum_memory_cost_of_heterodyne_uncertainty.pdf](papers/zenodo-23652589/record-23652590/Photon_number_hierarchies_in_the_quantum_memory_cost_of_heterodyne_uncertainty.pdf)
+
+## Hidden quantum coherence at the Wigner entropy endpoint
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-26. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23670555](https://doi.org/10.5281/zenodo.23670555)
+- [Hidden_quantum_coherence_at_the_Wigner_entropy_endpoint.pdf](papers/zenodo-23670554/record-23670555/Hidden_quantum_coherence_at_the_Wigner_entropy_endpoint.pdf)
+
+## Classical communication through phase-sensitive thermal qubit noise
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-26. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23673062](https://doi.org/10.5281/zenodo.23673062)
+- [Classical_communication_through_phase_sensitive_thermal_qubit_noise.pdf](papers/zenodo-23673061/record-23673062/Classical_communication_through_phase_sensitive_thermal_qubit_noise.pdf)
+
+## Size and reliability limits of quantum memory for heterodyne uncertainty
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-26. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23673812](https://doi.org/10.5281/zenodo.23673812)
+- [Size_and_reliability_limits_of_quantum_memory_for_heterodyne_uncertainty.pdf](papers/zenodo-23673811/record-23673812/Size_and_reliability_limits_of_quantum_memory_for_heterodyne_uncertainty.pdf)
+
+## Isoperimetric stability uniformly in codimension
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-26. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23674770](https://doi.org/10.5281/zenodo.23674770)
+- [Isoperimetric_stability_uniformly_in_codimension.pdf](papers/zenodo-23674769/record-23674770/Isoperimetric_stability_uniformly_in_codimension.pdf)
+
+## A density criterion for equilibrium dislocation response
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-28. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23741080](https://doi.org/10.5281/zenodo.23741080)
+- [A_density_criterion_for_equilibrium_dislocation_response.pdf](papers/zenodo-23741079/record-23741080/A_density_criterion_for_equilibrium_dislocation_response.pdf)
+
+## Optimal quantum channel certification with coherent light
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-10-28. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23746737](https://doi.org/10.5281/zenodo.23746737)
+- [Optimal_quantum_channel_certification_with_coherent_light_v10.pdf](papers/zenodo-23644815/record-23746737/Optimal_quantum_channel_certification_with_coherent_light_v10.pdf)
+
+## The quantum memory cost of optical correlations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-29. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23778179](https://doi.org/10.5281/zenodo.23778179)
+- [The_quantum_memory_cost_of_optical_correlations.pdf](papers/zenodo-23778178/record-23778179/The_quantum_memory_cost_of_optical_correlations.pdf)
+
+## Finite-rank approximation with exact position records and energy
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-29. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23778256](https://doi.org/10.5281/zenodo.23778256)
+- [Finite_rank_approximation_with_exact_position_records_and_energy.pdf](papers/zenodo-23778255/record-23778256/Finite_rank_approximation_with_exact_position_records_and_energy.pdf)
+
+## The photon cost of detecting weak optical dephasing
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-29. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23778300](https://doi.org/10.5281/zenodo.23778300)
+- [The_photon_cost_of_detecting_weak_optical_dephasing.pdf](papers/zenodo-23778299/record-23778300/The_photon_cost_of_detecting_weak_optical_dephasing.pdf)
+
+## Sharp entropy bounds from thermal local records and photon fluctuations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-29. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23782442](https://doi.org/10.5281/zenodo.23782442)
+- [Sharp_entropy_bounds_from_thermal_local_records_and_photon_fluctuations.pdf](papers/zenodo-23782441/record-23782442/Sharp_entropy_bounds_from_thermal_local_records_and_photon_fluctuations.pdf)
+
+## Non-Gaussian states set the sharp entropy limit for coherent-light approximation
+
+He, Zixuan. Version 2.0, published on Zenodo on 2026-10-31. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23827728](https://doi.org/10.5281/zenodo.23827728)
+- [Non_Gaussian_states_set_the_sharp_entropy_limit_for_coherent_light_approximation.pdf](papers/zenodo-23175888/record-23827728/Non_Gaussian_states_set_the_sharp_entropy_limit_for_coherent_light_approximation.pdf)
+
+## Sharp entropy thresholds in multimode coherent-state approximation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-31. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23828148](https://doi.org/10.5281/zenodo.23828148)
+- [Sharp_entropy_thresholds_in_multimode_coherent_state_approximation.pdf](papers/zenodo-23828147/record-23828148/Sharp_entropy_thresholds_in_multimode_coherent_state_approximation.pdf)
+
+## Mode-spectrum reconstruction from multicopy optical interference
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-31. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23828769](https://doi.org/10.5281/zenodo.23828769)
+- [Mode_spectrum_reconstruction_from_multicopy_optical_interference.pdf](papers/zenodo-23828768/record-23828769/Mode_spectrum_reconstruction_from_multicopy_optical_interference.pdf)
+
+## Certifying unused optical states with imperfect two-copy interference
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-10-31. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.23829422](https://doi.org/10.5281/zenodo.23829422)
+- [Certifying_unused_optical_states_with_imperfect_two_copy_interference.pdf](papers/zenodo-23829421/record-23829422/Certifying_unused_optical_states_with_imperfect_two_copy_interference.pdf)
+
+## The active entropy photon-number inequality: exact minima, energy budgets and input rigidity
+
+He, Zixuan. Version 1.4, published on Zenodo on 2026-11-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24043860](https://doi.org/10.5281/zenodo.24043860)
+- [The Active Entropy Photon-Number Inequality - Exact Minima, Energy Budgets and Input Rigidity.pdf](papers/zenodo-23201025/record-24043860/The%20Active%20Entropy%20Photon-Number%20Inequality%20-%20Exact%20Minima%2C%20Energy%20Budgets%20and%20Input%20Rigidity.pdf)
+
+## Sharp dimension-independent Schatten bounds for PPT-protected coherence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-11-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24059240](https://doi.org/10.5281/zenodo.24059240)
+- [Sharp_dimension_independent_Schatten_bounds_for_PPT_protected_coherence.pdf](papers/zenodo-24059239/record-24059240/Sharp_dimension_independent_Schatten_bounds_for_PPT_protected_coherence.pdf)
+
+## Uniform entropy floors for optical sources with finite preparation memory
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-11-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24059265](https://doi.org/10.5281/zenodo.24059265)
+- [Uniform_entropy_floors_for_optical_sources_with_finite_preparation_memory.pdf](papers/zenodo-24059264/record-24059265/Uniform_entropy_floors_for_optical_sources_with_finite_preparation_memory.pdf)
+
+## How concentrated can a photon-number distribution be without Wigner negativity?
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-11-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24059282](https://doi.org/10.5281/zenodo.24059282)
+- [How concentrated can a photon-number distribution be without Wigner negativity.pdf](papers/zenodo-23022320/record-24059282/How%20concentrated%20can%20a%20photon-number%20distribution%20be%20without%20Wigner%20negativity.pdf)
+
+## Certifying coherent light with unknown amplitudes and correlated sources
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-11-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24059300](https://doi.org/10.5281/zenodo.24059300)
+- [Certifying_coherent_light_with_unknown_amplitudes_and_correlated_sources.pdf](papers/zenodo-23829421/record-24059300/Certifying_coherent_light_with_unknown_amplitudes_and_correlated_sources.pdf)
+
+## Finite models of quantum light that preserve Wigner positivity and the energy budget
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-11-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24060711](https://doi.org/10.5281/zenodo.24060711)
+- [Finite_models_of_Wigner_positive_light.pdf](papers/zenodo-23022267/record-24060711/Finite_models_of_Wigner_positive_light.pdf)
+
+## Coherence and sharp endpoint laws for photon counting in quantum amplifiers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-11-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24064197](https://doi.org/10.5281/zenodo.24064197)
+- [Coherence_and_sharp_endpoint_laws_for_photon_counting_in_quantum_amplifiers.pdf](papers/zenodo-24064196/record-24064197/Coherence_and_sharp_endpoint_laws_for_photon_counting_in_quantum_amplifiers.pdf)
+
+## Maximum output purity under correlated non-Gaussian optical noise
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-11-09. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24064900](https://doi.org/10.5281/zenodo.24064900)
+- [Maximum_output_purity_under_correlated_non_Gaussian_optical_noise.pdf](papers/zenodo-24064899/record-24064900/Maximum_output_purity_under_correlated_non_Gaussian_optical_noise.pdf)
+
+## Optimal purity estimation under correlated phase drift and photon loss
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-11-09. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24065703](https://doi.org/10.5281/zenodo.24065703)
+- [Optimal_purity_estimation_under_correlated_phase_drift_and_photon_loss.pdf](papers/zenodo-24065702/record-24065703/Optimal_purity_estimation_under_correlated_phase_drift_and_photon_loss.pdf)
+
+## The exact catalyst return cost of producing photons in a vacuum signal
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-11-09. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24066031](https://doi.org/10.5281/zenodo.24066031)
+- [The_exact_catalyst_return_cost_of_producing_photons_in_a_vacuum_signal.pdf](papers/zenodo-24066030/record-24066031/The_exact_catalyst_return_cost_of_producing_photons_in_a_vacuum_signal.pdf)
+
+## Sharp entropy thresholds and spectral dispersion in coherent-state approximation
+
+He, Zixuan. Version 2.0, published on Zenodo on 2026-11-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24211533](https://doi.org/10.5281/zenodo.24211533)
+- [Sharp_entropy_thresholds_and_spectral_dispersion_in_coherent_state_approximation.pdf](papers/zenodo-23828147/record-24211533/Sharp_entropy_thresholds_and_spectral_dispersion_in_coherent_state_approximation.pdf)
+
+## The active entropy photon-number inequality: exact minima, energy budgets and input rigidity
+
+He, Zixuan. Version 1.5, published on Zenodo on 2026-11-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24265503](https://doi.org/10.5281/zenodo.24265503)
+- [The_active_entropy_photon_number_inequality_v1_5_integrated.pdf](papers/zenodo-23201025/record-24265503/The_active_entropy_photon_number_inequality_v1_5_integrated.pdf)
+
+## Photon costs and input rigidity at Gaussian entropy limits
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-11-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24268558](https://doi.org/10.5281/zenodo.24268558)
+- [PHOTON~2.PDF](papers/zenodo-24268557/record-24268558/PHOTON~2.PDF)
+
+## Volume-uniform high-frequency absorption in the Bose-Hubbard model
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-11-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24291953](https://doi.org/10.5281/zenodo.24291953)
+- [Volume-uniform_high-frequency_absorption_in_the_Bose-Hubbard_model.pdf](papers/zenodo-24291952/record-24291953/Volume-uniform_high-frequency_absorption_in_the_Bose-Hubbard_model.pdf)
+
+## Finite models of quantum light that preserve Wigner positivity and the energy budget
+
+He, Zixuan. Version 1.2, published on Zenodo on 2026-11-17. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24296220](https://doi.org/10.5281/zenodo.24296220)
+- [Finite_models_of_quantum_light_final.pdf](papers/zenodo-23022267/record-24296220/Finite_models_of_quantum_light_final.pdf)
+
+## Photon costs and input rigidity at Gaussian entropy limits
+
+He, Zixuan. Published on Zenodo on 2026-11-17. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24326763](https://doi.org/10.5281/zenodo.24326763)
+- [PHOTON~1.PDF](papers/zenodo-24268557/record-24326763/PHOTON~1.PDF)
+
+## Erasure extremality and rigidity for binary information combining with quantum side information
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-11-21. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24377765](https://doi.org/10.5281/zenodo.24377765)
+- [Erasure_extremality_and_rigidity_for_binary_information_combining.pdf](papers/zenodo-24377764/record-24377765/Erasure_extremality_and_rigidity_for_binary_information_combining.pdf)
+- [binary_information_combining_verifier_FGH.zip](papers/zenodo-24377764/record-24377765/binary_information_combining_verifier_FGH.zip)
+
+## Sharp commutator remainders at fixed priors in binary quantum information combining
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-11-23. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24484617](https://doi.org/10.5281/zenodo.24484617)
+- [Prior_dependence_of_the_quantum_remainder.pdf](papers/zenodo-24484616/record-24484617/Prior_dependence_of_the_quantum_remainder.pdf)
+
+## Quantum memory separates group information combining from its classical limit
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-11-23. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24484662](https://doi.org/10.5281/zenodo.24484662)
+- [Finite_group_information_combining.pdf](papers/zenodo-24484661/record-24484662/Finite_group_information_combining.pdf)
+
+## Two-particle loss restores a state-independent light cone for lattice bosons
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-11-25. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24522495](https://doi.org/10.5281/zenodo.24522495)
+- [Two_particle_loss_and_locality.pdf](papers/zenodo-24522494/record-24522495/Two_particle_loss_and_locality.pdf)
+
+## A positive error floor for Gaussian conversion of a three-photon source
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-11-25. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24523308](https://doi.org/10.5281/zenodo.24523308)
+- [Gaussian_conversion_error_floor.pdf](papers/zenodo-24523307/record-24523308/Gaussian_conversion_error_floor.pdf)
+
+## Finite models of quantum light that preserve Wigner positivity and the energy budget
+
+He, Zixuan. Version 1.3, published on Zenodo on 2026-11-25. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24523331](https://doi.org/10.5281/zenodo.24523331)
+- [Finite_models_of_quantum_light_2026-11-25.pdf](papers/zenodo-23022267/record-24523331/Finite_models_of_quantum_light_2026-11-25.pdf)
+
+## The active entropy photon-number inequality: exact minima, energy budgets and input rigidity
+
+He, Zixuan. Version 1.6, published on Zenodo on 2026-11-25. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24523509](https://doi.org/10.5281/zenodo.24523509)
+- [The_active_entropy_photon_number_inequality_2026-11-25.pdf](papers/zenodo-23201025/record-24523509/The_active_entropy_photon_number_inequality_2026-11-25.pdf)
+
+## Erasure extremality and rigidity for binary information combining with quantum side information
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-01. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24732781](https://doi.org/10.5281/zenodo.24732781)
+- [Binary information combining verifier FGH.zip](papers/zenodo-24377764/record-24732781/Binary%20information%20combining%20verifier%20FGH.zip)
+- [ERASUR~1.PDF](papers/zenodo-24377764/record-24732781/ERASUR~1.PDF)
