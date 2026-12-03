@@ -10347,3 +10347,38 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24765792](https://doi.org/10.5281/zenodo.24765792)
 - [A modular Stanley sequence eventually strictly below the classical one.pdf](papers/s6-i1230-original-28414/v1.0/A%20modular%20Stanley%20sequence%20eventually%20strictly%20below%20the%20classical%20one.pdf)
+
+## The fifth-degree kernel of the cyclic reduced coproduct
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765755](https://doi.org/10.5281/zenodo.24765755)
+- [The fifth-degree kernel of the cyclic reduced coproduct.pdf](papers/s6-b2-rp-23051/v1.0/The%20fifth-degree%20kernel%20of%20the%20cyclic%20reduced%20coproduct.pdf)
+
+## A sharp Assouad bound for every ternary Delange fibre
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765767](https://doi.org/10.5281/zenodo.24765767)
+- [A sharp Assouad bound for every ternary Delange fibre.pdf](papers/s6-b2-rp-27748/v1.0/A%20sharp%20Assouad%20bound%20for%20every%20ternary%20Delange%20fibre.pdf)
+
+## Exact first-order asymptotics for longest increasing subsequences of arbitrary discrete laws
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765769](https://doi.org/10.5281/zenodo.24765769)
+- [Exact first-order asymptotics for longest increasing subsequences of arbitrary discrete laws.pdf](papers/s6-b2-discrete-lis/v1.0/Exact%20first-order%20asymptotics%20for%20longest%20increasing%20subsequences%20of%20arbitrary%20discrete%20laws.pdf)
+
+## A continuous optimal junction flux with a nonmonotone entropy flux
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765778](https://doi.org/10.5281/zenodo.24765778)
+- [A continuous optimal junction flux with a nonmonotone entropy flux.pdf](papers/s6-i1230-original-21736/v1.0/A%20continuous%20optimal%20junction%20flux%20with%20a%20nonmonotone%20entropy%20flux.pdf)
+
+## Capacity equal to prior dimension does not guarantee identifiable or convex distance recovery
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765780](https://doi.org/10.5281/zenodo.24765780)
+- [Capacity equal to prior dimension does not guarantee identifiable or convex distance recovery.pdf](papers/s6-i1230-original-28257/v1.0/Capacity%20equal%20to%20prior%20dimension%20does%20not%20guarantee%20identifiable%20or%20convex%20distance%20recovery.pdf)
