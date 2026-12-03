@@ -13859,3 +13859,248 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24777420](https://doi.org/10.5281/zenodo.24777420)
 - [Exact asymptotics of tangent and sine exponential diagonals.pdf](papers/s6-i1230-trigonometric-exponential-diagonals/v1.0/Exact%20asymptotics%20of%20tangent%20and%20sine%20exponential%20diagonals.pdf)
+
+## Exponential eigenvalues and local algebraic branches in critical forced Korteweg–de Vries flow
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793348](https://doi.org/10.5281/zenodo.24793348)
+- [Exponential eigenvalues and local algebraic branches in critical forced Korteweg–de Vries flow.pdf](papers/abc-p-10659/v1.0/Exponential%20eigenvalues%20and%20local%20algebraic%20branches%20in%20critical%20forced%20Korteweg%E2%80%93de%20Vries%20flow.pdf)
+
+## A logarithmic-over-linear diameter bound for planar Gaussian Tukey median sets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793383](https://doi.org/10.5281/zenodo.24793383)
+- [A logarithmic-over-linear diameter bound for planar Gaussian Tukey median sets.pdf](papers/abc-p-10850/v1.0/A%20logarithmic-over-linear%20diameter%20bound%20for%20planar%20Gaussian%20Tukey%20median%20sets.pdf)
+
+## The activity threshold for removing smooth drift by differencing adjacent returns
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793396](https://doi.org/10.5281/zenodo.24793396)
+- [The activity threshold for removing smooth drift by differencing adjacent returns.pdf](papers/abc-p-10918/v1.0/The%20activity%20threshold%20for%20removing%20smooth%20drift%20by%20differencing%20adjacent%20returns.pdf)
+
+## Exact Minimax Contrast Variances for Seven Partially Replicated Block-Design Families
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793434](https://doi.org/10.5281/zenodo.24793434)
+- [Exact Minimax Contrast Variances for Seven Partially Replicated Block-Design Families.pdf](papers/abc-p-11418/v1.0/Exact%20Minimax%20Contrast%20Variances%20for%20Seven%20Partially%20Replicated%20Block-Design%20Families.pdf)
+
+## Finite-sample false discovery bounds for ordinary BH with compound p-values
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793454](https://doi.org/10.5281/zenodo.24793454)
+- [Finite-sample false discovery bounds for ordinary BH with compound p-values.pdf](papers/abc-p-12065/v1.0/Finite-sample%20false%20discovery%20bounds%20for%20ordinary%20BH%20with%20compound%20p-values.pdf)
+
+## Joint asymptotic sharpness of the Benjamini–Hochberg false discovery rate bound under full-vector weak negative dependence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793468](https://doi.org/10.5281/zenodo.24793468)
+- [Joint asymptotic sharpness of the Benjamini–Hochberg false discovery rate bound under full-vector weak negative dependence.pdf](papers/abc-p-12491/v1.0/Joint%20asymptotic%20sharpness%20of%20the%20Benjamini%E2%80%93Hochberg%20false%20discovery%20rate%20bound%20under%20full-vector%20weak%20negative%20dependence.pdf)
+
+## Uniform inconsistency of the untruncated Robbins estimator under a second-moment bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793504](https://doi.org/10.5281/zenodo.24793504)
+- [Uniform inconsistency of the untruncated Robbins estimator under a second-moment bound.pdf](papers/abc-p-12503/v1.0/Uniform%20inconsistency%20of%20the%20untruncated%20Robbins%20estimator%20under%20a%20second-moment%20bound.pdf)
+
+## A proper prior improves Aslan’s negative-binomial equalizer
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793518](https://doi.org/10.5281/zenodo.24793518)
+- [A proper prior improves Aslan’s negative-binomial equalizer.pdf](papers/abc-p-12647/v1.0/A%20proper%20prior%20improves%20Aslan%E2%80%99s%20negative-binomial%20equalizer.pdf)
+
+## A factorial exponent of two thirds for all-record orders in four planar sampling laws
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793534](https://doi.org/10.5281/zenodo.24793534)
+- [A factorial exponent of two thirds for all-record orders in four planar sampling laws.pdf](papers/abc-p-12987/v1.0/A%20factorial%20exponent%20of%20two%20thirds%20for%20all-record%20orders%20in%20four%20planar%20sampling%20laws.pdf)
+
+## A strict limsup bound for the unweighted sum of (−2)Ω(n)
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793542](https://doi.org/10.5281/zenodo.24793542)
+- [A strict limsup bound for the unweighted sum of (−2)Ω(n).pdf](papers/abc-p-14052/v1.0/A%20strict%20limsup%20bound%20for%20the%20unweighted%20sum%20of%20%28%E2%88%922%29%CE%A9%28n%29.pdf)
+
+## Generator criteria for one-sided control of an occupied Bures plane
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793565](https://doi.org/10.5281/zenodo.24793565)
+- [Generator criteria for one-sided control of an occupied Bures plane.pdf](papers/abc-p-1484/v1.0/Generator%20criteria%20for%20one-sided%20control%20of%20an%20occupied%20Bures%20plane.pdf)
+
+## The fast-refresh critical rate for the contact process on dynamical long-range percolation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793574](https://doi.org/10.5281/zenodo.24793574)
+- [The fast-refresh critical rate for the contact process on dynamical long-range percolation.pdf](papers/abc-p-1729/v1.0/The%20fast-refresh%20critical%20rate%20for%20the%20contact%20process%20on%20dynamical%20long-range%20percolation.pdf)
+
+## Face counts and facet fluctuations in block-beta random polytopes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793597](https://doi.org/10.5281/zenodo.24793597)
+- [Face counts and facet fluctuations in block-beta random polytopes.pdf](papers/abc-p-1732/v1.0/Face%20counts%20and%20facet%20fluctuations%20in%20block-beta%20random%20polytopes.pdf)
+
+## Countably many critical centers of a planar Brownian path
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793615](https://doi.org/10.5281/zenodo.24793615)
+- [Countably many critical centers of a planar Brownian path.pdf](papers/abc-p-1744/v1.0/Countably%20many%20critical%20centers%20of%20a%20planar%20Brownian%20path.pdf)
+
+## Uniform column-deletion stabilization of nonnegative-rank boundaries
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793628](https://doi.org/10.5281/zenodo.24793628)
+- [Uniform column-deletion stabilization of nonnegative-rank boundaries.pdf](papers/abc-p-1761/v1.0/Uniform%20column-deletion%20stabilization%20of%20nonnegative-rank%20boundaries.pdf)
+
+## Local survival and healthy percolation on regular trees of degrees three through six
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793644](https://doi.org/10.5281/zenodo.24793644)
+- [Local survival and healthy percolation on regular trees of degrees three through six.pdf](papers/abc-p-1793/v1.0/Local%20survival%20and%20healthy%20percolation%20on%20regular%20trees%20of%20degrees%20three%20through%20six.pdf)
+
+## Anonymous first channel capture with ternary feedback
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793674](https://doi.org/10.5281/zenodo.24793674)
+- [Anonymous first channel capture with ternary feedback.pdf](papers/abc-p-1819/v1.0/Anonymous%20first%20channel%20capture%20with%20ternary%20feedback.pdf)
+
+## Singleton-fiber closure for inclusive varieties and an infinite chain from a five-element semigroup
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793680](https://doi.org/10.5281/zenodo.24793680)
+- [Singleton-fiber closure for inclusive varieties and an infinite chain from a five-element semigroup.pdf](papers/abc-p-19740/v1.0/Singleton-fiber%20closure%20for%20inclusive%20varieties%20and%20an%20infinite%20chain%20from%20a%20five-element%20semigroup.pdf)
+
+## Elementary classes of finite and finitely generated members of semigroup varieties
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793702](https://doi.org/10.5281/zenodo.24793702)
+- [Elementary classes of finite and finitely generated members of semigroup varieties.pdf](papers/abc-p-19747/v1.0/Elementary%20classes%20of%20finite%20and%20finitely%20generated%20members%20of%20semigroup%20varieties.pdf)
+
+## A weakly mixing, nonmixing shift on a continuum with uncountably many cut points
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793718](https://doi.org/10.5281/zenodo.24793718)
+- [A weakly mixing, nonmixing shift on a continuum with uncountably many cut points.pdf](papers/abc-p-19824/v1.0/A%20weakly%20mixing%2C%20nonmixing%20shift%20on%20a%20continuum%20with%20uncountably%20many%20cut%20points.pdf)
+
+## Rational classification and linear nondegeneracy of reflection-symmetric unit-shift Toda equilibria
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793732](https://doi.org/10.5281/zenodo.24793732)
+- [Rational classification and linear nondegeneracy of reflection-symmetric unit-shift Toda equilibria.pdf](papers/abc-p-19922/v1.0/Rational%20classification%20and%20linear%20nondegeneracy%20of%20reflection-symmetric%20unit-shift%20Toda%20equilibria.pdf)
+
+## Obligatory hypergraphs in every finite uniformity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793739](https://doi.org/10.5281/zenodo.24793739)
+- [Obligatory hypergraphs in every finite uniformity.pdf](papers/abc-p-20352/v1.0/Obligatory%20hypergraphs%20in%20every%20finite%20uniformity.pdf)
+
+## Momentum-viscosity selection of a travelling shock in the Jaumann shear system
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793789](https://doi.org/10.5281/zenodo.24793789)
+- [Momentum-viscosity selection of a travelling shock in the Jaumann shear system.pdf](papers/abc-p-20971/v1.0/Momentum-viscosity%20selection%20of%20a%20travelling%20shock%20in%20the%20Jaumann%20shear%20system.pdf)
+
+## A Normally Minimal Model for an Oblique Pure SU(3) Seiberg–Witten Slice
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793820](https://doi.org/10.5281/zenodo.24793820)
+- [A Normally Minimal Model for an Oblique Pure SU(3) Seiberg–Witten Slice.pdf](papers/abc-p-21034/v1.0/A%20Normally%20Minimal%20Model%20for%20an%20Oblique%20Pure%20SU%283%29%20Seiberg%E2%80%93Witten%20Slice.pdf)
+
+## The Polynomial Centralizer of the Airy Charge and Order Spectra of Commuting Subalgebras
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793840](https://doi.org/10.5281/zenodo.24793840)
+- [The Polynomial Centralizer of the Airy Charge and Order Spectra of Commuting Subalgebras.pdf](papers/abc-p-21045/v1.0/The%20Polynomial%20Centralizer%20of%20the%20Airy%20Charge%20and%20Order%20Spectra%20of%20Commuting%20Subalgebras.pdf)
+
+## A positive eigenvalue for right pulled FitzHugh–Nagumo fronts with trigger-wave wakes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793866](https://doi.org/10.5281/zenodo.24793866)
+- [A positive eigenvalue for right pulled FitzHugh–Nagumo fronts with trigger-wave wakes.pdf](papers/abc-p-21067/v1.0/A%20positive%20eigenvalue%20for%20right%20pulled%20FitzHugh%E2%80%93Nagumo%20fronts%20with%20trigger-wave%20wakes.pdf)
+
+## Logarithmic density matching for the spherical two-spin ground state in a weak field
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793887](https://doi.org/10.5281/zenodo.24793887)
+- [Logarithmic density matching for the spherical two-spin ground state in a weak field.pdf](papers/abc-p-21109/v1.0/Logarithmic%20density%20matching%20for%20the%20spherical%20two-spin%20ground%20state%20in%20a%20weak%20field.pdf)
+
+## Bidirectional Switching in a Finite Quartic Run-and-Tumble System at Zero Temperature
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793922](https://doi.org/10.5281/zenodo.24793922)
+- [Bidirectional Switching in a Finite Quartic Run-and-Tumble System at Zero Temperature.pdf](papers/abc-p-21287/v1.0/Bidirectional%20Switching%20in%20a%20Finite%20Quartic%20Run-and-Tumble%20System%20at%20Zero%20Temperature.pdf)
+
+## Asymmetry destabilizes a connected outer stationary branch
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793958](https://doi.org/10.5281/zenodo.24793958)
+- [Asymmetry destabilizes a connected outer stationary branch.pdf](papers/abc-p-21320/v1.0/Asymmetry%20destabilizes%20a%20connected%20outer%20stationary%20branch.pdf)
+
+## A Common Lattice Scaling Limit and a Short-Distance Logarithm for Two Ising Boundary Correlators
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793963](https://doi.org/10.5281/zenodo.24793963)
+- [A Common Lattice Scaling Limit and a Short-Distance Logarithm for Two Ising Boundary Correlators.pdf](papers/abc-p-21328/v1.0/A%20Common%20Lattice%20Scaling%20Limit%20and%20a%20Short-Distance%20Logarithm%20for%20Two%20Ising%20Boundary%20Correlators.pdf)
+
+## Isometric ideals under completed injective tensor products
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793968](https://doi.org/10.5281/zenodo.24793968)
+- [Isometric ideals under completed injective tensor products.pdf](papers/abc-p-2140/v1.0/Isometric%20ideals%20under%20completed%20injective%20tensor%20products.pdf)
+
+## Stationary coexistence and stability under weak thermal noise in a quartic run-and-tumble mean field
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793983](https://doi.org/10.5281/zenodo.24793983)
+- [Stationary coexistence and stability under weak thermal noise in a quartic run-and-tumble mean field.pdf](papers/abc-p-21459/v1.0/Stationary%20coexistence%20and%20stability%20under%20weak%20thermal%20noise%20in%20a%20quartic%20run-and-tumble%20mean%20field.pdf)
+
+## A certified classification of the spherical (g, 1, k) boundary value problem
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794007](https://doi.org/10.5281/zenodo.24794007)
+- [A certified classification of the spherical (g, 1, k) boundary value problem.pdf](papers/abc-p-21497/v1.0/A%20certified%20classification%20of%20the%20spherical%20%28g%2C%201%2C%20k%29%20boundary%20value%20problem.pdf)
+
+## Exponential spectral asymmetry with a torsion-free index group
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794028](https://doi.org/10.5281/zenodo.24794028)
+- [Exponential spectral asymmetry with a torsion-free index group.pdf](papers/abc-p-2154/v1.0/Exponential%20spectral%20asymmetry%20with%20a%20torsion-free%20index%20group.pdf)
+
+## Logarithmic speed laws for fast-decaying waves in two coupled invasion models
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794041](https://doi.org/10.5281/zenodo.24794041)
+- [Logarithmic speed laws for fast-decaying waves in two coupled invasion models.pdf](papers/abc-p-21542/v1.0/Logarithmic%20speed%20laws%20for%20fast-decaying%20waves%20in%20two%20coupled%20invasion%20models.pdf)
