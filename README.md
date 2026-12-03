@@ -17101,12 +17101,12 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 - [Zenodo version DOI: 10.5281/zenodo.24799381](https://doi.org/10.5281/zenodo.24799381)
 - [Two conjectures on positive definite dilations.pdf](papers/abc-p-29298/v1.0/Two%20conjectures%20on%20positive%20definite%20dilations.pdf)
 
-## A 36-by-24 prepare-and-measure witness with                   √ qubit-to-bit score ratio above  2
+## A 36-by-24 prepare-and-measure witness with qubit-to-bit score ratio above √2
 
 He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24799385](https://doi.org/10.5281/zenodo.24799385)
-- [A 36-by-24 prepare-and-measure witness with                   √ qubit-to-bit score ratio above  2.pdf](papers/abc-p-29303/v1.0/A%2036-by-24%20prepare-and-measure%20witness%20with%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%E2%88%9A%20qubit-to-bit%20score%20ratio%20above%20%202.pdf)
+- [A 36-by-24 prepare-and-measure witness with qubit-to-bit score ratio above √2.pdf](papers/abc-p-29303/v1.0/A%2036-by-24%20prepare-and-measure%20witness%20with%20qubit-to-bit%20score%20ratio%20above%20%E2%88%9A2.pdf)
 
 ## A square-root mixing-time lower bound for the normalized frequency-vector estimator
 
