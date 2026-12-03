@@ -10228,3 +10228,31 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24765468](https://doi.org/10.5281/zenodo.24765468)
 - [Bernoulli local limits for uniform translational tiles in every dimension.pdf](papers/s6-b2-tile-bernoulli-local-limit/v1.0/Bernoulli%20local%20limits%20for%20uniform%20translational%20tiles%20in%20every%20dimension.pdf)
+
+## Rational copyless cost-register automata are not closed under reversal
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765522](https://doi.org/10.5281/zenodo.24765522)
+- [Rational copyless cost-register automata are not closed under reversal.pdf](papers/s6-b2-rp-1760/v1.0/Rational%20copyless%20cost-register%20automata%20are%20not%20closed%20under%20reversal.pdf)
+
+## An unbounded planar set with deficient pinned distance dimension at every pin
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765524](https://doi.org/10.5281/zenodo.24765524)
+- [An unbounded planar set with deficient pinned distance dimension at every pin.pdf](papers/s6-b2-rp-1900/v1.0/An%20unbounded%20planar%20set%20with%20deficient%20pinned%20distance%20dimension%20at%20every%20pin.pdf)
+
+## Binary-search-tree orders can have unbounded backward cliques
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765526](https://doi.org/10.5281/zenodo.24765526)
+- [Binary-search-tree orders can have unbounded backward cliques.pdf](papers/s6-b2-rp-1584/v1.0/Binary-search-tree%20orders%20can%20have%20unbounded%20backward%20cliques.pdf)
+
+## A geodesic metric space with a free space that is not weakly almost square
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765528](https://doi.org/10.5281/zenodo.24765528)
+- [A geodesic metric space with a free space that is not weakly almost square.pdf](papers/s6-b2-rp-2103/v1.0/A%20geodesic%20metric%20space%20with%20a%20free%20space%20that%20is%20not%20weakly%20almost%20square.pdf)
