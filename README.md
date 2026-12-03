@@ -10382,3 +10382,304 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24765780](https://doi.org/10.5281/zenodo.24765780)
 - [Capacity equal to prior dimension does not guarantee identifiable or convex distance recovery.pdf](papers/s6-i1230-original-28257/v1.0/Capacity%20equal%20to%20prior%20dimension%20does%20not%20guarantee%20identifiable%20or%20convex%20distance%20recovery.pdf)
+
+## A row-allowable counterexample to Păun’s partition converse
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765938](https://doi.org/10.5281/zenodo.24765938)
+- [A row-allowable counterexample to Păun’s partition converse.pdf](papers/s6-i1230-original-28538/v1.0/A%20row-allowable%20counterexample%20to%20P%C4%83un%E2%80%99s%20partition%20converse.pdf)
+
+## Vacuum obstruction to Simmons’s sliding conditional reference observable
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765940](https://doi.org/10.5281/zenodo.24765940)
+- [Vacuum obstruction to Simmons’s sliding conditional reference observable.pdf](papers/s6-i1230-original-28559/v1.0/Vacuum%20obstruction%20to%20Simmons%E2%80%99s%20sliding%20conditional%20reference%20observable.pdf)
+
+## Strict size monotonicity at fixed Archimedean complexity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765942](https://doi.org/10.5281/zenodo.24765942)
+- [Strict size monotonicity at fixed Archimedean complexity.pdf](papers/s6-i1230-original-28600/v1.0/Strict%20size%20monotonicity%20at%20fixed%20Archimedean%20complexity.pdf)
+
+## A proper automaton monolith excludes simple augmentation algebra
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765944](https://doi.org/10.5281/zenodo.24765944)
+- [A proper automaton monolith excludes simple augmentation algebra.pdf](papers/s6-i1230-original-28627/v1.0/A%20proper%20automaton%20monolith%20excludes%20simple%20augmentation%20algebra.pdf)
+
+## Exact equality cases for the planar signed distance energy perimeter bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765946](https://doi.org/10.5281/zenodo.24765946)
+- [Exact equality cases for the planar signed distance energy perimeter bound.pdf](papers/s6-i1230-original-28643/v1.0/Exact%20equality%20cases%20for%20the%20planar%20signed%20distance%20energy%20perimeter%20bound.pdf)
+
+## The sharp terminal-information recovery law with exact lower fields
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765950](https://doi.org/10.5281/zenodo.24765950)
+- [The sharp terminal-information recovery law with exact lower fields.pdf](papers/s6-i1230-original-28662/v1.0/The%20sharp%20terminal-information%20recovery%20law%20with%20exact%20lower%20fields.pdf)
+
+## Finite-energy bosonic key-selectable sensing
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765954](https://doi.org/10.5281/zenodo.24765954)
+- [Finite-energy bosonic key-selectable sensing.pdf](papers/s6-i1230-original-28705/v1.0/Finite-energy%20bosonic%20key-selectable%20sensing.pdf)
+
+## Global resolvent comparison and unbounded peaks in star wave–heat networks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765958](https://doi.org/10.5281/zenodo.24765958)
+- [Global resolvent comparison and unbounded peaks in star wave–heat networks.pdf](papers/s6-i1230-star-wave-heat-resolvent/v1.0/Global%20resolvent%20comparison%20and%20unbounded%20peaks%20in%20star%20wave%E2%80%93heat%20networks.pdf)
+
+## Divisibility-chain positivity does not ensure a covariance field
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765960](https://doi.org/10.5281/zenodo.24765960)
+- [Divisibility-chain positivity does not ensure a covariance field.pdf](papers/s6-i1230-original-28759/v1.0/Divisibility-chain%20positivity%20does%20not%20ensure%20a%20covariance%20field.pdf)
+
+## A cyclic quadrangulation without a common perpendicular-foot point
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765963](https://doi.org/10.5281/zenodo.24765963)
+- [A cyclic quadrangulation without a common perpendicular-foot point.pdf](papers/s6-i1230-original-28816/v1.0/A%20cyclic%20quadrangulation%20without%20a%20common%20perpendicular-foot%20point.pdf)
+
+## Every graph in Rodado’s chord-insertion class has a bridge-free face
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765966](https://doi.org/10.5281/zenodo.24765966)
+- [Every graph in Rodado’s chord-insertion class has a bridge-free face.pdf](papers/s6-i1230-original-28841/v1.0/Every%20graph%20in%20Rodado%E2%80%99s%20chord-insertion%20class%20has%20a%20bridge-free%20face.pdf)
+
+## The parameter Green gradient underestimates distance near the real Mandelbar arc
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765969](https://doi.org/10.5281/zenodo.24765969)
+- [The parameter Green gradient underestimates distance near the real Mandelbar arc.pdf](papers/s6-i1230-original-28840/v1.0/The%20parameter%20Green%20gradient%20underestimates%20distance%20near%20the%20real%20Mandelbar%20arc.pdf)
+
+## Exact number-conserving nonlocal stabiliser fidelity for unequal fermionic pairs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765971](https://doi.org/10.5281/zenodo.24765971)
+- [Exact number-conserving nonlocal stabiliser fidelity for unequal fermionic pairs.pdf](papers/s6-i1230-original-28284/v1.0/Exact%20number-conserving%20nonlocal%20stabiliser%20fidelity%20for%20unequal%20fermionic%20pairs.pdf)
+
+## The compact g2 classical-systole cap equals four
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765973](https://doi.org/10.5281/zenodo.24765973)
+- [The compact g2 classical-systole cap equals four.pdf](papers/s6-i1230-original-28587/v1.0/The%20compact%20g2%20classical-systole%20cap%20equals%20four.pdf)
+
+## An entire irreducible-mode bosonic sector exceeds its classical distance
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765977](https://doi.org/10.5281/zenodo.24765977)
+- [An entire irreducible-mode bosonic sector exceeds its classical distance.pdf](papers/s6-i1230-original-28606/v1.0/An%20entire%20irreducible-mode%20bosonic%20sector%20exceeds%20its%20classical%20distance.pdf)
+
+## Three-bit entropy bound for both deformed ququart triples
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765979](https://doi.org/10.5281/zenodo.24765979)
+- [Three-bit entropy bound for both deformed ququart triples.pdf](papers/s6-i1230-original-28732/v1.0/Three-bit%20entropy%20bound%20for%20both%20deformed%20ququart%20triples.pdf)
+
+## Microcanonical critical energy of the permutation-invariant matrix oscillator
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765981](https://doi.org/10.5281/zenodo.24765981)
+- [Microcanonical critical energy of the permutation-invariant matrix oscillator.pdf](papers/s6-i1230-original-12965/v1.0/Microcanonical%20critical%20energy%20of%20the%20permutation-invariant%20matrix%20oscillator.pdf)
+
+## A finite semiring with an invertible module of different cardinality
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765985](https://doi.org/10.5281/zenodo.24765985)
+- [A finite semiring with an invertible module of different cardinality.pdf](papers/s6-bnd-explicit-semiring-picard/v1.0/A%20finite%20semiring%20with%20an%20invertible%20module%20of%20different%20cardinality.pdf)
+
+## A corrected recurrence and generating function for A395454
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765987](https://doi.org/10.5281/zenodo.24765987)
+- [A corrected recurrence and generating function for A395454.pdf](papers/s6-bnd-a395454-recurrence/v1.0/A%20corrected%20recurrence%20and%20generating%20function%20for%20A395454.pdf)
+
+## Trace torsion obstructs lifting symmetry of a finite free algebra
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765989](https://doi.org/10.5281/zenodo.24765989)
+- [Trace torsion obstructs lifting symmetry of a finite free algebra.pdf](papers/s6-bnd-trace-torsion-symmetry/v1.0/Trace%20torsion%20obstructs%20lifting%20symmetry%20of%20a%20finite%20free%20algebra.pdf)
+
+## The logarithmic and constant terms in the mean number of nested-cycle components
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765991](https://doi.org/10.5281/zenodo.24765991)
+- [The logarithmic and constant terms in the mean number of nested-cycle components.pdf](papers/s6-bnd-nested-cycle-mean/v1.0/The%20logarithmic%20and%20constant%20terms%20in%20the%20mean%20number%20of%20nested-cycle%20components.pdf)
+
+## A parity-sensitive cutofffor negative Reeve coefficients
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765995](https://doi.org/10.5281/zenodo.24765995)
+- [A parity-sensitive cutofffor negative Reeve coefficients.pdf](papers/s6-bnd-reeve-parity-cutoff/v1.0/A%20parity-sensitive%20cutofffor%20negative%20Reeve%20coefficients.pdf)
+
+## Finite simplicial Hodge twins with different integral homology
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766000](https://doi.org/10.5281/zenodo.24766000)
+- [Finite simplicial Hodge twins with different integral homology.pdf](papers/s6-bnd-explicit-hodge-twins/v1.0/Finite%20simplicial%20Hodge%20twins%20with%20different%20integral%20homology.pdf)
+
+## Exact strip recurrences under the square-diameter-one constraint
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766002](https://doi.org/10.5281/zenodo.24766002)
+- [Exact strip recurrences under the square-diameter-one constraint.pdf](papers/s6-hardin-square-diameter/v1.0/Exact%20strip%20recurrences%20under%20the%20square-diameter-one%20constraint.pdf)
+
+## A logarithmic large deviation principle for a permutation class of exponential growth
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766004](https://doi.org/10.5281/zenodo.24766004)
+- [A logarithmic large deviation principle for a permutation class of exponential growth.pdf](papers/s6-r5-original-26981/v1.0/A%20logarithmic%20large%20deviation%20principle%20for%20a%20permutation%20class%20of%20exponential%20growth.pdf)
+
+## Exact dominant-pole formula for Van Nimwegen’s reverse pair
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766006](https://doi.org/10.5281/zenodo.24766006)
+- [Exact dominant-pole formula for Van Nimwegen’s reverse pair.pdf](papers/s6-r2-original-26995/v1.0/Exact%20dominant-pole%20formula%20for%20Van%20Nimwegen%E2%80%99s%20reverse%20pair.pdf)
+
+## Ordered edge reflections, tournament components and terminal obstructions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766009](https://doi.org/10.5281/zenodo.24766009)
+- [Ordered edge reflections, tournament components and terminal obstructions.pdf](papers/s6-r2-original-27012/v1.0/Ordered%20edge%20reflections%2C%20tournament%20components%20and%20terminal%20obstructions.pdf)
+
+## The Cat♯carrier functor does not preserve monomorphisms
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766013](https://doi.org/10.5281/zenodo.24766013)
+- [The Cat♯carrier functor does not preserve monomorphisms.pdf](papers/s6-r5-original-23570/v1.0/The%20Cat%E2%99%AFcarrier%20functor%20does%20not%20preserve%20monomorphisms.pdf)
+
+## Every positive diffusion yields growing modes in the Bastin–Coron–Hayat comparison system
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766017](https://doi.org/10.5281/zenodo.24766017)
+- [Every positive diffusion yields growing modes in the Bastin–Coron–Hayat comparison system.pdf](papers/s6-r2-original-21683/v1.0/Every%20positive%20diffusion%20yields%20growing%20modes%20in%20the%20Bastin%E2%80%93Coron%E2%80%93Hayat%20comparison%20system.pdf)
+
+## Noncongruent embedded spheres with identical Gauss data
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766022](https://doi.org/10.5281/zenodo.24766022)
+- [Noncongruent embedded spheres with identical Gauss data.pdf](papers/s6-r2-original-23348/v1.0/Noncongruent%20embedded%20spheres%20with%20identical%20Gauss%20data.pdf)
+
+## Closed-ball endpoint of the De Pascale–Pinheiro collision bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766026](https://doi.org/10.5281/zenodo.24766026)
+- [Closed-ball endpoint of the De Pascale–Pinheiro collision bound.pdf](papers/s6-r2-original-21695/v1.0/Closed-ball%20endpoint%20of%20the%20De%20Pascale%E2%80%93Pinheiro%20collision%20bound.pdf)
+
+## The concave envelope gives the exact monomial convexification error
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766029](https://doi.org/10.5281/zenodo.24766029)
+- [The concave envelope gives the exact monomial convexification error.pdf](papers/s6-r2-original-21852/v1.0/The%20concave%20envelope%20gives%20the%20exact%20monomial%20convexification%20error.pdf)
+
+## No uniform feedback stabilization for the boundary heat-to-wave cascade
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766032](https://doi.org/10.5281/zenodo.24766032)
+- [No uniform feedback stabilization for the boundary heat-to-wave cascade.pdf](papers/s6-r2-original-21727/v1.0/No%20uniform%20feedback%20stabilization%20for%20the%20boundary%20heat-to-wave%20cascade.pdf)
+
+## A rational obstruction to three-step unit conjugate-gradient termination
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766036](https://doi.org/10.5281/zenodo.24766036)
+- [A rational obstruction to three-step unit conjugate-gradient termination.pdf](papers/s6-r2-original-21803/v1.0/A%20rational%20obstruction%20to%20three-step%20unit%20conjugate-gradient%20termination.pdf)
+
+## Prescribing the first arrival at an iso-rigid compact metric space
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766038](https://doi.org/10.5281/zenodo.24766038)
+- [Prescribing the first arrival at an iso-rigid compact metric space.pdf](papers/s6-r2-original-23744/v1.0/Prescribing%20the%20first%20arrival%20at%20an%20iso-rigid%20compact%20metric%20space.pdf)
+
+## Finite-presentable ACC implies filtered colimit elimination
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766042](https://doi.org/10.5281/zenodo.24766042)
+- [Finite-presentable ACC implies filtered colimit elimination.pdf](papers/s6-r5-original-23664/v1.0/Finite-presentable%20ACC%20implies%20filtered%20colimit%20elimination.pdf)
+
+## A locally finitely presentable category with FP ACC and without global ACC
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766044](https://doi.org/10.5281/zenodo.24766044)
+- [A locally finitely presentable category with FP ACC and without global ACC.pdf](papers/s6-r5-original-27028/v1.0/A%20locally%20finitely%20presentable%20category%20with%20FP%20ACC%20and%20without%20global%20ACC.pdf)
+
+## A pre-regular real mixed lattice vector space whose specific cone fails quasi-regularity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766046](https://doi.org/10.5281/zenodo.24766046)
+- [A pre-regular real mixed lattice vector space whose specific cone fails quasi-regularity.pdf](papers/s6-r2-original-2082/v1.0/A%20pre-regular%20real%20mixed%20lattice%20vector%20space%20whose%20specific%20cone%20fails%20quasi-regularity.pdf)
+
+## Strict separation from the convex Makai constant by a shallow slit array
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766052](https://doi.org/10.5281/zenodo.24766052)
+- [Strict separation from the convex Makai constant by a shallow slit array.pdf](papers/s6-r2-original-23737/v1.0/Strict%20separation%20from%20the%20convex%20Makai%20constant%20by%20a%20shallow%20slit%20array.pdf)
+
+## The calibrated weighted-shift tail condition is not necessary
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766054](https://doi.org/10.5281/zenodo.24766054)
+- [The calibrated weighted-shift tail condition is not necessary.pdf](papers/s6-r5-original-2148/v1.0/The%20calibrated%20weighted-shift%20tail%20condition%20is%20not%20necessary.pdf)
+
+## Finite polynomial moments do not give the parametric empirical EOT rate
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766056](https://doi.org/10.5281/zenodo.24766056)
+- [Finite polynomial moments do not give the parametric empirical EOT rate.pdf](papers/s6-r2-original-11673/v1.0/Finite%20polynomial%20moments%20do%20not%20give%20the%20parametric%20empirical%20EOT%20rate.pdf)
+
+## The exact spectrum of the Hermite–Galerkin recursion matrix
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766060](https://doi.org/10.5281/zenodo.24766060)
+- [The exact spectrum of the Hermite–Galerkin recursion matrix.pdf](papers/s6-i1230-original-21891/v1.0/The%20exact%20spectrum%20of%20the%20Hermite%E2%80%93Galerkin%20recursion%20matrix.pdf)
+
+## Exact Dawson amplitude for the Toeplitz hafnian of A356481
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766062](https://doi.org/10.5281/zenodo.24766062)
+- [Exact Dawson amplitude for the Toeplitz hafnian of A356481.pdf](papers/s6-i1230-original-28378/v1.0/Exact%20Dawson%20amplitude%20for%20the%20Toeplitz%20hafnian%20of%20A356481.pdf)
