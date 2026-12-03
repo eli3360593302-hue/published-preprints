@@ -12767,3 +12767,164 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24767538](https://doi.org/10.5281/zenodo.24767538)
 - [The Least Invariant Radius for Weighted L∞ Contractivity.pdf](papers/abc-p-29361/v1.0/The%20Least%20Invariant%20Radius%20for%20Weighted%20L%E2%88%9E%20Contractivity.pdf)
+
+## An External Tangent Disk Rules Out Frequent Taylor Universality
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767605](https://doi.org/10.5281/zenodo.24767605)
+- [An External Tangent Disk Rules Out Frequent Taylor Universality.pdf](papers/abc-p-2040/v1.0/An%20External%20Tangent%20Disk%20Rules%20Out%20Frequent%20Taylor%20Universality.pdf)
+
+## Failure of weak mixing under one-sided Birkhoff divergence for Hardy adjoint products
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767607](https://doi.org/10.5281/zenodo.24767607)
+- [Failure of weak mixing under one-sided Birkhoff divergence for Hardy adjoint products.pdf](papers/abc-p-29130/v1.0/Failure%20of%20weak%20mixing%20under%20one-sided%20Birkhoff%20divergence%20for%20Hardy%20adjoint%20products.pdf)
+
+## A polynomial-size exact transition record for finite-chain triangular norms
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767611](https://doi.org/10.5281/zenodo.24767611)
+- [A polynomial-size exact transition record for finite-chain triangular norms.pdf](papers/abc-p-29773/v1.0/A%20polynomial-size%20exact%20transition%20record%20for%20finite-chain%20triangular%20norms.pdf)
+
+## Exact Quadratic Logarithmic Growth of Finite-Chain Triangular Norms
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767617](https://doi.org/10.5281/zenodo.24767617)
+- [Exact Quadratic Logarithmic Growth of Finite-Chain Triangular Norms.pdf](papers/abc-p-29793/v1.0/Exact%20Quadratic%20Logarithmic%20Growth%20of%20Finite-Chain%20Triangular%20Norms.pdf)
+
+## Square-root instability of a multiplier map under strict complementarity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767619](https://doi.org/10.5281/zenodo.24767619)
+- [Square-root instability of a multiplier map under strict complementarity.pdf](papers/abc-p-21682/v1.0/Square-root%20instability%20of%20a%20multiplier%20map%20under%20strict%20complementarity.pdf)
+
+## Countable slice determination of centers under unconditional Schauder decompositions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767621](https://doi.org/10.5281/zenodo.24767621)
+- [Countable slice determination of centers under unconditional Schauder decompositions.pdf](papers/abc-p-2031/v1.0/Countable%20slice%20determination%20of%20centers%20under%20unconditional%20Schauder%20decompositions.pdf)
+
+## A missing point in cutting designs with constant hyperplane intersection sums
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767623](https://doi.org/10.5281/zenodo.24767623)
+- [A missing point in cutting designs with constant hyperplane intersection sums.pdf](papers/abc-p-29646/v1.0/A%20missing%20point%20in%20cutting%20designs%20with%20constant%20hyperplane%20intersection%20sums.pdf)
+
+## Three-edge colourings and the cylinder Casimir term at the three-state G2 web endpoint
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767625](https://doi.org/10.5281/zenodo.24767625)
+- [Three-edge colourings and the cylinder Casimir term at the three-state G2 web endpoint.pdf](papers/abc-p-21055/v1.0/Three-edge%20colourings%20and%20the%20cylinder%20Casimir%20term%20at%20the%20three-state%20G2%20web%20endpoint.pdf)
+
+## A closed hypercyclic algebra for a translation–differentiation operator
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767629](https://doi.org/10.5281/zenodo.24767629)
+- [A closed hypercyclic algebra for a translation–differentiation operator.pdf](papers/abc-p-2135/v1.0/A%20closed%20hypercyclic%20algebra%20for%20a%20translation%E2%80%93differentiation%20operator.pdf)
+
+## A Gabor orthonormal basis with a non-tiling indicator window of twelve unit squares
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767635](https://doi.org/10.5281/zenodo.24767635)
+- [A Gabor orthonormal basis with a non-tiling indicator window of twelve unit squares.pdf](papers/abc-p-3124/v1.0/A%20Gabor%20orthonormal%20basis%20with%20a%20non-tiling%20indicator%20window%20of%20twelve%20unit%20squares.pdf)
+
+## A hereditarily frequently hypercyclic operator with only the zero periodic point
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767639](https://doi.org/10.5281/zenodo.24767639)
+- [A hereditarily frequently hypercyclic operator with only the zero periodic point.pdf](papers/abc-p-2133/v1.0/A%20hereditarily%20frequently%20hypercyclic%20operator%20with%20only%20the%20zero%20periodic%20point.pdf)
+
+## Logarithmic losses at the sharp power exponent for strongly Kreiss bounded operators
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767643](https://doi.org/10.5281/zenodo.24767643)
+- [Logarithmic losses at the sharp power exponent for strongly Kreiss bounded operators.pdf](papers/abc-p-29219/v1.0/Logarithmic%20losses%20at%20the%20sharp%20power%20exponent%20for%20strongly%20Kreiss%20bounded%20operators.pdf)
+
+## Semiring Certificates for Monus Embeddability and the Flat Group Classification
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767655](https://doi.org/10.5281/zenodo.24767655)
+- [Semiring Certificates for Monus Embeddability and the Flat Group Classification.pdf](papers/abc-p-2413/v1.0/Semiring%20Certificates%20for%20Monus%20Embeddability%20and%20the%20Flat%20Group%20Classification.pdf)
+
+## The optimal dimension exponent for strongly Kreiss bounded operators
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767659](https://doi.org/10.5281/zenodo.24767659)
+- [The optimal dimension exponent for strongly Kreiss bounded operators.pdf](papers/abc-p-29126/v1.0/The%20optimal%20dimension%20exponent%20for%20strongly%20Kreiss%20bounded%20operators.pdf)
+
+## A rank-constrained formula and common-factor witnesses for finite-ancilla spectral radii
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767661](https://doi.org/10.5281/zenodo.24767661)
+- [A rank-constrained formula and common-factor witnesses for finite-ancilla spectral radii.pdf](papers/abc-p-29137/v1.0/A%20rank-constrained%20formula%20and%20common-factor%20witnesses%20for%20finite-ancilla%20spectral%20radii.pdf)
+
+## When are commutators of contractions dense in the traceless radius-two ball?
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767663](https://doi.org/10.5281/zenodo.24767663)
+- [When are commutators of contractions dense in the traceless radius-two ball.pdf](papers/abc-p-29465/v1.0/When%20are%20commutators%20of%20contractions%20dense%20in%20the%20traceless%20radius-two%20ball.pdf)
+
+## A fixed-weight counterexample to Miyadera’s eventual answer-key conjecture
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767665](https://doi.org/10.5281/zenodo.24767665)
+- [A fixed-weight counterexample to Miyadera’s eventual answer-key conjecture.pdf](papers/abc-p-28961/v1.0/A%20fixed-weight%20counterexample%20to%20Miyadera%E2%80%99s%20eventual%20answer-key%20conjecture.pdf)
+
+## The normalized recurrence index of a uniform double-occurrence word tends to one
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767667](https://doi.org/10.5281/zenodo.24767667)
+- [The normalized recurrence index of a uniform double-occurrence word tends to one.pdf](papers/abc-p-28967/v1.0/The%20normalized%20recurrence%20index%20of%20a%20uniform%20double-occurrence%20word%20tends%20to%20one.pdf)
+
+## Bipartiteness of projected binomial relations over residue rings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767669](https://doi.org/10.5281/zenodo.24767669)
+- [Bipartiteness of projected binomial relations over residue rings.pdf](papers/abc-p-29041/v1.0/Bipartiteness%20of%20projected%20binomial%20relations%20over%20residue%20rings.pdf)
+
+## Uniform bounds for primitive sawtooth profiles and a fixed-base counterexample
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767671](https://doi.org/10.5281/zenodo.24767671)
+- [Uniform bounds for primitive sawtooth profiles and a fixed-base counterexample.pdf](papers/abc-p-29057/v1.0/Uniform%20bounds%20for%20primitive%20sawtooth%20profiles%20and%20a%20fixed-base%20counterexample.pdf)
+
+## Phase Stabilization and Toroidal Separation on a Given Sequence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767673](https://doi.org/10.5281/zenodo.24767673)
+- [Phase Stabilization and Toroidal Separation on a Given Sequence.pdf](papers/abc-p-29354/v1.0/Phase%20Stabilization%20and%20Toroidal%20Separation%20on%20a%20Given%20Sequence.pdf)
+
+## Local odd-hole witnesses in five-vertex-connected planar graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767675](https://doi.org/10.5281/zenodo.24767675)
+- [Local odd-hole witnesses in five-vertex-connected planar graphs.pdf](papers/abc-p-29375/v1.0/Local%20odd-hole%20witnesses%20in%20five-vertex-connected%20planar%20graphs.pdf)
+
+## Exact probabilities and a sharp threshold for dice rolls to form a graph degree sequence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767679](https://doi.org/10.5281/zenodo.24767679)
+- [Exact probabilities and a sharp threshold for dice rolls to form a graph degree sequence.pdf](papers/abc-p-29518/v1.0/Exact%20probabilities%20and%20a%20sharp%20threshold%20for%20dice%20rolls%20to%20form%20a%20graph%20degree%20sequence.pdf)
