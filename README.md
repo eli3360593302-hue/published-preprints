@@ -12151,3 +12151,185 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24766916](https://doi.org/10.5281/zenodo.24766916)
 - [One-cycle convergence of inconsistent alternating projections without subtransversality.pdf](papers/s6-r5-original-21827/v1.0/One-cycle%20convergence%20of%20inconsistent%20alternating%20projections%20without%20subtransversality.pdf)
+
+## Two-period equality characterizes frequency-independence in Kelly betting
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767014](https://doi.org/10.5281/zenodo.24767014)
+- [Two-period equality characterizes frequency-independence in Kelly betting.pdf](papers/s6-r5-original-21865/v1.0/Two-period%20equality%20characterizes%20frequency-independence%20in%20Kelly%20betting.pdf)
+
+## Exact rotation-twisted capacity of the real bidisc
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767016](https://doi.org/10.5281/zenodo.24767016)
+- [Exact rotation-twisted capacity of the real bidisc.pdf](papers/s6-r5-original-22092/v1.0/Exact%20rotation-twisted%20capacity%20of%20the%20real%20bidisc.pdf)
+
+## Integral Mackey K-theory does not have the proposed Weyl-group splitting
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767018](https://doi.org/10.5281/zenodo.24767018)
+- [Integral Mackey K-theory does not have the proposed Weyl-group splitting.pdf](papers/s6-r5-original-22239/v1.0/Integral%20Mackey%20K-theory%20does%20not%20have%20the%20proposed%20Weyl-group%20splitting.pdf)
+
+## Sign of the odd Cartan map on the two-tensor weight
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767020](https://doi.org/10.5281/zenodo.24767020)
+- [Sign of the odd Cartan map on the two-tensor weight.pdf](papers/s6-r5-original-23155/v1.0/Sign%20of%20the%20odd%20Cartan%20map%20on%20the%20two-tensor%20weight.pdf)
+
+## The stated weak bimonoid equations do not present FinCorel◦
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767022](https://doi.org/10.5281/zenodo.24767022)
+- [The stated weak bimonoid equations do not present FinCorel◦.pdf](papers/s6-r5-original-23613/v1.0/The%20stated%20weak%20bimonoid%20equations%20do%20not%20present%20FinCorel%E2%97%A6.pdf)
+
+## Both second factors give the same Cp-Tambara K-theory away from p
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767024](https://doi.org/10.5281/zenodo.24767024)
+- [Both second factors give the same Cp-Tambara K-theory away from p.pdf](papers/s6-r5-original-23622/v1.0/Both%20second%20factors%20give%20the%20same%20Cp-Tambara%20K-theory%20away%20from%20p.pdf)
+
+## The asymptotically typical Kuratowski local collapse is type 57
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767028](https://doi.org/10.5281/zenodo.24767028)
+- [The asymptotically typical Kuratowski local collapse is type 57.pdf](papers/s6-r5-original-23706/v1.0/The%20asymptotically%20typical%20Kuratowski%20local%20collapse%20is%20type%2057.pdf)
+
+## A nonzero kernel of the stabilizer boundary-to-bulk charge map
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767031](https://doi.org/10.5281/zenodo.24767031)
+- [A nonzero kernel of the stabilizer boundary-to-bulk charge map.pdf](papers/s6-r5-original-26916/v1.0/A%20nonzero%20kernel%20of%20the%20stabilizer%20boundary-to-bulk%20charge%20map.pdf)
+
+## All-order asymptotics for bidirectionally confined lattice walks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767033](https://doi.org/10.5281/zenodo.24767033)
+- [All-order asymptotics for bidirectionally confined lattice walks.pdf](papers/s6-r5-original-27059/v1.0/All-order%20asymptotics%20for%20bidirectionally%20confined%20lattice%20walks.pdf)
+
+## A combinatorial bijection between primitive Cayley derivatives and pairs of Cayley words
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767035](https://doi.org/10.5281/zenodo.24767035)
+- [A combinatorial bijection between primitive Cayley derivatives and pairs of Cayley words.pdf](papers/s6-r5-original-27125/v1.0/A%20combinatorial%20bijection%20between%20primitive%20Cayley%20derivatives%20and%20pairs%20of%20Cayley%20words.pdf)
+
+## A size-preserving injection from almost-321 to almost-231 avoiders
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767037](https://doi.org/10.5281/zenodo.24767037)
+- [A size-preserving injection from almost-321 to almost-231 avoiders.pdf](papers/s6-r5-original-27135/v1.0/A%20size-preserving%20injection%20from%20almost-321%20to%20almost-231%20avoiders.pdf)
+
+## The total Weierstrass weight of a complete graph
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767040](https://doi.org/10.5281/zenodo.24767040)
+- [The total Weierstrass weight of a complete graph.pdf](papers/s6-r5-original-27246/v1.0/The%20total%20Weierstrass%20weight%20of%20a%20complete%20graph.pdf)
+
+## The exact alphabet size for the prescribed greedy permutation cycle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767042](https://doi.org/10.5281/zenodo.24767042)
+- [The exact alphabet size for the prescribed greedy permutation cycle.pdf](papers/s6-r5-original-27350/v1.0/The%20exact%20alphabet%20size%20for%20the%20prescribed%20greedy%20permutation%20cycle.pdf)
+
+## Alternating extreme extensions can produce a genuine universal cycle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767044](https://doi.org/10.5281/zenodo.24767044)
+- [Alternating extreme extensions can produce a genuine universal cycle.pdf](papers/s6-r5-original-27365/v1.0/Alternating%20extreme%20extensions%20can%20produce%20a%20genuine%20universal%20cycle.pdf)
+
+## Spherical-shell local-time large deviations under complete and partial resetting
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767046](https://doi.org/10.5281/zenodo.24767046)
+- [Spherical-shell local-time large deviations under complete and partial resetting.pdf](papers/s6-r5-original-27369/v1.0/Spherical-shell%20local-time%20large%20deviations%20under%20complete%20and%20partial%20resetting.pdf)
+
+## The first width at which permutation overlap cycles can fail to lift
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767050](https://doi.org/10.5281/zenodo.24767050)
+- [The first width at which permutation overlap cycles can fail to lift.pdf](papers/s6-r5-original-27372/v1.0/The%20first%20width%20at%20which%20permutation%20overlap%20cycles%20can%20fail%20to%20lift.pdf)
+
+## A convex combination of slices containing a ccs ∆-point has maximal Kuratowski measure
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767052](https://doi.org/10.5281/zenodo.24767052)
+- [A convex combination of slices containing a ccs ∆-point has maximal Kuratowski measure.pdf](papers/s6-r5-original-27546/v1.0/A%20convex%20combination%20of%20slices%20containing%20a%20ccs%20%E2%88%86-point%20has%20maximal%20Kuratowski%20measure.pdf)
+
+## Reset-rate selectivity and relative conditional times for heterogeneous reactive walls
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767054](https://doi.org/10.5281/zenodo.24767054)
+- [Reset-rate selectivity and relative conditional times for heterogeneous reactive walls.pdf](papers/s6-r5-original-27573/v1.0/Reset-rate%20selectivity%20and%20relative%20conditional%20times%20for%20heterogeneous%20reactive%20walls.pdf)
+
+## Counterexample to a spin-independent coupling bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767056](https://doi.org/10.5281/zenodo.24767056)
+- [Counterexample to a spin-independent coupling bound.pdf](papers/s6-r5-original-3241/v1.0/Counterexample%20to%20a%20spin-independent%20coupling%20bound.pdf)
+
+## The predicted winding-cubic windows are empty on a legal sequence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767058](https://doi.org/10.5281/zenodo.24767058)
+- [The predicted winding-cubic windows are empty on a legal sequence.pdf](papers/s6-r5-original-5082/v1.0/The%20predicted%20winding-cubic%20windows%20are%20empty%20on%20a%20legal%20sequence.pdf)
+
+## A nonzero fifth-order discrepancy in the Alexandrov–Bendriss generating function
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767062](https://doi.org/10.5281/zenodo.24767062)
+- [A nonzero fifth-order discrepancy in the Alexandrov–Bendriss generating function.pdf](papers/s6-r5-original-9895/v1.0/A%20nonzero%20fifth-order%20discrepancy%20in%20the%20Alexandrov%E2%80%93Bendriss%20generating%20function.pdf)
+
+## The complexity of the extreme-direction problem for square binary data
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767064](https://doi.org/10.5281/zenodo.24767064)
+- [The complexity of the extreme-direction problem for square binary data.pdf](papers/s6-r6-binary-sperner/v1.0/The%20complexity%20of%20the%20extreme-direction%20problem%20for%20square%20binary%20data.pdf)
+
+## Maximal central sections of the three-dimensional elliptope
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767066](https://doi.org/10.5281/zenodo.24767066)
+- [Maximal central sections of the three-dimensional elliptope.pdf](papers/s6-r6-elliptope-slices/v1.0/Maximal%20central%20sections%20of%20the%20three-dimensional%20elliptope.pdf)
+
+## Eighteen points are needed to realize all 70 Kuratowski boundary patterns
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767070](https://doi.org/10.5281/zenodo.24767070)
+- [Eighteen points are needed to realize all 70 Kuratowski boundary patterns.pdf](papers/s6-r6-kuratowski-minimum/v1.0/Eighteen%20points%20are%20needed%20to%20realize%20all%2070%20Kuratowski%20boundary%20patterns.pdf)
+
+## A sharp degree–radius bound for rational proper maps of spherical annuli
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767073](https://doi.org/10.5281/zenodo.24767073)
+- [A sharp degree–radius bound for rational proper maps of spherical annuli.pdf](papers/s6-spherical-annulus-degree-radius/v1.0/A%20sharp%20degree%E2%80%93radius%20bound%20for%20rational%20proper%20maps%20of%20spherical%20annuli.pdf)
+
+## Sharp sum-of-squares rank under independent S3 symmetries
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767075](https://doi.org/10.5281/zenodo.24767075)
+- [Sharp sum-of-squares rank under independent S3 symmetries.pdf](papers/s6-symmetric-biquadratic-sos/v1.0/Sharp%20sum-of-squares%20rank%20under%20independent%20S3%20symmetries.pdf)
