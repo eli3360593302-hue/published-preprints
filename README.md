@@ -10690,3 +10690,24 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24765772](https://doi.org/10.5281/zenodo.24765772)
 - [All equality intervals in the ternary Delange midpoint inequality.pdf](papers/s6-b2-rp-27753/v1.0/All%20equality%20intervals%20in%20the%20ternary%20Delange%20midpoint%20inequality.pdf)
+
+## Exact global minimum at the two-fifths rectangular-worm junction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766213](https://doi.org/10.5281/zenodo.24766213)
+- [Exact global minimum at the two-fifths rectangular-worm junction.pdf](papers/s6-i1230-original-28736/v1.0/Exact%20global%20minimum%20at%20the%20two-fifths%20rectangular-worm%20junction.pdf)
+
+## Strong-resolvent limits for α above one
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766217](https://doi.org/10.5281/zenodo.24766217)
+- [Strong-resolvent limits for α above one.pdf](papers/s6-i1230-original-28693/v1.0/Strong-resolvent%20limits%20for%20%CE%B1%20above%20one.pdf)
+
+## A coordinate proof of the quadratic invariant-subspace obstruction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766219](https://doi.org/10.5281/zenodo.24766219)
+- [A coordinate proof of the quadratic invariant-subspace obstruction.pdf](papers/s6-bnd-projective-plane-invariance/v1.0/A%20coordinate%20proof%20of%20the%20quadratic%20invariant-subspace%20obstruction.pdf)
