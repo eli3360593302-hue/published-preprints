@@ -13691,3 +13691,164 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24777152](https://doi.org/10.5281/zenodo.24777152)
 - [Bar compatibility without rigidity in perfect categories.pdf](papers/s6-r5-original-23653/v1.0/Bar%20compatibility%20without%20rigidity%20in%20perfect%20categories.pdf)
+
+## Minimax KL approximation and Rauh’s Conjecture 5.4
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777358](https://doi.org/10.5281/zenodo.24777358)
+- [Minimax KL approximation and Rauh’s Conjecture 5.4.pdf](papers/s6-r5-original-1758/v1.0/Minimax%20KL%20approximation%20and%20Rauh%E2%80%99s%20Conjecture%205.4.pdf)
+
+## Sharp polynomial tails of the multivariate vanilla EnKBF stationary covariance
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777362](https://doi.org/10.5281/zenodo.24777362)
+- [Sharp polynomial tails of the multivariate vanilla EnKBF stationary covariance.pdf](papers/s6-i1230-original-28202/v1.0/Sharp%20polynomial%20tails%20of%20the%20multivariate%20vanilla%20EnKBF%20stationary%20covariance.pdf)
+
+## A strict counterexample to the constant upper-corner control conjecture
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777366](https://doi.org/10.5281/zenodo.24777366)
+- [A strict counterexample to the constant upper-corner control conjecture.pdf](papers/s6-i1230-original-21801/v1.0/A%20strict%20counterexample%20to%20the%20constant%20upper-corner%20control%20conjecture.pdf)
+
+## Strict convexity forces reduction under a commuting planar compression
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777370](https://doi.org/10.5281/zenodo.24777370)
+- [Strict convexity forces reduction under a commuting planar compression.pdf](papers/s6-i1230-original-28243/v1.0/Strict%20convexity%20forces%20reduction%20under%20a%20commuting%20planar%20compression.pdf)
+
+## The universal three-residue progression-window bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777373](https://doi.org/10.5281/zenodo.24777373)
+- [The universal three-residue progression-window bound.pdf](papers/s6-i1230-original-28361/v1.0/The%20universal%20three-residue%20progression-window%20bound.pdf)
+
+## Exact growth and prefactor for A338278
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777379](https://doi.org/10.5281/zenodo.24777379)
+- [Exact growth and prefactor for A338278.pdf](papers/s6-i1230-original-28401/v1.0/Exact%20growth%20and%20prefactor%20for%20A338278.pdf)
+
+## The evenly spaced marked cycle is extremal
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777382](https://doi.org/10.5281/zenodo.24777382)
+- [The evenly spaced marked cycle is extremal.pdf](papers/s6-i1230-original-28529/v1.0/The%20evenly%20spaced%20marked%20cycle%20is%20extremal.pdf)
+
+## Finite-size light-cone bounds for individual Hayden–Preskill circuits
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777384](https://doi.org/10.5281/zenodo.24777384)
+- [Finite-size light-cone bounds for individual Hayden–Preskill circuits.pdf](papers/s6-i1230-original-28698/v1.0/Finite-size%20light-cone%20bounds%20for%20individual%20Hayden%E2%80%93Preskill%20circuits.pdf)
+
+## Minimum additive ancilla dimensions for mixed-state unambiguous discrimination
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777388](https://doi.org/10.5281/zenodo.24777388)
+- [Minimum additive ancilla dimensions for mixed-state unambiguous discrimination.pdf](papers/s6-i1230-original-28780/v1.0/Minimum%20additive%20ancilla%20dimensions%20for%20mixed-state%20unambiguous%20discrimination.pdf)
+
+## Unique brightest and longest shadows at any prescribed angle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777392](https://doi.org/10.5281/zenodo.24777392)
+- [Unique brightest and longest shadows at any prescribed angle.pdf](papers/s6-i1230-original-28800/v1.0/Unique%20brightest%20and%20longest%20shadows%20at%20any%20prescribed%20angle.pdf)
+
+## The sharp disk lower bound for every discrete power weight
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777394](https://doi.org/10.5281/zenodo.24777394)
+- [The sharp disk lower bound for every discrete power weight.pdf](papers/s6-i1230-original-28789/v1.0/The%20sharp%20disk%20lower%20bound%20for%20every%20discrete%20power%20weight.pdf)
+
+## The entropy bound for the Barge–Swanson solenoid is not sharp
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777397](https://doi.org/10.5281/zenodo.24777397)
+- [The entropy bound for the Barge–Swanson solenoid is not sharp.pdf](papers/s6-i1230-original-28834/v1.0/The%20entropy%20bound%20for%20the%20Barge%E2%80%93Swanson%20solenoid%20is%20not%20sharp.pdf)
+
+## Stable positive equilibria can lose absolute concentration robustness under weak reverse completion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777399](https://doi.org/10.5281/zenodo.24777399)
+- [Stable positive equilibria can lose absolute concentration robustness under weak reverse completion.pdf](papers/s6-i1230-original-28837/v1.0/Stable%20positive%20equilibria%20can%20lose%20absolute%20concentration%20robustness%20under%20weak%20reverse%20completion.pdf)
+
+## Sharp trap-entrance window in the driven cycle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777401](https://doi.org/10.5281/zenodo.24777401)
+- [Sharp trap-entrance window in the driven cycle.pdf](papers/s6-i1230-original-28871/v1.0/Sharp%20trap-entrance%20window%20in%20the%20driven%20cycle.pdf)
+
+## A linear-order binomial Pfaffian for doubly reflected Aztec domino tilings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777403](https://doi.org/10.5281/zenodo.24777403)
+- [A linear-order binomial Pfaffian for doubly reflected Aztec domino tilings.pdf](papers/s6-i1230-28574/v1.0/A%20linear-order%20binomial%20Pfaffian%20for%20doubly%20reflected%20Aztec%20domino%20tilings.pdf)
+
+## Signed distance equilibrium on every convex polygon boundary
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777407](https://doi.org/10.5281/zenodo.24777407)
+- [Signed distance equilibrium on every convex polygon boundary.pdf](papers/s6-i1230-original-28670/v1.0/Signed%20distance%20equilibrium%20on%20every%20convex%20polygon%20boundary.pdf)
+
+## The fixed-parameter subcritical decay exponent in the Derrida–Retaux recursion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777411](https://doi.org/10.5281/zenodo.24777411)
+- [The fixed-parameter subcritical decay exponent in the Derrida–Retaux recursion.pdf](papers/s6-i1230-original-28824/v1.0/The%20fixed-parameter%20subcritical%20decay%20exponent%20in%20the%20Derrida%E2%80%93Retaux%20recursion.pdf)
+
+## Equality and quantitative stability in deformed ququart entropy bounds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777416](https://doi.org/10.5281/zenodo.24777416)
+- [Equality and quantitative stability in deformed ququart entropy bounds.pdf](papers/s6-i1230-scacchetti-equality-stability/v1.0/Equality%20and%20quantitative%20stability%20in%20deformed%20ququart%20entropy%20bounds.pdf)
+
+## Sharp primitive lattice-point densities in dimensions two, three and four
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777426](https://doi.org/10.5281/zenodo.24777426)
+- [Sharp primitive lattice-point densities in dimensions two, three and four.pdf](papers/s6-r2-original-11618/v1.0/Sharp%20primitive%20lattice-point%20densities%20in%20dimensions%20two%2C%20three%20and%20four.pdf)
+
+## The ball-normalized surface-area capacity bound fails
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777430](https://doi.org/10.5281/zenodo.24777430)
+- [The ball-normalized surface-area capacity bound fails.pdf](papers/s6-r2-original-1949/v1.0/The%20ball-normalized%20surface-area%20capacity%20bound%20fails.pdf)
+
+## All prescribed Hardy and normalized Bergman number pairs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777441](https://doi.org/10.5281/zenodo.24777441)
+- [All prescribed Hardy and normalized Bergman number pairs.pdf](papers/s6-r2-original-2147/v1.0/All%20prescribed%20Hardy%20and%20normalized%20Bergman%20number%20pairs.pdf)
+
+## Sharp Lipschitz stability, and the planar obstruction from a slit
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777446](https://doi.org/10.5281/zenodo.24777446)
+- [Sharp Lipschitz stability, and the planar obstruction from a slit.pdf](papers/s6-r2-original-21554/v1.0/Sharp%20Lipschitz%20stability%2C%20and%20the%20planar%20obstruction%20from%20a%20slit.pdf)
+
+## The translated Laguerre criterion for strip-zero entire functions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777448](https://doi.org/10.5281/zenodo.24777448)
+- [The translated Laguerre criterion for strip-zero entire functions.pdf](papers/s6-r2-original-3446/v1.0/The%20translated%20Laguerre%20criterion%20for%20strip-zero%20entire%20functions.pdf)
