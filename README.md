@@ -13362,3 +13362,164 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24767970](https://doi.org/10.5281/zenodo.24767970)
 - [Identical subcritical drift parameters admit all recurrence pairs.pdf](papers/s6-r5-original-27452/v1.0/Identical%20subcritical%20drift%20parameters%20admit%20all%20recurrence%20pairs.pdf)
+
+## A common semidefinite program for multivariate Holevo fidelity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776750](https://doi.org/10.5281/zenodo.24776750)
+- [A common semidefinite program for multivariate Holevo fidelity.pdf](papers/abc-p-29584/v1.0/A%20common%20semidefinite%20program%20for%20multivariate%20Holevo%20fidelity.pdf)
+
+## Matrix variational formulas for measured and prepared multivariate fidelity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776752](https://doi.org/10.5281/zenodo.24776752)
+- [Matrix variational formulas for measured and prepared multivariate fidelity.pdf](papers/abc-p-29590/v1.0/Matrix%20variational%20formulas%20for%20measured%20and%20prepared%20multivariate%20fidelity.pdf)
+
+## Phase discrimination for average pairwise z-fidelity and multivariate SDP fidelity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776764](https://doi.org/10.5281/zenodo.24776764)
+- [Phase discrimination for average pairwise z-fidelity and multivariate SDP fidelity.pdf](papers/abc-p-29609/v1.0/Phase%20discrimination%20for%20average%20pairwise%20z-fidelity%20and%20multivariate%20SDP%20fidelity.pdf)
+
+## Destructive measurement discrimination with a fixed steerable state
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776770](https://doi.org/10.5281/zenodo.24776770)
+- [Destructive measurement discrimination with a fixed steerable state.pdf](papers/abc-p-29316/v1.0/Destructive%20measurement%20discrimination%20with%20a%20fixed%20steerable%20state.pdf)
+
+## Compact approximation in the Rényi variational formula and divergence of exact maximizers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776775](https://doi.org/10.5281/zenodo.24776775)
+- [Compact approximation in the Rényi variational formula and divergence of exact maximizers.pdf](papers/abc-p-29524/v1.0/Compact%20approximation%20in%20the%20R%C3%A9nyi%20variational%20formula%20and%20divergence%20of%20exact%20maximizers.pdf)
+
+## Exact trace-norm contraction and expansion values for orthogonal amplitude damping
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776781](https://doi.org/10.5281/zenodo.24776781)
+- [Exact trace-norm contraction and expansion values for orthogonal amplitude damping.pdf](papers/abc-p-29747/v1.0/Exact%20trace-norm%20contraction%20and%20expansion%20values%20for%20orthogonal%20amplitude%20damping.pdf)
+
+## Exact continuity plateau for optimized sandwiched conditional Rényi entropy below order one half
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776786](https://doi.org/10.5281/zenodo.24776786)
+- [Exact continuity plateau for optimized sandwiched conditional Rényi entropy below order one half.pdf](papers/abc-p-29469/v1.0/Exact%20continuity%20plateau%20for%20optimized%20sandwiched%20conditional%20R%C3%A9nyi%20entropy%20below%20order%20one%20half.pdf)
+
+## Real-axis nonvanishing of the original Getter–Trapasso Appendix A wavelet
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776792](https://doi.org/10.5281/zenodo.24776792)
+- [Real-axis nonvanishing of the original Getter–Trapasso Appendix A wavelet.pdf](papers/abc-p-29526/v1.0/Real-axis%20nonvanishing%20of%20the%20original%20Getter%E2%80%93Trapasso%20Appendix%20A%20wavelet.pdf)
+
+## A compensated Pohozaev identity for the fractional Dirichlet half-space
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776800](https://doi.org/10.5281/zenodo.24776800)
+- [A compensated Pohozaev identity for the fractional Dirichlet half-space.pdf](papers/abc-p-29146/v1.0/A%20compensated%20Pohozaev%20identity%20for%20the%20fractional%20Dirichlet%20half-space.pdf)
+
+## Maximum Area of Three Rigid Congruent Squares in a Right-Angle Corridor
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776808](https://doi.org/10.5281/zenodo.24776808)
+- [Maximum Area of Three Rigid Congruent Squares in a Right-Angle Corridor.pdf](papers/abc-p-29117/v1.0/Maximum%20Area%20of%20Three%20Rigid%20Congruent%20Squares%20in%20a%20Right-Angle%20Corridor.pdf)
+
+## A finite criterion for realizing two multicurves as multicylinders
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776810](https://doi.org/10.5281/zenodo.24776810)
+- [A finite criterion for realizing two multicurves as multicylinders.pdf](papers/abc-p-29147/v1.0/A%20finite%20criterion%20for%20realizing%20two%20multicurves%20as%20multicylinders.pdf)
+
+## Visibility-weighted stability of binary accessible-information measurements with changing supports
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776816](https://doi.org/10.5281/zenodo.24776816)
+- [Visibility-weighted stability of binary accessible-information measurements with changing supports.pdf](papers/abc-p-29791/v1.0/Visibility-weighted%20stability%20of%20binary%20accessible-information%20measurements%20with%20changing%20supports.pdf)
+
+## Binary valuation sums and insertion fibers for 1-23-4-avoiding permutations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776818](https://doi.org/10.5281/zenodo.24776818)
+- [Binary valuation sums and insertion fibers for 1-23-4-avoiding permutations.pdf](papers/abc-p-29017/v1.0/Binary%20valuation%20sums%20and%20insertion%20fibers%20for%201-23-4-avoiding%20permutations.pdf)
+
+## A finite-part evaluation for the fifth derivative sum in Sun’s Conjecture 5.16
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776826](https://doi.org/10.5281/zenodo.24776826)
+- [A finite-part evaluation for the fifth derivative sum in Sun’s Conjecture 5.16.pdf](papers/abc-p-29092/v1.0/A%20finite-part%20evaluation%20for%20the%20fifth%20derivative%20sum%20in%20Sun%E2%80%99s%20Conjecture%205.16.pdf)
+
+## A formal-residue proof of Amdeberhan’s even-index binomial identity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776832](https://doi.org/10.5281/zenodo.24776832)
+- [A formal-residue proof of Amdeberhan’s even-index binomial identity.pdf](papers/abc-p-28998/v1.0/A%20formal-residue%20proof%20of%20Amdeberhan%E2%80%99s%20even-index%20binomial%20identity.pdf)
+
+## A finite inversion formula for ternary words with three independent weights
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776840](https://doi.org/10.5281/zenodo.24776840)
+- [A finite inversion formula for ternary words with three independent weights.pdf](papers/abc-p-28929/v1.0/A%20finite%20inversion%20formula%20for%20ternary%20words%20with%20three%20independent%20weights.pdf)
+
+## A packing obstruction to nice triangulations of unit flows on bipartite cubic graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776845](https://doi.org/10.5281/zenodo.24776845)
+- [A packing obstruction to nice triangulations of unit flows on bipartite cubic graphs.pdf](papers/abc-p-29157/v1.0/A%20packing%20obstruction%20to%20nice%20triangulations%20of%20unit%20flows%20on%20bipartite%20cubic%20graphs.pdf)
+
+## Inverse permanents of zero-diagonal symmetric matrices modulo eight and twenty-four
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776878](https://doi.org/10.5281/zenodo.24776878)
+- [Inverse permanents of zero-diagonal symmetric matrices modulo eight and twenty-four.pdf](papers/abc-p-28953/v1.0/Inverse%20permanents%20of%20zero-diagonal%20symmetric%20matrices%20modulo%20eight%20and%20twenty-four.pdf)
+
+## The Erdős–Ko–Rado property for a root joined to equal cliques
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776880](https://doi.org/10.5281/zenodo.24776880)
+- [The Erdős–Ko–Rado property for a root joined to equal cliques.pdf](papers/abc-p-29240/v1.0/The%20Erd%C5%91s%E2%80%93Ko%E2%80%93Rado%20property%20for%20a%20root%20joined%20to%20equal%20cliques.pdf)
+
+## A connected graph whose domination polynomial has full Galois group A4
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776884](https://doi.org/10.5281/zenodo.24776884)
+- [A connected graph whose domination polynomial has full Galois group A4.pdf](papers/abc-p-29154/v1.0/A%20connected%20graph%20whose%20domination%20polynomial%20has%20full%20Galois%20group%20A4.pdf)
+
+## Open sets of constant minimizers for convex potentials on a branched quantum tree
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776888](https://doi.org/10.5281/zenodo.24776888)
+- [Open sets of constant minimizers for convex potentials on a branched quantum tree.pdf](papers/abc-p-28984/v1.0/Open%20sets%20of%20constant%20minimizers%20for%20convex%20potentials%20on%20a%20branched%20quantum%20tree.pdf)
+
+## A 36-word code in the fifth strong power of the complement of the seven-cycle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776892](https://doi.org/10.5281/zenodo.24776892)
+- [A 36-word code in the fifth strong power of the complement of the seven-cycle.pdf](papers/abc-p-29758/v1.0/A%2036-word%20code%20in%20the%20fifth%20strong%20power%20of%20the%20complement%20of%20the%20seven-cycle.pdf)
+
+## The First-Derivative Sum in Sun’s Conjecture 5.15 with Quadratic Coefficient 77
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776894](https://doi.org/10.5281/zenodo.24776894)
+- [The First-Derivative Sum in Sun’s Conjecture 5.15 with Quadratic Coefficient 77.pdf](papers/abc-p-29019/v1.0/The%20First-Derivative%20Sum%20in%20Sun%E2%80%99s%20Conjecture%205.15%20with%20Quadratic%20Coefficient%2077.pdf)
