@@ -19067,3 +19067,563 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24801991](https://doi.org/10.5281/zenodo.24801991)
 - [A minimal Gaussian CI rule beyond Horn and weak transitivity.pdf](papers/s6-r5-original-1772/v1.0/A%20minimal%20Gaussian%20CI%20rule%20beyond%20Horn%20and%20weak%20transitivity.pdf)
+
+## Estimating the Law of Ultrametric Trees from Finite Nested Counts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802424](https://doi.org/10.5281/zenodo.24802424)
+- [Estimating the Law of Ultrametric Trees from Finite Nested Counts.pdf](papers/abc-p-29510/v1.0/Estimating%20the%20Law%20of%20Ultrametric%20Trees%20from%20Finite%20Nested%20Counts.pdf)
+
+## Support transforms and classical representation of quantum Rényi robust profiles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802426](https://doi.org/10.5281/zenodo.24802426)
+- [Support transforms and classical representation of quantum Rényi robust profiles.pdf](papers/abc-p-29513/v1.0/Support%20transforms%20and%20classical%20representation%20of%20quantum%20R%C3%A9nyi%20robust%20profiles.pdf)
+
+## The exact order-one path condition for Rényi divergences of completely positive maps
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802430](https://doi.org/10.5281/zenodo.24802430)
+- [The exact order-one path condition for Rényi divergences of completely positive maps.pdf](papers/abc-p-29514/v1.0/The%20exact%20order-one%20path%20condition%20for%20R%C3%A9nyi%20divergences%20of%20completely%20positive%20maps.pdf)
+
+## Two critical scales of the smoothed angular variance on the square lattice
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802435](https://doi.org/10.5281/zenodo.24802435)
+- [Two critical scales of the smoothed angular variance on the square lattice.pdf](papers/abc-p-29515/v1.0/Two%20critical%20scales%20of%20the%20smoothed%20angular%20variance%20on%20the%20square%20lattice.pdf)
+
+## Observation and move support for Reid’s square achievement strategy
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802437](https://doi.org/10.5281/zenodo.24802437)
+- [Observation and move support for Reid’s square achievement strategy.pdf](papers/abc-p-29516/v1.0/Observation%20and%20move%20support%20for%20Reid%E2%80%99s%20square%20achievement%20strategy.pdf)
+
+## Unbounded suprema and a sharp modulus criterion for Brownian stochastic integrals
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802442](https://doi.org/10.5281/zenodo.24802442)
+- [Unbounded suprema and a sharp modulus criterion for Brownian stochastic integrals.pdf](papers/abc-p-29519/v1.0/Unbounded%20suprema%20and%20a%20sharp%20modulus%20criterion%20for%20Brownian%20stochastic%20integrals.pdf)
+
+## Identifying Weighted-Tree Mixtures from Random Subtree Lengths
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802446](https://doi.org/10.5281/zenodo.24802446)
+- [Identifying Weighted-Tree Mixtures from Random Subtree Lengths.pdf](papers/abc-p-29523/v1.0/Identifying%20Weighted-Tree%20Mixtures%20from%20Random%20Subtree%20Lengths.pdf)
+
+## Failure of the normalized testing-region iteration from the maximally mixed input
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802448](https://doi.org/10.5281/zenodo.24802448)
+- [Failure of the normalized testing-region iteration from the maximally mixed input.pdf](papers/abc-p-29532/v1.0/Failure%20of%20the%20normalized%20testing-region%20iteration%20from%20the%20maximally%20mixed%20input.pdf)
+
+## Doubling interlacing and convergence for mixed-sign finite free multiplicative convolution
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802450](https://doi.org/10.5281/zenodo.24802450)
+- [Doubling interlacing and convergence for mixed-sign finite free multiplicative convolution.pdf](papers/abc-p-29534/v1.0/Doubling%20interlacing%20and%20convergence%20for%20mixed-sign%20finite%20free%20multiplicative%20convolution.pdf)
+
+## Random matrix polynomials at the exceptional shift
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802452](https://doi.org/10.5281/zenodo.24802452)
+- [Random matrix polynomials at the exceptional shift.pdf](papers/abc-p-29538/v1.0/Random%20matrix%20polynomials%20at%20the%20exceptional%20shift.pdf)
+
+## Admissibility and real-time zero-freeness of the analytic cubic Battle–Lemarié wavelet
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802454](https://doi.org/10.5281/zenodo.24802454)
+- [Admissibility and real-time zero-freeness of the analytic cubic Battle–Lemarié wavelet.pdf](papers/abc-p-29539/v1.0/Admissibility%20and%20real-time%20zero-freeness%20of%20the%20analytic%20cubic%20Battle%E2%80%93Lemari%C3%A9%20wavelet.pdf)
+
+## Explicit all-frequency Neumann spectral surplus on concentric spherical shells
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802456](https://doi.org/10.5281/zenodo.24802456)
+- [Explicit all-frequency Neumann spectral surplus on concentric spherical shells.pdf](papers/abc-p-29540/v1.0/Explicit%20all-frequency%20Neumann%20spectral%20surplus%20on%20concentric%20spherical%20shells.pdf)
+
+## Two separation patterns for regularized test-measured Rényi divergences
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802458](https://doi.org/10.5281/zenodo.24802458)
+- [Two separation patterns for regularized test-measured Rényi divergences.pdf](papers/abc-p-29544/v1.0/Two%20separation%20patterns%20for%20regularized%20test-measured%20R%C3%A9nyi%20divergences.pdf)
+
+## Escape in probability and failure of the square-root small-ball rate for nonnegative submartingales
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802460](https://doi.org/10.5281/zenodo.24802460)
+- [Escape in probability and failure of the square-root small-ball rate for nonnegative submartingales.pdf](papers/abc-p-29546/v1.0/Escape%20in%20probability%20and%20failure%20of%20the%20square-root%20small-ball%20rate%20for%20nonnegative%20submartingales.pdf)
+
+## All-order lattice expansions for the fixed-prior Helstrom error
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802462](https://doi.org/10.5281/zenodo.24802462)
+- [All-order lattice expansions for the fixed-prior Helstrom error.pdf](papers/abc-p-29549/v1.0/All-order%20lattice%20expansions%20for%20the%20fixed-prior%20Helstrom%20error.pdf)
+
+## Max-relative entropy of Gaussian states at the semidefinite covariance boundary
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802466](https://doi.org/10.5281/zenodo.24802466)
+- [Max-relative entropy of Gaussian states at the semidefinite covariance boundary.pdf](papers/abc-p-29551/v1.0/Max-relative%20entropy%20of%20Gaussian%20states%20at%20the%20semidefinite%20covariance%20boundary.pdf)
+
+## Norming Orbits and Projective Tensor Norm Nonattainment
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802468](https://doi.org/10.5281/zenodo.24802468)
+- [Norming Orbits and Projective Tensor Norm Nonattainment.pdf](papers/abc-p-29555/v1.0/Norming%20Orbits%20and%20Projective%20Tensor%20Norm%20Nonattainment.pdf)
+
+## The geodesic Gaussian is never positive definite on the hyperbolic plane
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802470](https://doi.org/10.5281/zenodo.24802470)
+- [The geodesic Gaussian is never positive definite on the hyperbolic plane.pdf](papers/abc-p-29558/v1.0/The%20geodesic%20Gaussian%20is%20never%20positive%20definite%20on%20the%20hyperbolic%20plane.pdf)
+
+## Violations of conditional entropy extremality under instrument-controlled mixing
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802472](https://doi.org/10.5281/zenodo.24802472)
+- [Violations of conditional entropy extremality under instrument-controlled mixing.pdf](papers/abc-p-29559/v1.0/Violations%20of%20conditional%20entropy%20extremality%20under%20instrument-controlled%20mixing.pdf)
+
+## Equality between measured and quantum relative entropies for arbitrary supports
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802475](https://doi.org/10.5281/zenodo.24802475)
+- [Equality between measured and quantum relative entropies for arbitrary supports.pdf](papers/abc-p-29564/v1.0/Equality%20between%20measured%20and%20quantum%20relative%20entropies%20for%20arbitrary%20supports.pdf)
+
+## Malkoun amplitude bounds on paths and zeros on subcubic caterpillars
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802477](https://doi.org/10.5281/zenodo.24802477)
+- [Malkoun amplitude bounds on paths and zeros on subcubic caterpillars.pdf](papers/abc-p-29565/v1.0/Malkoun%20amplitude%20bounds%20on%20paths%20and%20zeros%20on%20subcubic%20caterpillars.pdf)
+
+## Two global Dual Smale obstructions from polynomials with two distinct critical points
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802479](https://doi.org/10.5281/zenodo.24802479)
+- [Two global Dual Smale obstructions from polynomials with two distinct critical points.pdf](papers/abc-p-29568/v1.0/Two%20global%20Dual%20Smale%20obstructions%20from%20polynomials%20with%20two%20distinct%20critical%20points.pdf)
+
+## Exact volume tail of a power-law Poisson convex hull
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802481](https://doi.org/10.5281/zenodo.24802481)
+- [Exact volume tail of a power-law Poisson convex hull.pdf](papers/abc-p-29573/v1.0/Exact%20volume%20tail%20of%20a%20power-law%20Poisson%20convex%20hull.pdf)
+
+## Exact multiplicativity of geometric SDP secrecy on Cartesian products
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802483](https://doi.org/10.5281/zenodo.24802483)
+- [Exact multiplicativity of geometric SDP secrecy on Cartesian products.pdf](papers/abc-p-29577/v1.0/Exact%20multiplicativity%20of%20geometric%20SDP%20secrecy%20on%20Cartesian%20products.pdf)
+
+## Gaussian Wald Coverage after Same-Panel Moment-Matched Fold Selection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802488](https://doi.org/10.5281/zenodo.24802488)
+- [Gaussian Wald Coverage after Same-Panel Moment-Matched Fold Selection.pdf](papers/abc-p-29578/v1.0/Gaussian%20Wald%20Coverage%20after%20Same-Panel%20Moment-Matched%20Fold%20Selection.pdf)
+
+## Exact trace preservation can obstruct local Choi stitching
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802490](https://doi.org/10.5281/zenodo.24802490)
+- [Exact trace preservation can obstruct local Choi stitching.pdf](papers/abc-p-29582/v1.0/Exact%20trace%20preservation%20can%20obstruct%20local%20Choi%20stitching.pdf)
+
+## Three sharp radius-uniform coefficients for the Neumann spectrum of planar annuli
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802492](https://doi.org/10.5281/zenodo.24802492)
+- [Three sharp radius-uniform coefficients for the Neumann spectrum of planar annuli.pdf](papers/abc-p-29583/v1.0/Three%20sharp%20radius-uniform%20coefficients%20for%20the%20Neumann%20spectrum%20of%20planar%20annuli.pdf)
+
+## Qutrit communication beyond assisted qubits and real ququarts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802496](https://doi.org/10.5281/zenodo.24802496)
+- [Qutrit communication beyond assisted qubits and real ququarts.pdf](papers/abc-p-29587/v1.0/Qutrit%20communication%20beyond%20assisted%20qubits%20and%20real%20ququarts.pdf)
+
+## The binary optimum for five-plus-five split subspace codes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802500](https://doi.org/10.5281/zenodo.24802500)
+- [The binary optimum for five-plus-five split subspace codes.pdf](papers/abc-p-29592/v1.0/The%20binary%20optimum%20for%20five-plus-five%20split%20subspace%20codes.pdf)
+
+## An explicit gap for entanglement-assisted qubits in the original SIC dimension witness
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802502](https://doi.org/10.5281/zenodo.24802502)
+- [An explicit gap for entanglement-assisted qubits in the original SIC dimension witness.pdf](papers/abc-p-29597/v1.0/An%20explicit%20gap%20for%20entanglement-assisted%20qubits%20in%20the%20original%20SIC%20dimension%20witness.pdf)
+
+## Strict nonadditivity of triply optimized log-Euclidean Rényi conditional mutual information below one half
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802505](https://doi.org/10.5281/zenodo.24802505)
+- [Strict nonadditivity of triply optimized log-Euclidean Rényi conditional mutual information below one half.pdf](papers/abc-p-29598/v1.0/Strict%20nonadditivity%20of%20triply%20optimized%20log-Euclidean%20R%C3%A9nyi%20conditional%20mutual%20information%20below%20one%20half.pdf)
+
+## Common centers for point sets with five special directions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802510](https://doi.org/10.5281/zenodo.24802510)
+- [Common centers for point sets with five special directions.pdf](papers/abc-p-29599/v1.0/Common%20centers%20for%20point%20sets%20with%20five%20special%20directions.pdf)
+
+## A fixed-pair criterion for convexity of squared generalized Bures–Wasserstein distance
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802514](https://doi.org/10.5281/zenodo.24802514)
+- [A fixed-pair criterion for convexity of squared generalized Bures–Wasserstein distance.pdf](papers/abc-p-29603/v1.0/A%20fixed-pair%20criterion%20for%20convexity%20of%20squared%20generalized%20Bures%E2%80%93Wasserstein%20distance.pdf)
+
+## Zero-mass continuity of regional Bell correlations for a free scalar field
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802518](https://doi.org/10.5281/zenodo.24802518)
+- [Zero-mass continuity of regional Bell correlations for a free scalar field.pdf](papers/abc-p-29610/v1.0/Zero-mass%20continuity%20of%20regional%20Bell%20correlations%20for%20a%20free%20scalar%20field.pdf)
+
+## Relative-Error Volume Estimation for Pure-State Entropy Base Polytopes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802522](https://doi.org/10.5281/zenodo.24802522)
+- [Relative-Error Volume Estimation for Pure-State Entropy Base Polytopes.pdf](papers/abc-p-29612/v1.0/Relative-Error%20Volume%20Estimation%20for%20Pure-State%20Entropy%20Base%20Polytopes.pdf)
+
+## Thermal relaxation and centered odd response of a split quartic run-and-tumble particle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802526](https://doi.org/10.5281/zenodo.24802526)
+- [Thermal relaxation and centered odd response of a split quartic run-and-tumble particle.pdf](papers/abc-p-29613/v1.0/Thermal%20relaxation%20and%20centered%20odd%20response%20of%20a%20split%20quartic%20run-and-tumble%20particle.pdf)
+
+## Iterating Otal’s Set-Like Sunflower-Free Construction with Shared Auxiliary Coordinates
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802530](https://doi.org/10.5281/zenodo.24802530)
+- [Iterating Otal’s Set-Like Sunflower-Free Construction with Shared Auxiliary Coordinates.pdf](papers/abc-p-29615/v1.0/Iterating%20Otal%E2%80%99s%20Set-Like%20Sunflower-Free%20Construction%20with%20Shared%20Auxiliary%20Coordinates.pdf)
+
+## Exact fixed-purification fidelity and spectral norm of quantum couplings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802532](https://doi.org/10.5281/zenodo.24802532)
+- [Exact fixed-purification fidelity and spectral norm of quantum couplings.pdf](papers/abc-p-29617/v1.0/Exact%20fixed-purification%20fidelity%20and%20spectral%20norm%20of%20quantum%20couplings.pdf)
+
+## Vanishing of the positive cone in Rashkov’s relative cyclic complex
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802534](https://doi.org/10.5281/zenodo.24802534)
+- [Vanishing of the positive cone in Rashkov’s relative cyclic complex.pdf](papers/abc-p-29618/v1.0/Vanishing%20of%20the%20positive%20cone%20in%20Rashkov%E2%80%99s%20relative%20cyclic%20complex.pdf)
+
+## Sharp Wasserstein asymptotics for expected entropic minibatch plans
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802536](https://doi.org/10.5281/zenodo.24802536)
+- [Sharp Wasserstein asymptotics for expected entropic minibatch plans.pdf](papers/abc-p-29619/v1.0/Sharp%20Wasserstein%20asymptotics%20for%20expected%20entropic%20minibatch%20plans.pdf)
+
+## A sharp lower bound on the entropy-polytope convex roof from one GHZ fidelity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802538](https://doi.org/10.5281/zenodo.24802538)
+- [A sharp lower bound on the entropy-polytope convex roof from one GHZ fidelity.pdf](papers/abc-p-29621/v1.0/A%20sharp%20lower%20bound%20on%20the%20entropy-polytope%20convex%20roof%20from%20one%20GHZ%20fidelity.pdf)
+
+## Vacuum Divergence of the Unrescaled Abel Form in a Half-Sided Modular Inclusion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802542](https://doi.org/10.5281/zenodo.24802542)
+- [Vacuum Divergence of the Unrescaled Abel Form in a Half-Sided Modular Inclusion.pdf](papers/abc-p-29624/v1.0/Vacuum%20Divergence%20of%20the%20Unrescaled%20Abel%20Form%20in%20a%20Half-Sided%20Modular%20Inclusion.pdf)
+
+## Exact Tensor Scaling and Two Test Exponents for a Quantum Wasserstein Separation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802544](https://doi.org/10.5281/zenodo.24802544)
+- [Exact Tensor Scaling and Two Test Exponents for a Quantum Wasserstein Separation.pdf](papers/abc-p-29626/v1.0/Exact%20Tensor%20Scaling%20and%20Two%20Test%20Exponents%20for%20a%20Quantum%20Wasserstein%20Separation.pdf)
+
+## Relative-entropy regularization and Stein exponents for computational binary measurements
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802548](https://doi.org/10.5281/zenodo.24802548)
+- [Relative-entropy regularization and Stein exponents for computational binary measurements.pdf](papers/abc-p-29627/v1.0/Relative-entropy%20regularization%20and%20Stein%20exponents%20for%20computational%20binary%20measurements.pdf)
+
+## Equality, sharpness, and redundancy in pure-state parity-hypergraph entropy inequalities
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802550](https://doi.org/10.5281/zenodo.24802550)
+- [Equality, sharpness, and redundancy in pure-state parity-hypergraph entropy inequalities.pdf](papers/abc-p-29628/v1.0/Equality%2C%20sharpness%2C%20and%20redundancy%20in%20pure-state%20parity-hypergraph%20entropy%20inequalities.pdf)
+
+## Anytime certification for noisy Lipschitz optimization
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802552](https://doi.org/10.5281/zenodo.24802552)
+- [Anytime certification for noisy Lipschitz optimization.pdf](papers/abc-p-29629/v1.0/Anytime%20certification%20for%20noisy%20Lipschitz%20optimization.pdf)
+
+## The Exact Range of Quantum Fidelity under a Fixed Hamiltonian
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802556](https://doi.org/10.5281/zenodo.24802556)
+- [The Exact Range of Quantum Fidelity under a Fixed Hamiltonian.pdf](papers/abc-p-29636/v1.0/The%20Exact%20Range%20of%20Quantum%20Fidelity%20under%20a%20Fixed%20Hamiltonian.pdf)
+
+## Full-cube integer contractions for the six-party U₆ and seven-party E₂
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802558](https://doi.org/10.5281/zenodo.24802558)
+- [Full-cube integer contractions for the six-party U₆ and seven-party E₂.pdf](papers/abc-p-29637/v1.0/Full-cube%20integer%20contractions%20for%20the%20six-party%20U%E2%82%86%20and%20seven-party%20E%E2%82%82.pdf)
+
+## Sharp Small-Distance Continuity of Two-Qubit Mutual Information with Free Marginals
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802560](https://doi.org/10.5281/zenodo.24802560)
+- [Sharp Small-Distance Continuity of Two-Qubit Mutual Information with Free Marginals.pdf](papers/abc-p-29638/v1.0/Sharp%20Small-Distance%20Continuity%20of%20Two-Qubit%20Mutual%20Information%20with%20Free%20Marginals.pdf)
+
+## The first six derivative sums of the shifted Gourevich series
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802562](https://doi.org/10.5281/zenodo.24802562)
+- [The first six derivative sums of the shifted Gourevich series.pdf](papers/abc-p-29640/v1.0/The%20first%20six%20derivative%20sums%20of%20the%20shifted%20Gourevich%20series.pdf)
+
+## Sharp comparison of trace and Hilbert–Schmidt distances at fixed linear entropy
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802564](https://doi.org/10.5281/zenodo.24802564)
+- [Sharp comparison of trace and Hilbert–Schmidt distances at fixed linear entropy.pdf](papers/abc-p-29641/v1.0/Sharp%20comparison%20of%20trace%20and%20Hilbert%E2%80%93Schmidt%20distances%20at%20fixed%20linear%20entropy.pdf)
+
+## Sharp radius-uniform high-frequency Neumann counting on spherical shells
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802566](https://doi.org/10.5281/zenodo.24802566)
+- [Sharp radius-uniform high-frequency Neumann counting on spherical shells.pdf](papers/abc-p-29642/v1.0/Sharp%20radius-uniform%20high-frequency%20Neumann%20counting%20on%20spherical%20shells.pdf)
+
+## Joint multi-output computational measurements and their complexity boundary
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802568](https://doi.org/10.5281/zenodo.24802568)
+- [Joint multi-output computational measurements and their complexity boundary.pdf](papers/abc-p-29645/v1.0/Joint%20multi-output%20computational%20measurements%20and%20their%20complexity%20boundary.pdf)
+
+## Three-point positivity of the Haagerup trace kernel on any von Neumann algebra
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802572](https://doi.org/10.5281/zenodo.24802572)
+- [Three-point positivity of the Haagerup trace kernel on any von Neumann algebra.pdf](papers/abc-p-29648/v1.0/Three-point%20positivity%20of%20the%20Haagerup%20trace%20kernel%20on%20any%20von%20Neumann%20algebra.pdf)
+
+## Sharp logarithmic tails and polar limit shapes for the missed spherical volume limit
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802574](https://doi.org/10.5281/zenodo.24802574)
+- [Sharp logarithmic tails and polar limit shapes for the missed spherical volume limit.pdf](papers/abc-p-29649/v1.0/Sharp%20logarithmic%20tails%20and%20polar%20limit%20shapes%20for%20the%20missed%20spherical%20volume%20limit.pdf)
+
+## Transported-hemisphere curvature and Fréchet degeneracy on spheres
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802578](https://doi.org/10.5281/zenodo.24802578)
+- [Transported-hemisphere curvature and Fréchet degeneracy on spheres.pdf](papers/abc-p-29650/v1.0/Transported-hemisphere%20curvature%20and%20Fr%C3%A9chet%20degeneracy%20on%20spheres.pdf)
+
+## Sharp detected-count variance bounds from interval inactivity in repeated quantum interactions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802582](https://doi.org/10.5281/zenodo.24802582)
+- [Sharp detected-count variance bounds from interval inactivity in repeated quantum interactions.pdf](papers/abc-p-29651/v1.0/Sharp%20detected-count%20variance%20bounds%20from%20interval%20inactivity%20in%20repeated%20quantum%20interactions.pdf)
+
+## All-order bounds for a six-variable Ingleton sum
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802586](https://doi.org/10.5281/zenodo.24802586)
+- [All-order bounds for a six-variable Ingleton sum.pdf](papers/abc-p-29657/v1.0/All-order%20bounds%20for%20a%20six-variable%20Ingleton%20sum.pdf)
+
+## Circularity of many-sided and large-perimeter Poisson line cells
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802588](https://doi.org/10.5281/zenodo.24802588)
+- [Circularity of many-sided and large-perimeter Poisson line cells.pdf](papers/abc-p-29658/v1.0/Circularity%20of%20many-sided%20and%20large-perimeter%20Poisson%20line%20cells.pdf)
+
+## Type II finite-sample smeariness on higher-dimensional spheres
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802592](https://doi.org/10.5281/zenodo.24802592)
+- [Type II finite-sample smeariness on higher-dimensional spheres.pdf](papers/abc-p-29662/v1.0/Type%20II%20finite-sample%20smeariness%20on%20higher-dimensional%20spheres.pdf)
+
+## The exact total variation modulus of binary classical mutual information
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802594](https://doi.org/10.5281/zenodo.24802594)
+- [The exact total variation modulus of binary classical mutual information.pdf](papers/abc-p-29664/v1.0/The%20exact%20total%20variation%20modulus%20of%20binary%20classical%20mutual%20information.pdf)
+
+## Tensor Factor Recovery in Weighted Kosaki Lᵖ Spaces
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802599](https://doi.org/10.5281/zenodo.24802599)
+- [Tensor Factor Recovery in Weighted Kosaki Lᵖ Spaces.pdf](papers/abc-p-29666/v1.0/Tensor%20Factor%20Recovery%20in%20Weighted%20Kosaki%20L%E1%B5%96%20Spaces.pdf)
+
+## Feasible pointwise Wald calibration for spatial local Fréchet regression
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802603](https://doi.org/10.5281/zenodo.24802603)
+- [Feasible pointwise Wald calibration for spatial local Fréchet regression.pdf](papers/abc-p-29667/v1.0/Feasible%20pointwise%20Wald%20calibration%20for%20spatial%20local%20Fr%C3%A9chet%20regression.pdf)
+
+## An exact test and column-support threshold for binary-combinations majorization
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802610](https://doi.org/10.5281/zenodo.24802610)
+- [An exact test and column-support threshold for binary-combinations majorization.pdf](papers/abc-p-29668/v1.0/An%20exact%20test%20and%20column-support%20threshold%20for%20binary-combinations%20majorization.pdf)
+
+## Exact sidedness asymptotics for planar isotropic Poisson line cells
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802612](https://doi.org/10.5281/zenodo.24802612)
+- [Exact sidedness asymptotics for planar isotropic Poisson line cells.pdf](papers/abc-p-29669/v1.0/Exact%20sidedness%20asymptotics%20for%20planar%20isotropic%20Poisson%20line%20cells.pdf)
+
+## Spatial tensor additivity of the alpha–z Rényi divergence for all parameters
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802614](https://doi.org/10.5281/zenodo.24802614)
+- [Spatial tensor additivity of the alpha–z Rényi divergence for all parameters.pdf](papers/abc-p-29671/v1.0/Spatial%20tensor%20additivity%20of%20the%20alpha%E2%80%93z%20R%C3%A9nyi%20divergence%20for%20all%20parameters.pdf)
+
+## Global residual bounds and certified two-vector rotations for measured quantum divergences
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802620](https://doi.org/10.5281/zenodo.24802620)
+- [Global residual bounds and certified two-vector rotations for measured quantum divergences.pdf](papers/abc-p-29672/v1.0/Global%20residual%20bounds%20and%20certified%20two-vector%20rotations%20for%20measured%20quantum%20divergences.pdf)
+
+## Local Fréchet Regression under a Diameter Condition on Convex Support
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802624](https://doi.org/10.5281/zenodo.24802624)
+- [Local Fréchet Regression under a Diameter Condition on Convex Support.pdf](papers/abc-p-29673/v1.0/Local%20Fr%C3%A9chet%20Regression%20under%20a%20Diameter%20Condition%20on%20Convex%20Support.pdf)
+
+## The minimum periodic multiplicity of the curved-edge Spectre is two
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802626](https://doi.org/10.5281/zenodo.24802626)
+- [The minimum periodic multiplicity of the curved-edge Spectre is two.pdf](papers/abc-p-29674/v1.0/The%20minimum%20periodic%20multiplicity%20of%20the%20curved-edge%20Spectre%20is%20two.pdf)
+
+## Certified minimization of testing relative entropy on rational polyhedral state spaces
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802630](https://doi.org/10.5281/zenodo.24802630)
+- [Certified minimization of testing relative entropy on rational polyhedral state spaces.pdf](papers/abc-p-29676/v1.0/Certified%20minimization%20of%20testing%20relative%20entropy%20on%20rational%20polyhedral%20state%20spaces.pdf)
+
+## A superlogarithmic remainder for facet counts in a planar Poisson line tessellation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802634](https://doi.org/10.5281/zenodo.24802634)
+- [A superlogarithmic remainder for facet counts in a planar Poisson line tessellation.pdf](papers/abc-p-29677/v1.0/A%20superlogarithmic%20remainder%20for%20facet%20counts%20in%20a%20planar%20Poisson%20line%20tessellation.pdf)
+
+## Joint lower semicontinuity and a variational formula for α–z Rényi divergence on von Neumann algebras
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802636](https://doi.org/10.5281/zenodo.24802636)
+- [Joint lower semicontinuity and a variational formula for α–z Rényi divergence on von Neumann algebras.pdf](papers/abc-p-29678/v1.0/Joint%20lower%20semicontinuity%20and%20a%20variational%20formula%20for%20%CE%B1%E2%80%93z%20R%C3%A9nyi%20divergence%20on%20von%20Neumann%20algebras.pdf)
+
+## The symmetry threshold and maximizers of centered binomial moments
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802638](https://doi.org/10.5281/zenodo.24802638)
+- [The symmetry threshold and maximizers of centered binomial moments.pdf](papers/abc-p-29679/v1.0/The%20symmetry%20threshold%20and%20maximizers%20of%20centered%20binomial%20moments.pdf)
+
+## A suboptimal local maximum in a singular projective measurement landscape
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802640](https://doi.org/10.5281/zenodo.24802640)
+- [A suboptimal local maximum in a singular projective measurement landscape.pdf](papers/abc-p-29684/v1.0/A%20suboptimal%20local%20maximum%20in%20a%20singular%20projective%20measurement%20landscape.pdf)
+
+## The Lilypond coverage fraction for measurable sampling regions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802644](https://doi.org/10.5281/zenodo.24802644)
+- [The Lilypond coverage fraction for measurable sampling regions.pdf](papers/abc-p-29689/v1.0/The%20Lilypond%20coverage%20fraction%20for%20measurable%20sampling%20regions.pdf)
+
+## The quantum permutation envelope of Nikshych’s Hₚ
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802648](https://doi.org/10.5281/zenodo.24802648)
+- [The quantum permutation envelope of Nikshych’s Hₚ.pdf](papers/abc-p-29691/v1.0/The%20quantum%20permutation%20envelope%20of%20Nikshych%E2%80%99s%20H%E2%82%9A.pdf)
+
+## Recovering realized time warps in spatial manifold curves
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802650](https://doi.org/10.5281/zenodo.24802650)
+- [Recovering realized time warps in spatial manifold curves.pdf](papers/abc-p-29694/v1.0/Recovering%20realized%20time%20warps%20in%20spatial%20manifold%20curves.pdf)
+
+## Duality and high-dimensional inequivalence of twisted linearized Reed–Solomon codes over arbitrary norm sets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802652](https://doi.org/10.5281/zenodo.24802652)
+- [Duality and high-dimensional inequivalence of twisted linearized Reed–Solomon codes over arbitrary norm sets.pdf](papers/abc-p-29695/v1.0/Duality%20and%20high-dimensional%20inequivalence%20of%20twisted%20linearized%20Reed%E2%80%93Solomon%20codes%20over%20arbitrary%20norm%20sets.pdf)
+
+## Cube-root limits, grid effects, and rank smoothing for circular transport location
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802654](https://doi.org/10.5281/zenodo.24802654)
+- [Cube-root limits, grid effects, and rank smoothing for circular transport location.pdf](papers/abc-p-29700/v1.0/Cube-root%20limits%2C%20grid%20effects%2C%20and%20rank%20smoothing%20for%20circular%20transport%20location.pdf)
+
+## A single non-Gaussian coupling exceeds two Wasserstein maxima over Gaussian couplings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24802658](https://doi.org/10.5281/zenodo.24802658)
+- [A single non-Gaussian coupling exceeds two Wasserstein maxima over Gaussian couplings.pdf](papers/abc-p-29701/v1.0/A%20single%20non-Gaussian%20coupling%20exceeds%20two%20Wasserstein%20maxima%20over%20Gaussian%20couplings.pdf)
