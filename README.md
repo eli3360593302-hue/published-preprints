@@ -10284,3 +10284,66 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24765573](https://doi.org/10.5281/zenodo.24765573)
 - [Topological Turán lower bounds for arbitrary two-complexes without free edges.pdf](papers/s6-b2-topological-turan/v1.0/Topological%20Tur%C3%A1n%20lower%20bounds%20for%20arbitrary%20two-complexes%20without%20free%20edges.pdf)
+
+## Exponential oracle complexity for prescribed-size skew-supermodular colouring
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765747](https://doi.org/10.5281/zenodo.24765747)
+- [Exponential oracle complexity for prescribed-size skew-supermodular colouring.pdf](papers/s6-b2-rp-19085/v1.0/Exponential%20oracle%20complexity%20for%20prescribed-size%20skew-supermodular%20colouring.pdf)
+
+## Half-plane edge aggregates force Minkowski decomposability
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765749](https://doi.org/10.5281/zenodo.24765749)
+- [Half-plane edge aggregates force Minkowski decomposability.pdf](papers/s6-b2-rp-27788/v1.0/Half-plane%20edge%20aggregates%20force%20Minkowski%20decomposability.pdf)
+
+## Nonvanishing Wronskian windows with N -bonacci growth
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765757](https://doi.org/10.5281/zenodo.24765757)
+- [Nonvanishing Wronskian windows with N -bonacci growth.pdf](papers/s6-b2-rp-28047/v1.0/Nonvanishing%20Wronskian%20windows%20with%20N%20-bonacci%20growth.pdf)
+
+## Counting equality sizes for extra edge connectivity in Hamming graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765763](https://doi.org/10.5281/zenodo.24765763)
+- [Counting equality sizes for extra edge connectivity in Hamming graphs.pdf](papers/s6-b2-rp-27764/v1.0/Counting%20equality%20sizes%20for%20extra%20edge%20connectivity%20in%20Hamming%20graphs.pdf)
+
+## Sparse reconstruction of pinned height functions from one colour row
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765774](https://doi.org/10.5281/zenodo.24765774)
+- [Sparse reconstruction of pinned height functions from one colour row.pdf](papers/s6-b2-rp-28166/v1.0/Sparse%20reconstruction%20of%20pinned%20height%20functions%20from%20one%20colour%20row.pdf)
+
+## Exact hypergeometric growth of the E6 theta cube root
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765782](https://doi.org/10.5281/zenodo.24765782)
+- [Exact hypergeometric growth of the E6 theta cube root.pdf](papers/s6-i1230-original-28383/v1.0/Exact%20hypergeometric%20growth%20of%20the%20E6%20theta%20cube%20root.pdf)
+
+## A hand proof of the tight Desargues obstruction at order 30
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765786](https://doi.org/10.5281/zenodo.24765786)
+- [A hand proof of the tight Desargues obstruction at order 30.pdf](papers/s6-i1230-original-28281/v1.0/A%20hand%20proof%20of%20the%20tight%20Desargues%20obstruction%20at%20order%2030.pdf)
+
+## The nonvanishing G2 hypergeometric sum and the Witten poles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765790](https://doi.org/10.5281/zenodo.24765790)
+- [The nonvanishing G2 hypergeometric sum and the Witten poles.pdf](papers/s6-i1230-original-28478/v1.0/The%20nonvanishing%20G2%20hypergeometric%20sum%20and%20the%20Witten%20poles.pdf)
+
+## A modular Stanley sequence eventually strictly below the classical one
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24765792](https://doi.org/10.5281/zenodo.24765792)
+- [A modular Stanley sequence eventually strictly below the classical one.pdf](papers/s6-i1230-original-28414/v1.0/A%20modular%20Stanley%20sequence%20eventually%20strictly%20below%20the%20classical%20one.pdf)
