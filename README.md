@@ -14279,3 +14279,129 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24794597](https://doi.org/10.5281/zenodo.24794597)
 - [Three arc zeros beyond a quasimodular dimension bound.pdf](papers/s6-b2-rp-1995/v1.0/Three%20arc%20zeros%20beyond%20a%20quasimodular%20dimension%20bound.pdf)
+
+## Zero-shift functional calculus for the Laplacian on weighted Sobolev spaces
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776505](https://doi.org/10.5281/zenodo.24776505)
+- [Zero-shift functional calculus for the Laplacian on weighted Sobolev spaces.pdf](papers/abc-p-2065/v1.0/Zero-shift%20functional%20calculus%20for%20the%20Laplacian%20on%20weighted%20Sobolev%20spaces.pdf)
+
+## Contractively complemented Euclidean planes in real Bochner spaces
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776515](https://doi.org/10.5281/zenodo.24776515)
+- [Contractively complemented Euclidean planes in real Bochner spaces.pdf](papers/abc-p-2084/v1.0/Contractively%20complemented%20Euclidean%20planes%20in%20real%20Bochner%20spaces.pdf)
+
+## Cubic melting entropy of the single-Fermi Q1,1,1 triality cascade
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776531](https://doi.org/10.5281/zenodo.24776531)
+- [Cubic melting entropy of the single-Fermi Q1,1,1 triality cascade.pdf](papers/abc-p-21051/v1.0/Cubic%20melting%20entropy%20of%20the%20single-Fermi%20Q1%2C1%2C1%20triality%20cascade.pdf)
+
+## The stationary boundary layer of the open TASEP with fixed-rate local resetting
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776525](https://doi.org/10.5281/zenodo.24776525)
+- [The stationary boundary layer of the open TASEP with fixed-rate local resetting.pdf](papers/abc-p-21144/v1.0/The%20stationary%20boundary%20layer%20of%20the%20open%20TASEP%20with%20fixed-rate%20local%20resetting.pdf)
+
+## A bijection from parking functions avoiding 123 and 132 to ordered rooted trees of odd root degree
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776548](https://doi.org/10.5281/zenodo.24776548)
+- [A bijection from parking functions avoiding 123 and 132 to ordered rooted trees of odd root degree.pdf](papers/abc-p-28988/v1.0/A%20bijection%20from%20parking%20functions%20avoiding%20123%20and%20132%20to%20ordered%20rooted%20trees%20of%20odd%20root%20degree.pdf)
+
+## Binary vector-space partition types excluded for quadratic APN functions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776529](https://doi.org/10.5281/zenodo.24776529)
+- [Binary vector-space partition types excluded for quadratic APN functions.pdf](papers/abc-p-29044/v1.0/Binary%20vector-space%20partition%20types%20excluded%20for%20quadratic%20APN%20functions.pdf)
+
+## A sign change on totally positive matrices for a nonsmooth Kazhdan–Lusztig immanant
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776535](https://doi.org/10.5281/zenodo.24776535)
+- [A sign change on totally positive matrices for a nonsmooth Kazhdan–Lusztig immanant.pdf](papers/abc-p-29155/v1.0/A%20sign%20change%20on%20totally%20positive%20matrices%20for%20a%20nonsmooth%20Kazhdan%E2%80%93Lusztig%20immanant.pdf)
+
+## Disjoint critical diameter sets in a common unit-diameter set
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776542](https://doi.org/10.5281/zenodo.24776542)
+- [Disjoint critical diameter sets in a common unit-diameter set.pdf](papers/abc-p-29162/v1.0/Disjoint%20critical%20diameter%20sets%20in%20a%20common%20unit-diameter%20set.pdf)
+
+## The cube refutes Wagner’s prescribed-cycle identity for spanning forests
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776527](https://doi.org/10.5281/zenodo.24776527)
+- [The cube refutes Wagner’s prescribed-cycle identity for spanning forests.pdf](papers/abc-p-29206/v1.0/The%20cube%20refutes%20Wagner%E2%80%99s%20prescribed-cycle%20identity%20for%20spanning%20forests.pdf)
+
+## Two generators for an infinite finitely presented nilsemigroup of bounded index
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776554](https://doi.org/10.5281/zenodo.24776554)
+- [Two generators for an infinite finitely presented nilsemigroup of bounded index.pdf](papers/abc-p-29207/v1.0/Two%20generators%20for%20an%20infinite%20finitely%20presented%20nilsemigroup%20of%20bounded%20index.pdf)
+
+## A four-dimensional real symmetric counterexample to Bourin’s Conjecture A
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776509](https://doi.org/10.5281/zenodo.24776509)
+- [A four-dimensional real symmetric counterexample to Bourin’s Conjecture A.pdf](papers/abc-p-29280/v1.0/A%20four-dimensional%20real%20symmetric%20counterexample%20to%20Bourin%E2%80%99s%20Conjecture%20A.pdf)
+
+## Positive Printed Magnetic Curvature on a Non-Contact Energy Level of the Two-Sphere
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24776550](https://doi.org/10.5281/zenodo.24776550)
+- [Positive Printed Magnetic Curvature on a Non-Contact Energy Level of the Two-Sphere.pdf](papers/abc-p-3083/v1.0/Positive%20Printed%20Magnetic%20Curvature%20on%20a%20Non-Contact%20Energy%20Level%20of%20the%20Two-Sphere.pdf)
+
+## The q-ary residue and necklace equality: prime classification and finite exceptional lengths
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794445](https://doi.org/10.5281/zenodo.24794445)
+- [The q-ary residue and necklace equality - prime classification and finite exceptional lengths.pdf](papers/s6-b2-rp-5490/v1.0/The%20q-ary%20residue%20and%20necklace%20equality%20-%20prime%20classification%20and%20finite%20exceptional%20lengths.pdf)
+
+## Polynomial Boussinesq tau functions: complete moduli and the unique symmetric lump
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794471](https://doi.org/10.5281/zenodo.24794471)
+- [Polynomial Boussinesq tau functions - complete moduli and the unique symmetric lump.pdf](papers/s6-b2-kp-polynomial-moduli/v1.0/Polynomial%20Boussinesq%20tau%20functions%20-%20complete%20moduli%20and%20the%20unique%20symmetric%20lump.pdf)
+
+## Sparse reconstruction from regular finite-volume approximations of an exponentially finitary factor
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794553](https://doi.org/10.5281/zenodo.24794553)
+- [Sparse reconstruction from regular finite-volume approximations of an exponentially finitary factor.pdf](papers/s6-b2-regular-ffiid-sparse/v1.0/Sparse%20reconstruction%20from%20regular%20finite-volume%20approximations%20of%20an%20exponentially%20finitary%20factor.pdf)
+
+## Strict zero-angle bounds for extremal point evaluation on the circle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794606](https://doi.org/10.5281/zenodo.24794606)
+- [Strict zero-angle bounds for extremal point evaluation on the circle.pdf](papers/s6-b2-rp-2116/v1.0/Strict%20zero-angle%20bounds%20for%20extremal%20point%20evaluation%20on%20the%20circle.pdf)
+
+## Indifferent independence with incomplete lottery preferences
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794622](https://doi.org/10.5281/zenodo.24794622)
+- [Indifferent independence with incomplete lottery preferences.pdf](papers/s6-b2-rp-2221/v1.0/Indifferent%20independence%20with%20incomplete%20lottery%20preferences.pdf)
+
+## The prescribed counter-net language is prime in every dimension
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794630](https://doi.org/10.5281/zenodo.24794630)
+- [The prescribed counter-net language is prime in every dimension.pdf](papers/s6-b2-rp-4291/v1.0/The%20prescribed%20counter-net%20language%20is%20prime%20in%20every%20dimension.pdf)
