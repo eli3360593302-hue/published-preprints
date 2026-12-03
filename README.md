@@ -14104,3 +14104,178 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24794041](https://doi.org/10.5281/zenodo.24794041)
 - [Logarithmic speed laws for fast-decaying waves in two coupled invasion models.pdf](papers/abc-p-21542/v1.0/Logarithmic%20speed%20laws%20for%20fast-decaying%20waves%20in%20two%20coupled%20invasion%20models.pdf)
+
+## Extreme eigenvalue universality for Wigner Laplacians with finite fourth moment
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794070](https://doi.org/10.5281/zenodo.24794070)
+- [Extreme eigenvalue universality for Wigner Laplacians with finite fourth moment.pdf](papers/s6-b2-laplacian-fourth-moment/v1.0/Extreme%20eigenvalue%20universality%20for%20Wigner%20Laplacians%20with%20finite%20fourth%20moment.pdf)
+
+## Weighted cone estimates for Riccati diffusions and ensemble Kalman–Bucy filtering
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794094](https://doi.org/10.5281/zenodo.24794094)
+- [Weighted cone estimates for Riccati diffusions and ensemble Kalman–Bucy filtering.pdf](papers/s6-b2-riccati-cone-and-filter/v1.0/Weighted%20cone%20estimates%20for%20Riccati%20diffusions%20and%20ensemble%20Kalman%E2%80%93Bucy%20filtering.pdf)
+
+## Sharp encounter asymptotics and collision clocks for two confined mobile particles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794121](https://doi.org/10.5281/zenodo.24794121)
+- [Sharp encounter asymptotics and collision clocks for two confined mobile particles.pdf](papers/s6-b2-mobile-encounter-capacity/v1.0/Sharp%20encounter%20asymptotics%20and%20collision%20clocks%20for%20two%20confined%20mobile%20particles.pdf)
+
+## The complementary-channel map-entropy frontier in every dimension
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794180](https://doi.org/10.5281/zenodo.24794180)
+- [The complementary-channel map-entropy frontier in every dimension.pdf](papers/s6-b2-complementary-entropy-frontier/v1.0/The%20complementary-channel%20map-entropy%20frontier%20in%20every%20dimension.pdf)
+
+## Identical counting instruments can conceal different quantum first-passage laws
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794207](https://doi.org/10.5281/zenodo.24794207)
+- [Identical counting instruments can conceal different quantum first-passage laws.pdf](papers/s6-b2-hidden-memory-fpt-nonidentifiability/v1.0/Identical%20counting%20instruments%20can%20conceal%20different%20quantum%20first-passage%20laws.pdf)
+
+## Hopf rigidity of Weyl Poisson algebras without a filtration
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794238](https://doi.org/10.5281/zenodo.24794238)
+- [Hopf rigidity of Weyl Poisson algebras without a filtration.pdf](papers/s6-b2-weyl-poisson-hopf-rigidity/v1.0/Hopf%20rigidity%20of%20Weyl%20Poisson%20algebras%20without%20a%20filtration.pdf)
+
+## Exact local stabilization of AKLT chains and the limits of Schmidt-support criteria
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794254](https://doi.org/10.5281/zenodo.24794254)
+- [Exact local stabilization of AKLT chains and the limits of Schmidt-support criteria.pdf](papers/s6-b2-exact-local-aklt-stabilization/v1.0/Exact%20local%20stabilization%20of%20AKLT%20chains%20and%20the%20limits%20of%20Schmidt-support%20criteria.pdf)
+
+## An odd-Casimir obstruction to braiding curved module categories
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794267](https://doi.org/10.5281/zenodo.24794267)
+- [An odd-Casimir obstruction to braiding curved module categories.pdf](papers/s6-b2-odd-casimir-no-braiding/v1.0/An%20odd-Casimir%20obstruction%20to%20braiding%20curved%20module%20categories.pdf)
+
+## The exact compatibility constant of the centered square pyramid
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794326](https://doi.org/10.5281/zenodo.24794326)
+- [The exact compatibility constant of the centered square pyramid.pdf](papers/s6-b2-rp-22914/v1.0/The%20exact%20compatibility%20constant%20of%20the%20centered%20square%20pyramid.pdf)
+
+## Rational polytopes with the translation-wise Ehrhart GCD property
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794368](https://doi.org/10.5281/zenodo.24794368)
+- [Rational polytopes with the translation-wise Ehrhart GCD property.pdf](papers/s6-b2-rational-gcd-zonotopes/v1.0/Rational%20polytopes%20with%20the%20translation-wise%20Ehrhart%20GCD%20property.pdf)
+
+## Finite reconstruction and uniform jump stability from one irrational translate
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794409](https://doi.org/10.5281/zenodo.24794409)
+- [Finite reconstruction and uniform jump stability from one irrational translate.pdf](papers/s6-b2-fixed-shift-ehrhart-reconstruction/v1.0/Finite%20reconstruction%20and%20uniform%20jump%20stability%20from%20one%20irrational%20translate.pdf)
+
+## Counting and constructing balanced de Bruijn necklaces at every length
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794420](https://doi.org/10.5281/zenodo.24794420)
+- [Counting and constructing balanced de Bruijn necklaces at every length.pdf](papers/s6-b2-balanced-debruijn-margins/v1.0/Counting%20and%20constructing%20balanced%20de%20Bruijn%20necklaces%20at%20every%20length.pdf)
+
+## Rigidity of one-dimensional repulsive equilibria under absolute and principal-value summation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794508](https://doi.org/10.5281/zenodo.24794508)
+- [Rigidity of one-dimensional repulsive equilibria under absolute and principal-value summation.pdf](papers/s6-b2-repulsive-line-rigidity/v1.0/Rigidity%20of%20one-dimensional%20repulsive%20equilibria%20under%20absolute%20and%20principal-value%20summation.pdf)
+
+## Sharp disagreement probabilities for coherent forecasts at every fixed prior
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794520](https://doi.org/10.5281/zenodo.24794520)
+- [Sharp disagreement probabilities for coherent forecasts at every fixed prior.pdf](papers/s6-b2-coherent-fixed-prior/v1.0/Sharp%20disagreement%20probabilities%20for%20coherent%20forecasts%20at%20every%20fixed%20prior.pdf)
+
+## Short molecules characterize every Δ-point in Lipschitz-free spaces
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794533](https://doi.org/10.5281/zenodo.24794533)
+- [Short molecules characterize every Δ-point in Lipschitz-free spaces.pdf](papers/s6-b2-all-delta-short-molecules/v1.0/Short%20molecules%20characterize%20every%20%CE%94-point%20in%20Lipschitz-free%20spaces.pdf)
+
+## Low-entropy spin systems with an iid local limit and no sparse reconstruction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794545](https://doi.org/10.5281/zenodo.24794545)
+- [Low-entropy spin systems with an iid local limit and no sparse reconstruction.pdf](papers/s6-b2-low-entropy-no-reconstruction/v1.0/Low-entropy%20spin%20systems%20with%20an%20iid%20local%20limit%20and%20no%20sparse%20reconstruction.pdf)
+
+## Sharp regularity, scaling error and analytic boundary of the V-toothpick sequence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794559](https://doi.org/10.5281/zenodo.24794559)
+- [Sharp regularity, scaling error and analytic boundary of the V-toothpick sequence.pdf](papers/s6-b2-rp-27890/v1.0/Sharp%20regularity%2C%20scaling%20error%20and%20analytic%20boundary%20of%20the%20V-toothpick%20sequence.pdf)
+
+## Replacement formulas and irreducible factors for complete multivariate Wronskians
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794567](https://doi.org/10.5281/zenodo.24794567)
+- [Replacement formulas and irreducible factors for complete multivariate Wronskians.pdf](papers/s6-b2-rp-28057/v1.0/Replacement%20formulas%20and%20irreducible%20factors%20for%20complete%20multivariate%20Wronskians.pdf)
+
+## Sparse information, coding volume and finite approximations of the invariant tree matching
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794571](https://doi.org/10.5281/zenodo.24794571)
+- [Sparse information, coding volume and finite approximations of the invariant tree matching.pdf](papers/s6-b2-rp-28119/v1.0/Sparse%20information%2C%20coding%20volume%20and%20finite%20approximations%20of%20the%20invariant%20tree%20matching.pdf)
+
+## Limits and failures of Cayley-basis lattice erosions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794577](https://doi.org/10.5281/zenodo.24794577)
+- [Limits and failures of Cayley-basis lattice erosions.pdf](papers/s6-b2-rp-28037/v1.0/Limits%20and%20failures%20of%20Cayley-basis%20lattice%20erosions.pdf)
+
+## The complexity of directed tournament clique at variable and fixed thresholds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794583](https://doi.org/10.5281/zenodo.24794583)
+- [The complexity of directed tournament clique at variable and fixed thresholds.pdf](papers/s6-b2-rp-1586/v1.0/The%20complexity%20of%20directed%20tournament%20clique%20at%20variable%20and%20fixed%20thresholds.pdf)
+
+## Polynomial recurrences for two balanced prefix-excursion families
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794587](https://doi.org/10.5281/zenodo.24794587)
+- [Polynomial recurrences for two balanced prefix-excursion families.pdf](papers/s6-b2-rp-28136/v1.0/Polynomial%20recurrences%20for%20two%20balanced%20prefix-excursion%20families.pdf)
+
+## A shell-wise zero–one law for reciprocal p-adic approximation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794591](https://doi.org/10.5281/zenodo.24794591)
+- [A shell-wise zero–one law for reciprocal p-adic approximation.pdf](papers/s6-b2-rp-1441/v1.0/A%20shell-wise%20zero%E2%80%93one%20law%20for%20reciprocal%20p-adic%20approximation.pdf)
+
+## Horizontal fibres attaining the Assouad slice bound for Takagi–Landsberg graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794593](https://doi.org/10.5281/zenodo.24794593)
+- [Horizontal fibres attaining the Assouad slice bound for Takagi–Landsberg graphs.pdf](papers/s6-b2-rp-1866/v1.0/Horizontal%20fibres%20attaining%20the%20Assouad%20slice%20bound%20for%20Takagi%E2%80%93Landsberg%20graphs.pdf)
+
+## Three arc zeros beyond a quasimodular dimension bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794597](https://doi.org/10.5281/zenodo.24794597)
+- [Three arc zeros beyond a quasimodular dimension bound.pdf](papers/s6-b2-rp-1995/v1.0/Three%20arc%20zeros%20beyond%20a%20quasimodular%20dimension%20bound.pdf)
