@@ -12970,3 +12970,45 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24768173](https://doi.org/10.5281/zenodo.24768173)
 - [Local Orlicz counterexamples with bounded continuous Riesz potentials.pdf](papers/abc-p-29166/v1.0/Local%20Orlicz%20counterexamples%20with%20bounded%20continuous%20Riesz%20potentials.pdf)
+
+## The pretorsion theory on the category of pretorsion theories
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767749](https://doi.org/10.5281/zenodo.24767749)
+- [The pretorsion theory on the category of pretorsion theories.pdf](papers/s6-r5-original-23587/v1.0/The%20pretorsion%20theory%20on%20the%20category%20of%20pretorsion%20theories.pdf)
+
+## Postcomposition can erase every exponentiated lift deformation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767753](https://doi.org/10.5281/zenodo.24767753)
+- [Postcomposition can erase every exponentiated lift deformation.pdf](papers/s6-r2-original-23216/v1.0/Postcomposition%20can%20erase%20every%20exponentiated%20lift%20deformation.pdf)
+
+## The spectral hierarchy on the real sphere has a sharp first-order worst-case rate
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767758](https://doi.org/10.5281/zenodo.24767758)
+- [The spectral hierarchy on the real sphere has a sharp first-order worst-case rate.pdf](papers/s6-r2-original-23394/v1.0/The%20spectral%20hierarchy%20on%20the%20real%20sphere%20has%20a%20sharp%20first-order%20worst-case%20rate.pdf)
+
+## New support destroys TV-geodesic convexity of the ergodic best-response functional
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767770](https://doi.org/10.5281/zenodo.24767770)
+- [New support destroys TV-geodesic convexity of the ergodic best-response functional.pdf](papers/s6-r2-original-23423/v1.0/New%20support%20destroys%20TV-geodesic%20convexity%20of%20the%20ergodic%20best-response%20functional.pdf)
+
+## A Hopf–Galois object without a unital semi-colinear twisted trace
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767782](https://doi.org/10.5281/zenodo.24767782)
+- [A Hopf–Galois object without a unital semi-colinear twisted trace.pdf](papers/s6-r2-original-23494/v1.0/A%20Hopf%E2%80%93Galois%20object%20without%20a%20unital%20semi-colinear%20twisted%20trace.pdf)
+
+## Null controllability at the exceptional odd resonance of a nonlocal heat cascade
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767907](https://doi.org/10.5281/zenodo.24767907)
+- [Null controllability at the exceptional odd resonance of a nonlocal heat cascade.pdf](papers/s6-r2-original-27213/v1.0/Null%20controllability%20at%20the%20exceptional%20odd%20resonance%20of%20a%20nonlocal%20heat%20cascade.pdf)
