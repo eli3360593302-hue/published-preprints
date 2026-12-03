@@ -12655,3 +12655,45 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24767381](https://doi.org/10.5281/zenodo.24767381)
 - [When a Frobenius ball represents the chance epigraph.pdf](papers/s6-r2-original-21773/v1.0/When%20a%20Frobenius%20ball%20represents%20the%20chance%20epigraph.pdf)
+
+## A finitely presented idempotent-free semigroup of infinite chain rank
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767454](https://doi.org/10.5281/zenodo.24767454)
+- [A finitely presented idempotent-free semigroup of infinite chain rank.pdf](papers/abc-p-19727/v1.0/A%20finitely%20presented%20idempotent-free%20semigroup%20of%20infinite%20chain%20rank.pdf)
+
+## Strong Kreiss growth on arbitrary noncommutative Lp
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767457](https://doi.org/10.5281/zenodo.24767457)
+- [Strong Kreiss growth on arbitrary noncommutative Lp.pdf](papers/abc-p-2129/v1.0/Strong%20Kreiss%20growth%20on%20arbitrary%20noncommutative%20Lp.pdf)
+
+## Equal Jordan Block Lengths in Multiplicative Kernel Chains for Ferrers Codes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767461](https://doi.org/10.5281/zenodo.24767461)
+- [Equal Jordan Block Lengths in Multiplicative Kernel Chains for Ferrers Codes.pdf](papers/abc-p-29446/v1.0/Equal%20Jordan%20Block%20Lengths%20in%20Multiplicative%20Kernel%20Chains%20for%20Ferrers%20Codes.pdf)
+
+## The rank-five gap for positive semidefinite Toeplitz matrices on the (3, 2, 2) box
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767465](https://doi.org/10.5281/zenodo.24767465)
+- [The rank-five gap for positive semidefinite Toeplitz matrices on the (3, 2, 2) box.pdf](papers/abc-p-29267/v1.0/The%20rank-five%20gap%20for%20positive%20semidefinite%20Toeplitz%20matrices%20on%20the%20%283%2C%202%2C%202%29%20box.pdf)
+
+## A sharp length bound for 2-minimal rank-metric codes over degree-five extensions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767469](https://doi.org/10.5281/zenodo.24767469)
+- [A sharp length bound for 2-minimal rank-metric codes over degree-five extensions.pdf](papers/abc-p-29471/v1.0/A%20sharp%20length%20bound%20for%202-minimal%20rank-metric%20codes%20over%20degree-five%20extensions.pdf)
+
+## Nowhere Gâteaux-differentiable seminorms on infinite-dimensional subspaces of free locally convex spaces
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767473](https://doi.org/10.5281/zenodo.24767473)
+- [Nowhere Gâteaux-differentiable seminorms on infinite-dimensional subspaces of free locally convex spaces.pdf](papers/abc-p-29300/v1.0/Nowhere%20G%C3%A2teaux-differentiable%20seminorms%20on%20infinite-dimensional%20subspaces%20of%20free%20locally%20convex%20spaces.pdf)
