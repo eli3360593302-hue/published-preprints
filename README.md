@@ -11521,3 +11521,213 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-01. License: cc-by-4.0.
 - [Zenodo version DOI: 10.5281/zenodo.24732781](https://doi.org/10.5281/zenodo.24732781)
 - [Binary information combining verifier FGH.zip](papers/zenodo-24377764/record-24732781/Binary%20information%20combining%20verifier%20FGH.zip)
 - [ERASUR~1.PDF](papers/zenodo-24377764/record-24732781/ERASUR~1.PDF)
+
+## An all-index substitution for the both-odd Aronson sequence A079259
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766515](https://doi.org/10.5281/zenodo.24766515)
+- [An all-index substitution for the both-odd Aronson sequence A079259.pdf](papers/s6-i1230-28770/v1.0/An%20all-index%20substitution%20for%20the%20both-odd%20Aronson%20sequence%20A079259.pdf)
+
+## The doubled middle translation, permutation matrices, and its point count
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766518](https://doi.org/10.5281/zenodo.24766518)
+- [The doubled middle translation, permutation matrices, and its point count.pdf](papers/s6-i1230-28799/v1.0/The%20doubled%20middle%20translation%2C%20permutation%20matrices%2C%20and%20its%20point%20count.pdf)
+
+## A counterexample to Williams’s negative-q lattice-ball conjecture
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766522](https://doi.org/10.5281/zenodo.24766522)
+- [A counterexample to Williams’s negative-q lattice-ball conjecture.pdf](papers/s6-i1230-28805/v1.0/A%20counterexample%20to%20Williams%E2%80%99s%20negative-q%20lattice-ball%20conjecture.pdf)
+
+## The binomial–Fibonacci bijection for Bělohoubek–Slavík Problem 8
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766524](https://doi.org/10.5281/zenodo.24766524)
+- [The binomial–Fibonacci bijection for Bělohoubek–Slavík Problem 8.pdf](papers/s6-i1230-28809/v1.0/The%20binomial%E2%80%93Fibonacci%20bijection%20for%20B%C4%9Blohoubek%E2%80%93Slav%C3%ADk%20Problem%208.pdf)
+
+## A two-color composition bijection preserving pyramid weight
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766528](https://doi.org/10.5281/zenodo.24766528)
+- [A two-color composition bijection preserving pyramid weight.pdf](papers/s6-i1230-28815/v1.0/A%20two-color%20composition%20bijection%20preserving%20pyramid%20weight.pdf)
+
+## A product-input trigemini witness above the biseparable Bell bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766530](https://doi.org/10.5281/zenodo.24766530)
+- [A product-input trigemini witness above the biseparable Bell bound.pdf](papers/s6-i1230-original-28366/v1.0/A%20product-input%20trigemini%20witness%20above%20the%20biseparable%20Bell%20bound.pdf)
+
+## Separable entirely nonlocal magic exceeds the proposed robustness scale
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766532](https://doi.org/10.5281/zenodo.24766532)
+- [Separable entirely nonlocal magic exceeds the proposed robustness scale.pdf](papers/s6-i1230-original-28412/v1.0/Separable%20entirely%20nonlocal%20magic%20exceeds%20the%20proposed%20robustness%20scale.pdf)
+
+## Quantum sharpness of the Cruzeiro–Gisin Bob-setting cutoff
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766538](https://doi.org/10.5281/zenodo.24766538)
+- [Quantum sharpness of the Cruzeiro–Gisin Bob-setting cutoff.pdf](papers/s6-i1230-original-28442/v1.0/Quantum%20sharpness%20of%20the%20Cruzeiro%E2%80%93Gisin%20Bob-setting%20cutoff.pdf)
+
+## Strict improvement of the higher odd-order Hellinger bounds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766544](https://doi.org/10.5281/zenodo.24766544)
+- [Strict improvement of the higher odd-order Hellinger bounds.pdf](papers/s6-i1230-original-28449/v1.0/Strict%20improvement%20of%20the%20higher%20odd-order%20Hellinger%20bounds.pdf)
+
+## A planar qutrit all-versus-nothing arrangement
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766550](https://doi.org/10.5281/zenodo.24766550)
+- [A planar qutrit all-versus-nothing arrangement.pdf](papers/s6-i1230-original-28526/v1.0/A%20planar%20qutrit%20all-versus-nothing%20arrangement.pdf)
+
+## No distance-five length-nine ternary cubic trace map for GF(81)
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766553](https://doi.org/10.5281/zenodo.24766553)
+- [No distance-five length-nine ternary cubic trace map for GF(81).pdf](papers/s6-i1230-original-28532/v1.0/No%20distance-five%20length-nine%20ternary%20cubic%20trace%20map%20for%20GF%2881%29.pdf)
+
+## Hanna A397245: positive normalized limit and first correction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766555](https://doi.org/10.5281/zenodo.24766555)
+- [Hanna A397245 - positive normalized limit and first correction.pdf](papers/s6-i1230-original-28569/v1.0/Hanna%20A397245%20-%20positive%20normalized%20limit%20and%20first%20correction.pdf)
+
+## Single-edge rotations and Scacchetti’s 64-point conjecture
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766559](https://doi.org/10.5281/zenodo.24766559)
+- [Single-edge rotations and Scacchetti’s 64-point conjecture.pdf](papers/s6-i1230-original-28623/v1.0/Single-edge%20rotations%20and%20Scacchetti%E2%80%99s%2064-point%20conjecture.pdf)
+
+## Exact rigidity and dimension staircase of the five-context Peres atom
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766561](https://doi.org/10.5281/zenodo.24766561)
+- [Exact rigidity and dimension staircase of the five-context Peres atom.pdf](papers/s6-i1230-original-28624/v1.0/Exact%20rigidity%20and%20dimension%20staircase%20of%20the%20five-context%20Peres%20atom.pdf)
+
+## Real-rooted rows can fail after passage to elementary symmetric coordinates
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766563](https://doi.org/10.5281/zenodo.24766563)
+- [Real-rooted rows can fail after passage to elementary symmetric coordinates.pdf](papers/s6-i1230-original-28651/v1.0/Real-rooted%20rows%20can%20fail%20after%20passage%20to%20elementary%20symmetric%20coordinates.pdf)
+
+## The lower coefficient two cannot be attained by permutation-invariant logical-qubit codes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766565](https://doi.org/10.5281/zenodo.24766565)
+- [The lower coefficient two cannot be attained by permutation-invariant logical-qubit codes.pdf](papers/s6-i1230-original-28656/v1.0/The%20lower%20coefficient%20two%20cannot%20be%20attained%20by%20permutation-invariant%20logical-qubit%20codes.pdf)
+
+## Sequential readout after simultaneous arbitrary local exposures
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766567](https://doi.org/10.5281/zenodo.24766567)
+- [Sequential readout after simultaneous arbitrary local exposures.pdf](papers/s6-i1230-original-28675/v1.0/Sequential%20readout%20after%20simultaneous%20arbitrary%20local%20exposures.pdf)
+
+## Exact group criteria for state-dependent parity beyond two contexts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766569](https://doi.org/10.5281/zenodo.24766569)
+- [Exact group criteria for state-dependent parity beyond two contexts.pdf](papers/s6-i1230-original-28683/v1.0/Exact%20group%20criteria%20for%20state-dependent%20parity%20beyond%20two%20contexts.pdf)
+
+## Exact deterministic-time stability for stochastic Euler dynamics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766571](https://doi.org/10.5281/zenodo.24766571)
+- [Exact deterministic-time stability for stochastic Euler dynamics.pdf](papers/s6-i1230-original-28719/v1.0/Exact%20deterministic-time%20stability%20for%20stochastic%20Euler%20dynamics.pdf)
+
+## Strong order one under linear growth, and a dissipative failure
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766575](https://doi.org/10.5281/zenodo.24766575)
+- [Strong order one under linear growth, and a dissipative failure.pdf](papers/s6-i1230-original-28722/v1.0/Strong%20order%20one%20under%20linear%20growth%2C%20and%20a%20dissipative%20failure.pdf)
+
+## The second critical angular minimizer is not attainable
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766577](https://doi.org/10.5281/zenodo.24766577)
+- [The second critical angular minimizer is not attainable.pdf](papers/s6-i1230-original-28727/v1.0/The%20second%20critical%20angular%20minimizer%20is%20not%20attainable.pdf)
+
+## A six-dimensional counterexample for the Karpov–Daems–Cerf memory-channel conjecture
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766579](https://doi.org/10.5281/zenodo.24766579)
+- [A six-dimensional counterexample for the Karpov–Daems–Cerf memory-channel conjecture.pdf](papers/s6-i1230-original-28787/v1.0/A%20six-dimensional%20counterexample%20for%20the%20Karpov%E2%80%93Daems%E2%80%93Cerf%20memory-channel%20conjecture.pdf)
+
+## The cyclic convolution defect can vanish at prime modulus
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766581](https://doi.org/10.5281/zenodo.24766581)
+- [The cyclic convolution defect can vanish at prime modulus.pdf](papers/s6-i1230-original-28808/v1.0/The%20cyclic%20convolution%20defect%20can%20vanish%20at%20prime%20modulus.pdf)
+
+## The orthodiagonal 2 × 2 grid criterion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766583](https://doi.org/10.5281/zenodo.24766583)
+- [The orthodiagonal 2 × 2 grid criterion.pdf](papers/s6-i1230-original-28818/v1.0/The%20orthodiagonal%202%20%C3%97%202%20grid%20criterion.pdf)
+
+## Shape-free empirical transport for summable-influence quasi-local dynamics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766587](https://doi.org/10.5281/zenodo.24766587)
+- [Shape-free empirical transport for summable-influence quasi-local dynamics.pdf](papers/s6-i1230-original-28827/v1.0/Shape-free%20empirical%20transport%20for%20summable-influence%20quasi-local%20dynamics.pdf)
+
+## A Hall permutation selects a good pair at every eligible vertex
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766589](https://doi.org/10.5281/zenodo.24766589)
+- [A Hall permutation selects a good pair at every eligible vertex.pdf](papers/s6-i1230-original-28843/v1.0/A%20Hall%20permutation%20selects%20a%20good%20pair%20at%20every%20eligible%20vertex.pdf)
+
+## Irreversible expression can shorten the mean lifetime below the original depth scale
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766591](https://doi.org/10.5281/zenodo.24766591)
+- [Irreversible expression can shorten the mean lifetime below the original depth scale.pdf](papers/s6-i1230-original-28879/v1.0/Irreversible%20expression%20can%20shorten%20the%20mean%20lifetime%20below%20the%20original%20depth%20scale.pdf)
+
+## Gharibian’s strict higher-rank bound for separable geometric discord
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766593](https://doi.org/10.5281/zenodo.24766593)
+- [Gharibian’s strict higher-rank bound for separable geometric discord.pdf](papers/s6-i1230-original-28908/v1.0/Gharibian%E2%80%99s%20strict%20higher-rank%20bound%20for%20separable%20geometric%20discord.pdf)
+
+## Sharp flat submanifold distance-operator estimate
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766595](https://doi.org/10.5281/zenodo.24766595)
+- [Sharp flat submanifold distance-operator estimate.pdf](papers/s6-i1230-original-9248/v1.0/Sharp%20flat%20submanifold%20distance-operator%20estimate.pdf)
+
+## An exact finite criterion for multiset Eulerian modes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24766597](https://doi.org/10.5281/zenodo.24766597)
+- [An exact finite criterion for multiset Eulerian modes.pdf](papers/s6-multiset-eulerian-modes/v1.0/An%20exact%20finite%20criterion%20for%20multiset%20Eulerian%20modes.pdf)
