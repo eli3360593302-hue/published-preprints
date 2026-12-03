@@ -13103,3 +13103,59 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24767978](https://doi.org/10.5281/zenodo.24767978)
 - [Transient contraction and velocity memory under joint resetting of chiral Brownian motion.pdf](papers/s6-chiral-reset-transients/v1.0/Transient%20contraction%20and%20velocity%20memory%20under%20joint%20resetting%20of%20chiral%20Brownian%20motion.pdf)
+
+## Exact equidistribution of adjacent products and congruence-restricted integer ratios
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24775590](https://doi.org/10.5281/zenodo.24775590)
+- [Exact equidistribution of adjacent products and congruence-restricted integer ratios.pdf](papers/abc-p-29682/v1.0/Exact%20equidistribution%20of%20adjacent%20products%20and%20congruence-restricted%20integer%20ratios.pdf)
+
+## A chromatic-root radius from maximum local edge connectivity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24775594](https://doi.org/10.5281/zenodo.24775594)
+- [A chromatic-root radius from maximum local edge connectivity.pdf](papers/abc-p-6212/v1.0/A%20chromatic-root%20radius%20from%20maximum%20local%20edge%20connectivity.pdf)
+
+## The exact two-query cost of virtual conjugation for qubit-to-qutrit channels
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24775604](https://doi.org/10.5281/zenodo.24775604)
+- [The exact two-query cost of virtual conjugation for qubit-to-qutrit channels.pdf](papers/abc-p-58-c02/v1.0/The%20exact%20two-query%20cost%20of%20virtual%20conjugation%20for%20qubit-to-qutrit%20channels.pdf)
+
+## Projective orbits of the Volterra–Choquet operator on the space of continuous functions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24775637](https://doi.org/10.5281/zenodo.24775637)
+- [Projective orbits of the Volterra–Choquet operator on the space of continuous functions.pdf](papers/abc-p-29462/v1.0/Projective%20orbits%20of%20the%20Volterra%E2%80%93Choquet%20operator%20on%20the%20space%20of%20continuous%20functions.pdf)
+
+## Cantor-gap cancellation prevents full recovery of singular variation by the fractional Laplacian
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24775670](https://doi.org/10.5281/zenodo.24775670)
+- [Cantor-gap cancellation prevents full recovery of singular variation by the fractional Laplacian.pdf](papers/abc-p-2837/v1.0/Cantor-gap%20cancellation%20prevents%20full%20recovery%20of%20singular%20variation%20by%20the%20fractional%20Laplacian.pdf)
+
+## Exact enumeration and multiplicative asymptotics for 12-34 avoiders
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24775716](https://doi.org/10.5281/zenodo.24775716)
+- [Exact enumeration and multiplicative asymptotics for 12-34 avoiders.pdf](papers/abc-p-29032/v1.0/Exact%20enumeration%20and%20multiplicative%20asymptotics%20for%2012-34%20avoiders.pdf)
+
+## A suffix-compatible injection from factorial posets into three-chain-free naturally labelled posets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24775721](https://doi.org/10.5281/zenodo.24775721)
+- [A suffix-compatible injection from factorial posets into three-chain-free naturally labelled posets.pdf](papers/abc-p-29067/v1.0/A%20suffix-compatible%20injection%20from%20factorial%20posets%20into%20three-chain-free%20naturally%20labelled%20posets.pdf)
+
+## Exact connectivity under edge–subgraph independence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24775728](https://doi.org/10.5281/zenodo.24775728)
+- [Exact connectivity under edge–subgraph independence.pdf](papers/abc-p-29238/v1.0/Exact%20connectivity%20under%20edge%E2%80%93subgraph%20independence.pdf)
