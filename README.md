@@ -13159,3 +13159,59 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24775728](https://doi.org/10.5281/zenodo.24775728)
 - [Exact connectivity under edge–subgraph independence.pdf](papers/abc-p-29238/v1.0/Exact%20connectivity%20under%20edge%E2%80%93subgraph%20independence.pdf)
+
+## Mixing, Devaney chaos and frequent hypercyclicity on the little Lipschitz ray
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24768065](https://doi.org/10.5281/zenodo.24768065)
+- [Mixing, Devaney chaos and frequent hypercyclicity on the little Lipschitz ray.pdf](papers/abc-p-29183/v1.0/Mixing%2C%20Devaney%20chaos%20and%20frequent%20hypercyclicity%20on%20the%20little%20Lipschitz%20ray.pdf)
+
+## Exact periodic mixtures for two-by-two marginals of rectangular torus rotations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24768075](https://doi.org/10.5281/zenodo.24768075)
+- [Exact periodic mixtures for two-by-two marginals of rectangular torus rotations.pdf](papers/abc-p-29245/v1.0/Exact%20periodic%20mixtures%20for%20two-by-two%20marginals%20of%20rectangular%20torus%20rotations.pdf)
+
+## Rotation overlap and weak supercyclicity of circle multiplication
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24768086](https://doi.org/10.5281/zenodo.24768086)
+- [Rotation overlap and weak supercyclicity of circle multiplication.pdf](papers/abc-p-29370/v1.0/Rotation%20overlap%20and%20weak%20supercyclicity%20of%20circle%20multiplication.pdf)
+
+## A finite algorithm for globally minimal convex decompositions of continuous piecewise-affine functions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24768115](https://doi.org/10.5281/zenodo.24768115)
+- [A finite algorithm for globally minimal convex decompositions of continuous piecewise-affine functions.pdf](papers/abc-p-28931/v1.0/A%20finite%20algorithm%20for%20globally%20minimal%20convex%20decompositions%20of%20continuous%20piecewise-affine%20functions.pdf)
+
+## Multiplicative asymptotics for a reverse composition of nested powers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24768187](https://doi.org/10.5281/zenodo.24768187)
+- [Multiplicative asymptotics for a reverse composition of nested powers.pdf](papers/abc-p-29073/v1.0/Multiplicative%20asymptotics%20for%20a%20reverse%20composition%20of%20nested%20powers.pdf)
+
+## A Counterexample to a Uniform Binomial-Tail Bound in Parabolic Scaling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24768191](https://doi.org/10.5281/zenodo.24768191)
+- [A Counterexample to a Uniform Binomial-Tail Bound in Parabolic Scaling.pdf](papers/abc-p-28944/v1.0/A%20Counterexample%20to%20a%20Uniform%20Binomial-Tail%20Bound%20in%20Parabolic%20Scaling.pdf)
+
+## Rank-one probes determine Schatten max-phase isometries
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24775653](https://doi.org/10.5281/zenodo.24775653)
+- [Rank-one probes determine Schatten max-phase isometries.pdf](papers/abc-p-29720/v1.0/Rank-one%20probes%20determine%20Schatten%20max-phase%20isometries.pdf)
+
+## Nonexistence of closed hypercyclic algebras for weighted backward shifts on formal power series
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24775676](https://doi.org/10.5281/zenodo.24775676)
+- [Nonexistence of closed hypercyclic algebras for weighted backward shifts on formal power series.pdf](papers/abc-p-29202/v1.0/Nonexistence%20of%20closed%20hypercyclic%20algebras%20for%20weighted%20backward%20shifts%20on%20formal%20power%20series.pdf)
