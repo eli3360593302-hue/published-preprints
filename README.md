@@ -13523,3 +13523,171 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24776894](https://doi.org/10.5281/zenodo.24776894)
 - [The First-Derivative Sum in Sun’s Conjecture 5.15 with Quadratic Coefficient 77.pdf](papers/abc-p-29019/v1.0/The%20First-Derivative%20Sum%20in%20Sun%E2%80%99s%20Conjecture%205.15%20with%20Quadratic%20Coefficient%2077.pdf)
+
+## Regularity descends in Dahlhausen’s Milnor square
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777052](https://doi.org/10.5281/zenodo.24777052)
+- [Regularity descends in Dahlhausen’s Milnor square.pdf](papers/s6-r2-original-23514/v1.0/Regularity%20descends%20in%20Dahlhausen%E2%80%99s%20Milnor%20square.pdf)
+
+## A nonexponential reset clock can beat every Poisson rate in finite-time area exploration
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777060](https://doi.org/10.5281/zenodo.24777060)
+- [A nonexponential reset clock can beat every Poisson rate in finite-time area exploration.pdf](papers/s6-r2-original-27490/v1.0/A%20nonexponential%20reset%20clock%20can%20beat%20every%20Poisson%20rate%20in%20finite-time%20area%20exploration.pdf)
+
+## The APR localization example has weak weight decompositions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777064](https://doi.org/10.5281/zenodo.24777064)
+- [The APR localization example has weak weight decompositions.pdf](papers/s6-r3-original-23527/v1.0/The%20APR%20localization%20example%20has%20weak%20weight%20decompositions.pdf)
+
+## Two limitations of finite-group homomorphism-count tests
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777069](https://doi.org/10.5281/zenodo.24777069)
+- [Two limitations of finite-group homomorphism-count tests.pdf](papers/s6-r3-finite-group-hom-counts/v1.0/Two%20limitations%20of%20finite-group%20homomorphism-count%20tests.pdf)
+
+## A planar obstruction to the prescribed variable-step gradient-descent witness
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777073](https://doi.org/10.5281/zenodo.24777073)
+- [A planar obstruction to the prescribed variable-step gradient-descent witness.pdf](papers/s6-r6-planar-gd-interpolation/v1.0/A%20planar%20obstruction%20to%20the%20prescribed%20variable-step%20gradient-descent%20witness.pdf)
+
+## The six-monomial second lift of the four-phase cut polytope is exact
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777097](https://doi.org/10.5281/zenodo.24777097)
+- [The six-monomial second lift of the four-phase cut polytope is exact.pdf](papers/s6-r2-original-21802/v1.0/The%20six-monomial%20second%20lift%20of%20the%20four-phase%20cut%20polytope%20is%20exact.pdf)
+
+## Exact Floquet criterion for the equal-speed four-phase checkerboard
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777103](https://doi.org/10.5281/zenodo.24777103)
+- [Exact Floquet criterion for the equal-speed four-phase checkerboard.pdf](papers/s6-r2-original-10656/v1.0/Exact%20Floquet%20criterion%20for%20the%20equal-speed%20four-phase%20checkerboard.pdf)
+
+## Nonemptiness of Every Finite-Dimensional Clifford Spectrum
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777107](https://doi.org/10.5281/zenodo.24777107)
+- [Nonemptiness of Every Finite-Dimensional Clifford Spectrum.pdf](papers/s6-r3-original-26966/v1.0/Nonemptiness%20of%20Every%20Finite-Dimensional%20Clifford%20Spectrum.pdf)
+
+## A proper small-time diffusion mean limit on the circle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777109](https://doi.org/10.5281/zenodo.24777109)
+- [A proper small-time diffusion mean limit on the circle.pdf](papers/s6-r2-original-10994/v1.0/A%20proper%20small-time%20diffusion%20mean%20limit%20on%20the%20circle.pdf)
+
+## Entropy-rate immediate delivery from maximally mixed imports
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777113](https://doi.org/10.5281/zenodo.24777113)
+- [Entropy-rate immediate delivery from maximally mixed imports.pdf](papers/s6-r2-original-6374/v1.0/Entropy-rate%20immediate%20delivery%20from%20maximally%20mixed%20imports.pdf)
+
+## Classification of quadratic brackets with log-normal corner minors
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777117](https://doi.org/10.5281/zenodo.24777117)
+- [Classification of quadratic brackets with log-normal corner minors.pdf](papers/s6-r2-original-10699/v1.0/Classification%20of%20quadratic%20brackets%20with%20log-normal%20corner%20minors.pdf)
+
+## Subquadratic sample size for contamination-adaptive regression intervals
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777119](https://doi.org/10.5281/zenodo.24777119)
+- [Subquadratic sample size for contamination-adaptive regression intervals.pdf](papers/s6-r5-original-10924/v1.0/Subquadratic%20sample%20size%20for%20contamination-adaptive%20regression%20intervals.pdf)
+
+## Dense Nevanlinna poles without nearby zeros after subtraction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777123](https://doi.org/10.5281/zenodo.24777123)
+- [Dense Nevanlinna poles without nearby zeros after subtraction.pdf](papers/s6-r5-original-4943/v1.0/Dense%20Nevanlinna%20poles%20without%20nearby%20zeros%20after%20subtraction.pdf)
+
+## Exact selection and the surface bound for the measured Majorana chain
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777125](https://doi.org/10.5281/zenodo.24777125)
+- [Exact selection and the surface bound for the measured Majorana chain.pdf](papers/s6-r5-original-6882/v1.0/Exact%20selection%20and%20the%20surface%20bound%20for%20the%20measured%20Majorana%20chain.pdf)
+
+## The desorption peak in dynamic space packing in every dimension
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777127](https://doi.org/10.5281/zenodo.24777127)
+- [The desorption peak in dynamic space packing in every dimension.pdf](papers/s6-r2-original-13376/v1.0/The%20desorption%20peak%20in%20dynamic%20space%20packing%20in%20every%20dimension.pdf)
+
+## Exact encoding rate for partial trace stacks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777130](https://doi.org/10.5281/zenodo.24777130)
+- [Exact encoding rate for partial trace stacks.pdf](papers/s6-r3-original-27147/v1.0/Exact%20encoding%20rate%20for%20partial%20trace%20stacks.pdf)
+
+## Framing parity obstructs transitivity of implicit codimension-two representations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777132](https://doi.org/10.5281/zenodo.24777132)
+- [Framing parity obstructs transitivity of implicit codimension-two representations.pdf](papers/s6-r2-original-23119/v1.0/Framing%20parity%20obstructs%20transitivity%20of%20implicit%20codimension-two%20representations.pdf)
+
+## A physical non-Clifford operation gives a logical Clifford unavailable to local physical Cliffords
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777134](https://doi.org/10.5281/zenodo.24777134)
+- [A physical non-Clifford operation gives a logical Clifford unavailable to local physical Cliffords.pdf](papers/s6-physical-nonclifford-logical-surplus/v1.0/A%20physical%20non-Clifford%20operation%20gives%20a%20logical%20Clifford%20unavailable%20to%20local%20physical%20Cliffords.pdf)
+
+## Exact product-ground charging peak in Mathew’s original battery
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777136](https://doi.org/10.5281/zenodo.24777136)
+- [Exact product-ground charging peak in Mathew’s original battery.pdf](papers/s6-r5-original-27202/v1.0/Exact%20product-ground%20charging%20peak%20in%20Mathew%E2%80%99s%20original%20battery.pdf)
+
+## Modular syndrome extraction adds at most the circuit fault weight to the reduced joint Lee weight on the data
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777140](https://doi.org/10.5281/zenodo.24777140)
+- [Modular syndrome extraction adds at most the circuit fault weight to the reduced joint Lee weight on the data.pdf](papers/s6-r2-original-27242/v1.0/Modular%20syndrome%20extraction%20adds%20at%20most%20the%20circuit%20fault%20weight%20to%20the%20reduced%20joint%20Lee%20weight%20on%20the%20data.pdf)
+
+## GNP Question 8.7 — no finite symmetric lift at the second star level
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777142](https://doi.org/10.5281/zenodo.24777142)
+- [GNP Question 8.7 — no finite symmetric lift at the second star level.pdf](papers/s6-r2-original-27276/v1.0/GNP%20Question%208.7%20%E2%80%94%20no%20finite%20symmetric%20lift%20at%20the%20second%20star%20level.pdf)
+
+## An explicit binary [[252, 222, 6]] stabilizer code
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777147](https://doi.org/10.5281/zenodo.24777147)
+- [An explicit binary \[\[252, 222, 6\]\] stabilizer code.pdf](papers/s6-r2-original-6738/v1.0/An%20explicit%20binary%20%5B%5B252%2C%20222%2C%206%5D%5D%20stabilizer%20code.pdf)
+
+## Shubin ends impose the exact exterior Cauchy boundary condition
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777150](https://doi.org/10.5281/zenodo.24777150)
+- [Shubin ends impose the exact exterior Cauchy boundary condition.pdf](papers/s6-r5-original-22248/v1.0/Shubin%20ends%20impose%20the%20exact%20exterior%20Cauchy%20boundary%20condition.pdf)
+
+## Bar compatibility without rigidity in perfect categories
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777152](https://doi.org/10.5281/zenodo.24777152)
+- [Bar compatibility without rigidity in perfect categories.pdf](papers/s6-r5-original-23653/v1.0/Bar%20compatibility%20without%20rigidity%20in%20perfect%20categories.pdf)
