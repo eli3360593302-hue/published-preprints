@@ -12403,3 +12403,45 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24767174](https://doi.org/10.5281/zenodo.24767174)
 - [A promotion-equivariant orbit-rank bijection for Ahlbach’s Open Problem 9.7.pdf](papers/s6-r3-original-27284/v1.0/A%20promotion-equivariant%20orbit-rank%20bijection%20for%20Ahlbach%E2%80%99s%20Open%20Problem%209.7.pdf)
+
+## Irregular return densities for every frequently hypercyclic vector
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767220](https://doi.org/10.5281/zenodo.24767220)
+- [Irregular return densities for every frequently hypercyclic vector.pdf](papers/abc-p-2132/v1.0/Irregular%20return%20densities%20for%20every%20frequently%20hypercyclic%20vector.pdf)
+
+## A degree counterexample for Booth and Vraciu’s parity determinants
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767225](https://doi.org/10.5281/zenodo.24767225)
+- [A degree counterexample for Booth and Vraciu’s parity determinants.pdf](papers/abc-p-28930/v1.0/A%20degree%20counterexample%20for%20Booth%20and%20Vraciu%E2%80%99s%20parity%20determinants.pdf)
+
+## Critical first-return weights and the Liouville property of infinite Ramanujan graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767232](https://doi.org/10.5281/zenodo.24767232)
+- [Critical first-return weights and the Liouville property of infinite Ramanujan graphs.pdf](papers/abc-p-14267/v1.0/Critical%20first-return%20weights%20and%20the%20Liouville%20property%20of%20infinite%20Ramanujan%20graphs.pdf)
+
+## Maximal logarithmic dispersion of divisors and the constant one quarter
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767234](https://doi.org/10.5281/zenodo.24767234)
+- [Maximal logarithmic dispersion of divisors and the constant one quarter.pdf](papers/abc-p-29077/v1.0/Maximal%20logarithmic%20dispersion%20of%20divisors%20and%20the%20constant%20one%20quarter.pdf)
+
+## Maximal disagreement of martingales with a common Bernoulli terminal value
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767236](https://doi.org/10.5281/zenodo.24767236)
+- [Maximal disagreement of martingales with a common Bernoulli terminal value.pdf](papers/abc-p-29497/v1.0/Maximal%20disagreement%20of%20martingales%20with%20a%20common%20Bernoulli%20terminal%20value.pdf)
+
+## Exact cycle-size recovery distinguishes stationary lattice and complete-graph histories
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767238](https://doi.org/10.5281/zenodo.24767238)
+- [Exact cycle-size recovery distinguishes stationary lattice and complete-graph histories.pdf](papers/abc-p-1745/v1.0/Exact%20cycle-size%20recovery%20distinguishes%20stationary%20lattice%20and%20complete-graph%20histories.pdf)
