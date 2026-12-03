@@ -13012,3 +13012,94 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24767907](https://doi.org/10.5281/zenodo.24767907)
 - [Null controllability at the exceptional odd resonance of a nonlocal heat cascade.pdf](papers/s6-r2-original-27213/v1.0/Null%20controllability%20at%20the%20exceptional%20odd%20resonance%20of%20a%20nonlocal%20heat%20cascade.pdf)
+
+## Expected maximum percentage drawdown has nonconvex sublevels
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767751](https://doi.org/10.5281/zenodo.24767751)
+- [Expected maximum percentage drawdown has nonconvex sublevels.pdf](papers/s6-r2-original-26937/v1.0/Expected%20maximum%20percentage%20drawdown%20has%20nonconvex%20sublevels.pdf)
+
+## Cost policy iteration need not cover the uniformly feasible policy set
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767756](https://doi.org/10.5281/zenodo.24767756)
+- [Cost policy iteration need not cover the uniformly feasible policy set.pdf](papers/s6-r2-original-23381/v1.0/Cost%20policy%20iteration%20need%20not%20cover%20the%20uniformly%20feasible%20policy%20set.pdf)
+
+## The terminal object is the only injective condensed set
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767762](https://doi.org/10.5281/zenodo.24767762)
+- [The terminal object is the only injective condensed set.pdf](papers/s6-r2-original-23417/v1.0/The%20terminal%20object%20is%20the%20only%20injective%20condensed%20set.pdf)
+
+## Tangent ring characteristic can increase on nonunital categories
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767766](https://doi.org/10.5281/zenodo.24767766)
+- [Tangent ring characteristic can increase on nonunital categories.pdf](papers/s6-r2-original-23477/v1.0/Tangent%20ring%20characteristic%20can%20increase%20on%20nonunital%20categories.pdf)
+
+## Exact local chi-squared decay for mean-field Langevin dynamics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767768](https://doi.org/10.5281/zenodo.24767768)
+- [Exact local chi-squared decay for mean-field Langevin dynamics.pdf](papers/s6-r2-original-23504/v1.0/Exact%20local%20chi-squared%20decay%20for%20mean-field%20Langevin%20dynamics.pdf)
+
+## A constant Shor relaxation gap for random Gaussian-spectrum QCQPs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767796](https://doi.org/10.5281/zenodo.24767796)
+- [A constant Shor relaxation gap for random Gaussian-spectrum QCQPs.pdf](papers/s6-r2-original-21829/v1.0/A%20constant%20Shor%20relaxation%20gap%20for%20random%20Gaussian-spectrum%20QCQPs.pdf)
+
+## Ordinary display maps of smooth manifolds are precisely submersions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767814](https://doi.org/10.5281/zenodo.24767814)
+- [Ordinary display maps of smooth manifolds are precisely submersions.pdf](papers/s6-r2-original-23776/v1.0/Ordinary%20display%20maps%20of%20smooth%20manifolds%20are%20precisely%20submersions.pdf)
+
+## Closed orbit relations characterize chaos of continuous composition operators
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767843](https://doi.org/10.5281/zenodo.24767843)
+- [Closed orbit relations characterize chaos of continuous composition operators.pdf](papers/s6-r5-original-27038/v1.0/Closed%20orbit%20relations%20characterize%20chaos%20of%20continuous%20composition%20operators.pdf)
+
+## Predictive recursion can miss the conjectured rate at the reciprocal-step endpoint
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767857](https://doi.org/10.5281/zenodo.24767857)
+- [Predictive recursion can miss the conjectured rate at the reciprocal-step endpoint.pdf](papers/s6-r2-original-11655/v1.0/Predictive%20recursion%20can%20miss%20the%20conjectured%20rate%20at%20the%20reciprocal-step%20endpoint.pdf)
+
+## Null-control obstructions for parabolic systems without surface diffusion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767874](https://doi.org/10.5281/zenodo.24767874)
+- [Null-control obstructions for parabolic systems without surface diffusion.pdf](papers/s6-r2-dynamic-boundary-parabolic/v1.0/Null-control%20obstructions%20for%20parabolic%20systems%20without%20surface%20diffusion.pdf)
+
+## Double caterpillars miss the upper tree-profile boundary
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767884](https://doi.org/10.5281/zenodo.24767884)
+- [Double caterpillars miss the upper tree-profile boundary.pdf](papers/s6-r2-original-23473/v1.0/Double%20caterpillars%20miss%20the%20upper%20tree-profile%20boundary.pdf)
+
+## A plastically rigid dense subgroup of the taxicab plane
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767948](https://doi.org/10.5281/zenodo.24767948)
+- [A plastically rigid dense subgroup of the taxicab plane.pdf](papers/s6-r2-original-23402/v1.0/A%20plastically%20rigid%20dense%20subgroup%20of%20the%20taxicab%20plane.pdf)
+
+## Transient contraction and velocity memory under joint resetting of chiral Brownian motion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767978](https://doi.org/10.5281/zenodo.24767978)
+- [Transient contraction and velocity memory under joint resetting of chiral Brownian motion.pdf](papers/s6-chiral-reset-transients/v1.0/Transient%20contraction%20and%20velocity%20memory%20under%20joint%20resetting%20of%20chiral%20Brownian%20motion.pdf)
