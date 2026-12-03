@@ -19627,3 +19627,59 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24802658](https://doi.org/10.5281/zenodo.24802658)
 - [A single non-Gaussian coupling exceeds two Wasserstein maxima over Gaussian couplings.pdf](papers/abc-p-29701/v1.0/A%20single%20non-Gaussian%20coupling%20exceeds%20two%20Wasserstein%20maxima%20over%20Gaussian%20couplings.pdf)
+
+## A finite-copy realignment hierarchy with sharp asymptotic detection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794358](https://doi.org/10.5281/zenodo.24794358)
+- [A finite-copy realignment hierarchy with sharp asymptotic detection.pdf](papers/s6-b2-rp-27889/v1.0/A%20finite-copy%20realignment%20hierarchy%20with%20sharp%20asymptotic%20detection.pdf)
+
+## Strict monotonicity of conic sparsification along proper faces
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24795463](https://doi.org/10.5281/zenodo.24795463)
+- [Strict monotonicity of conic sparsification along proper faces.pdf](papers/s6-r2-original-23669/v1.0/Strict%20monotonicity%20of%20conic%20sparsification%20along%20proper%20faces.pdf)
+
+## The three-by-three principal-block relaxation is strictly weaker on the simplex
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24795943](https://doi.org/10.5281/zenodo.24795943)
+- [The three-by-three principal-block relaxation is strictly weaker on the simplex.pdf](papers/s6-r2-original-21816/v1.0/The%20three-by-three%20principal-block%20relaxation%20is%20strictly%20weaker%20on%20the%20simplex.pdf)
+
+## Sharp edge deficit for highly connected inversion graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24798627](https://doi.org/10.5281/zenodo.24798627)
+- [Sharp edge deficit for highly connected inversion graphs.pdf](papers/s6-r3-original-26974/v1.0/Sharp%20edge%20deficit%20for%20highly%20connected%20inversion%20graphs.pdf)
+
+## Higher-dimensional universal partial tori from translation-group Euler tours
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24798667](https://doi.org/10.5281/zenodo.24798667)
+- [Higher-dimensional universal partial tori from translation-group Euler tours.pdf](papers/s6-r5-original-27448/v1.0/Higher-dimensional%20universal%20partial%20tori%20from%20translation-group%20Euler%20tours.pdf)
+
+## Ideal and maximal-root statistics in quadratic branching trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24798702](https://doi.org/10.5281/zenodo.24798702)
+- [Ideal and maximal-root statistics in quadratic branching trees.pdf](papers/s6-i1230-28476/v1.0/Ideal%20and%20maximal-root%20statistics%20in%20quadratic%20branching%20trees.pdf)
+
+## Uniform random pivots for learning a monotone predicate can lose a factor of order log log n
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24798706](https://doi.org/10.5281/zenodo.24798706)
+- [Uniform random pivots for learning a monotone predicate can lose a factor of order log log n.pdf](papers/s6-i1230-28237/v1.0/Uniform%20random%20pivots%20for%20learning%20a%20monotone%20predicate%20can%20lose%20a%20factor%20of%20order%20log%20log%20n.pdf)
+
+## A binomial polynomial for interval-closed sets of three-chain boxes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24798724](https://doi.org/10.5281/zenodo.24798724)
+- [A binomial polynomial for interval-closed sets of three-chain boxes.pdf](papers/s6-i1230-28502/v1.0/A%20binomial%20polynomial%20for%20interval-closed%20sets%20of%20three-chain%20boxes.pdf)
