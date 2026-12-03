@@ -12928,3 +12928,45 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24767679](https://doi.org/10.5281/zenodo.24767679)
 - [Exact probabilities and a sharp threshold for dice rolls to form a graph degree sequence.pdf](papers/abc-p-29518/v1.0/Exact%20probabilities%20and%20a%20sharp%20threshold%20for%20dice%20rolls%20to%20form%20a%20graph%20degree%20sequence.pdf)
+
+## A counterexample to local-to-global embeddability over periodic groups
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24768033](https://doi.org/10.5281/zenodo.24768033)
+- [A counterexample to local-to-global embeddability over periodic groups.pdf](papers/abc-p-19738/v1.0/A%20counterexample%20to%20local-to-global%20embeddability%20over%20periodic%20groups.pdf)
+
+## Zero-set and cozero-set selection for the Mackey subseries property of Ck(X)
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24768043](https://doi.org/10.5281/zenodo.24768043)
+- [Zero-set and cozero-set selection for the Mackey subseries property of Ck(X).pdf](papers/abc-p-2064/v1.0/Zero-set%20and%20cozero-set%20selection%20for%20the%20Mackey%20subseries%20property%20of%20Ck%28X%29.pdf)
+
+## Ordered Normal Equations and Hessians in Polynomial Least Squares
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24768058](https://doi.org/10.5281/zenodo.24768058)
+- [Ordered Normal Equations and Hessians in Polynomial Least Squares.pdf](papers/abc-p-29128/v1.0/Ordered%20Normal%20Equations%20and%20Hessians%20in%20Polynomial%20Least%20Squares.pdf)
+
+## Maximizing profiles for the half-line Aluthge quotient
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24768097](https://doi.org/10.5281/zenodo.24768097)
+- [Maximizing profiles for the half-line Aluthge quotient.pdf](papers/abc-p-29403/v1.0/Maximizing%20profiles%20for%20the%20half-line%20Aluthge%20quotient.pdf)
+
+## Entropic risk measures without endpoint continuity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24768128](https://doi.org/10.5281/zenodo.24768128)
+- [Entropic risk measures without endpoint continuity.pdf](papers/abc-p-2224/v1.0/Entropic%20risk%20measures%20without%20endpoint%20continuity.pdf)
+
+## Local Orlicz counterexamples with bounded continuous Riesz potentials
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24768173](https://doi.org/10.5281/zenodo.24768173)
+- [Local Orlicz counterexamples with bounded continuous Riesz potentials.pdf](papers/abc-p-29166/v1.0/Local%20Orlicz%20counterexamples%20with%20bounded%20continuous%20Riesz%20potentials.pdf)
