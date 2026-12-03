@@ -13215,3 +13215,17 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24775676](https://doi.org/10.5281/zenodo.24775676)
 - [Nonexistence of closed hypercyclic algebras for weighted backward shifts on formal power series.pdf](papers/abc-p-29202/v1.0/Nonexistence%20of%20closed%20hypercyclic%20algebras%20for%20weighted%20backward%20shifts%20on%20formal%20power%20series.pdf)
+
+## Chromatic roots of square-lattice strips with two extra vertices are dense outside a disk
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24775689](https://doi.org/10.5281/zenodo.24775689)
+- [Chromatic roots of square-lattice strips with two extra vertices are dense outside a disk.pdf](papers/abc-p-6202/v1.0/Chromatic%20roots%20of%20square-lattice%20strips%20with%20two%20extra%20vertices%20are%20dense%20outside%20a%20disk.pdf)
+
+## Counterexamples to directed path partitions at interior quotas
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24775726](https://doi.org/10.5281/zenodo.24775726)
+- [Counterexamples to directed path partitions at interior quotas.pdf](papers/abc-p-29271/v1.0/Counterexamples%20to%20directed%20path%20partitions%20at%20interior%20quotas.pdf)
