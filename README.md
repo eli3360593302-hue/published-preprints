@@ -14959,12 +14959,12 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 - [Zenodo version DOI: 10.5281/zenodo.24796854](https://doi.org/10.5281/zenodo.24796854)
 - [The midpoint reduction gives flat Darboux coordinates for any layer count.pdf](papers/s6-r2-original-10661/v1.0/The%20midpoint%20reduction%20gives%20flat%20Darboux%20coordinates%20for%20any%20layer%20count.pdf)
 
-## Two asymptotically optimal strategies with a nonconstant payoffin a finite stochastic game
+## Two asymptotically optimal strategies with a nonconstant payoff in a finite stochastic game
 
 He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24796858](https://doi.org/10.5281/zenodo.24796858)
-- [Two asymptotically optimal strategies with a nonconstant payoffin a finite stochastic game.pdf](papers/s6-r5-original-21619/v1.0/Two%20asymptotically%20optimal%20strategies%20with%20a%20nonconstant%20payoffin%20a%20finite%20stochastic%20game.pdf)
+- [Two asymptotically optimal strategies with a nonconstant payoff in a finite stochastic game.pdf](papers/s6-r5-original-21619/v1.0/Two%20asymptotically%20optimal%20strategies%20with%20a%20nonconstant%20payoff%20in%20a%20finite%20stochastic%20game.pdf)
 
 ## The exact corner coefficient of the singular Toeplitz-cycle max-det path
 
@@ -15477,12 +15477,12 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 - [Zenodo version DOI: 10.5281/zenodo.24797272](https://doi.org/10.5281/zenodo.24797272)
 - [The barycentre field is nonzero for every p ≥1.pdf](papers/s6-r2-original-21758/v1.0/The%20barycentre%20field%20is%20nonzero%20for%20every%20p%20%E2%89%A51.pdf)
 
-## The Hausdorffspace of Delzant polytopes is contractible
+## The Hausdorff space of Delzant polytopes is contractible
 
 He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24797276](https://doi.org/10.5281/zenodo.24797276)
-- [The Hausdorffspace of Delzant polytopes is contractible.pdf](papers/s6-r2-original-22428/v1.0/The%20Hausdorffspace%20of%20Delzant%20polytopes%20is%20contractible.pdf)
+- [The Hausdorff space of Delzant polytopes is contractible.pdf](papers/s6-r2-original-22428/v1.0/The%20Hausdorff%20space%20of%20Delzant%20polytopes%20is%20contractible.pdf)
 
 ## Isotoping a domain to one traversed by its given Reeb field
 
