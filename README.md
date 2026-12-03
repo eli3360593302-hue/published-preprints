@@ -12697,3 +12697,73 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24767473](https://doi.org/10.5281/zenodo.24767473)
 - [Nowhere Gâteaux-differentiable seminorms on infinite-dimensional subspaces of free locally convex spaces.pdf](papers/abc-p-29300/v1.0/Nowhere%20G%C3%A2teaux-differentiable%20seminorms%20on%20infinite-dimensional%20subspaces%20of%20free%20locally%20convex%20spaces.pdf)
+
+## A sharp logarithmic threshold for the last color of a random Borsuk graph
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767513](https://doi.org/10.5281/zenodo.24767513)
+- [A sharp logarithmic threshold for the last color of a random Borsuk graph.pdf](papers/abc-p-3572/v1.0/A%20sharp%20logarithmic%20threshold%20for%20the%20last%20color%20of%20a%20random%20Borsuk%20graph.pdf)
+
+## Critical linear WARM on the infinite path with alternating initial counts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767515](https://doi.org/10.5281/zenodo.24767515)
+- [Critical linear WARM on the infinite path with alternating initial counts.pdf](papers/abc-p-1711/v1.0/Critical%20linear%20WARM%20on%20the%20infinite%20path%20with%20alternating%20initial%20counts.pdf)
+
+## Embedding periodic commutative semigroups in power semigroups of periodic Abelian groups
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767517](https://doi.org/10.5281/zenodo.24767517)
+- [Embedding periodic commutative semigroups in power semigroups of periodic Abelian groups.pdf](papers/abc-p-14051/v1.0/Embedding%20periodic%20commutative%20semigroups%20in%20power%20semigroups%20of%20periodic%20Abelian%20groups.pdf)
+
+## Dynamic asymptotic dimension under source-fibre-injective homomorphisms
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767519](https://doi.org/10.5281/zenodo.24767519)
+- [Dynamic asymptotic dimension under source-fibre-injective homomorphisms.pdf](papers/abc-p-29763/v1.0/Dynamic%20asymptotic%20dimension%20under%20source-fibre-injective%20homomorphisms.pdf)
+
+## Sharp power differences for Kreiss operators of every real contact order greater than one
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767521](https://doi.org/10.5281/zenodo.24767521)
+- [Sharp power differences for Kreiss operators of every real contact order greater than one.pdf](papers/abc-p-29226/v1.0/Sharp%20power%20differences%20for%20Kreiss%20operators%20of%20every%20real%20contact%20order%20greater%20than%20one.pdf)
+
+## An integer obstruction to the ternary [29, 428, 5] perfect flag-rank code
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767523](https://doi.org/10.5281/zenodo.24767523)
+- [An integer obstruction to the ternary \[29, 428, 5\] perfect flag-rank code.pdf](papers/abc-p-29746/v1.0/An%20integer%20obstruction%20to%20the%20ternary%20%5B29%2C%20428%2C%205%5D%20perfect%20flag-rank%20code.pdf)
+
+## Norm density of topological mixing for compact bilateral weighted-shift perturbations of the identity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767526](https://doi.org/10.5281/zenodo.24767526)
+- [Norm density of topological mixing for compact bilateral weighted-shift perturbations of the identity.pdf](papers/abc-p-2104/v1.0/Norm%20density%20of%20topological%20mixing%20for%20compact%20bilateral%20weighted-shift%20perturbations%20of%20the%20identity.pdf)
+
+## The exact dimension threshold for crossed-Heinz singular-value products
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767530](https://doi.org/10.5281/zenodo.24767530)
+- [The exact dimension threshold for crossed-Heinz singular-value products.pdf](papers/abc-p-29118/v1.0/The%20exact%20dimension%20threshold%20for%20crossed-Heinz%20singular-value%20products.pdf)
+
+## The unique exceptional full-block profile for maximum sum-rank distance systems
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767534](https://doi.org/10.5281/zenodo.24767534)
+- [The unique exceptional full-block profile for maximum sum-rank distance systems.pdf](papers/abc-p-29528/v1.0/The%20unique%20exceptional%20full-block%20profile%20for%20maximum%20sum-rank%20distance%20systems.pdf)
+
+## The Least Invariant Radius for Weighted L∞ Contractivity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767538](https://doi.org/10.5281/zenodo.24767538)
+- [The Least Invariant Radius for Weighted L∞ Contractivity.pdf](papers/abc-p-29361/v1.0/The%20Least%20Invariant%20Radius%20for%20Weighted%20L%E2%88%9E%20Contractivity.pdf)
