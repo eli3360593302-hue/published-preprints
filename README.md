@@ -13852,3 +13852,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24777448](https://doi.org/10.5281/zenodo.24777448)
 - [The translated Laguerre criterion for strip-zero entire functions.pdf](papers/s6-r2-original-3446/v1.0/The%20translated%20Laguerre%20criterion%20for%20strip-zero%20entire%20functions.pdf)
+
+## Exact asymptotics of tangent and sine exponential diagonals
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24777420](https://doi.org/10.5281/zenodo.24777420)
+- [Exact asymptotics of tangent and sine exponential diagonals.pdf](papers/s6-i1230-trigonometric-exponential-diagonals/v1.0/Exact%20asymptotics%20of%20tangent%20and%20sine%20exponential%20diagonals.pdf)
