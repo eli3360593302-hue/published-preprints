@@ -18465,3 +18465,59 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24795611](https://doi.org/10.5281/zenodo.24795611)
 - [Exact free-horizon acceleration cost with prescribed terminal velocity.pdf](papers/s6-r5-original-23716/v1.0/Exact%20free-horizon%20acceleration%20cost%20with%20prescribed%20terminal%20velocity.pdf)
+
+## Energy monotonicity and angular-momentum counterexamples for radial periods in isotropic King models
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793365](https://doi.org/10.5281/zenodo.24793365)
+- [Energy monotonicity and angular-momentum counterexamples for radial periods in isotropic King models.pdf](papers/abc-p-10750/v1.0/Energy%20monotonicity%20and%20angular-momentum%20counterexamples%20for%20radial%20periods%20in%20isotropic%20King%20models.pdf)
+
+## Conformality and the exact rotation sum of the Richter–Gebert pentagon coordinates
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24793634](https://doi.org/10.5281/zenodo.24793634)
+- [Conformality and the exact rotation sum of the Richter–Gebert pentagon coordinates.pdf](papers/abc-p-17682/v1.0/Conformality%20and%20the%20exact%20rotation%20sum%20of%20the%20Richter%E2%80%93Gebert%20pentagon%20coordinates.pdf)
+
+## Uniform eventual unimodality under near-rectangular strict partition caps
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794423](https://doi.org/10.5281/zenodo.24794423)
+- [Uniform eventual unimodality under near-rectangular strict partition caps.pdf](papers/s6-b2-strict-cap-unimodality/v1.0/Uniform%20eventual%20unimodality%20under%20near-rectangular%20strict%20partition%20caps.pdf)
+
+## Principal-upset bijections for weighted poset decompositions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794435](https://doi.org/10.5281/zenodo.24794435)
+- [Principal-upset bijections for weighted poset decompositions.pdf](papers/s6-b2-rp-28167/v1.0/Principal-upset%20bijections%20for%20weighted%20poset%20decompositions.pdf)
+
+## A single observation rule destroys DA forward closure
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24795307](https://doi.org/10.5281/zenodo.24795307)
+- [A single observation rule destroys DA forward closure.pdf](papers/s6-b2-rp-27932/v1.0/A%20single%20observation%20rule%20destroys%20DA%20forward%20closure.pdf)
+
+## The seven-point maximum of ordinal balls is 41
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24795392](https://doi.org/10.5281/zenodo.24795392)
+- [The seven-point maximum of ordinal balls is 41.pdf](papers/s6-r2-original-23635/v1.0/The%20seven-point%20maximum%20of%20ordinal%20balls%20is%2041.pdf)
+
+## A Three-Object Counterexample to Deriving the Unit Axiom from a Quillen Tensor
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24795439](https://doi.org/10.5281/zenodo.24795439)
+- [A Three-Object Counterexample to Deriving the Unit Axiom from a Quillen Tensor.pdf](papers/s6-r5-original-23765/v1.0/A%20Three-Object%20Counterexample%20to%20Deriving%20the%20Unit%20Axiom%20from%20a%20Quillen%20Tensor.pdf)
+
+## Metric transforms preserving unbounded proper and locally finite ultrametric spaces
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24795494](https://doi.org/10.5281/zenodo.24795494)
+- [Metric transforms preserving unbounded proper and locally finite ultrametric spaces.pdf](papers/s6-ultrametric-preservers/v1.0/Metric%20transforms%20preserving%20unbounded%20proper%20and%20locally%20finite%20ultrametric%20spaces.pdf)
