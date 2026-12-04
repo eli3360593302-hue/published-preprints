@@ -23596,3 +23596,59 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24807956](https://doi.org/10.5281/zenodo.24807956)
 - [Path components of every size for binary keywords of length at least two.pdf](papers/s6-i1230-28828/v1.0/Path%20components%20of%20every%20size%20for%20binary%20keywords%20of%20length%20at%20least%20two.pdf)
+
+## Fixed-horizon null-controllable data for the Dirichlet-controlled two-heat cascade
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805618](https://doi.org/10.5281/zenodo.24805618)
+- [Fixed-horizon null-controllable data for the Dirichlet-controlled two-heat cascade.pdf](papers/s6-r5-original-27186/v1.0/Fixed-horizon%20null-controllable%20data%20for%20the%20Dirichlet-controlled%20two-heat%20cascade.pdf)
+
+## Arithmetic control of modal critical times in locally coupled heat cascades
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805620](https://doi.org/10.5281/zenodo.24805620)
+- [Arithmetic control of modal critical times in locally coupled heat cascades.pdf](papers/s6-arithmetic-heat-critical-times/v1.0/Arithmetic%20control%20of%20modal%20critical%20times%20in%20locally%20coupled%20heat%20cascades.pdf)
+
+## Physical component critical times in a finite heat cascade
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805623](https://doi.org/10.5281/zenodo.24805623)
+- [Physical component critical times in a finite heat cascade.pdf](papers/s6-r5-original-27207/v1.0/Physical%20component%20critical%20times%20in%20a%20finite%20heat%20cascade.pdf)
+
+## The index-plot fraction under diverging contamination, and efficiency of the LTS refit
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805633](https://doi.org/10.5281/zenodo.24805633)
+- [The index-plot fraction under diverging contamination, and efficiency of the LTS refit.pdf](papers/s6-r2-original-11523/v1.0/The%20index-plot%20fraction%20under%20diverging%20contamination%2C%20and%20efficiency%20of%20the%20LTS%20refit.pdf)
+
+## Sharp exponential cost of approximate heat flux tracking
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805643](https://doi.org/10.5281/zenodo.24805643)
+- [Sharp exponential cost of approximate heat flux tracking.pdf](papers/s6-r3-original-27297/v1.0/Sharp%20exponential%20cost%20of%20approximate%20heat%20flux%20tracking.pdf)
+
+## Exact terminal rest with simultaneous approximate boundary heat flux tracking
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805645](https://doi.org/10.5281/zenodo.24805645)
+- [Exact terminal rest with simultaneous approximate boundary heat flux tracking.pdf](papers/s6-r3-original-27304/v1.0/Exact%20terminal%20rest%20with%20simultaneous%20approximate%20boundary%20heat%20flux%20tracking.pdf)
+
+## Dirichlet boundary tracking along interior curves in dimension at least two
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805649](https://doi.org/10.5281/zenodo.24805649)
+- [Dirichlet boundary tracking along interior curves in dimension at least two.pdf](papers/s6-r5-original-27312/v1.0/Dirichlet%20boundary%20tracking%20along%20interior%20curves%20in%20dimension%20at%20least%20two.pdf)
+
+## Exact positional pattern swaps in finite, circular and infinite words
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805669](https://doi.org/10.5281/zenodo.24805669)
+- [Exact positional pattern swaps in finite, circular and infinite words.pdf](papers/s6-r2-pattern-exact-positional-swaps/v1.0/Exact%20positional%20pattern%20swaps%20in%20finite%2C%20circular%20and%20infinite%20words.pdf)
