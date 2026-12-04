@@ -21916,3 +21916,563 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24805944](https://doi.org/10.5281/zenodo.24805944)
 - [Ordinary square-grid double-dimer loops have density 1-16.pdf](papers/s6-r5-original-27267/v1.0/Ordinary%20square-grid%20double-dimer%20loops%20have%20density%201-16.pdf)
+
+## The sharp moving-shape correction to a stochastic-return Pareto front
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806388](https://doi.org/10.5281/zenodo.24806388)
+- [The sharp moving-shape correction to a stochastic-return Pareto front.pdf](papers/s6-b2-rp-27974/v1.0/The%20sharp%20moving-shape%20correction%20to%20a%20stochastic-return%20Pareto%20front.pdf)
+
+## The stopping-tail defect in linear Brownian manipulation cost
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806394](https://doi.org/10.5281/zenodo.24806394)
+- [The stopping-tail defect in linear Brownian manipulation cost.pdf](papers/s6-b2-rp-27986/v1.0/The%20stopping-tail%20defect%20in%20linear%20Brownian%20manipulation%20cost.pdf)
+
+## Exact endpoint exponents for inverse-square resetting
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806402](https://doi.org/10.5281/zenodo.24806402)
+- [Exact endpoint exponents for inverse-square resetting.pdf](papers/s6-b2-rp-27988/v1.0/Exact%20endpoint%20exponents%20for%20inverse-square%20resetting.pdf)
+
+## Sharp compact-target search ratios and the exact benefit of bulk resetting
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806408](https://doi.org/10.5281/zenodo.24806408)
+- [Sharp compact-target search ratios and the exact benefit of bulk resetting.pdf](papers/s6-b2-rp-27990/v1.0/Sharp%20compact-target%20search%20ratios%20and%20the%20exact%20benefit%20of%20bulk%20resetting.pdf)
+
+## Single-renewal fluctuation symmetry and the true first-passage clock
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806414](https://doi.org/10.5281/zenodo.24806414)
+- [Single-renewal fluctuation symmetry and the true first-passage clock.pdf](papers/s6-b2-rp-28002/v1.0/Single-renewal%20fluctuation%20symmetry%20and%20the%20true%20first-passage%20clock.pdf)
+
+## Decay, memory and lower-rate obstructions in mixed-order Caputo systems
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806422](https://doi.org/10.5281/zenodo.24806422)
+- [Decay, memory and lower-rate obstructions in mixed-order Caputo systems.pdf](papers/s6-b2-rp-28011/v1.0/Decay%2C%20memory%20and%20lower-rate%20obstructions%20in%20mixed-order%20Caputo%20systems.pdf)
+
+## No nontrivial law is invariant under every Poisson branching restart
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806428](https://doi.org/10.5281/zenodo.24806428)
+- [No nontrivial law is invariant under every Poisson branching restart.pdf](papers/s6-b2-rp-28027/v1.0/No%20nontrivial%20law%20is%20invariant%20under%20every%20Poisson%20branching%20restart.pdf)
+
+## Cutoff universality for Brownian loop soup under an integrated infrared condition
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806434](https://doi.org/10.5281/zenodo.24806434)
+- [Cutoff universality for Brownian loop soup under an integrated infrared condition.pdf](papers/s6-b2-rp-28045/v1.0/Cutoff%20universality%20for%20Brownian%20loop%20soup%20under%20an%20integrated%20infrared%20condition.pdf)
+
+## Nonlinear covariance rigidity and the limits of symplectic statistical tests
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806440](https://doi.org/10.5281/zenodo.24806440)
+- [Nonlinear covariance rigidity and the limits of symplectic statistical tests.pdf](papers/s6-b2-rp-28072/v1.0/Nonlinear%20covariance%20rigidity%20and%20the%20limits%20of%20symplectic%20statistical%20tests.pdf)
+
+## Entropy tests, Jacobian rigidity and nonlinear uncertainty
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806444](https://doi.org/10.5281/zenodo.24806444)
+- [Entropy tests, Jacobian rigidity and nonlinear uncertainty.pdf](papers/s6-b2-rp-28076/v1.0/Entropy%20tests%2C%20Jacobian%20rigidity%20and%20nonlinear%20uncertainty.pdf)
+
+## Entropy-preserving dynamics do not force generalized complex geometry
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806452](https://doi.org/10.5281/zenodo.24806452)
+- [Entropy-preserving dynamics do not force generalized complex geometry.pdf](papers/s6-b2-rp-28086/v1.0/Entropy-preserving%20dynamics%20do%20not%20force%20generalized%20complex%20geometry.pdf)
+
+## Anchored torus identification and observed information for relative phases
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806456](https://doi.org/10.5281/zenodo.24806456)
+- [Anchored torus identification and observed information for relative phases.pdf](papers/s6-b2-rp-28094/v1.0/Anchored%20torus%20identification%20and%20observed%20information%20for%20relative%20phases.pdf)
+
+## A strict counterexample to regeneration vehicle partitioning
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806464](https://doi.org/10.5281/zenodo.24806464)
+- [A strict counterexample to regeneration vehicle partitioning.pdf](papers/s6-b2-rp-28107/v1.0/A%20strict%20counterexample%20to%20regeneration%20vehicle%20partitioning.pdf)
+
+## Joint occupation, last zero and argmax for stationary Ornstein–Uhlenbeck motion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806470](https://doi.org/10.5281/zenodo.24806470)
+- [Joint occupation, last zero and argmax for stationary Ornstein–Uhlenbeck motion.pdf](papers/s6-b2-rp-28129/v1.0/Joint%20occupation%2C%20last%20zero%20and%20argmax%20for%20stationary%20Ornstein%E2%80%93Uhlenbeck%20motion.pdf)
+
+## Subcubic exact Gittins indices through the undiscounted endpoint
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806473](https://doi.org/10.5281/zenodo.24806473)
+- [Subcubic exact Gittins indices through the undiscounted endpoint.pdf](papers/s6-b2-rp-21770/v1.0/Subcubic%20exact%20Gittins%20indices%20through%20the%20undiscounted%20endpoint.pdf)
+
+## A two-dimensional failure of the cubic-Newton 5/12 decrease bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806477](https://doi.org/10.5281/zenodo.24806477)
+- [A two-dimensional failure of the cubic-Newton 5-12 decrease bound.pdf](papers/s6-b2-rp-21680/v1.0/A%20two-dimensional%20failure%20of%20the%20cubic-Newton%205-12%20decrease%20bound.pdf)
+
+## Consistency and local efficiency of direct e-statistic mixture minimizers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806481](https://doi.org/10.5281/zenodo.24806481)
+- [Consistency and local efficiency of direct e-statistic mixture minimizers.pdf](papers/s6-b2-rp-11405/v1.0/Consistency%20and%20local%20efficiency%20of%20direct%20e-statistic%20mixture%20minimizers.pdf)
+
+## A stationary counterexample to a pairwise-selection extinction threshold
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806483](https://doi.org/10.5281/zenodo.24806483)
+- [A stationary counterexample to a pairwise-selection extinction threshold.pdf](papers/s6-b2-rp-19897/v1.0/A%20stationary%20counterexample%20to%20a%20pairwise-selection%20extinction%20threshold.pdf)
+
+## Uniform weak-invader extinction under unequal resident diffusivities
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806487](https://doi.org/10.5281/zenodo.24806487)
+- [Uniform weak-invader extinction under unequal resident diffusivities.pdf](papers/s6-b2-rp-19933/v1.0/Uniform%20weak-invader%20extinction%20under%20unequal%20resident%20diffusivities.pdf)
+
+## Nonstationary trajectories converging to a stationary super-invader interface
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806489](https://doi.org/10.5281/zenodo.24806489)
+- [Nonstationary trajectories converging to a stationary super-invader interface.pdf](papers/s6-b2-rp-20555/v1.0/Nonstationary%20trajectories%20converging%20to%20a%20stationary%20super-invader%20interface.pdf)
+
+## A nonglobal attractor of the crystallographic concur projection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806493](https://doi.org/10.5281/zenodo.24806493)
+- [A nonglobal attractor of the crystallographic concur projection.pdf](papers/s6-b2-rp-20657/v1.0/A%20nonglobal%20attractor%20of%20the%20crystallographic%20concur%20projection.pdf)
+
+## Small-initialization descent with certified avoidance of spurious matrix-sensing minima
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806497](https://doi.org/10.5281/zenodo.24806497)
+- [Small-initialization descent with certified avoidance of spurious matrix-sensing minima.pdf](papers/s6-b2-rp-21701/v1.0/Small-initialization%20descent%20with%20certified%20avoidance%20of%20spurious%20matrix-sensing%20minima.pdf)
+
+## Nonuniqueness of Grassmannian u-equation exponents
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806499](https://doi.org/10.5281/zenodo.24806499)
+- [Nonuniqueness of Grassmannian u-equation exponents.pdf](papers/s6-b2-rp-22043/v1.0/Nonuniqueness%20of%20Grassmannian%20u-equation%20exponents.pdf)
+
+## Simplicial perfect cones at excess ranks three and four
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806503](https://doi.org/10.5281/zenodo.24806503)
+- [Simplicial perfect cones at excess ranks three and four.pdf](papers/s6-b2-rp-22174/v1.0/Simplicial%20perfect%20cones%20at%20excess%20ranks%20three%20and%20four.pdf)
+
+## A mixed-degree obstruction to factorization on a full quantum flag manifold
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806507](https://doi.org/10.5281/zenodo.24806507)
+- [A mixed-degree obstruction to factorization on a full quantum flag manifold.pdf](papers/s6-b2-rp-23010/v1.0/A%20mixed-degree%20obstruction%20to%20factorization%20on%20a%20full%20quantum%20flag%20manifold.pdf)
+
+## The additive pentagon implies corrected alternility in every divisible family
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806511](https://doi.org/10.5281/zenodo.24806511)
+- [The additive pentagon implies corrected alternility in every divisible family.pdf](papers/s6-b2-rp-23033/v1.0/The%20additive%20pentagon%20implies%20corrected%20alternility%20in%20every%20divisible%20family.pdf)
+
+## Iterated integral fusion-ring extensions stop by step three
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806517](https://doi.org/10.5281/zenodo.24806517)
+- [Iterated integral fusion-ring extensions stop by step three.pdf](papers/s6-b2-rp-23034/v1.0/Iterated%20integral%20fusion-ring%20extensions%20stop%20by%20step%20three.pdf)
+
+## An explicit corrected symplectic groupoid for the quadratic Poisson plane
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806523](https://doi.org/10.5281/zenodo.24806523)
+- [An explicit corrected symplectic groupoid for the quadratic Poisson plane.pdf](papers/s6-b2-rp-23125/v1.0/An%20explicit%20corrected%20symplectic%20groupoid%20for%20the%20quadratic%20Poisson%20plane.pdf)
+
+## A zero-Miura-level obstruction to a proposed nonrectangular W-algebra isomorphism
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806527](https://doi.org/10.5281/zenodo.24806527)
+- [A zero-Miura-level obstruction to a proposed nonrectangular W-algebra isomorphism.pdf](papers/s6-b2-rp-23144/v1.0/A%20zero-Miura-level%20obstruction%20to%20a%20proposed%20nonrectangular%20W-algebra%20isomorphism.pdf)
+
+## Odd reflection for exceptional Drinfeld super Yangians
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806531](https://doi.org/10.5281/zenodo.24806531)
+- [Odd reflection for exceptional Drinfeld super Yangians.pdf](papers/s6-b2-rp-23203/v1.0/Odd%20reflection%20for%20exceptional%20Drinfeld%20super%20Yangians.pdf)
+
+## A smooth quasi-Hamiltonian reduction without an abelian compact projective generator
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806537](https://doi.org/10.5281/zenodo.24806537)
+- [A smooth quasi-Hamiltonian reduction without an abelian compact projective generator.pdf](papers/s6-b2-rp-23252/v1.0/A%20smooth%20quasi-Hamiltonian%20reduction%20without%20an%20abelian%20compact%20projective%20generator.pdf)
+
+## Tamed algebraic capacities on irrational ruled symplectic surfaces
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806545](https://doi.org/10.5281/zenodo.24806545)
+- [Tamed algebraic capacities on irrational ruled symplectic surfaces.pdf](papers/s6-b2-rp-23270/v1.0/Tamed%20algebraic%20capacities%20on%20irrational%20ruled%20symplectic%20surfaces.pdf)
+
+## A subquotient-generation obstruction in an admissible Neveu–Schwarz category
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806549](https://doi.org/10.5281/zenodo.24806549)
+- [A subquotient-generation obstruction in an admissible Neveu–Schwarz category.pdf](papers/s6-b2-rp-23282/v1.0/A%20subquotient-generation%20obstruction%20in%20an%20admissible%20Neveu%E2%80%93Schwarz%20category.pdf)
+
+## Exact reset-supported resonances in the finite transverse-field Ising chain
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806557](https://doi.org/10.5281/zenodo.24806557)
+- [Exact reset-supported resonances in the finite transverse-field Ising chain.pdf](papers/s6-b2-rp-27604/v1.0/Exact%20reset-supported%20resonances%20in%20the%20finite%20transverse-field%20Ising%20chain.pdf)
+
+## Last-collision scattering for the soft Rayleigh–Boltzmann equation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806563](https://doi.org/10.5281/zenodo.24806563)
+- [Last-collision scattering for the soft Rayleigh–Boltzmann equation.pdf](papers/s6-b2-rp-27640/v1.0/Last-collision%20scattering%20for%20the%20soft%20Rayleigh%E2%80%93Boltzmann%20equation.pdf)
+
+## Exact phase deformations of Elegant Joint Measurements
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806567](https://doi.org/10.5281/zenodo.24806567)
+- [Exact phase deformations of Elegant Joint Measurements.pdf](papers/s6-b2-rp-27737/v1.0/Exact%20phase%20deformations%20of%20Elegant%20Joint%20Measurements.pdf)
+
+## The least nonabelian input order in a quantum Latin construction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806577](https://doi.org/10.5281/zenodo.24806577)
+- [The least nonabelian input order in a quantum Latin construction.pdf](papers/s6-b2-rp-27802/v1.0/The%20least%20nonabelian%20input%20order%20in%20a%20quantum%20Latin%20construction.pdf)
+
+## A finite quantum permutation group with mixed cubic diagonal blocks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806581](https://doi.org/10.5281/zenodo.24806581)
+- [A finite quantum permutation group with mixed cubic diagonal blocks.pdf](papers/s6-b2-rp-27850/v1.0/A%20finite%20quantum%20permutation%20group%20with%20mixed%20cubic%20diagonal%20blocks.pdf)
+
+## Finite-dimensional volume bounds for decomposable quantum maps
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806587](https://doi.org/10.5281/zenodo.24806587)
+- [Finite-dimensional volume bounds for decomposable quantum maps.pdf](papers/s6-b2-rp-27854/v1.0/Finite-dimensional%20volume%20bounds%20for%20decomposable%20quantum%20maps.pdf)
+
+## A quantum violation through an exclusive game-classical facet
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806595](https://doi.org/10.5281/zenodo.24806595)
+- [A quantum violation through an exclusive game-classical facet.pdf](papers/s6-b2-rp-28070/v1.0/A%20quantum%20violation%20through%20an%20exclusive%20game-classical%20facet.pdf)
+
+## Sharp two-qubit trace discord at fixed purity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806599](https://doi.org/10.5281/zenodo.24806599)
+- [Sharp two-qubit trace discord at fixed purity.pdf](papers/s6-b2-rp-28137/v1.0/Sharp%20two-qubit%20trace%20discord%20at%20fixed%20purity.pdf)
+
+## Four spectral tests do not characterize absolute symmetric PPT
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806605](https://doi.org/10.5281/zenodo.24806605)
+- [Four spectral tests do not characterize absolute symmetric PPT.pdf](papers/s6-b2-rp-28154/v1.0/Four%20spectral%20tests%20do%20not%20characterize%20absolute%20symmetric%20PPT.pdf)
+
+## An excluded weight-one type at central charge thirty-two
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806615](https://doi.org/10.5281/zenodo.24806615)
+- [An excluded weight-one type at central charge thirty-two.pdf](papers/s6-b2-rp-28160/v1.0/An%20excluded%20weight-one%20type%20at%20central%20charge%20thirty-two.pdf)
+
+## Averaged rotated BS recovery can fail on an exact Markov chain
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806621](https://doi.org/10.5281/zenodo.24806621)
+- [Averaged rotated BS recovery can fail on an exact Markov chain.pdf](papers/s6-b2-rp-28189/v1.0/Averaged%20rotated%20BS%20recovery%20can%20fail%20on%20an%20exact%20Markov%20chain.pdf)
+
+## Extreme first passage without thermal position noise
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806627](https://doi.org/10.5281/zenodo.24806627)
+- [Extreme first passage without thermal position noise.pdf](papers/s6-b2-rp-28060/v1.0/Extreme%20first%20passage%20without%20thermal%20position%20noise.pdf)
+
+## Generation and ranking of necklaces with unlabelled alphabets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806635](https://doi.org/10.5281/zenodo.24806635)
+- [Generation and ranking of necklaces with unlabelled alphabets.pdf](papers/s6-b2-rp-27679/v1.0/Generation%20and%20ranking%20of%20necklaces%20with%20unlabelled%20alphabets.pdf)
+
+## Face enumeration and comparability invariance of poset polytopes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806639](https://doi.org/10.5281/zenodo.24806639)
+- [Face enumeration and comparability invariance of poset polytopes.pdf](papers/s6-b2-rp-27876/v1.0/Face%20enumeration%20and%20comparability%20invariance%20of%20poset%20polytopes.pdf)
+
+## Exact window successors for three multiletter de Bruijn constructions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806645](https://doi.org/10.5281/zenodo.24806645)
+- [Exact window successors for three multiletter de Bruijn constructions.pdf](papers/s6-b2-rp-27940/v1.0/Exact%20window%20successors%20for%20three%20multiletter%20de%20Bruijn%20constructions.pdf)
+
+## Sharp asymptotics and shape obstructions for permutation subset orbits
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806653](https://doi.org/10.5281/zenodo.24806653)
+- [Sharp asymptotics and shape obstructions for permutation subset orbits.pdf](papers/s6-b2-rp-27953/v1.0/Sharp%20asymptotics%20and%20shape%20obstructions%20for%20permutation%20subset%20orbits.pdf)
+
+## Finite mesh descriptions of cycle restrictions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806658](https://doi.org/10.5281/zenodo.24806658)
+- [Finite mesh descriptions of cycle restrictions.pdf](papers/s6-b2-rp-28025/v1.0/Finite%20mesh%20descriptions%20of%20cycle%20restrictions.pdf)
+
+## All lengths and exact counts of weak-order universal cycles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806664](https://doi.org/10.5281/zenodo.24806664)
+- [All lengths and exact counts of weak-order universal cycles.pdf](papers/s6-b2-rp-28071/v1.0/All%20lengths%20and%20exact%20counts%20of%20weak-order%20universal%20cycles.pdf)
+
+## Singer orders of two lattice-path transfer matrices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806670](https://doi.org/10.5281/zenodo.24806670)
+- [Singer orders of two lattice-path transfer matrices.pdf](papers/s6-b2-rp-27703/v1.0/Singer%20orders%20of%20two%20lattice-path%20transfer%20matrices.pdf)
+
+## Boundary formulas and hole surgery for diagonal grid billiards
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806674](https://doi.org/10.5281/zenodo.24806674)
+- [Boundary formulas and hole surgery for diagonal grid billiards.pdf](papers/s6-b2-rp-27923/v1.0/Boundary%20formulas%20and%20hole%20surgery%20for%20diagonal%20grid%20billiards.pdf)
+
+## Explicit involutions and compositions in Catalan structures
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806680](https://doi.org/10.5281/zenodo.24806680)
+- [Explicit involutions and compositions in Catalan structures.pdf](papers/s6-b2-rp-27861/v1.0/Explicit%20involutions%20and%20compositions%20in%20Catalan%20structures.pdf)
+
+## Local bottom-row identities for signed monotone triangles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806690](https://doi.org/10.5281/zenodo.24806690)
+- [Local bottom-row identities for signed monotone triangles.pdf](papers/s6-b2-rp-27916/v1.0/Local%20bottom-row%20identities%20for%20signed%20monotone%20triangles.pdf)
+
+## Leading coefficients and a failed suffix factor for alternating-sign trapezoids
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806692](https://doi.org/10.5281/zenodo.24806692)
+- [Leading coefficients and a failed suffix factor for alternating-sign trapezoids.pdf](papers/s6-b2-rp-28120/v1.0/Leading%20coefficients%20and%20a%20failed%20suffix%20factor%20for%20alternating-sign%20trapezoids.pdf)
+
+## Exact maximum area of a snake in a height-13 rectangle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806698](https://doi.org/10.5281/zenodo.24806698)
+- [Exact maximum area of a snake in a height-13 rectangle.pdf](papers/s6-b2-rp-27577/v1.0/Exact%20maximum%20area%20of%20a%20snake%20in%20a%20height-13%20rectangle.pdf)
+
+## Minimal obstructions to cutting down a fixed universal cycle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806706](https://doi.org/10.5281/zenodo.24806706)
+- [Minimal obstructions to cutting down a fixed universal cycle.pdf](papers/s6-b2-rp-27597/v1.0/Minimal%20obstructions%20to%20cutting%20down%20a%20fixed%20universal%20cycle.pdf)
+
+## The minimum cell-orbit count for polyiamonds of size 6k + 5
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806714](https://doi.org/10.5281/zenodo.24806714)
+- [The minimum cell-orbit count for polyiamonds of size 6k + 5.pdf](papers/s6-b2-rp-27601/v1.0/The%20minimum%20cell-orbit%20count%20for%20polyiamonds%20of%20size%206k%20%2B%205.pdf)
+
+## A vanishing criterion for every signed odd-length descent class
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806720](https://doi.org/10.5281/zenodo.24806720)
+- [A vanishing criterion for every signed odd-length descent class.pdf](papers/s6-b2-rp-27626/v1.0/A%20vanishing%20criterion%20for%20every%20signed%20odd-length%20descent%20class.pdf)
+
+## Recognizing odd Rothe diagrams by successive column placement
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806724](https://doi.org/10.5281/zenodo.24806724)
+- [Recognizing odd Rothe diagrams by successive column placement.pdf](papers/s6-b2-rp-27631/v1.0/Recognizing%20odd%20Rothe%20diagrams%20by%20successive%20column%20placement.pdf)
+
+## Three E6 counterexamples to the Weyl root-height unimodality conjecture
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806732](https://doi.org/10.5281/zenodo.24806732)
+- [Three E6 counterexamples to the Weyl root-height unimodality conjecture.pdf](papers/s6-b2-rp-27638/v1.0/Three%20E6%20counterexamples%20to%20the%20Weyl%20root-height%20unimodality%20conjecture.pdf)
+
+## A multiplication-table construction of Stanley’s commutator module
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806736](https://doi.org/10.5281/zenodo.24806736)
+- [A multiplication-table construction of Stanley’s commutator module.pdf](papers/s6-b2-rp-2595/v1.0/A%20multiplication-table%20construction%20of%20Stanley%E2%80%99s%20commutator%20module.pdf)
+
+## Perfect necklaces from a single marked de Bruijn loop
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806742](https://doi.org/10.5281/zenodo.24806742)
+- [Perfect necklaces from a single marked de Bruijn loop.pdf](papers/s6-b2-rp-27665/v1.0/Perfect%20necklaces%20from%20a%20single%20marked%20de%20Bruijn%20loop.pdf)
+
+## Exact side-crossing counts for aligned regular polygons
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806748](https://doi.org/10.5281/zenodo.24806748)
+- [Exact side-crossing counts for aligned regular polygons.pdf](papers/s6-b2-rp-27667/v1.0/Exact%20side-crossing%20counts%20for%20aligned%20regular%20polygons.pdf)
+
+## Constant amortized generation of reduced free-group necklaces and bracelets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806754](https://doi.org/10.5281/zenodo.24806754)
+- [Constant amortized generation of reduced free-group necklaces and bracelets.pdf](papers/s6-b2-rp-27686/v1.0/Constant%20amortized%20generation%20of%20reduced%20free-group%20necklaces%20and%20bracelets.pdf)
+
+## Centered polygons in Priluck’s two constructions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806760](https://doi.org/10.5281/zenodo.24806760)
+- [Centered polygons in Priluck’s two constructions.pdf](papers/s6-b2-rp-27690/v1.0/Centered%20polygons%20in%20Priluck%E2%80%99s%20two%20constructions.pdf)
+
+## The odd-index region formula for side-parallel diagonals
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806762](https://doi.org/10.5281/zenodo.24806762)
+- [The odd-index region formula for side-parallel diagonals.pdf](papers/s6-b2-rp-27694/v1.0/The%20odd-index%20region%20formula%20for%20side-parallel%20diagonals.pdf)
+
+## An exact classification of the single patterns that prevent constant-amortised-time necklace generation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806766](https://doi.org/10.5281/zenodo.24806766)
+- [An exact classification of the single patterns that prevent constant-amortised-time necklace generation.pdf](papers/s6-b2-rp-27695/v1.0/An%20exact%20classification%20of%20the%20single%20patterns%20that%20prevent%20constant-amortised-time%20necklace%20generation.pdf)
+
+## Sawada’s FixedZero gap recursion has constant amortised generation time
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806770](https://doi.org/10.5281/zenodo.24806770)
+- [Sawada’s FixedZero gap recursion has constant amortised generation time.pdf](papers/s6-b2-rp-27702/v1.0/Sawada%E2%80%99s%20FixedZero%20gap%20recursion%20has%20constant%20amortised%20generation%20time.pdf)
+
+## A 53-term obstruction to Poonen–Rubinstein conjugation-stable decomposition
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806774](https://doi.org/10.5281/zenodo.24806774)
+- [A 53-term obstruction to Poonen–Rubinstein conjugation-stable decomposition.pdf](papers/s6-b2-rp-27708/v1.0/A%2053-term%20obstruction%20to%20Poonen%E2%80%93Rubinstein%20conjugation-stable%20decomposition.pdf)
+
+## Sawada’s FastChords runs in constant amortised time
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806778](https://doi.org/10.5281/zenodo.24806778)
+- [Sawada’s FastChords runs in constant amortised time.pdf](papers/s6-b2-rp-27710/v1.0/Sawada%E2%80%99s%20FastChords%20runs%20in%20constant%20amortised%20time.pdf)
+
+## Signed polygon-chord representations of all Mustonen–Haukkanen–Merikoski cotangents
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806780](https://doi.org/10.5281/zenodo.24806780)
+- [Signed polygon-chord representations of all Mustonen–Haukkanen–Merikoski cotangents.pdf](papers/s6-b2-rp-27723/v1.0/Signed%20polygon-chord%20representations%20of%20all%20Mustonen%E2%80%93Haukkanen%E2%80%93Merikoski%20cotangents.pdf)
+
+## Fixed-density bracelet rank by a reversed-suffix interval trace
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806786](https://doi.org/10.5281/zenodo.24806786)
+- [Fixed-density bracelet rank by a reversed-suffix interval trace.pdf](papers/s6-b2-rp-27734/v1.0/Fixed-density%20bracelet%20rank%20by%20a%20reversed-suffix%20interval%20trace.pdf)
+
+## Effective increase in the normalized signed subset-sum local limit
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806790](https://doi.org/10.5281/zenodo.24806790)
+- [Effective increase in the normalized signed subset-sum local limit.pdf](papers/s6-b2-rp-27743/v1.0/Effective%20increase%20in%20the%20normalized%20signed%20subset-sum%20local%20limit.pdf)
+
+## A constant-amortized implementation of the Ruskey–Savage–Wang binary necklace tree
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806794](https://doi.org/10.5281/zenodo.24806794)
+- [A constant-amortized implementation of the Ruskey–Savage–Wang binary necklace tree.pdf](papers/s6-b2-rp-27746/v1.0/A%20constant-amortized%20implementation%20of%20the%20Ruskey%E2%80%93Savage%E2%80%93Wang%20binary%20necklace%20tree.pdf)
+
+## Exact fixed-density pseudo-necklaces and their total-count oscillation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806798](https://doi.org/10.5281/zenodo.24806798)
+- [Exact fixed-density pseudo-necklaces and their total-count oscillation.pdf](papers/s6-b2-rp-27756/v1.0/Exact%20fixed-density%20pseudo-necklaces%20and%20their%20total-count%20oscillation.pdf)
+
+## A constructive bijection for the three binary classes of the Fici–Gabory interchange question
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806801](https://doi.org/10.5281/zenodo.24806801)
+- [A constructive bijection for the three binary classes of the Fici–Gabory interchange question.pdf](papers/s6-b2-rp-27778/v1.0/A%20constructive%20bijection%20for%20the%20three%20binary%20classes%20of%20the%20Fici%E2%80%93Gabory%20interchange%20question.pdf)
+
+## The Hilbert defect on the Chahal–Gupta graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806805](https://doi.org/10.5281/zenodo.24806805)
+- [The Hilbert defect on the Chahal–Gupta graphs.pdf](papers/s6-b2-rp-27798/v1.0/The%20Hilbert%20defect%20on%20the%20Chahal%E2%80%93Gupta%20graphs.pdf)
+
+## Direct decoding of the CCR3 de Bruijn sequence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24806809](https://doi.org/10.5281/zenodo.24806809)
+- [Direct decoding of the CCR3 de Bruijn sequence.pdf](papers/s6-b2-rp-27887/v1.0/Direct%20decoding%20of%20the%20CCR3%20de%20Bruijn%20sequence.pdf)
