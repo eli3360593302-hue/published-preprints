@@ -21412,3 +21412,108 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24804383](https://doi.org/10.5281/zenodo.24804383)
 - [A deterministic 1 −1-e approximation for one-directional two-period dating.pdf](papers/s6-i1230-23672/v1.0/A%20deterministic%201%20%E2%88%921-e%20approximation%20for%20one-directional%20two-period%20dating.pdf)
+
+## Almost sure consensus for bounded stationary ergodic lattice opinions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24804961](https://doi.org/10.5281/zenodo.24804961)
+- [Almost sure consensus for bounded stationary ergodic lattice opinions.pdf](papers/s6-i1230-1824/v1.0/Almost%20sure%20consensus%20for%20bounded%20stationary%20ergodic%20lattice%20opinions.pdf)
+
+## Chauhan–Dubey Conjecture 3.12
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24804963](https://doi.org/10.5281/zenodo.24804963)
+- [Chauhan–Dubey Conjecture 3.12.pdf](papers/s6-i1230-21857/v1.0/Chauhan%E2%80%93Dubey%20Conjecture%203.12.pdf)
+
+## All-dimensional local passivity of WDVV by cyclic multiplication
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24804968](https://doi.org/10.5281/zenodo.24804968)
+- [All-dimensional local passivity of WDVV by cyclic multiplication.pdf](papers/s6-i1230-20685/v1.0/All-dimensional%20local%20passivity%20of%20WDVV%20by%20cyclic%20multiplication.pdf)
+
+## An explicit weight-halving bijection for A094023
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24804970](https://doi.org/10.5281/zenodo.24804970)
+- [An explicit weight-halving bijection for A094023.pdf](papers/s6-i1230-28223/v1.0/An%20explicit%20weight-halving%20bijection%20for%20A094023.pdf)
+
+## Automaticity and base obstructions for the Sobolewski–Ulas recurrence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24804974](https://doi.org/10.5281/zenodo.24804974)
+- [Automaticity and base obstructions for the Sobolewski–Ulas recurrence.pdf](papers/s6-i1230-meta-fibonacci-automaticity/v1.0/Automaticity%20and%20base%20obstructions%20for%20the%20Sobolewski%E2%80%93Ulas%20recurrence.pdf)
+
+## Two eventual linear formulas fail for the fixed three-delay meta-Fibonacci sequence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24804976](https://doi.org/10.5281/zenodo.24804976)
+- [Two eventual linear formulas fail for the fixed three-delay meta-Fibonacci sequence.pdf](papers/s6-i1230-28308/v1.0/Two%20eventual%20linear%20formulas%20fail%20for%20the%20fixed%20three-delay%20meta-Fibonacci%20sequence.pdf)
+
+## Characteristic-three Weyl normalization of the Painlevé trace
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24804978](https://doi.org/10.5281/zenodo.24804978)
+- [Characteristic-three Weyl normalization of the Painlevé trace.pdf](papers/s6-i1230-28463/v1.0/Characteristic-three%20Weyl%20normalization%20of%20the%20Painlev%C3%A9%20trace.pdf)
+
+## All-prime exact high terms of the additive Painlevé trace
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24804981](https://doi.org/10.5281/zenodo.24804981)
+- [All-prime exact high terms of the additive Painlevé trace.pdf](papers/s6-i1230-28467/v1.0/All-prime%20exact%20high%20terms%20of%20the%20additive%20Painlev%C3%A9%20trace.pdf)
+
+## Strict log-concavity and the exact three-color exception for binary partitions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24804985](https://doi.org/10.5281/zenodo.24804985)
+- [Strict log-concavity and the exact three-color exception for binary partitions.pdf](papers/s6-i1230-28496/v1.0/Strict%20log-concavity%20and%20the%20exact%20three-color%20exception%20for%20binary%20partitions.pdf)
+
+## Additive binomial identities and inversion for Gaussian rectangles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24804987](https://doi.org/10.5281/zenodo.24804987)
+- [Additive binomial identities and inversion for Gaussian rectangles.pdf](papers/s6-i1230-rectangular-binomial-laws/v1.0/Additive%20binomial%20identities%20and%20inversion%20for%20Gaussian%20rectangles.pdf)
+
+## A finite Jacobi counterexample to Durán–Pérez–Varona Conjecture 2.14(1)
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24804991](https://doi.org/10.5281/zenodo.24804991)
+- [A finite Jacobi counterexample to Durán–Pérez–Varona Conjecture 2.14(1).pdf](papers/s6-i1230-28699/v1.0/A%20finite%20Jacobi%20counterexample%20to%20Dur%C3%A1n%E2%80%93P%C3%A9rez%E2%80%93Varona%20Conjecture%202.14%281%29.pdf)
+
+## Odd orders of Han’s multiplicative Bessel dilated Hankel determinant
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24804995](https://doi.org/10.5281/zenodo.24804995)
+- [Odd orders of Han’s multiplicative Bessel dilated Hankel determinant.pdf](papers/s6-i1230-28802/v1.0/Odd%20orders%20of%20Han%E2%80%99s%20multiplicative%20Bessel%20dilated%20Hankel%20determinant.pdf)
+
+## Failure of separated critical log–loglog bumps for fractional potentials
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24804997](https://doi.org/10.5281/zenodo.24804997)
+- [Failure of separated critical log–loglog bumps for fractional potentials.pdf](papers/s6-i1230-b28429/v1.0/Failure%20of%20separated%20critical%20log%E2%80%93loglog%20bumps%20for%20fractional%20potentials.pdf)
+
+## A fixed-history two-block schedule with sharp-order convex error
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805003](https://doi.org/10.5281/zenodo.24805003)
+- [A fixed-history two-block schedule with sharp-order convex error.pdf](papers/s6-i1230-b21969/v1.0/A%20fixed-history%20two-block%20schedule%20with%20sharp-order%20convex%20error.pdf)
+
+## Localizing dual entropy to one scalar orbit
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805009](https://doi.org/10.5281/zenodo.24805009)
+- [Localizing dual entropy to one scalar orbit.pdf](papers/s6-i1230-b28912/v1.0/Localizing%20dual%20entropy%20to%20one%20scalar%20orbit.pdf)
