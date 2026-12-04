@@ -24527,3 +24527,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24809361](https://doi.org/10.5281/zenodo.24809361)
 - [The 𝒞ₚ vertex algebras are not simple W-algebras for p ≥ 6.pdf](papers/s6-b2-rp-23104/v1.0/The%20%F0%9D%92%9E%E2%82%9A%20vertex%20algebras%20are%20not%20simple%20W-algebras%20for%20p%20%E2%89%A5%206.pdf)
+
+## A pentagonal sphere with no dodecahedral set filling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24810124](https://doi.org/10.5281/zenodo.24810124)
+- [A pentagonal sphere with no dodecahedral set filling.pdf](papers/s6-b2-rp-2680/v1.0/A%20pentagonal%20sphere%20with%20no%20dodecahedral%20set%20filling.pdf)
