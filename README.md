@@ -24534,3 +24534,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24810124](https://doi.org/10.5281/zenodo.24810124)
 - [A pentagonal sphere with no dodecahedral set filling.pdf](papers/s6-b2-rp-2680/v1.0/A%20pentagonal%20sphere%20with%20no%20dodecahedral%20set%20filling.pdf)
+
+## Quantum communication through a balanced beam splitter with strictly Wigner-positive environments
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24848358](https://doi.org/10.5281/zenodo.24848358)
+- [Quantum communication through a balanced beam splitter with strictly Wigner-positive environments.pdf](papers/balanced-beam-splitter/v1.1/Quantum%20communication%20through%20a%20balanced%20beam%20splitter%20with%20strictly%20Wigner-positive%20environments.pdf)
