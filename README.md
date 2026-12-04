@@ -24212,3 +24212,318 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24808707](https://doi.org/10.5281/zenodo.24808707)
 - [Unrefined Cayley equivalence determines the maximum and the number of singleton ranks.pdf](papers/s6-r5-original-27124/v1.0/Unrefined%20Cayley%20equivalence%20determines%20the%20maximum%20and%20the%20number%20of%20singleton%20ranks.pdf)
+
+## Determinant profiles of doubly lexicographic binary witnesses
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809012](https://doi.org/10.5281/zenodo.24809012)
+- [Determinant profiles of doubly lexicographic binary witnesses.pdf](papers/s6-r5-sorted-determinant-images/v1.0/Determinant%20profiles%20of%20doubly%20lexicographic%20binary%20witnesses.pdf)
+
+## Scholtes regularization can add a sublevel component at infinity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809016](https://doi.org/10.5281/zenodo.24809016)
+- [Scholtes regularization can add a sublevel component at infinity.pdf](papers/s6-r2-original-23507/v1.0/Scholtes%20regularization%20can%20add%20a%20sublevel%20component%20at%20infinity.pdf)
+
+## Mirzavaziri–Yaqubi Conjecture 4.5: proof by an adjacent-coefficient saddle and interval bounds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809022](https://doi.org/10.5281/zenodo.24809022)
+- [Mirzavaziri–Yaqubi Conjecture 4.5 - proof by an adjacent-coefficient saddle and interval bounds.pdf](papers/s6-r2-original-27462/v1.0/Mirzavaziri%E2%80%93Yaqubi%20Conjecture%204.5%20-%20proof%20by%20an%20adjacent-coefficient%20saddle%20and%20interval%20bounds.pdf)
+
+## Stabilization of permutations and standard skew tableaux
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809032](https://doi.org/10.5281/zenodo.24809032)
+- [Stabilization of permutations and standard skew tableaux.pdf](papers/s6-r3-tableau-stabilization/v1.0/Stabilization%20of%20permutations%20and%20standard%20skew%20tableaux.pdf)
+
+## A compact Tychonoff nowhere almost P-space of uncountable pseudocharacter
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809038](https://doi.org/10.5281/zenodo.24809038)
+- [A compact Tychonoff nowhere almost P-space of uncountable pseudocharacter.pdf](papers/s6-r5-original-23418/v1.0/A%20compact%20Tychonoff%20nowhere%20almost%20P-space%20of%20uncountable%20pseudocharacter.pdf)
+
+## Finite moment-PPT tests preserve the leading size of quantum state space
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809046](https://doi.org/10.5281/zenodo.24809046)
+- [Finite moment-PPT tests preserve the leading size of quantum state space.pdf](papers/s6-b2-fixed-moment-ppt-geometry/v1.0/Finite%20moment-PPT%20tests%20preserve%20the%20leading%20size%20of%20quantum%20state%20space.pdf)
+
+## Finite-ensemble covariance localisation: stationarity, curvature and second-order risk
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809052](https://doi.org/10.5281/zenodo.24809052)
+- [Finite-ensemble covariance localisation - stationarity, curvature and second-order risk.pdf](papers/s6-i1230-finite-ensemble-localisation/v1.0/Finite-ensemble%20covariance%20localisation%20-%20stationarity%2C%20curvature%20and%20second-order%20risk.pdf)
+
+## Exact certificates for the four numerical rows of Jakob’s Table 3
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809062](https://doi.org/10.5281/zenodo.24809062)
+- [Exact certificates for the four numerical rows of Jakob’s Table 3.pdf](papers/s6-i1230-original-28630/v1.0/Exact%20certificates%20for%20the%20four%20numerical%20rows%20of%20Jakob%E2%80%99s%20Table%203.pdf)
+
+## Escape from the square-root scale for almost-square 321-avoiding exteriors
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809069](https://doi.org/10.5281/zenodo.24809069)
+- [Escape from the square-root scale for almost-square 321-avoiding exteriors.pdf](papers/s6-r3-original-27189/v1.0/Escape%20from%20the%20square-root%20scale%20for%20almost-square%20321-avoiding%20exteriors.pdf)
+
+## Compact ordered spaces with monotone closure-preserving refinements are metrizable
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809079](https://doi.org/10.5281/zenodo.24809079)
+- [Compact ordered spaces with monotone closure-preserving refinements are metrizable.pdf](papers/s6-r2-original-23544/v1.0/Compact%20ordered%20spaces%20with%20monotone%20closure-preserving%20refinements%20are%20metrizable.pdf)
+
+## The critical exponent for strong tracking in quadratic systems
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809089](https://doi.org/10.5281/zenodo.24809089)
+- [The critical exponent for strong tracking in quadratic systems.pdf](papers/s6-r5-original-27352/v1.0/The%20critical%20exponent%20for%20strong%20tracking%20in%20quadratic%20systems.pdf)
+
+## Orthogonal face projections and symmetry of homogeneous cones
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809097](https://doi.org/10.5281/zenodo.24809097)
+- [Orthogonal face projections and symmetry of homogeneous cones.pdf](papers/s6-orthogonal-cone-faces/v1.0/Orthogonal%20face%20projections%20and%20symmetry%20of%20homogeneous%20cones.pdf)
+
+## Comparing conditional and product-mixture e-values in three two-sample families
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809107](https://doi.org/10.5281/zenodo.24809107)
+- [Comparing conditional and product-mixture e-values in three two-sample families.pdf](papers/s6-r2-original-11702/v1.0/Comparing%20conditional%20and%20product-mixture%20e-values%20in%20three%20two-sample%20families.pdf)
+
+## The q-ary Catalan analogue for complete Hamming shells
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809117](https://doi.org/10.5281/zenodo.24809117)
+- [The q-ary Catalan analogue for complete Hamming shells.pdf](papers/s6-i1230-28372/v1.0/The%20q-ary%20Catalan%20analogue%20for%20complete%20Hamming%20shells.pdf)
+
+## Critical fractional Brownian persistence and the failure of the inverse-angle law
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809129](https://doi.org/10.5281/zenodo.24809129)
+- [Critical fractional Brownian persistence and the failure of the inverse-angle law.pdf](papers/s6-b2-critical-fbm-persistence/v1.0/Critical%20fractional%20Brownian%20persistence%20and%20the%20failure%20of%20the%20inverse-angle%20law.pdf)
+
+## Entropy of L-tromino tilings with boundaries, symmetry and defects
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809139](https://doi.org/10.5281/zenodo.24809139)
+- [Entropy of L-tromino tilings with boundaries, symmetry and defects.pdf](papers/s6-i1230-28605/v1.0/Entropy%20of%20L-tromino%20tilings%20with%20boundaries%2C%20symmetry%20and%20defects.pdf)
+
+## Valley-refined generating functions for three classes of arc-pattern avoidance
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809149](https://doi.org/10.5281/zenodo.24809149)
+- [Valley-refined generating functions for three classes of arc-pattern avoidance.pdf](papers/s6-i1230-28878/v1.0/Valley-refined%20generating%20functions%20for%20three%20classes%20of%20arc-pattern%20avoidance.pdf)
+
+## Sharp density thresholds for covering pinwheel schedules
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809161](https://doi.org/10.5281/zenodo.24809161)
+- [Sharp density thresholds for covering pinwheel schedules.pdf](papers/s6-i1230-28788/v1.0/Sharp%20density%20thresholds%20for%20covering%20pinwheel%20schedules.pdf)
+
+## An order-32 pair with equal indicators and twists but different modular data
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809167](https://doi.org/10.5281/zenodo.24809167)
+- [An order-32 pair with equal indicators and twists but different modular data.pdf](papers/s6-b2-rp-27880/v1.0/An%20order-32%20pair%20with%20equal%20indicators%20and%20twists%20but%20different%20modular%20data.pdf)
+
+## Full-range Alder inequalities with complete and deleted residue classes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809177](https://doi.org/10.5281/zenodo.24809177)
+- [Full-range Alder inequalities with complete and deleted residue classes.pdf](papers/s6-b2-rp-27608/v1.0/Full-range%20Alder%20inequalities%20with%20complete%20and%20deleted%20residue%20classes.pdf)
+
+## The Harish–Chandra ideal of a nonadmissible affine sl₃ Zhu family
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809181](https://doi.org/10.5281/zenodo.24809181)
+- [The Harish–Chandra ideal of a nonadmissible affine sl₃ Zhu family.pdf](papers/s6-b2-rp-22048/v1.0/The%20Harish%E2%80%93Chandra%20ideal%20of%20a%20nonadmissible%20affine%20sl%E2%82%83%20Zhu%20family.pdf)
+
+## Parameter-dependent Lyapunov bounds for mean commitment depth
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809191](https://doi.org/10.5281/zenodo.24809191)
+- [Parameter-dependent Lyapunov bounds for mean commitment depth.pdf](papers/s6-bnd-parameter-lyapunov-depth/v1.0/Parameter-dependent%20Lyapunov%20bounds%20for%20mean%20commitment%20depth.pdf)
+
+## Sharp trajectory tracking and stochastic support for Fourier-forced Cahn–Hilliard dynamics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809201](https://doi.org/10.5281/zenodo.24809201)
+- [Sharp trajectory tracking and stochastic support for Fourier-forced Cahn–Hilliard dynamics.pdf](papers/s6-r2-cahn-hilliard-path-support/v1.0/Sharp%20trajectory%20tracking%20and%20stochastic%20support%20for%20Fourier-forced%20Cahn%E2%80%93Hilliard%20dynamics.pdf)
+
+## The d⁴ rarity of positive partial transpose in square Wishart states
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809209](https://doi.org/10.5281/zenodo.24809209)
+- [The d⁴ rarity of positive partial transpose in square Wishart states.pdf](papers/s6-b2-ppt-wishart-d4/v1.0/The%20d%E2%81%B4%20rarity%20of%20positive%20partial%20transpose%20in%20square%20Wishart%20states.pdf)
+
+## Mixed Hecke–Clifford interpolation at every non-root of unity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809217](https://doi.org/10.5281/zenodo.24809217)
+- [Mixed Hecke–Clifford interpolation at every non-root of unity.pdf](papers/s6-b2-mixed-hecke-clifford/v1.0/Mixed%20Hecke%E2%80%93Clifford%20interpolation%20at%20every%20non-root%20of%20unity.pdf)
+
+## A three-square contextuality witness beyond a single chained-Bell pair
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809223](https://doi.org/10.5281/zenodo.24809223)
+- [A three-square contextuality witness beyond a single chained-Bell pair.pdf](papers/s6-i1230-original-28664/v1.0/A%20three-square%20contextuality%20witness%20beyond%20a%20single%20chained-Bell%20pair.pdf)
+
+## Sharp variational actions for Airy eigenvalues and spectral gaps
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809235](https://doi.org/10.5281/zenodo.24809235)
+- [Sharp variational actions for Airy eigenvalues and spectral gaps.pdf](papers/s6-b2-airy-variational-actions/v1.0/Sharp%20variational%20actions%20for%20Airy%20eigenvalues%20and%20spectral%20gaps.pdf)
+
+## Sharp moderate left tails for every fixed edge rank in beta ensembles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809245](https://doi.org/10.5281/zenodo.24809245)
+- [Sharp moderate left tails for every fixed edge rank in beta ensembles.pdf](papers/s6-b2-beta-fixed-rank-left-tails/v1.0/Sharp%20moderate%20left%20tails%20for%20every%20fixed%20edge%20rank%20in%20beta%20ensembles.pdf)
+
+## The common-descendant law of adjacent roots
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809253](https://doi.org/10.5281/zenodo.24809253)
+- [The common-descendant law of adjacent roots.pdf](papers/s6-r2-original-1828/v1.0/The%20common-descendant%20law%20of%20adjacent%20roots.pdf)
+
+## A positively Ricci curved counterexample to the Wang–Xia biharmonic Steklov conjecture
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809261](https://doi.org/10.5281/zenodo.24809261)
+- [A positively Ricci curved counterexample to the Wang–Xia biharmonic Steklov conjecture.pdf](papers/s6-i1230-2703/v1.0/A%20positively%20Ricci%20curved%20counterexample%20to%20the%20Wang%E2%80%93Xia%20biharmonic%20Steklov%20conjecture.pdf)
+
+## Large star forests refute both formulas in Li–Liu Problem 6.8
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809267](https://doi.org/10.5281/zenodo.24809267)
+- [Large star forests refute both formulas in Li–Liu Problem 6.8.pdf](papers/s6-i1230-28551/v1.0/Large%20star%20forests%20refute%20both%20formulas%20in%20Li%E2%80%93Liu%20Problem%206.8.pdf)
+
+## Counting every interval in the finite-parameter Fibonacci lattices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809275](https://doi.org/10.5281/zenodo.24809275)
+- [Counting every interval in the finite-parameter Fibonacci lattices.pdf](papers/s6-i1230-28329/v1.0/Counting%20every%20interval%20in%20the%20finite-parameter%20Fibonacci%20lattices.pdf)
+
+## The global Muckenhoupt–Wheeden point-source test fails to characterize either weak endpoint
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809283](https://doi.org/10.5281/zenodo.24809283)
+- [The global Muckenhoupt–Wheeden point-source test fails to characterize either weak endpoint.pdf](papers/s6-i1230-28370/v1.0/The%20global%20Muckenhoupt%E2%80%93Wheeden%20point-source%20test%20fails%20to%20characterize%20either%20weak%20endpoint.pdf)
+
+## Exact recurrence laws for two-cell diagonal equality disjunctions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809293](https://doi.org/10.5281/zenodo.24809293)
+- [Exact recurrence laws for two-cell diagonal equality disjunctions.pdf](papers/s6-r2-hardin-two-window-diagonal-or/v1.0/Exact%20recurrence%20laws%20for%20two-cell%20diagonal%20equality%20disjunctions.pdf)
+
+## Exact optimal dominant for the continuous five-support grillage data
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809297](https://doi.org/10.5281/zenodo.24809297)
+- [Exact optimal dominant for the continuous five-support grillage data.pdf](papers/s6-r5-original-21957/v1.0/Exact%20optimal%20dominant%20for%20the%20continuous%20five-support%20grillage%20data.pdf)
+
+## Local identifiability from a clipped temperature record in the Stommel model
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809305](https://doi.org/10.5281/zenodo.24809305)
+- [Local identifiability from a clipped temperature record in the Stommel model.pdf](papers/s6-r6-clipped-stommel/v1.0/Local%20identifiability%20from%20a%20clipped%20temperature%20record%20in%20the%20Stommel%20model.pdf)
+
+## A divisorial nonabelian isotropy obstruction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809313](https://doi.org/10.5281/zenodo.24809313)
+- [A divisorial nonabelian isotropy obstruction.pdf](papers/s6-i1230-original-23070/v1.0/A%20divisorial%20nonabelian%20isotropy%20obstruction.pdf)
+
+## Hardin A227679: exact odd-sum image polynomial at every width
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809317](https://doi.org/10.5281/zenodo.24809317)
+- [Hardin A227679 - exact odd-sum image polynomial at every width.pdf](papers/s6-r5-original-27258/v1.0/Hardin%20A227679%20-%20exact%20odd-sum%20image%20polynomial%20at%20every%20width.pdf)
+
+## Correct exponent shifts for polygon-dissection cyclic sieving
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809325](https://doi.org/10.5281/zenodo.24809325)
+- [Correct exponent shifts for polygon-dissection cyclic sieving.pdf](papers/s6-i1230-28832/v1.0/Correct%20exponent%20shifts%20for%20polygon-dissection%20cyclic%20sieving.pdf)
+
+## The maximizing real dimension for the inner-truncated scaled chi variance
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809329](https://doi.org/10.5281/zenodo.24809329)
+- [The maximizing real dimension for the inner-truncated scaled chi variance.pdf](papers/s6-r2-original-11453/v1.0/The%20maximizing%20real%20dimension%20for%20the%20inner-truncated%20scaled%20chi%20variance.pdf)
+
+## Projective-ray transfer for nonsingular squares in integer strips
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809337](https://doi.org/10.5281/zenodo.24809337)
+- [Projective-ray transfer for nonsingular squares in integer strips.pdf](papers/s6-r2-hardin-nonsingular-squares/v1.0/Projective-ray%20transfer%20for%20nonsingular%20squares%20in%20integer%20strips.pdf)
+
+## Two prime-truncation congruences in Sun&#x27;s Conjecture 4.15
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809339](https://doi.org/10.5281/zenodo.24809339)
+- [Two prime-truncation congruences in Sun&#x27;s Conjecture 4.15.pdf](papers/s6-r4-original-9972/v1.0/Two%20prime-truncation%20congruences%20in%20Sun%27s%20Conjecture%204.15.pdf)
+
+## Smooth circle damping can have no large-amplitude normalized decay limit
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809347](https://doi.org/10.5281/zenodo.24809347)
+- [Smooth circle damping can have no large-amplitude normalized decay limit.pdf](papers/s6-r5-original-27015/v1.0/Smooth%20circle%20damping%20can%20have%20no%20large-amplitude%20normalized%20decay%20limit.pdf)
+
+## A direct linkage network and finite-field bounds for concave tree objectives
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809351](https://doi.org/10.5281/zenodo.24809351)
+- [A direct linkage network and finite-field bounds for concave tree objectives.pdf](papers/s6-bnd-concave-tree-network/v1.0/A%20direct%20linkage%20network%20and%20finite-field%20bounds%20for%20concave%20tree%20objectives.pdf)
+
+## The 𝒞ₚ vertex algebras are not simple W-algebras for p ≥ 6
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24809361](https://doi.org/10.5281/zenodo.24809361)
+- [The 𝒞ₚ vertex algebras are not simple W-algebras for p ≥ 6.pdf](papers/s6-b2-rp-23104/v1.0/The%20%F0%9D%92%9E%E2%82%9A%20vertex%20algebras%20are%20not%20simple%20W-algebras%20for%20p%20%E2%89%A5%206.pdf)
