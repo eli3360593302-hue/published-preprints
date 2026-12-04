@@ -21853,3 +21853,66 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24805667](https://doi.org/10.5281/zenodo.24805667)
 - [Powell’s full signed coordinate set minimises poisedness in every ℓₚ ball.pdf](papers/s6-i1230-original-21669/v1.0/Powell%E2%80%99s%20full%20signed%20coordinate%20set%20minimises%20poisedness%20in%20every%20%E2%84%93%E2%82%9A%20ball.pdf)
+
+## Multiple Towering geodesics on an open set of six-leaf endpoint pairs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800457](https://doi.org/10.5281/zenodo.24800457)
+- [Multiple Towering geodesics on an open set of six-leaf endpoint pairs.pdf](papers/s6-r5-original-20554/v1.0/Multiple%20Towering%20geodesics%20on%20an%20open%20set%20of%20six-leaf%20endpoint%20pairs.pdf)
+
+## Chen–Santangelo’s branch count for triangulated origami with four boundary vertices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800474](https://doi.org/10.5281/zenodo.24800474)
+- [Chen–Santangelo’s branch count for triangulated origami with four boundary vertices.pdf](papers/s6-r2-original-20966/v1.0/Chen%E2%80%93Santangelo%E2%80%99s%20branch%20count%20for%20triangulated%20origami%20with%20four%20boundary%20vertices.pdf)
+
+## Exact sequential and smaller arbitrary-order error constants for deformable butterfly factorization
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24800667](https://doi.org/10.5281/zenodo.24800667)
+- [Exact sequential and smaller arbitrary-order error constants for deformable butterfly factorization.pdf](papers/s6-r2-original-23703/v1.0/Exact%20sequential%20and%20smaller%20arbitrary-order%20error%20constants%20for%20deformable%20butterfly%20factorization.pdf)
+
+## Below-gap momentum errors in a compact hyperbolic tessellation code
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24801874](https://doi.org/10.5281/zenodo.24801874)
+- [Below-gap momentum errors in a compact hyperbolic tessellation code.pdf](papers/s6-i1230-original-1539/v1.0/Below-gap%20momentum%20errors%20in%20a%20compact%20hyperbolic%20tessellation%20code.pdf)
+
+## Orbit transfers for directional triple-colour counts in integer strips
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24801897](https://doi.org/10.5281/zenodo.24801897)
+- [Orbit transfers for directional triple-colour counts in integer strips.pdf](papers/s6-r2-hardin-triple-cardinalities/v1.0/Orbit%20transfers%20for%20directional%20triple-colour%20counts%20in%20integer%20strips.pdf)
+
+## Exact observational equivalence in a spatial interference model
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805934](https://doi.org/10.5281/zenodo.24805934)
+- [Exact observational equivalence in a spatial interference model.pdf](papers/s6-r2-original-27051/v1.0/Exact%20observational%20equivalence%20in%20a%20spatial%20interference%20model.pdf)
+
+## Periodic impulse tracking: sharp state errors for fixed heat actuation and convergence with moving actuators
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805938](https://doi.org/10.5281/zenodo.24805938)
+- [Periodic impulse tracking - sharp state errors for fixed heat actuation and convergence with moving actuators.pdf](papers/s6-periodic-optimal-tracking/v1.0/Periodic%20impulse%20tracking%20-%20sharp%20state%20errors%20for%20fixed%20heat%20actuation%20and%20convergence%20with%20moving%20actuators.pdf)
+
+## The positive Euclidean sphere has hitting ratio of order n−1/4 at polynomial budget
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805942](https://doi.org/10.5281/zenodo.24805942)
+- [The positive Euclidean sphere has hitting ratio of order n−1-4 at polynomial budget.pdf](papers/s6-r2-original-21895/v1.0/The%20positive%20Euclidean%20sphere%20has%20hitting%20ratio%20of%20order%20n%E2%88%921-4%20at%20polynomial%20budget.pdf)
+
+## Ordinary square-grid double-dimer loops have density 1/16
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805944](https://doi.org/10.5281/zenodo.24805944)
+- [Ordinary square-grid double-dimer loops have density 1-16.pdf](papers/s6-r5-original-27267/v1.0/Ordinary%20square-grid%20double-dimer%20loops%20have%20density%201-16.pdf)
