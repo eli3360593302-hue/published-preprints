@@ -28,7 +28,9 @@ The rates are achievable lower bounds for two different fixed channels. The nece
 
 ## Paper version
 
-§§3–6, Theorems 1–3 and the positive Glauber–Sudarshan example. [Version DOI 10.5281/zenodo.24737020](https://doi.org/10.5281/zenodo.24737020)
+**v1.1.** Sections 2 and 3 and Appendices A–D contain the minimal-resource witness and the binary coherent-state classification. Sections 4 and 5 and Appendices E–F add loss-prepared environments and the fixed-phase response. [Version DOI 10.5281/zenodo.24848358](https://doi.org/10.5281/zenodo.24848358)
+
+**v1.0.** §§3–6, Theorems 1–3 and the positive Glauber–Sudarshan example. [Version DOI 10.5281/zenodo.24737020](https://doi.org/10.5281/zenodo.24737020)
 
 ## Related work
 
