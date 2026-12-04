@@ -21517,3 +21517,164 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24805009](https://doi.org/10.5281/zenodo.24805009)
 - [Localizing dual entropy to one scalar orbit.pdf](papers/s6-i1230-b28912/v1.0/Localizing%20dual%20entropy%20to%20one%20scalar%20orbit.pdf)
+
+## Averaging reaction thresholds changes fluctuations before it changes the mean
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805479](https://doi.org/10.5281/zenodo.24805479)
+- [Averaging reaction thresholds changes fluctuations before it changes the mean.pdf](papers/s6-b2-rp-27644/v1.0/Averaging%20reaction%20thresholds%20changes%20fluctuations%20before%20it%20changes%20the%20mean.pdf)
+
+## Boundary-layer overshoots invalidate a general Poisson spike-graph limit
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805481](https://doi.org/10.5281/zenodo.24805481)
+- [Boundary-layer overshoots invalidate a general Poisson spike-graph limit.pdf](papers/s6-b2-rp-27649/v1.0/Boundary-layer%20overshoots%20invalidate%20a%20general%20Poisson%20spike-graph%20limit.pdf)
+
+## All-size stabilizer-to-classical dualities from labelled check relations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805483](https://doi.org/10.5281/zenodo.24805483)
+- [All-size stabilizer-to-classical dualities from labelled check relations.pdf](papers/s6-b2-rp-27655/v1.0/All-size%20stabilizer-to-classical%20dualities%20from%20labelled%20check%20relations.pdf)
+
+## A harmonic-trap variance obstruction to q-Wiener representations of nonlinear diffusion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805487](https://doi.org/10.5281/zenodo.24805487)
+- [A harmonic-trap variance obstruction to q-Wiener representations of nonlinear diffusion.pdf](papers/s6-b2-rp-27663/v1.0/A%20harmonic-trap%20variance%20obstruction%20to%20q-Wiener%20representations%20of%20nonlinear%20diffusion.pdf)
+
+## Generic static single-link cooling of short periodic AKLT chains
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805489](https://doi.org/10.5281/zenodo.24805489)
+- [Generic static single-link cooling of short periodic AKLT chains.pdf](papers/s6-b2-rp-27696/v1.0/Generic%20static%20single-link%20cooling%20of%20short%20periodic%20AKLT%20chains.pdf)
+
+## A support obstruction to frustration-free quasi-local stabilisation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805493](https://doi.org/10.5281/zenodo.24805493)
+- [A support obstruction to frustration-free quasi-local stabilisation.pdf](papers/s6-b2-rp-27701/v1.0/A%20support%20obstruction%20to%20frustration-free%20quasi-local%20stabilisation.pdf)
+
+## A single sign change in the fractional-Poisson order derivative
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805495](https://doi.org/10.5281/zenodo.24805495)
+- [A single sign change in the fractional-Poisson order derivative.pdf](papers/s6-b2-rp-27713/v1.0/A%20single%20sign%20change%20in%20the%20fractional-Poisson%20order%20derivative.pdf)
+
+## Rare initial excursions determine the mean fastest reaction under strong catalytic branching
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805497](https://doi.org/10.5281/zenodo.24805497)
+- [Rare initial excursions determine the mean fastest reaction under strong catalytic branching.pdf](papers/s6-b2-rp-27751/v1.0/Rare%20initial%20excursions%20determine%20the%20mean%20fastest%20reaction%20under%20strong%20catalytic%20branching.pdf)
+
+## No finite horizon minimizes histogram action near an interior stable equilibrium
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805499](https://doi.org/10.5281/zenodo.24805499)
+- [No finite horizon minimizes histogram action near an interior stable equilibrium.pdf](papers/s6-b2-rp-20543/v1.0/No%20finite%20horizon%20minimizes%20histogram%20action%20near%20an%20interior%20stable%20equilibrium.pdf)
+
+## The exact angular variance of reflected wedge local time
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805501](https://doi.org/10.5281/zenodo.24805501)
+- [The exact angular variance of reflected wedge local time.pdf](papers/s6-b2-rp-27761/v1.0/The%20exact%20angular%20variance%20of%20reflected%20wedge%20local%20time.pdf)
+
+## True first passage with position-only resetting of an underdamped Brownian particle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805503](https://doi.org/10.5281/zenodo.24805503)
+- [True first passage with position-only resetting of an underdamped Brownian particle.pdf](papers/s6-b2-rp-27874/v1.0/True%20first%20passage%20with%20position-only%20resetting%20of%20an%20underdamped%20Brownian%20particle.pdf)
+
+## True wall contact under full and position-only active Brownian resetting
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805505](https://doi.org/10.5281/zenodo.24805505)
+- [True wall contact under full and position-only active Brownian resetting.pdf](papers/s6-b2-rp-27842/v1.0/True%20wall%20contact%20under%20full%20and%20position-only%20active%20Brownian%20resetting.pdf)
+
+## Maximum and argmax before absorption in an intermittent V-shaped trap
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805507](https://doi.org/10.5281/zenodo.24805507)
+- [Maximum and argmax before absorption in an intermittent V-shaped trap.pdf](papers/s6-b2-rp-27886/v1.0/Maximum%20and%20argmax%20before%20absorption%20in%20an%20intermittent%20V-shaped%20trap.pdf)
+
+## Physical stability and heavy traffic of queues fed by resetting search
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805509](https://doi.org/10.5281/zenodo.24805509)
+- [Physical stability and heavy traffic of queues fed by resetting search.pdf](papers/s6-b2-rp-27892/v1.0/Physical%20stability%20and%20heavy%20traffic%20of%20queues%20fed%20by%20resetting%20search.pdf)
+
+## Optimal distributed resetting with a refractory cost
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805511](https://doi.org/10.5281/zenodo.24805511)
+- [Optimal distributed resetting with a refractory cost.pdf](papers/s6-b2-rp-27837/v1.0/Optimal%20distributed%20resetting%20with%20a%20refractory%20cost.pdf)
+
+## The exact mean area of a planar stable star hull
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805513](https://doi.org/10.5281/zenodo.24805513)
+- [The exact mean area of a planar stable star hull.pdf](papers/s6-b2-rp-27839/v1.0/The%20exact%20mean%20area%20of%20a%20planar%20stable%20star%20hull.pdf)
+
+## A strong law and nondegenerate Gaussian fluctuations for hyperbolic Brownian hull perimeter
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805519](https://doi.org/10.5281/zenodo.24805519)
+- [A strong law and nondegenerate Gaussian fluctuations for hyperbolic Brownian hull perimeter.pdf](papers/s6-b2-rp-27864/v1.0/A%20strong%20law%20and%20nondegenerate%20Gaussian%20fluctuations%20for%20hyperbolic%20Brownian%20hull%20perimeter.pdf)
+
+## Same-duration first-passage reweighting between unequally distant walls
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805523](https://doi.org/10.5281/zenodo.24805523)
+- [Same-duration first-passage reweighting between unequally distant walls.pdf](papers/s6-b2-rp-27868/v1.0/Same-duration%20first-passage%20reweighting%20between%20unequally%20distant%20walls.pdf)
+
+## A power-law failure of logarithmic perimeter variance
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805527](https://doi.org/10.5281/zenodo.24805527)
+- [A power-law failure of logarithmic perimeter variance.pdf](papers/s6-b2-rp-27902/v1.0/A%20power-law%20failure%20of%20logarithmic%20perimeter%20variance.pdf)
+
+## Collective threshold-reset gases with drift and persistence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805529](https://doi.org/10.5281/zenodo.24805529)
+- [Collective threshold-reset gases with drift and persistence.pdf](papers/s6-b2-rp-27915/v1.0/Collective%20threshold-reset%20gases%20with%20drift%20and%20persistence.pdf)
+
+## Equality in the effective-affinity dissipation bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805533](https://doi.org/10.5281/zenodo.24805533)
+- [Equality in the effective-affinity dissipation bound.pdf](papers/s6-b2-rp-27917/v1.0/Equality%20in%20the%20effective-affinity%20dissipation%20bound.pdf)
+
+## Maximum and record-count covariance in correlated dry-day sequences
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805536](https://doi.org/10.5281/zenodo.24805536)
+- [Maximum and record-count covariance in correlated dry-day sequences.pdf](papers/s6-b2-rp-27927/v1.0/Maximum%20and%20record-count%20covariance%20in%20correlated%20dry-day%20sequences.pdf)
+
+## Finite-threshold first-passage concentration for counted and signed jump records
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24805538](https://doi.org/10.5281/zenodo.24805538)
+- [Finite-threshold first-passage concentration for counted and signed jump records.pdf](papers/s6-b2-rp-27935/v1.0/Finite-threshold%20first-passage%20concentration%20for%20counted%20and%20signed%20jump%20records.pdf)
