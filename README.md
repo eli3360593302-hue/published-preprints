@@ -27685,3 +27685,10 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-06. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24877944](https://doi.org/10.5281/zenodo.24877944)
 - [Two-stiffness search with stochastic return - optimal triggering and stopped thermodynamics.pdf](papers/p2-5423/v1.1/Two-stiffness%20search%20with%20stochastic%20return%20-%20optimal%20triggering%20and%20stopped%20thermodynamics.pdf)
+
+## Distinct stability laws for Wigner entropy and non-Gaussian structure
+
+He, Zixuan. Version 1.8, published on Zenodo on 2026-12-04. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24845476](https://doi.org/10.5281/zenodo.24845476)
+- [Distinct stability laws for Wigner entropy and non-Gaussian structure.pdf](papers/wigner-entropy-stability/v1.8/Distinct%20stability%20laws%20for%20Wigner%20entropy%20and%20non-Gaussian%20structure.pdf)
