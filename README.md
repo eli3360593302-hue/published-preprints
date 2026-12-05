@@ -27558,3 +27558,31 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24872689](https://doi.org/10.5281/zenodo.24872689)
 - [Uniform multiplication budgets for cubic matrix sign iterations.pdf](papers/uniform-multiplication-budgets-for-cubic-matrix-sign-iterations-18517ae7/v1.0/Uniform%20multiplication%20budgets%20for%20cubic%20matrix%20sign%20iterations.pdf)
+
+## Sharp finite-moment bounds for sliced Wasserstein inversion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872917](https://doi.org/10.5281/zenodo.24872917)
+- [Sharp finite-moment bounds for sliced Wasserstein inversion.pdf](papers/n1204b5-finite-moment-cw/v1.0/Sharp%20finite-moment%20bounds%20for%20sliced%20Wasserstein%20inversion.pdf)
+
+## Restriction and Koszul indices of dyadic ternary classes with odd alternating coefficient
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872923](https://doi.org/10.5281/zenodo.24872923)
+- [Restriction and Koszul indices of dyadic ternary classes with odd alternating coefficient.pdf](papers/n1204b5-ser-dyadic-odd-coefficient-indices/v1.0/Restriction%20and%20Koszul%20indices%20of%20dyadic%20ternary%20classes%20with%20odd%20alternating%20coefficient.pdf)
+
+## Exact Haar measure of a pth power times two commutators in free pro-p groups of ranks three to five
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872925](https://doi.org/10.5281/zenodo.24872925)
+- [Exact Haar measure of a pth power times two commutators in free pro-p groups of ranks three to five.pdf](papers/n1204b5-ser-two-commutator-haar/v1.0/Exact%20Haar%20measure%20of%20a%20pth%20power%20times%20two%20commutators%20in%20free%20pro-p%20groups%20of%20ranks%20three%20to%20five.pdf)
+
+## Consensus under one-sided noise at all admissible thresholds on regular hyperbolic tilings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872929](https://doi.org/10.5281/zenodo.24872929)
+- [Consensus under one-sided noise at all admissible thresholds on regular hyperbolic tilings.pdf](papers/n1204b6-hyperbolic-consensus-remaining/v1.0/Consensus%20under%20one-sided%20noise%20at%20all%20admissible%20thresholds%20on%20regular%20hyperbolic%20tilings.pdf)
