@@ -27671,3 +27671,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
 - [Zenodo version DOI: 10.5281/zenodo.24874616](https://doi.org/10.5281/zenodo.24874616)
 - [Admissible deletions in residual 1324-avoiding permutations.pdf](papers/admissible-deletions-in-residual-1324-avoiding-permutations/v1.0/Admissible%20deletions%20in%20residual%201324-avoiding%20permutations.pdf)
 - [verification-certificates.zip](papers/admissible-deletions-in-residual-1324-avoiding-permutations/v1.0/verification-certificates.zip)
+
+## Primitive modified ascent sequences avoiding 211
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24875822](https://doi.org/10.5281/zenodo.24875822)
+- [Primitive modified ascent sequences avoiding 211.pdf](papers/qdl-4047-primitive-modified-ascent-wilf/v1.0/Primitive%20modified%20ascent%20sequences%20avoiding%20211.pdf)
