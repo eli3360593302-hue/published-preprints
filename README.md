@@ -27649,3 +27649,17 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-05. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24873931](https://doi.org/10.5281/zenodo.24873931)
 - [A simplex inequality for powers of distance products in metric spaces.pdf](papers/n1204b5-g-metric-distance-product/v1.1/A%20simplex%20inequality%20for%20powers%20of%20distance%20products%20in%20metric%20spaces.pdf)
+
+## Recognizing modified, minimal-parameter and maximal-hat images
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24873297](https://doi.org/10.5281/zenodo.24873297)
+- [Recognizing modified, minimal-parameter and maximal-hat images.pdf](papers/n1204b3-perm-minimal-hat-continuation/v1.1/Recognizing%20modified%2C%20minimal-parameter%20and%20maximal-hat%20images.pdf)
+
+## Exact entropy cost and critical scaling of finite-range heat baths for a Gaussian chain
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24873851](https://doi.org/10.5281/zenodo.24873851)
+- [Exact entropy cost and critical scaling of finite-range heat baths for a Gaussian chain.pdf](papers/abc-p-29198/v1.1/Exact%20entropy%20cost%20and%20critical%20scaling%20of%20finite-range%20heat%20baths%20for%20a%20Gaussian%20chain.pdf)
