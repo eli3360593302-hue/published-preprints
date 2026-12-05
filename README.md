@@ -27663,3 +27663,11 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-05. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24873851](https://doi.org/10.5281/zenodo.24873851)
 - [Exact entropy cost and critical scaling of finite-range heat baths for a Gaussian chain.pdf](papers/abc-p-29198/v1.1/Exact%20entropy%20cost%20and%20critical%20scaling%20of%20finite-range%20heat%20baths%20for%20a%20Gaussian%20chain.pdf)
+
+## Admissible deletions in residual 1324-avoiding permutations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24874616](https://doi.org/10.5281/zenodo.24874616)
+- [Admissible deletions in residual 1324-avoiding permutations.pdf](papers/admissible-deletions-in-residual-1324-avoiding-permutations/v1.0/Admissible%20deletions%20in%20residual%201324-avoiding%20permutations.pdf)
+- [verification-certificates.zip](papers/admissible-deletions-in-residual-1324-avoiding-permutations/v1.0/verification-certificates.zip)
