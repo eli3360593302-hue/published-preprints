@@ -27678,3 +27678,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24875822](https://doi.org/10.5281/zenodo.24875822)
 - [Primitive modified ascent sequences avoiding 211.pdf](papers/qdl-4047-primitive-modified-ascent-wilf/v1.0/Primitive%20modified%20ascent%20sequences%20avoiding%20211.pdf)
+
+## Two-stiffness search with stochastic return: optimal triggering and stopped thermodynamics
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-06. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24877944](https://doi.org/10.5281/zenodo.24877944)
+- [Two-stiffness search with stochastic return - optimal triggering and stopped thermodynamics.pdf](papers/p2-5423/v1.1/Two-stiffness%20search%20with%20stochastic%20return%20-%20optimal%20triggering%20and%20stopped%20thermodynamics.pdf)
