@@ -26004,3 +26004,353 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24859831](https://doi.org/10.5281/zenodo.24859831)
 - [Spectral-factor phase changes two wavelet packet growth rates.pdf](papers/spectral-factor-phase-changes-two-wavelet-packet-growth-rates-00123421/v1.0/Spectral-factor%20phase%20changes%20two%20wavelet%20packet%20growth%20rates.pdf)
+
+## A sharp conductance cutoff for Fiedler extrema on a six-vertex tree
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24870962](https://doi.org/10.5281/zenodo.24870962)
+- [A sharp conductance cutoff for Fiedler extrema on a six-vertex tree.pdf](papers/a-sharp-conductance-cutoff-for-fiedler-extrema-on-a-six-vertex-tree-1ef44537/v1.0/A%20sharp%20conductance%20cutoff%20for%20Fiedler%20extrema%20on%20a%20six-vertex%20tree.pdf)
+
+## Local stability of disordered monomer--dimer ground states
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24870966](https://doi.org/10.5281/zenodo.24870966)
+- [Local stability of disordered monomer--dimer ground states.pdf](papers/local-stability-of-disordered-monomer-dimer-ground-states-3f8bf2d6/v1.0/Local%20stability%20of%20disordered%20monomer--dimer%20ground%20states.pdf)
+
+## Five Derivative Sums for Sun’s Barnes Series
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24870970](https://doi.org/10.5281/zenodo.24870970)
+- [Five Derivative Sums for Sun’s Barnes Series.pdf](papers/five-derivative-sums-for-suns-barnes-series-4a6242b5/v1.0/Five%20Derivative%20Sums%20for%20Sun%E2%80%99s%20Barnes%20Series.pdf)
+
+## An imaginary-axis moving row and the three derivatives of Sun’s Dixon kernel
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24870974](https://doi.org/10.5281/zenodo.24870974)
+- [An imaginary-axis moving row and the three derivatives of Sun’s Dixon kernel.pdf](papers/an-imaginary-axis-moving-row-and-the-three-derivatives-of-suns-dixon-kernel-543b125f/v1.0/An%20imaginary-axis%20moving%20row%20and%20the%20three%20derivatives%20of%20Sun%E2%80%99s%20Dixon%20kernel.pdf)
+
+## Two shifted Dougall row limits and six derivative sums of Sun
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24870976](https://doi.org/10.5281/zenodo.24870976)
+- [Two shifted Dougall row limits and six derivative sums of Sun.pdf](papers/two-shifted-dougall-row-limits-and-six-derivative-sums-of-sun-b71be074/v1.0/Two%20shifted%20Dougall%20row%20limits%20and%20six%20derivative%20sums%20of%20Sun.pdf)
+
+## Gauss--Dougall Evaluation of Three Derivative Orders for Six Ramanujan-Type Series
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24870980](https://doi.org/10.5281/zenodo.24870980)
+- [Gauss--Dougall Evaluation of Three Derivative Orders for Six Ramanujan-Type Series.pdf](papers/gauss-dougall-evaluation-of-three-derivative-orders-for-six-ramanujan-type-series-f59b9aef/v1.0/Gauss--Dougall%20Evaluation%20of%20Three%20Derivative%20Orders%20for%20Six%20Ramanujan-Type%20Series.pdf)
+
+## A Second-Harmonic Evaluation from an Even Ramanujan-Series Deformation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24870984](https://doi.org/10.5281/zenodo.24870984)
+- [A Second-Harmonic Evaluation from an Even Ramanujan-Series Deformation.pdf](papers/a-second-harmonic-evaluation-from-an-even-ramanujan-series-deformation-acdfa478/v1.0/A%20Second-Harmonic%20Evaluation%20from%20an%20Even%20Ramanujan-Series%20Deformation.pdf)
+
+## Four Gamma-series derivatives and a second harmonic identity from Seed 9
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24870986](https://doi.org/10.5281/zenodo.24870986)
+- [Four Gamma-series derivatives and a second harmonic identity from Seed 9.pdf](papers/four-gamma-series-derivatives-and-a-second-harmonic-identity-from-seed-9-5ae820ea/v1.0/Four%20Gamma-series%20derivatives%20and%20a%20second%20harmonic%20identity%20from%20Seed%209.pdf)
+
+## Integral homotopy and the critical obstruction for equal-norm Parseval fields
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24870990](https://doi.org/10.5281/zenodo.24870990)
+- [Integral homotopy and the critical obstruction for equal-norm Parseval fields.pdf](papers/integral-homotopy-and-the-critical-obstruction-for-equal-norm-parseval-fields-e05e72aa/v1.0/Integral%20homotopy%20and%20the%20critical%20obstruction%20for%20equal-norm%20Parseval%20fields.pdf)
+
+## Exact continuous-variable tabletop reversal and the role of the bath Hamiltonian
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24870996](https://doi.org/10.5281/zenodo.24870996)
+- [Exact continuous-variable tabletop reversal and the role of the bath Hamiltonian.pdf](papers/exact-continuous-variable-tabletop-reversal-and-the-role-of-the-bath-hamiltonian-918a25f8/v1.0/Exact%20continuous-variable%20tabletop%20reversal%20and%20the%20role%20of%20the%20bath%20Hamiltonian.pdf)
+
+## Exact Moore realizability of full quantum Mealy processes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24870999](https://doi.org/10.5281/zenodo.24870999)
+- [Exact Moore realizability of full quantum Mealy processes.pdf](papers/exact-moore-realizability-of-full-quantum-mealy-processes-54449312/v1.0/Exact%20Moore%20realizability%20of%20full%20quantum%20Mealy%20processes.pdf)
+
+## Channel pairs with maximal discrimination loss under a fixed maximally entangled probe
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871005](https://doi.org/10.5281/zenodo.24871005)
+- [Channel pairs with maximal discrimination loss under a fixed maximally entangled probe.pdf](papers/channel-pairs-with-maximal-discrimination-loss-under-a-fixed-maximally-entangled-probe-a8a3e0e6/v1.0/Channel%20pairs%20with%20maximal%20discrimination%20loss%20under%20a%20fixed%20maximally%20entangled%20probe.pdf)
+
+## Two Fidelity Reversals for Optical Petz Recovery
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871007](https://doi.org/10.5281/zenodo.24871007)
+- [Two Fidelity Reversals for Optical Petz Recovery.pdf](papers/two-fidelity-reversals-for-optical-petz-recovery-fe67dee6/v1.0/Two%20Fidelity%20Reversals%20for%20Optical%20Petz%20Recovery.pdf)
+
+## Weighted Temporal Observables and Exact Recovery under Optical Loss
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871011](https://doi.org/10.5281/zenodo.24871011)
+- [Weighted Temporal Observables and Exact Recovery under Optical Loss.pdf](papers/weighted-temporal-observables-and-exact-recovery-under-optical-loss-65d50c4e/v1.0/Weighted%20Temporal%20Observables%20and%20Exact%20Recovery%20under%20Optical%20Loss.pdf)
+
+## A uniform triangulation obstruction for an odd family of lattice parallelepipeds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871015](https://doi.org/10.5281/zenodo.24871015)
+- [A uniform triangulation obstruction for an odd family of lattice parallelepipeds.pdf](papers/a-uniform-triangulation-obstruction-for-an-odd-family-of-lattice-parallelepipeds-07d39c56/v1.0/A%20uniform%20triangulation%20obstruction%20for%20an%20odd%20family%20of%20lattice%20parallelepipeds.pdf)
+
+## A linear bijection from 012-avoiding inversion sequences to Boolean permutations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871019](https://doi.org/10.5281/zenodo.24871019)
+- [A linear bijection from 012-avoiding inversion sequences to Boolean permutations.pdf](papers/a-linear-bijection-from-012-avoiding-inversion-sequences-to-boolean-permutations-26d48bba/v1.0/A%20linear%20bijection%20from%20012-avoiding%20inversion%20sequences%20to%20Boolean%20permutations.pdf)
+
+## A dotted-pattern class counted by the Pisot sequence P(5,11)
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871021](https://doi.org/10.5281/zenodo.24871021)
+- [A dotted-pattern class counted by the Pisot sequence P(5,11).pdf](papers/a-dotted-pattern-class-counted-by-the-pisot-sequence-p-5-11-fcd10520/v1.0/A%20dotted-pattern%20class%20counted%20by%20the%20Pisot%20sequence%20P%285%2C11%29.pdf)
+
+## Direct Gap Statistics and Shuffle Involutions for Separable Permutations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871025](https://doi.org/10.5281/zenodo.24871025)
+- [Direct Gap Statistics and Shuffle Involutions for Separable Permutations.pdf](papers/direct-gap-statistics-and-shuffle-involutions-for-separable-permutations-dfd4ab46/v1.0/Direct%20Gap%20Statistics%20and%20Shuffle%20Involutions%20for%20Separable%20Permutations.pdf)
+
+## Pattern Occurrences and Record Statistics in Two-Stack-Sortable Permutations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871032](https://doi.org/10.5281/zenodo.24871032)
+- [Pattern Occurrences and Record Statistics in Two-Stack-Sortable Permutations.pdf](papers/pattern-occurrences-and-record-statistics-in-two-stack-sortable-permutations-8b92e563/v1.0/Pattern%20Occurrences%20and%20Record%20Statistics%20in%20Two-Stack-Sortable%20Permutations.pdf)
+
+## Sharp weak endpoint constants for forward and adjoint Hardy differences
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871038](https://doi.org/10.5281/zenodo.24871038)
+- [Sharp weak endpoint constants for forward and adjoint Hardy differences.pdf](papers/sharp-weak-endpoint-constants-for-forward-and-adjoint-hardy-differences-117ac55c/v1.0/Sharp%20weak%20endpoint%20constants%20for%20forward%20and%20adjoint%20Hardy%20differences.pdf)
+
+## Two Four-Point Obstructions to Disc Kernel Models
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871040](https://doi.org/10.5281/zenodo.24871040)
+- [Two Four-Point Obstructions to Disc Kernel Models.pdf](papers/two-four-point-obstructions-to-disc-kernel-models-4c781f13/v1.0/Two%20Four-Point%20Obstructions%20to%20Disc%20Kernel%20Models.pdf)
+
+## Support Restrictions and Attainment in the Turán Problem
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871044](https://doi.org/10.5281/zenodo.24871044)
+- [Support Restrictions and Attainment in the Turán Problem.pdf](papers/support-restrictions-and-attainment-in-the-turan-problem-fb60bb3b/v1.0/Support%20Restrictions%20and%20Attainment%20in%20the%20Tur%C3%A1n%20Problem.pdf)
+
+## Exact quantum entropy loss at support boundaries and on von Neumann algebras
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871048](https://doi.org/10.5281/zenodo.24871048)
+- [Exact quantum entropy loss at support boundaries and on von Neumann algebras.pdf](papers/exact-quantum-entropy-loss-at-support-boundaries-and-on-von-neumann-algebras-c40ee5e7/v1.0/Exact%20quantum%20entropy%20loss%20at%20support%20boundaries%20and%20on%20von%20Neumann%20algebras.pdf)
+
+## Weak Gaussian Reset Response and Photon-Number Moment Thresholds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871052](https://doi.org/10.5281/zenodo.24871052)
+- [Weak Gaussian Reset Response and Photon-Number Moment Thresholds.pdf](papers/weak-gaussian-reset-response-and-photon-number-moment-thresholds-1f6e009b/v1.0/Weak%20Gaussian%20Reset%20Response%20and%20Photon-Number%20Moment%20Thresholds.pdf)
+
+## Join Laws and Realization Dependence for Quantum Compatibility Graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871058](https://doi.org/10.5281/zenodo.24871058)
+- [Join Laws and Realization Dependence for Quantum Compatibility Graphs.pdf](papers/join-laws-and-realization-dependence-for-quantum-compatibility-graphs-df99dad4/v1.0/Join%20Laws%20and%20Realization%20Dependence%20for%20Quantum%20Compatibility%20Graphs.pdf)
+
+## Robust CP Divisibility under Fixed Pauli-Kraus Perturbations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871062](https://doi.org/10.5281/zenodo.24871062)
+- [Robust CP Divisibility under Fixed Pauli-Kraus Perturbations.pdf](papers/robust-cp-divisibility-under-fixed-pauli-kraus-perturbations-35a53e70/v1.0/Robust%20CP%20Divisibility%20under%20Fixed%20Pauli-Kraus%20Perturbations.pdf)
+
+## Sharp Shannon Noise–Disturbance Tradeoffs for Qubit Instruments
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871065](https://doi.org/10.5281/zenodo.24871065)
+- [Sharp Shannon Noise–Disturbance Tradeoffs for Qubit Instruments.pdf](papers/sharp-shannon-noisedisturbance-tradeoffs-for-qubit-instruments-1659cf85/v1.0/Sharp%20Shannon%20Noise%E2%80%93Disturbance%20Tradeoffs%20for%20Qubit%20Instruments.pdf)
+
+## Three raw outcomes can improve qubit noise tradeoffs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871071](https://doi.org/10.5281/zenodo.24871071)
+- [Three raw outcomes can improve qubit noise tradeoffs.pdf](papers/three-raw-outcomes-can-improve-qubit-noise-tradeoffs-10d54b31/v1.0/Three%20raw%20outcomes%20can%20improve%20qubit%20noise%20tradeoffs.pdf)
+
+## Stationary entanglement-breaking tails at fixed PPT frequency
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871075](https://doi.org/10.5281/zenodo.24871075)
+- [Stationary entanglement-breaking tails at fixed PPT frequency.pdf](papers/stationary-entanglement-breaking-tails-at-fixed-ppt-frequency-50c5c280/v1.0/Stationary%20entanglement-breaking%20tails%20at%20fixed%20PPT%20frequency.pdf)
+
+## Conditional States and Record-Preserving Currents in Quantum Energy Teleportation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871078](https://doi.org/10.5281/zenodo.24871078)
+- [Conditional States and Record-Preserving Currents in Quantum Energy Teleportation.pdf](papers/conditional-states-and-record-preserving-currents-in-quantum-energy-teleportation-94d9846c/v1.0/Conditional%20States%20and%20Record-Preserving%20Currents%20in%20Quantum%20Energy%20Teleportation.pdf)
+
+## Single-Measurement Scaling and Sequential Decay for Random Lüders Coherence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871084](https://doi.org/10.5281/zenodo.24871084)
+- [Single-Measurement Scaling and Sequential Decay for Random Lüders Coherence.pdf](papers/single-measurement-scaling-and-sequential-decay-for-random-luders-coherence-79650e9c/v1.0/Single-Measurement%20Scaling%20and%20Sequential%20Decay%20for%20Random%20L%C3%BCders%20Coherence.pdf)
+
+## Greedy breadth-first trees minimise distance spectral radii
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871086](https://doi.org/10.5281/zenodo.24871086)
+- [Greedy breadth-first trees minimise distance spectral radii.pdf](papers/greedy-breadth-first-trees-minimise-distance-spectral-radii-25f27195/v1.0/Greedy%20breadth-first%20trees%20minimise%20distance%20spectral%20radii.pdf)
+
+## Exact weak-port placement and failure of port-count convexity on a path
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871092](https://doi.org/10.5281/zenodo.24871092)
+- [Exact weak-port placement and failure of port-count convexity on a path.pdf](papers/exact-weak-port-placement-and-failure-of-port-count-convexity-on-a-path-56446ef6/v1.0/Exact%20weak-port%20placement%20and%20failure%20of%20port-count%20convexity%20on%20a%20path.pdf)
+
+## Closure and cardinalities of identity Seidel switching sets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871096](https://doi.org/10.5281/zenodo.24871096)
+- [Closure and cardinalities of identity Seidel switching sets.pdf](papers/closure-and-cardinalities-of-identity-seidel-switching-sets-c41f4fcf/v1.0/Closure%20and%20cardinalities%20of%20identity%20Seidel%20switching%20sets.pdf)
+
+## Preserving and Moving Witnesses for Identity Seidel Switches
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871100](https://doi.org/10.5281/zenodo.24871100)
+- [Preserving and Moving Witnesses for Identity Seidel Switches.pdf](papers/preserving-and-moving-witnesses-for-identity-seidel-switches-9e6db385/v1.0/Preserving%20and%20Moving%20Witnesses%20for%20Identity%20Seidel%20Switches.pdf)
+
+## Maximum separation of the adjacency spectral center and Laplacian characteristic set of a tree: classification at the remaining orders
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871104](https://doi.org/10.5281/zenodo.24871104)
+- [Maximum separation of the adjacency spectral center and Laplacian characteristic set of a tree - classification at the remaining orders.pdf](papers/maximum-separation-of-the-adjacency-spectral-center-and-laplacian-characteristic-set-o-16639f06/v1.0/Maximum%20separation%20of%20the%20adjacency%20spectral%20center%20and%20Laplacian%20characteristic%20set%20of%20a%20tree%20-%20classification%20at%20the%20remaining%20orders.pdf)
+
+## Nontriangular edges and bichromatic forests in triangle-extremal planar graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871106](https://doi.org/10.5281/zenodo.24871106)
+- [Nontriangular edges and bichromatic forests in triangle-extremal planar graphs.pdf](papers/nontriangular-edges-and-bichromatic-forests-in-triangle-extremal-planar-graphs-7049570a/v1.0/Nontriangular%20edges%20and%20bichromatic%20forests%20in%20triangle-extremal%20planar%20graphs.pdf)
+
+## The Signed Path-Shuffle Toggle in Projection Cuts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871110](https://doi.org/10.5281/zenodo.24871110)
+- [The Signed Path-Shuffle Toggle in Projection Cuts.pdf](papers/the-signed-path-shuffle-toggle-in-projection-cuts-861152d6/v1.0/The%20Signed%20Path-Shuffle%20Toggle%20in%20Projection%20Cuts.pdf)
+
+## Positional Enumeration of 1324-Avoiders at Fixed Rank
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871112](https://doi.org/10.5281/zenodo.24871112)
+- [Positional Enumeration of 1324-Avoiders at Fixed Rank.pdf](papers/positional-enumeration-of-1324-avoiders-at-fixed-rank-262f02f2/v1.0/Positional%20Enumeration%20of%201324-Avoiders%20at%20Fixed%20Rank.pdf)
+
+## Motzkin Bijections and the First Parity Gap for 3412-Avoiding Involutions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871116](https://doi.org/10.5281/zenodo.24871116)
+- [Motzkin Bijections and the First Parity Gap for 3412-Avoiding Involutions.pdf](papers/motzkin-bijections-and-the-first-parity-gap-for-3412-avoiding-involutions-80385abb/v1.0/Motzkin%20Bijections%20and%20the%20First%20Parity%20Gap%20for%203412-Avoiding%20Involutions.pdf)
+
+## First Moments and Planar Fluctuations of Polytope-Containing Voronoi Cells
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871119](https://doi.org/10.5281/zenodo.24871119)
+- [First Moments and Planar Fluctuations of Polytope-Containing Voronoi Cells.pdf](papers/first-moments-and-planar-fluctuations-of-polytope-containing-voronoi-cells-e507bed4/v1.0/First%20Moments%20and%20Planar%20Fluctuations%20of%20Polytope-Containing%20Voronoi%20Cells.pdf)
+
+## Exact Variances of Smooth Containing Poisson–Voronoi Cells
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871122](https://doi.org/10.5281/zenodo.24871122)
+- [Exact Variances of Smooth Containing Poisson–Voronoi Cells.pdf](papers/exact-variances-of-smooth-containing-poissonvoronoi-cells-fb96d366/v1.0/Exact%20Variances%20of%20Smooth%20Containing%20Poisson%E2%80%93Voronoi%20Cells.pdf)
+
+## Almost-sure escape in decreasing recurrent networks of degree three
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871128](https://doi.org/10.5281/zenodo.24871128)
+- [Almost-sure escape in decreasing recurrent networks of degree three.pdf](papers/almost-sure-escape-in-decreasing-recurrent-networks-of-degree-three-428fbf5c/v1.0/Almost-sure%20escape%20in%20decreasing%20recurrent%20networks%20of%20degree%20three.pdf)
+
+## Hunt&#x27;s hypothesis can hold on every proper projection and fail jointly
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871130](https://doi.org/10.5281/zenodo.24871130)
+- [Hunt&#x27;s hypothesis can hold on every proper projection and fail jointly.pdf](papers/hunt-s-hypothesis-can-hold-on-every-proper-projection-and-fail-jointly-018c6ce0/v1.0/Hunt%27s%20hypothesis%20can%20hold%20on%20every%20proper%20projection%20and%20fail%20jointly.pdf)
+
+## Hunt&#x27;s hypothesis under independent operations and power bounds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871136](https://doi.org/10.5281/zenodo.24871136)
+- [Hunt&#x27;s hypothesis under independent operations and power bounds.pdf](papers/hunt-s-hypothesis-under-independent-operations-and-power-bounds-f0ed1a8b/v1.0/Hunt%27s%20hypothesis%20under%20independent%20operations%20and%20power%20bounds.pdf)
+
+## Extreme majorisation meets and joins in growing dimension
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871138](https://doi.org/10.5281/zenodo.24871138)
+- [Extreme majorisation meets and joins in growing dimension.pdf](papers/extreme-majorisation-meets-and-joins-in-growing-dimension-ab9ec7a5/v1.0/Extreme%20majorisation%20meets%20and%20joins%20in%20growing%20dimension.pdf)
+
+## Topology and convexity of recurrent and transient random-walk laws
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871142](https://doi.org/10.5281/zenodo.24871142)
+- [Topology and convexity of recurrent and transient random-walk laws.pdf](papers/topology-and-convexity-of-recurrent-and-transient-random-walk-laws-9df2d425/v1.0/Topology%20and%20convexity%20of%20recurrent%20and%20transient%20random-walk%20laws.pdf)
+
+## Linear dimension loss for a binary Holevo source
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871146](https://doi.org/10.5281/zenodo.24871146)
+- [Linear dimension loss for a binary Holevo source.pdf](papers/linear-dimension-loss-for-a-binary-holevo-source-c20a83e0/v1.0/Linear%20dimension%20loss%20for%20a%20binary%20Holevo%20source.pdf)
+
+## Independent Faithful Endpoint Limits for Singular Bures Geodesics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871150](https://doi.org/10.5281/zenodo.24871150)
+- [Independent Faithful Endpoint Limits for Singular Bures Geodesics.pdf](papers/independent-faithful-endpoint-limits-for-singular-bures-geodesics-9097aff5/v1.0/Independent%20Faithful%20Endpoint%20Limits%20for%20Singular%20Bures%20Geodesics.pdf)
+
+## NP-hardness of fidelity faithfulness at the physical threshold
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24871156](https://doi.org/10.5281/zenodo.24871156)
+- [NP-hardness of fidelity faithfulness at the physical threshold.pdf](papers/np-hardness-of-fidelity-faithfulness-at-the-physical-threshold-55ede37b/v1.0/NP-hardness%20of%20fidelity%20faithfulness%20at%20the%20physical%20threshold.pdf)
