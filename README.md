@@ -27586,3 +27586,66 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24872929](https://doi.org/10.5281/zenodo.24872929)
 - [Consensus under one-sided noise at all admissible thresholds on regular hyperbolic tilings.pdf](papers/n1204b6-hyperbolic-consensus-remaining/v1.0/Consensus%20under%20one-sided%20noise%20at%20all%20admissible%20thresholds%20on%20regular%20hyperbolic%20tilings.pdf)
+
+## Stabilizer testing and proper agnostic learning in arbitrary cyclic dimension
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24873043](https://doi.org/10.5281/zenodo.24873043)
+- [Stabilizer testing and proper agnostic learning in arbitrary cyclic dimension.pdf](papers/q3-8403/v1.1/Stabilizer%20testing%20and%20proper%20agnostic%20learning%20in%20arbitrary%20cyclic%20dimension.pdf)
+
+## Exact finite uniform shifts for the Fishburn–Reeds family
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24873123](https://doi.org/10.5281/zenodo.24873123)
+- [Exact finite uniform shifts for the Fishburn–Reeds family.pdf](papers/abc-p-29779/v1.1/Exact%20finite%20uniform%20shifts%20for%20the%20Fishburn%E2%80%93Reeds%20family.pdf)
+
+## The growth rate of classical 321-avoiding single cycles is four
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24873208](https://doi.org/10.5281/zenodo.24873208)
+- [The growth rate of classical 321-avoiding single cycles is four.pdf](papers/n1204b2-perm-cyclic321-growth/v1.1/The%20growth%20rate%20of%20classical%20321-avoiding%20single%20cycles%20is%20four.pdf)
+
+## Strict fixed-ray frame scaling: exact factor-poset realization and a six-vector obstruction
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24873365](https://doi.org/10.5281/zenodo.24873365)
+- [Strict fixed-ray frame scaling - exact factor-poset realization and a six-vector obstruction.pdf](papers/n1204b2-frame-factor-poset/v1.1/Strict%20fixed-ray%20frame%20scaling%20-%20exact%20factor-poset%20realization%20and%20a%20six-vector%20obstruction.pdf)
+
+## Connectivity of the elementary-move graph of real polytopes in a volume interval
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24873442](https://doi.org/10.5281/zenodo.24873442)
+- [Connectivity of the elementary-move graph of real polytopes in a volume interval.pdf](papers/n1204b2-g-volume-band-moves/v1.1/Connectivity%20of%20the%20elementary-move%20graph%20of%20real%20polytopes%20in%20a%20volume%20interval.pdf)
+
+## Equal ordinary face vectors and different flag vectors for connected split matroid base polytopes
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24873560](https://doi.org/10.5281/zenodo.24873560)
+- [Equal ordinary face vectors and different flag vectors for connected split matroid base polytopes.pdf](papers/n1204b2-g-split-base-flag-counterexample/v1.1/Equal%20ordinary%20face%20vectors%20and%20different%20flag%20vectors%20for%20connected%20split%20matroid%20base%20polytopes.pdf)
+
+## Universal positive-Borda drafts: exact words, spectra and removal budgets
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24873673](https://doi.org/10.5281/zenodo.24873673)
+- [Universal positive-Borda drafts - exact words, spectra and removal budgets.pdf](papers/s6-b2-rp-28153/v1.1/Universal%20positive-Borda%20drafts%20-%20exact%20words%2C%20spectra%20and%20removal%20budgets.pdf)
+
+## Shortest reachability words for invertible switched linear systems
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24873759](https://doi.org/10.5281/zenodo.24873759)
+- [Shortest reachability words for invertible switched linear systems.pdf](papers/abc-p-21951/v1.1/Shortest%20reachability%20words%20for%20invertible%20switched%20linear%20systems.pdf)
+
+## A simplex inequality for powers of distance products in metric spaces
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24873931](https://doi.org/10.5281/zenodo.24873931)
+- [A simplex inequality for powers of distance products in metric spaces.pdf](papers/n1204b5-g-metric-distance-product/v1.1/A%20simplex%20inequality%20for%20powers%20of%20distance%20products%20in%20metric%20spaces.pdf)
