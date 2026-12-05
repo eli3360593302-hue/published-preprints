@@ -26872,3 +26872,353 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24871486](https://doi.org/10.5281/zenodo.24871486)
 - [Positive tail formulas for the BGW intersection-number deficit.pdf](papers/positive-tail-formulas-for-the-bgw-intersection-number-deficit-dd93c996/v1.0/Positive%20tail%20formulas%20for%20the%20BGW%20intersection-number%20deficit.pdf)
+
+## Hard- and soft-edge laws for the optimal conversion of Haar pure states
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872042](https://doi.org/10.5281/zenodo.24872042)
+- [Hard- and soft-edge laws for the optimal conversion of Haar pure states.pdf](papers/hard-and-soft-edge-laws-for-the-optimal-conversion-of-haar-pure-states-846b2a1b/v1.0/Hard-%20and%20soft-edge%20laws%20for%20the%20optimal%20conversion%20of%20Haar%20pure%20states.pdf)
+
+## An exact energy interval for a frustrated 100-spin Heisenberg ring
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872048](https://doi.org/10.5281/zenodo.24872048)
+- [An exact energy interval for a frustrated 100-spin Heisenberg ring.pdf](papers/an-exact-energy-interval-for-a-frustrated-100-spin-heisenberg-ring-f3a49fa2/v1.0/An%20exact%20energy%20interval%20for%20a%20frustrated%20100-spin%20Heisenberg%20ring.pdf)
+
+## Full-rank counterexamples to an independently rotated log-marginal bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872050](https://doi.org/10.5281/zenodo.24872050)
+- [Full-rank counterexamples to an independently rotated log-marginal bound.pdf](papers/full-rank-counterexamples-to-an-independently-rotated-log-marginal-bound-0d988a21/v1.0/Full-rank%20counterexamples%20to%20an%20independently%20rotated%20log-marginal%20bound.pdf)
+
+## Native Majorana energy bounds and limits of low-degree Choi factors
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872057](https://doi.org/10.5281/zenodo.24872057)
+- [Native Majorana energy bounds and limits of low-degree Choi factors.pdf](papers/native-majorana-energy-bounds-and-limits-of-low-degree-choi-factors-62dbbc74/v1.0/Native%20Majorana%20energy%20bounds%20and%20limits%20of%20low-degree%20Choi%20factors.pdf)
+
+## A current-preserving uncertainty bound for Marcus jump diffusions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872059](https://doi.org/10.5281/zenodo.24872059)
+- [A current-preserving uncertainty bound for Marcus jump diffusions.pdf](papers/a-current-preserving-uncertainty-bound-for-marcus-jump-diffusions-3bff1d37/v1.0/A%20current-preserving%20uncertainty%20bound%20for%20Marcus%20jump%20diffusions.pdf)
+
+## Exact mixed-state distillation under strictly block-incoherent operations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872063](https://doi.org/10.5281/zenodo.24872063)
+- [Exact mixed-state distillation under strictly block-incoherent operations.pdf](papers/exact-mixed-state-distillation-under-strictly-block-incoherent-operations-d9aa324c/v1.0/Exact%20mixed-state%20distillation%20under%20strictly%20block-incoherent%20operations.pdf)
+
+## An entangled state that no unfaithful auxiliary activates
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872067](https://doi.org/10.5281/zenodo.24872067)
+- [An entangled state that no unfaithful auxiliary activates.pdf](papers/an-entangled-state-that-no-unfaithful-auxiliary-activates-500c69fa/v1.0/An%20entangled%20state%20that%20no%20unfaithful%20auxiliary%20activates.pdf)
+
+## An exact lower bound for the periodic 8×8 frustrated Heisenberg model
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872071](https://doi.org/10.5281/zenodo.24872071)
+- [An exact lower bound for the periodic 8×8 frustrated Heisenberg model.pdf](papers/an-exact-lower-bound-for-the-periodic-88-frustrated-heisenberg-model-eaa7456b/v1.0/An%20exact%20lower%20bound%20for%20the%20periodic%208%C3%978%20frustrated%20Heisenberg%20model.pdf)
+
+## Optimal masking of qubit channels into two qubit shares
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872077](https://doi.org/10.5281/zenodo.24872077)
+- [Optimal masking of qubit channels into two qubit shares.pdf](papers/optimal-masking-of-qubit-channels-into-two-qubit-shares-fa8fdb22/v1.0/Optimal%20masking%20of%20qubit%20channels%20into%20two%20qubit%20shares.pdf)
+
+## A 21-qubit XS stabilizer state with no common Pauli rank model
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872081](https://doi.org/10.5281/zenodo.24872081)
+- [A 21-qubit XS stabilizer state with no common Pauli rank model.pdf](papers/a-21-qubit-xs-stabilizer-state-with-no-common-pauli-rank-model-f184c902/v1.0/A%2021-qubit%20XS%20stabilizer%20state%20with%20no%20common%20Pauli%20rank%20model.pdf)
+
+## A planar Fano nerve and the obstruction to its exact convex code
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872085](https://doi.org/10.5281/zenodo.24872085)
+- [A planar Fano nerve and the obstruction to its exact convex code.pdf](papers/a-planar-fano-nerve-and-the-obstruction-to-its-exact-convex-code-9b61e0d8/v1.0/A%20planar%20Fano%20nerve%20and%20the%20obstruction%20to%20its%20exact%20convex%20code.pdf)
+
+## Two graph bijections from signed subset orbits
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872089](https://doi.org/10.5281/zenodo.24872089)
+- [Two graph bijections from signed subset orbits.pdf](papers/two-graph-bijections-from-signed-subset-orbits-8d6e9a7d/v1.0/Two%20graph%20bijections%20from%20signed%20subset%20orbits.pdf)
+
+## Unbounded finite circumradii of two-distance graph representations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872091](https://doi.org/10.5281/zenodo.24872091)
+- [Unbounded finite circumradii of two-distance graph representations.pdf](papers/unbounded-finite-circumradii-of-two-distance-graph-representations-7cfcead9/v1.0/Unbounded%20finite%20circumradii%20of%20two-distance%20graph%20representations.pdf)
+
+## The sharp six-colour bound for outerplanar B-colourings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872097](https://doi.org/10.5281/zenodo.24872097)
+- [The sharp six-colour bound for outerplanar B-colourings.pdf](papers/the-sharp-six-colour-bound-for-outerplanar-b-colourings-19a4dbb1/v1.0/The%20sharp%20six-colour%20bound%20for%20outerplanar%20B-colourings.pdf)
+
+## The minimum shore size for a six-regular bipartite graph with a perfect rainbow-square coloring
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872101](https://doi.org/10.5281/zenodo.24872101)
+- [The minimum shore size for a six-regular bipartite graph with a perfect rainbow-square coloring.pdf](papers/the-minimum-shore-size-for-a-six-regular-bipartite-graph-with-a-perfect-rainbow-square-712195c1/v1.0/The%20minimum%20shore%20size%20for%20a%20six-regular%20bipartite%20graph%20with%20a%20perfect%20rainbow-square%20coloring.pdf)
+
+## Odd cycles and their doubles in canonical graph covers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872103](https://doi.org/10.5281/zenodo.24872103)
+- [Odd cycles and their doubles in canonical graph covers.pdf](papers/odd-cycles-and-their-doubles-in-canonical-graph-covers-76512c04/v1.0/Odd%20cycles%20and%20their%20doubles%20in%20canonical%20graph%20covers.pdf)
+
+## Positive distance eigenvalues of threshold graphs: minimal signatures and a sharp order bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872109](https://doi.org/10.5281/zenodo.24872109)
+- [Positive distance eigenvalues of threshold graphs - minimal signatures and a sharp order bound.pdf](papers/positive-distance-eigenvalues-of-threshold-graphs-minimal-signatures-and-a-sharp-order-f647e54b/v1.0/Positive%20distance%20eigenvalues%20of%20threshold%20graphs%20-%20minimal%20signatures%20and%20a%20sharp%20order%20bound.pdf)
+
+## Mean and extremal counts of minimal forts in unlabelled trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872111](https://doi.org/10.5281/zenodo.24872111)
+- [Mean and extremal counts of minimal forts in unlabelled trees.pdf](papers/mean-and-extremal-counts-of-minimal-forts-in-unlabelled-trees-aeaad1e8/v1.0/Mean%20and%20extremal%20counts%20of%20minimal%20forts%20in%20unlabelled%20trees.pdf)
+
+## Universal wheels in neural codes: rim criteria and sunflower obstructions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872117](https://doi.org/10.5281/zenodo.24872117)
+- [Universal wheels in neural codes - rim criteria and sunflower obstructions.pdf](papers/universal-wheels-in-neural-codes-rim-criteria-and-sunflower-obstructions-fc1b32dd/v1.0/Universal%20wheels%20in%20neural%20codes%20-%20rim%20criteria%20and%20sunflower%20obstructions.pdf)
+
+## Singleton Wilf classes for prescribed descent positions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872119](https://doi.org/10.5281/zenodo.24872119)
+- [Singleton Wilf classes for prescribed descent positions.pdf](papers/singleton-wilf-classes-for-prescribed-descent-positions-499e04c9/v1.0/Singleton%20Wilf%20classes%20for%20prescribed%20descent%20positions.pdf)
+
+## A Fibonacci enumeration for doubly alternating pattern avoiders
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872123](https://doi.org/10.5281/zenodo.24872123)
+- [A Fibonacci enumeration for doubly alternating pattern avoiders.pdf](papers/a-fibonacci-enumeration-for-doubly-alternating-pattern-avoiders-6b16ecb5/v1.0/A%20Fibonacci%20enumeration%20for%20doubly%20alternating%20pattern%20avoiders.pdf)
+
+## Two parity counterexamples for early entry into stack-sort cycles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872125](https://doi.org/10.5281/zenodo.24872125)
+- [Two parity counterexamples for early entry into stack-sort cycles.pdf](papers/two-parity-counterexamples-for-early-entry-into-stack-sort-cycles-d6358335/v1.0/Two%20parity%20counterexamples%20for%20early%20entry%20into%20stack-sort%20cycles.pdf)
+
+## Row-sized determinants for the entry of a standard skew Young tableau
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872129](https://doi.org/10.5281/zenodo.24872129)
+- [Row-sized determinants for the entry of a standard skew Young tableau.pdf](papers/row-sized-determinants-for-the-entry-of-a-standard-skew-young-tableau-8b6debfd/v1.0/Row-sized%20determinants%20for%20the%20entry%20of%20a%20standard%20skew%20Young%20tableau.pdf)
+
+## Logarithmic repetition bounds for uniformly recurrent 2-balanced words
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872131](https://doi.org/10.5281/zenodo.24872131)
+- [Logarithmic repetition bounds for uniformly recurrent 2-balanced words.pdf](papers/logarithmic-repetition-bounds-for-uniformly-recurrent-2-balanced-words-7cf0b79e/v1.0/Logarithmic%20repetition%20bounds%20for%20uniformly%20recurrent%202-balanced%20words.pdf)
+
+## Sharp factor complexity of recursively balanced colourings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872135](https://doi.org/10.5281/zenodo.24872135)
+- [Sharp factor complexity of recursively balanced colourings.pdf](papers/sharp-factor-complexity-of-recursively-balanced-colourings-76ce8ee5/v1.0/Sharp%20factor%20complexity%20of%20recursively%20balanced%20colourings.pdf)
+
+## Periods and prefix costs of recursive rational balanced colourings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872137](https://doi.org/10.5281/zenodo.24872137)
+- [Periods and prefix costs of recursive rational balanced colourings.pdf](papers/periods-and-prefix-costs-of-recursive-rational-balanced-colourings-b4b3700d/v1.0/Periods%20and%20prefix%20costs%20of%20recursive%20rational%20balanced%20colourings.pdf)
+
+## Exact vanishing lengths for shuffle commutators over coefficient rings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872141](https://doi.org/10.5281/zenodo.24872141)
+- [Exact vanishing lengths for shuffle commutators over coefficient rings.pdf](papers/exact-vanishing-lengths-for-shuffle-commutators-over-coefficient-rings-ba5cf1ae/v1.0/Exact%20vanishing%20lengths%20for%20shuffle%20commutators%20over%20coefficient%20rings.pdf)
+
+## Resonant blocks and the first Jordan defect of the random-to-below shuffle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872143](https://doi.org/10.5281/zenodo.24872143)
+- [Resonant blocks and the first Jordan defect of the random-to-below shuffle.pdf](papers/resonant-blocks-and-the-first-jordan-defect-of-the-random-to-below-shuffle-62bbadf3/v1.0/Resonant%20blocks%20and%20the%20first%20Jordan%20defect%20of%20the%20random-to-below%20shuffle.pdf)
+
+## Second-binomial decoding for binary words with sparse markers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872147](https://doi.org/10.5281/zenodo.24872147)
+- [Second-binomial decoding for binary words with sparse markers.pdf](papers/second-binomial-decoding-for-binary-words-with-sparse-markers-5804212f/v1.0/Second-binomial%20decoding%20for%20binary%20words%20with%20sparse%20markers.pdf)
+
+## Stable relations for somewhere-to-below shuffles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872152](https://doi.org/10.5281/zenodo.24872152)
+- [Stable relations for somewhere-to-below shuffles.pdf](papers/stable-relations-for-somewhere-to-below-shuffles-00cfcd92/v1.0/Stable%20relations%20for%20somewhere-to-below%20shuffles.pdf)
+
+## Critical displacement and sign occupation of a Brownian-driven passive particle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872155](https://doi.org/10.5281/zenodo.24872155)
+- [Critical displacement and sign occupation of a Brownian-driven passive particle.pdf](papers/critical-displacement-and-sign-occupation-of-a-brownian-driven-passive-particle-6eeec8d6/v1.0/Critical%20displacement%20and%20sign%20occupation%20of%20a%20Brownian-driven%20passive%20particle.pdf)
+
+## Displacement and occupation laws for an intermediate long-range passive tracer
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872161](https://doi.org/10.5281/zenodo.24872161)
+- [Displacement and occupation laws for an intermediate long-range passive tracer.pdf](papers/displacement-and-occupation-laws-for-an-intermediate-long-range-passive-tracer-b64d3036/v1.0/Displacement%20and%20occupation%20laws%20for%20an%20intermediate%20long-range%20passive%20tracer.pdf)
+
+## Displacement amplitude and sign occupation at the inverse-distance force
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872163](https://doi.org/10.5281/zenodo.24872163)
+- [Displacement amplitude and sign occupation at the inverse-distance force.pdf](papers/displacement-amplitude-and-sign-occupation-at-the-inverse-distance-force-2ffc9edb/v1.0/Displacement%20amplitude%20and%20sign%20occupation%20at%20the%20inverse-distance%20force.pdf)
+
+## The exact short-range scale and sign occupation of a Brownian-driven passive particle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872167](https://doi.org/10.5281/zenodo.24872167)
+- [The exact short-range scale and sign occupation of a Brownian-driven passive particle.pdf](papers/the-exact-short-range-scale-and-sign-occupation-of-a-brownian-driven-passive-particle-ea40c3a3/v1.0/The%20exact%20short-range%20scale%20and%20sign%20occupation%20of%20a%20Brownian-driven%20passive%20particle.pdf)
+
+## Linear geodesic wandering without bounded passage times in planar Brochette percolation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872170](https://doi.org/10.5281/zenodo.24872170)
+- [Linear geodesic wandering without bounded passage times in planar Brochette percolation.pdf](papers/linear-geodesic-wandering-without-bounded-passage-times-in-planar-brochette-percolatio-1623fe18/v1.0/Linear%20geodesic%20wandering%20without%20bounded%20passage%20times%20in%20planar%20Brochette%20percolation.pdf)
+
+## Stationary gap tails under common and independent hunting clocks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872174](https://doi.org/10.5281/zenodo.24872174)
+- [Stationary gap tails under common and independent hunting clocks.pdf](papers/stationary-gap-tails-under-common-and-independent-hunting-clocks-72ec80bc/v1.0/Stationary%20gap%20tails%20under%20common%20and%20independent%20hunting%20clocks.pdf)
+
+## Full-cell sampling in hyperbolic Poisson line tessellations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872176](https://doi.org/10.5281/zenodo.24872176)
+- [Full-cell sampling in hyperbolic Poisson line tessellations.pdf](papers/full-cell-sampling-in-hyperbolic-poisson-line-tessellations-6ad631fd/v1.0/Full-cell%20sampling%20in%20hyperbolic%20Poisson%20line%20tessellations.pdf)
+
+## Finite resistance of pentagonal dislocation cores and dipoles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872180](https://doi.org/10.5281/zenodo.24872180)
+- [Finite resistance of pentagonal dislocation cores and dipoles.pdf](papers/finite-resistance-of-pentagonal-dislocation-cores-and-dipoles-eaa93f40/v1.0/Finite%20resistance%20of%20pentagonal%20dislocation%20cores%20and%20dipoles.pdf)
+
+## Maximum and first maximum time of sluggish diffusions under partial and distributed resetting
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872183](https://doi.org/10.5281/zenodo.24872183)
+- [Maximum and first maximum time of sluggish diffusions under partial and distributed resetting.pdf](papers/maximum-and-first-maximum-time-of-sluggish-diffusions-under-partial-and-distributed-re-9ea241d3/v1.0/Maximum%20and%20first%20maximum%20time%20of%20sluggish%20diffusions%20under%20partial%20and%20distributed%20resetting.pdf)
+
+## Equality in diagonal-product and permanent bounds for matrices of bounded rank
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872187](https://doi.org/10.5281/zenodo.24872187)
+- [Equality in diagonal-product and permanent bounds for matrices of bounded rank.pdf](papers/equality-in-diagonal-product-and-permanent-bounds-for-matrices-of-bounded-rank-1962fd09/v1.0/Equality%20in%20diagonal-product%20and%20permanent%20bounds%20for%20matrices%20of%20bounded%20rank.pdf)
+
+## Hardy norms and isometric orthogonality on ellipses
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872191](https://doi.org/10.5281/zenodo.24872191)
+- [Hardy norms and isometric orthogonality on ellipses.pdf](papers/hardy-norms-and-isometric-orthogonality-on-ellipses-1e6587c0/v1.0/Hardy%20norms%20and%20isometric%20orthogonality%20on%20ellipses.pdf)
+
+## Optimal real-zero quadrature: construction and uniqueness
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872197](https://doi.org/10.5281/zenodo.24872197)
+- [Optimal real-zero quadrature - construction and uniqueness.pdf](papers/optimal-real-zero-quadrature-construction-and-uniqueness-9055fc9a/v1.0/Optimal%20real-zero%20quadrature%20-%20construction%20and%20uniqueness.pdf)
+
+## Neutral resetting laws at the dimension boundary and under spectral duality
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872201](https://doi.org/10.5281/zenodo.24872201)
+- [Neutral resetting laws at the dimension boundary and under spectral duality.pdf](papers/neutral-resetting-laws-at-the-dimension-boundary-and-under-spectral-duality-c12398c7/v1.0/Neutral%20resetting%20laws%20at%20the%20dimension%20boundary%20and%20under%20spectral%20duality.pdf)
+
+## When the two reset orientations agree at a fixed rate
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872203](https://doi.org/10.5281/zenodo.24872203)
+- [When the two reset orientations agree at a fixed rate.pdf](papers/when-the-two-reset-orientations-agree-at-a-fixed-rate-d869f109/v1.0/When%20the%20two%20reset%20orientations%20agree%20at%20a%20fixed%20rate.pdf)
+
+## Equality in endpoint Sobolev inequalities on an interval
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872207](https://doi.org/10.5281/zenodo.24872207)
+- [Equality in endpoint Sobolev inequalities on an interval.pdf](papers/equality-in-endpoint-sobolev-inequalities-on-an-interval-8fb4cdad/v1.0/Equality%20in%20endpoint%20Sobolev%20inequalities%20on%20an%20interval.pdf)
+
+## A single inseparable line, circle or torus in homogeneous manifolds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872212](https://doi.org/10.5281/zenodo.24872212)
+- [A single inseparable line, circle or torus in homogeneous manifolds.pdf](papers/a-single-inseparable-line-circle-or-torus-in-homogeneous-manifolds-e5b49467/v1.0/A%20single%20inseparable%20line%2C%20circle%20or%20torus%20in%20homogeneous%20manifolds.pdf)
+
+## The exact positivity threshold for ellipse distance equilibria
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872217](https://doi.org/10.5281/zenodo.24872217)
+- [The exact positivity threshold for ellipse distance equilibria.pdf](papers/the-exact-positivity-threshold-for-ellipse-distance-equilibria-288d1b1e/v1.0/The%20exact%20positivity%20threshold%20for%20ellipse%20distance%20equilibria.pdf)
+
+## Fluctuations and hub regimes in forward preferential-attachment Markov classes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872220](https://doi.org/10.5281/zenodo.24872220)
+- [Fluctuations and hub regimes in forward preferential-attachment Markov classes.pdf](papers/fluctuations-and-hub-regimes-in-forward-preferential-attachment-markov-classes-bafe70d0/v1.0/Fluctuations%20and%20hub%20regimes%20in%20forward%20preferential-attachment%20Markov%20classes.pdf)
+
+## Two obstructions for Haar-averaged tropical distance
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872226](https://doi.org/10.5281/zenodo.24872226)
+- [Two obstructions for Haar-averaged tropical distance.pdf](papers/two-obstructions-for-haar-averaged-tropical-distance-24a66422/v1.0/Two%20obstructions%20for%20Haar-averaged%20tropical%20distance.pdf)
+
+## Commensurability and maximality of the golden-ratio reflection groups
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872230](https://doi.org/10.5281/zenodo.24872230)
+- [Commensurability and maximality of the golden-ratio reflection groups.pdf](papers/commensurability-and-maximality-of-the-golden-ratio-reflection-groups-0c0028fc/v1.0/Commensurability%20and%20maximality%20of%20the%20golden-ratio%20reflection%20groups.pdf)
