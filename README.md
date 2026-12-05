@@ -27222,3 +27222,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24872230](https://doi.org/10.5281/zenodo.24872230)
 - [Commensurability and maximality of the golden-ratio reflection groups.pdf](papers/commensurability-and-maximality-of-the-golden-ratio-reflection-groups-0c0028fc/v1.0/Commensurability%20and%20maximality%20of%20the%20golden-ratio%20reflection%20groups.pdf)
+
+## Chromatic-root density and sharp boundary coefficient cutoffs for square strips with two extra vertices
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872017](https://doi.org/10.5281/zenodo.24872017)
+- [Chromatic-root density and sharp boundary coefficient cutoffs for square strips with two extra vertices.pdf](papers/abc-p-6202/v1.1/Chromatic-root%20density%20and%20sharp%20boundary%20coefficient%20cutoffs%20for%20square%20strips%20with%20two%20extra%20vertices.pdf)
