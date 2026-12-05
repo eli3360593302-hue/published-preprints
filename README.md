@@ -27229,3 +27229,332 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-05. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24872017](https://doi.org/10.5281/zenodo.24872017)
 - [Chromatic-root density and sharp boundary coefficient cutoffs for square strips with two extra vertices.pdf](papers/abc-p-6202/v1.1/Chromatic-root%20density%20and%20sharp%20boundary%20coefficient%20cutoffs%20for%20square%20strips%20with%20two%20extra%20vertices.pdf)
+
+## A dissection of the third inflate of the first modified Mosseri--Sadoc tile
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872504](https://doi.org/10.5281/zenodo.24872504)
+- [A dissection of the third inflate of the first modified Mosseri--Sadoc tile.pdf](papers/a-dissection-of-the-third-inflate-of-the-first-modified-mosseri-sadoc-tile-30a3c078/v1.0/A%20dissection%20of%20the%20third%20inflate%20of%20the%20first%20modified%20Mosseri--Sadoc%20tile.pdf)
+
+## Marked acceptance windows for the Mosseri–Sadoc substitution
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872509](https://doi.org/10.5281/zenodo.24872509)
+- [Marked acceptance windows for the Mosseri–Sadoc substitution.pdf](papers/marked-acceptance-windows-for-the-mosserisadoc-substitution-49dfa76f/v1.0/Marked%20acceptance%20windows%20for%20the%20Mosseri%E2%80%93Sadoc%20substitution.pdf)
+
+## The exact square minimum and the rectangular-worm transition
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872511](https://doi.org/10.5281/zenodo.24872511)
+- [The exact square minimum and the rectangular-worm transition.pdf](papers/the-exact-square-minimum-and-the-rectangular-worm-transition-11f93cdb/v1.0/The%20exact%20square%20minimum%20and%20the%20rectangular-worm%20transition.pdf)
+
+## Distance equilibria on the Reuleaux triangle: corner oscillation, free boundary and the price of positivity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872515](https://doi.org/10.5281/zenodo.24872515)
+- [Distance equilibria on the Reuleaux triangle - corner oscillation, free boundary and the price of positivity.pdf](papers/distance-equilibria-on-the-reuleaux-triangle-corner-oscillation-free-boundary-and-the-83195323/v1.0/Distance%20equilibria%20on%20the%20Reuleaux%20triangle%20-%20corner%20oscillation%2C%20free%20boundary%20and%20the%20price%20of%20positivity.pdf)
+
+## The first sign changes of the signed distance equilibrium on spheroids
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872521](https://doi.org/10.5281/zenodo.24872521)
+- [The first sign changes of the signed distance equilibrium on spheroids.pdf](papers/the-first-sign-changes-of-the-signed-distance-equilibrium-on-spheroids-6a378968/v1.0/The%20first%20sign%20changes%20of%20the%20signed%20distance%20equilibrium%20on%20spheroids.pdf)
+
+## Mixed derivative frames and two-angle free profiles on tori
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872523](https://doi.org/10.5281/zenodo.24872523)
+- [Mixed derivative frames and two-angle free profiles on tori.pdf](papers/mixed-derivative-frames-and-two-angle-free-profiles-on-tori-7e67ebad/v1.0/Mixed%20derivative%20frames%20and%20two-angle%20free%20profiles%20on%20tori.pdf)
+
+## A normal form for algebraic Laurent constant terms and a factorial-ratio obstruction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872530](https://doi.org/10.5281/zenodo.24872530)
+- [A normal form for algebraic Laurent constant terms and a factorial-ratio obstruction.pdf](papers/a-normal-form-for-algebraic-laurent-constant-terms-and-a-factorial-ratio-obstruction-36a55d29/v1.0/A%20normal%20form%20for%20algebraic%20Laurent%20constant%20terms%20and%20a%20factorial-ratio%20obstruction.pdf)
+
+## Optimal nested binary de Bruijn prefixes and exact semi-perfect counts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872536](https://doi.org/10.5281/zenodo.24872536)
+- [Optimal nested binary de Bruijn prefixes and exact semi-perfect counts.pdf](papers/optimal-nested-binary-de-bruijn-prefixes-and-exact-semi-perfect-counts-c0ba6409/v1.0/Optimal%20nested%20binary%20de%20Bruijn%20prefixes%20and%20exact%20semi-perfect%20counts.pdf)
+
+## Sharp pattern frequencies in prefixes of nested linear de Bruijn words
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872538](https://doi.org/10.5281/zenodo.24872538)
+- [Sharp pattern frequencies in prefixes of nested linear de Bruijn words.pdf](papers/sharp-pattern-frequencies-in-prefixes-of-nested-linear-de-bruijn-words-db8cea07/v1.0/Sharp%20pattern%20frequencies%20in%20prefixes%20of%20nested%20linear%20de%20Bruijn%20words.pdf)
+
+## The sharp real-rootedness threshold for the Delannoy square and strict interlacing at unit weight
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872544](https://doi.org/10.5281/zenodo.24872544)
+- [The sharp real-rootedness threshold for the Delannoy square and strict interlacing at unit weight.pdf](papers/the-sharp-real-rootedness-threshold-for-the-delannoy-square-and-strict-interlacing-at-90c4dc9a/v1.0/The%20sharp%20real-rootedness%20threshold%20for%20the%20Delannoy%20square%20and%20strict%20interlacing%20at%20unit%20weight.pdf)
+
+## Continuity and residuation for operations on Hutton&#x27;s fuzzy interval
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872547](https://doi.org/10.5281/zenodo.24872547)
+- [Continuity and residuation for operations on Hutton&#x27;s fuzzy interval.pdf](papers/continuity-and-residuation-for-operations-on-hutton-s-fuzzy-interval-c68b5156/v1.0/Continuity%20and%20residuation%20for%20operations%20on%20Hutton%27s%20fuzzy%20interval.pdf)
+
+## Language bounds for suffix-removal games with a stack
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872551](https://doi.org/10.5281/zenodo.24872551)
+- [Language bounds for suffix-removal games with a stack.pdf](papers/language-bounds-for-suffix-removal-games-with-a-stack-bf90afca/v1.0/Language%20bounds%20for%20suffix-removal%20games%20with%20a%20stack.pdf)
+
+## The first Wakhare entropy polynomial with six interior roots
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872553](https://doi.org/10.5281/zenodo.24872553)
+- [The first Wakhare entropy polynomial with six interior roots.pdf](papers/the-first-wakhare-entropy-polynomial-with-six-interior-roots-11d91706/v1.0/The%20first%20Wakhare%20entropy%20polynomial%20with%20six%20interior%20roots.pdf)
+
+## When quantization preserves simultaneous Chernoff optimality
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872562](https://doi.org/10.5281/zenodo.24872562)
+- [When quantization preserves simultaneous Chernoff optimality.pdf](papers/when-quantization-preserves-simultaneous-chernoff-optimality-7cba46bd/v1.0/When%20quantization%20preserves%20simultaneous%20Chernoff%20optimality.pdf)
+
+## Finite-certificate obstruction and strict endpoint growth for Beat the Average
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872566](https://doi.org/10.5281/zenodo.24872566)
+- [Finite-certificate obstruction and strict endpoint growth for Beat the Average.pdf](papers/finite-certificate-obstruction-and-strict-endpoint-growth-for-beat-the-average-665d6fd3/v1.0/Finite-certificate%20obstruction%20and%20strict%20endpoint%20growth%20for%20Beat%20the%20Average.pdf)
+
+## Additive perturbations of Kawski&#x27;s reachable-ball example
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872570](https://doi.org/10.5281/zenodo.24872570)
+- [Additive perturbations of Kawski&#x27;s reachable-ball example.pdf](papers/additive-perturbations-of-kawski-s-reachable-ball-example-b9823b58/v1.0/Additive%20perturbations%20of%20Kawski%27s%20reachable-ball%20example.pdf)
+
+## Critical windows for min-plus trees with biased vertices or sparse leaves
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872572](https://doi.org/10.5281/zenodo.24872572)
+- [Critical windows for min-plus trees with biased vertices or sparse leaves.pdf](papers/critical-windows-for-min-plus-trees-with-biased-vertices-or-sparse-leaves-fc13abcc/v1.0/Critical%20windows%20for%20min-plus%20trees%20with%20biased%20vertices%20or%20sparse%20leaves.pdf)
+
+## Noncommuting Gaussian Sinkhorn convergence and terminal rotation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872576](https://doi.org/10.5281/zenodo.24872576)
+- [Noncommuting Gaussian Sinkhorn convergence and terminal rotation.pdf](papers/noncommuting-gaussian-sinkhorn-convergence-and-terminal-rotation-8f317b0c/v1.0/Noncommuting%20Gaussian%20Sinkhorn%20convergence%20and%20terminal%20rotation.pdf)
+
+## A decomposition criterion and universal orders for binary tripotents and square-zero matrices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872578](https://doi.org/10.5281/zenodo.24872578)
+- [A decomposition criterion and universal orders for binary tripotents and square-zero matrices.pdf](papers/a-decomposition-criterion-and-universal-orders-for-binary-tripotents-and-square-zero-m-39154103/v1.0/A%20decomposition%20criterion%20and%20universal%20orders%20for%20binary%20tripotents%20and%20square-zero%20matrices.pdf)
+
+## Minimum length of extendable 𝔽₄-linear codes with no additive extension
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872582](https://doi.org/10.5281/zenodo.24872582)
+- [Minimum length of extendable 𝔽₄-linear codes with no additive extension.pdf](papers/minimum-length-of-extendable-f4-linear-codes-with-no-additive-extension-4d4bd73f/v1.0/Minimum%20length%20of%20extendable%20%F0%9D%94%BD%E2%82%84-linear%20codes%20with%20no%20additive%20extension.pdf)
+
+## Perfect sum-rank codes in equal square blocks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872584](https://doi.org/10.5281/zenodo.24872584)
+- [Perfect sum-rank codes in equal square blocks.pdf](papers/perfect-sum-rank-codes-in-equal-square-blocks-dc9e9c07/v1.0/Perfect%20sum-rank%20codes%20in%20equal%20square%20blocks.pdf)
+
+## Strong Ramsey numbers for triples of Ramsey-six graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872590](https://doi.org/10.5281/zenodo.24872590)
+- [Strong Ramsey numbers for triples of Ramsey-six graphs.pdf](papers/strong-ramsey-numbers-for-triples-of-ramsey-six-graphs-b5ddc0b1/v1.0/Strong%20Ramsey%20numbers%20for%20triples%20of%20Ramsey-six%20graphs.pdf)
+
+## Target Ramsey numbers of isolate-free six-edge graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872592](https://doi.org/10.5281/zenodo.24872592)
+- [Target Ramsey numbers of isolate-free six-edge graphs.pdf](papers/target-ramsey-numbers-of-isolate-free-six-edge-graphs-4a990a85/v1.0/Target%20Ramsey%20numbers%20of%20isolate-free%20six-edge%20graphs.pdf)
+
+## Finite-seed cellular automata with explicit column clocks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872597](https://doi.org/10.5281/zenodo.24872597)
+- [Finite-seed cellular automata with explicit column clocks.pdf](papers/finite-seed-cellular-automata-with-explicit-column-clocks-dcf0bc52/v1.0/Finite-seed%20cellular%20automata%20with%20explicit%20column%20clocks.pdf)
+
+## Small periodic orbits and rotation annuli for the fixed quadratic Hénon map
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872603](https://doi.org/10.5281/zenodo.24872603)
+- [Small periodic orbits and rotation annuli for the fixed quadratic Hénon map.pdf](papers/small-periodic-orbits-and-rotation-annuli-for-the-fixed-quadratic-henon-map-04b35947/v1.0/Small%20periodic%20orbits%20and%20rotation%20annuli%20for%20the%20fixed%20quadratic%20H%C3%A9non%20map.pdf)
+
+## Local two-copy splitting over a free group and recoding over the integers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872609](https://doi.org/10.5281/zenodo.24872609)
+- [Local two-copy splitting over a free group and recoding over the integers.pdf](papers/local-two-copy-splitting-over-a-free-group-and-recoding-over-the-integers-253cfcfb/v1.0/Local%20two-copy%20splitting%20over%20a%20free%20group%20and%20recoding%20over%20the%20integers.pdf)
+
+## Self-simulability of the rank-four integer linear group and the six-strand braid group
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872613](https://doi.org/10.5281/zenodo.24872613)
+- [Self-simulability of the rank-four integer linear group and the six-strand braid group.pdf](papers/self-simulability-of-the-rank-four-integer-linear-group-and-the-six-strand-braid-group-7ede4090/v1.0/Self-simulability%20of%20the%20rank-four%20integer%20linear%20group%20and%20the%20six-strand%20braid%20group.pdf)
+
+## Complete omega-limit orbits in hierarchical size competition
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872615](https://doi.org/10.5281/zenodo.24872615)
+- [Complete omega-limit orbits in hierarchical size competition.pdf](papers/complete-omega-limit-orbits-in-hierarchical-size-competition-40185301/v1.0/Complete%20omega-limit%20orbits%20in%20hierarchical%20size%20competition.pdf)
+
+## Every one-dimensional sofic shift is a surjectivity set
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872619](https://doi.org/10.5281/zenodo.24872619)
+- [Every one-dimensional sofic shift is a surjectivity set.pdf](papers/every-one-dimensional-sofic-shift-is-a-surjectivity-set-817bfe0a/v1.0/Every%20one-dimensional%20sofic%20shift%20is%20a%20surjectivity%20set.pdf)
+
+## Local eventual surjectivity for three binary cellular automata
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872621](https://doi.org/10.5281/zenodo.24872621)
+- [Local eventual surjectivity for three binary cellular automata.pdf](papers/local-eventual-surjectivity-for-three-binary-cellular-automata-67e1d62b/v1.0/Local%20eventual%20surjectivity%20for%20three%20binary%20cellular%20automata.pdf)
+
+## Computable XOR seeds with an uncomputable measure limit or persistent language
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872625](https://doi.org/10.5281/zenodo.24872625)
+- [Computable XOR seeds with an uncomputable measure limit or persistent language.pdf](papers/computable-xor-seeds-with-an-uncomputable-measure-limit-or-persistent-language-5c3c343a/v1.0/Computable%20XOR%20seeds%20with%20an%20uncomputable%20measure%20limit%20or%20persistent%20language.pdf)
+
+## Decreasing and symmetric rearrangement on cube BMO
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872628](https://doi.org/10.5281/zenodo.24872628)
+- [Decreasing and symmetric rearrangement on cube BMO.pdf](papers/decreasing-and-symmetric-rearrangement-on-cube-bmo-8d2f0279/v1.0/Decreasing%20and%20symmetric%20rearrangement%20on%20cube%20BMO.pdf)
+
+## Faces of free zonoids and a matrix-realizable non-free zonoid
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872632](https://doi.org/10.5281/zenodo.24872632)
+- [Faces of free zonoids and a matrix-realizable non-free zonoid.pdf](papers/faces-of-free-zonoids-and-a-matrix-realizable-non-free-zonoid-0f8d9a49/v1.0/Faces%20of%20free%20zonoids%20and%20a%20matrix-realizable%20non-free%20zonoid.pdf)
+
+## Universal inverse-trace supermodularity and sharp Nyström gain bounds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872635](https://doi.org/10.5281/zenodo.24872635)
+- [Universal inverse-trace supermodularity and sharp Nyström gain bounds.pdf](papers/universal-inverse-trace-supermodularity-and-sharp-nystrom-gain-bounds-d7515079/v1.0/Universal%20inverse-trace%20supermodularity%20and%20sharp%20Nystr%C3%B6m%20gain%20bounds.pdf)
+
+## Lebesgue spectral models and composition degrees for noncompact inverse problems
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872639](https://doi.org/10.5281/zenodo.24872639)
+- [Lebesgue spectral models and composition degrees for noncompact inverse problems.pdf](papers/lebesgue-spectral-models-and-composition-degrees-for-noncompact-inverse-problems-f7f62c25/v1.0/Lebesgue%20spectral%20models%20and%20composition%20degrees%20for%20noncompact%20inverse%20problems.pdf)
+
+## Zero chambers of Poisson matrix pencils at fixed operanoid
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872642](https://doi.org/10.5281/zenodo.24872642)
+- [Zero chambers of Poisson matrix pencils at fixed operanoid.pdf](papers/zero-chambers-of-poisson-matrix-pencils-at-fixed-operanoid-6ccf8d5b/v1.0/Zero%20chambers%20of%20Poisson%20matrix%20pencils%20at%20fixed%20operanoid.pdf)
+
+## Coalition recovery profiles for quantum threshold secret sharing
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872646](https://doi.org/10.5281/zenodo.24872646)
+- [Coalition recovery profiles for quantum threshold secret sharing.pdf](papers/coalition-recovery-profiles-for-quantum-threshold-secret-sharing-00332a4b/v1.0/Coalition%20recovery%20profiles%20for%20quantum%20threshold%20secret%20sharing.pdf)
+
+## The exact-size range of a three-dimensional branching random walk with drift
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872648](https://doi.org/10.5281/zenodo.24872648)
+- [The exact-size range of a three-dimensional branching random walk with drift.pdf](papers/the-exact-size-range-of-a-three-dimensional-branching-random-walk-with-drift-89441f33/v1.0/The%20exact-size%20range%20of%20a%20three-dimensional%20branching%20random%20walk%20with%20drift.pdf)
+
+## Broad equivalence does not determine the ABS dual system of an additive code
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872654](https://doi.org/10.5281/zenodo.24872654)
+- [Broad equivalence does not determine the ABS dual system of an additive code.pdf](papers/broad-equivalence-does-not-determine-the-abs-dual-system-of-an-additive-code-6d5309b2/v1.0/Broad%20equivalence%20does%20not%20determine%20the%20ABS%20dual%20system%20of%20an%20additive%20code.pdf)
+
+## Which additive codes admit an extension but no additive extension?
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872658](https://doi.org/10.5281/zenodo.24872658)
+- [Which additive codes admit an extension but no additive extension.pdf](papers/which-additive-codes-admit-an-extension-but-no-additive-extension-27e0ccd5/v1.0/Which%20additive%20codes%20admit%20an%20extension%20but%20no%20additive%20extension.pdf)
+
+## Degenerate local curvature-weighted forms on spaces of curves
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872662](https://doi.org/10.5281/zenodo.24872662)
+- [Degenerate local curvature-weighted forms on spaces of curves.pdf](papers/degenerate-local-curvature-weighted-forms-on-spaces-of-curves-71e75ea1/v1.0/Degenerate%20local%20curvature-weighted%20forms%20on%20spaces%20of%20curves.pdf)
+
+## Stein ball quotients with a totally real invariant subspace
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872667](https://doi.org/10.5281/zenodo.24872667)
+- [Stein ball quotients with a totally real invariant subspace.pdf](papers/stein-ball-quotients-with-a-totally-real-invariant-subspace-77cfbcf0/v1.0/Stein%20ball%20quotients%20with%20a%20totally%20real%20invariant%20subspace.pdf)
+
+## Uniform localization and removability for bounded forward fractional heat potentials
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872671](https://doi.org/10.5281/zenodo.24872671)
+- [Uniform localization and removability for bounded forward fractional heat potentials.pdf](papers/uniform-localization-and-removability-for-bounded-forward-fractional-heat-potentials-2da8383a/v1.0/Uniform%20localization%20and%20removability%20for%20bounded%20forward%20fractional%20heat%20potentials.pdf)
+
+## Susceptibility mass and critical normalization in hierarchical sinh--Gordon theory
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872679](https://doi.org/10.5281/zenodo.24872679)
+- [Susceptibility mass and critical normalization in hierarchical sinh--Gordon theory.pdf](papers/susceptibility-mass-and-critical-normalization-in-hierarchical-sinh-gordon-theory-12a294a7/v1.0/Susceptibility%20mass%20and%20critical%20normalization%20in%20hierarchical%20sinh--Gordon%20theory.pdf)
+
+## Relative control of Landau resonances with nonnormal residues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872681](https://doi.org/10.5281/zenodo.24872681)
+- [Relative control of Landau resonances with nonnormal residues.pdf](papers/relative-control-of-landau-resonances-with-nonnormal-residues-ac2892b2/v1.0/Relative%20control%20of%20Landau%20resonances%20with%20nonnormal%20residues.pdf)
+
+## Precision under spatial power-law dephasing with three memory resources
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872685](https://doi.org/10.5281/zenodo.24872685)
+- [Precision under spatial power-law dephasing with three memory resources.pdf](papers/precision-under-spatial-power-law-dephasing-with-three-memory-resources-7cb3d5d2/v1.0/Precision%20under%20spatial%20power-law%20dephasing%20with%20three%20memory%20resources.pdf)
+
+## Uniform multiplication budgets for cubic matrix sign iterations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24872689](https://doi.org/10.5281/zenodo.24872689)
+- [Uniform multiplication budgets for cubic matrix sign iterations.pdf](papers/uniform-multiplication-budgets-for-cubic-matrix-sign-iterations-18517ae7/v1.0/Uniform%20multiplication%20budgets%20for%20cubic%20matrix%20sign%20iterations.pdf)
