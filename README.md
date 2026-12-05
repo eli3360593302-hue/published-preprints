@@ -24989,3 +24989,514 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24858802](https://doi.org/10.5281/zenodo.24858802)
 - [The minimum number of centroid-preserving great sections of spherical convex bodies in dimensions three and four.pdf](papers/the-minimum-number-of-centroid-preserving-great-sections-of-spherical-convex-bodies-in-8ed5d4b8/v1.0/The%20minimum%20number%20of%20centroid-preserving%20great%20sections%20of%20spherical%20convex%20bodies%20in%20dimensions%20three%20and%20four.pdf)
+
+## The exact sup-norm bound for scalar Clenshaw iterates
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859078](https://doi.org/10.5281/zenodo.24859078)
+- [The exact sup-norm bound for scalar Clenshaw iterates.pdf](papers/the-exact-sup-norm-bound-for-scalar-clenshaw-iterates-e158a482/v1.0/The%20exact%20sup-norm%20bound%20for%20scalar%20Clenshaw%20iterates.pdf)
+
+## Strong-noise spike limits under a quantitative boundary-layer condition
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859082](https://doi.org/10.5281/zenodo.24859082)
+- [Strong-noise spike limits under a quantitative boundary-layer condition.pdf](papers/strong-noise-spike-limits-under-a-quantitative-boundary-layer-condition-79583ac0/v1.0/Strong-noise%20spike%20limits%20under%20a%20quantitative%20boundary-layer%20condition.pdf)
+
+## Strict fixed-ray frame scaling: exact factor-poset realization and a six-vector obstruction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859084](https://doi.org/10.5281/zenodo.24859084)
+- [Strict fixed-ray frame scaling - exact factor-poset realization and a six-vector obstruction.pdf](papers/strict-fixed-ray-frame-scaling-exact-factor-poset-realization-and-a-six-vector-obstruc-d5188bb6/v1.0/Strict%20fixed-ray%20frame%20scaling%20-%20exact%20factor-poset%20realization%20and%20a%20six-vector%20obstruction.pdf)
+
+## Positive quantum and private capacities for photon-added phase-conjugation channels at every positive gain
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859086](https://doi.org/10.5281/zenodo.24859086)
+- [Positive quantum and private capacities for photon-added phase-conjugation channels at every positive gain.pdf](papers/positive-quantum-and-private-capacities-for-photon-added-phase-conjugation-channels-at-64b2bd41/v1.0/Positive%20quantum%20and%20private%20capacities%20for%20photon-added%20phase-conjugation%20channels%20at%20every%20positive%20gain.pdf)
+
+## Exact switch support and nonuniform pivot laws for diagonal butterfly matrices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859090](https://doi.org/10.5281/zenodo.24859090)
+- [Exact switch support and nonuniform pivot laws for diagonal butterfly matrices.pdf](papers/exact-switch-support-and-nonuniform-pivot-laws-for-diagonal-butterfly-matrices-431a0784/v1.0/Exact%20switch%20support%20and%20nonuniform%20pivot%20laws%20for%20diagonal%20butterfly%20matrices.pdf)
+
+## Attained sharp weak Lp bounds for the adjoint Hardy difference
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859092](https://doi.org/10.5281/zenodo.24859092)
+- [Attained sharp weak Lp bounds for the adjoint Hardy difference.pdf](papers/attained-sharp-weak-lp-bounds-for-the-adjoint-hardy-difference-88a1ecaa/v1.0/Attained%20sharp%20weak%20Lp%20bounds%20for%20the%20adjoint%20Hardy%20difference.pdf)
+
+## Coherence of formation under diagonal-preserving Lüders measurements: qubit products and a global increase
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859094](https://doi.org/10.5281/zenodo.24859094)
+- [Coherence of formation under diagonal-preserving Lüders measurements - qubit products and a global increase.pdf](papers/coherence-of-formation-under-diagonal-preserving-luders-measurements-qubit-products-an-ec66cea3/v1.0/Coherence%20of%20formation%20under%20diagonal-preserving%20L%C3%BCders%20measurements%20-%20qubit%20products%20and%20a%20global%20increase.pdf)
+
+## Nondegenerate driving does not guarantee a unique instantaneous NAME attractor
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859096](https://doi.org/10.5281/zenodo.24859096)
+- [Nondegenerate driving does not guarantee a unique instantaneous NAME attractor.pdf](papers/nondegenerate-driving-does-not-guarantee-a-unique-instantaneous-name-attractor-55a4f235/v1.0/Nondegenerate%20driving%20does%20not%20guarantee%20a%20unique%20instantaneous%20NAME%20attractor.pdf)
+
+## Exact l1 coherence maximum for one Lüders measurement of a basis state in any finite dimension
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859100](https://doi.org/10.5281/zenodo.24859100)
+- [Exact l1 coherence maximum for one Lüders measurement of a basis state in any finite dimension.pdf](papers/exact-l1-coherence-maximum-for-one-luders-measurement-of-a-basis-state-in-any-finite-d-a50d1935/v1.0/Exact%20l1%20coherence%20maximum%20for%20one%20L%C3%BCders%20measurement%20of%20a%20basis%20state%20in%20any%20finite%20dimension.pdf)
+
+## Strong damping and the depolarizing heat bath: fixed-time universality and failure on the relaxation scale
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859110](https://doi.org/10.5281/zenodo.24859110)
+- [Strong damping and the depolarizing heat bath - fixed-time universality and failure on the relaxation scale.pdf](papers/strong-damping-and-the-depolarizing-heat-bath-fixed-time-universality-and-failure-on-t-7064eb5e/v1.0/Strong%20damping%20and%20the%20depolarizing%20heat%20bath%20-%20fixed-time%20universality%20and%20failure%20on%20the%20relaxation%20scale.pdf)
+
+## A full eccentric-subgraph core need not imply vertex transitivity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859114](https://doi.org/10.5281/zenodo.24859114)
+- [A full eccentric-subgraph core need not imply vertex transitivity.pdf](papers/a-full-eccentric-subgraph-core-need-not-imply-vertex-transitivity-f6ff2172/v1.0/A%20full%20eccentric-subgraph%20core%20need%20not%20imply%20vertex%20transitivity.pdf)
+
+## A marked word transport for the 101 zero-count difference equation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859118](https://doi.org/10.5281/zenodo.24859118)
+- [A marked word transport for the 101 zero-count difference equation.pdf](papers/a-marked-word-transport-for-the-101-zero-count-difference-equation-1695a3b2/v1.0/A%20marked%20word%20transport%20for%20the%20101%20zero-count%20difference%20equation.pdf)
+
+## Every-length separation of two Class 69 occurrence distributions on involutions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859120](https://doi.org/10.5281/zenodo.24859120)
+- [Every-length separation of two Class 69 occurrence distributions on involutions.pdf](papers/every-length-separation-of-two-class-69-occurrence-distributions-on-involutions-eebd20f2/v1.0/Every-length%20separation%20of%20two%20Class%2069%20occurrence%20distributions%20on%20involutions.pdf)
+
+## A terminal-minimum bijection for the dotted 132–231 recurrence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859124](https://doi.org/10.5281/zenodo.24859124)
+- [A terminal-minimum bijection for the dotted 132–231 recurrence.pdf](papers/a-terminal-minimum-bijection-for-the-dotted-132231-recurrence-3d4abfb8/v1.0/A%20terminal-minimum%20bijection%20for%20the%20dotted%20132%E2%80%93231%20recurrence.pdf)
+
+## Complete relative Wilf classifications in two specified triple-pattern hosts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859130](https://doi.org/10.5281/zenodo.24859130)
+- [Complete relative Wilf classifications in two specified triple-pattern hosts.pdf](papers/complete-relative-wilf-classifications-in-two-specified-triple-pattern-hosts-a0bb5698/v1.0/Complete%20relative%20Wilf%20classifications%20in%20two%20specified%20triple-pattern%20hosts.pdf)
+
+## The floating nucleus of a Poisson-Voronoi cell containing a fixed convex body: conditional density and Gaussian limit
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859142](https://doi.org/10.5281/zenodo.24859142)
+- [The floating nucleus of a Poisson-Voronoi cell containing a fixed convex body - conditional density and Gaussian limit.pdf](papers/the-floating-nucleus-of-a-poisson-voronoi-cell-containing-a-fixed-convex-body-conditio-1649d1b8/v1.0/The%20floating%20nucleus%20of%20a%20Poisson-Voronoi%20cell%20containing%20a%20fixed%20convex%20body%20-%20conditional%20density%20and%20Gaussian%20limit.pdf)
+
+## Near-symmetric counterexamples to Hunt&#x27;s hypothesis at every jump index from one to two
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859146](https://doi.org/10.5281/zenodo.24859146)
+- [Near-symmetric counterexamples to Hunt&#x27;s hypothesis at every jump index from one to two.pdf](papers/near-symmetric-counterexamples-to-hunt-s-hypothesis-at-every-jump-index-from-one-to-tw-256b7583/v1.0/Near-symmetric%20counterexamples%20to%20Hunt%27s%20hypothesis%20at%20every%20jump%20index%20from%20one%20to%20two.pdf)
+
+## The qutrit threshold for complete LOCC in single-occupancy encoding under active fermionic linear optics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859154](https://doi.org/10.5281/zenodo.24859154)
+- [The qutrit threshold for complete LOCC in single-occupancy encoding under active fermionic linear optics.pdf](papers/the-qutrit-threshold-for-complete-locc-in-single-occupancy-encoding-under-active-fermi-64c091f9/v1.0/The%20qutrit%20threshold%20for%20complete%20LOCC%20in%20single-occupancy%20encoding%20under%20active%20fermionic%20linear%20optics.pdf)
+
+## Repeated edge monitoring versus bond removal in Heisenberg chains: conditional fields and local entropy
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859158](https://doi.org/10.5281/zenodo.24859158)
+- [Repeated edge monitoring versus bond removal in Heisenberg chains - conditional fields and local entropy.pdf](papers/repeated-edge-monitoring-versus-bond-removal-in-heisenberg-chains-conditional-fields-a-bfc37a56/v1.0/Repeated%20edge%20monitoring%20versus%20bond%20removal%20in%20Heisenberg%20chains%20-%20conditional%20fields%20and%20local%20entropy.pdf)
+
+## A common endpoint action for two Lévy entropies and the sharp Wasserstein-1 boundary
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859163](https://doi.org/10.5281/zenodo.24859163)
+- [A common endpoint action for two Lévy entropies and the sharp Wasserstein-1 boundary.pdf](papers/a-common-endpoint-action-for-two-levy-entropies-and-the-sharp-wasserstein-1-boundary-c4919f6a/v1.0/A%20common%20endpoint%20action%20for%20two%20L%C3%A9vy%20entropies%20and%20the%20sharp%20Wasserstein-1%20boundary.pdf)
+
+## Three minimal lengths for stabilizer MacWilliams extension failure over finite fields
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859167](https://doi.org/10.5281/zenodo.24859167)
+- [Three minimal lengths for stabilizer MacWilliams extension failure over finite fields.pdf](papers/three-minimal-lengths-for-stabilizer-macwilliams-extension-failure-over-finite-fields-796354dc/v1.0/Three%20minimal%20lengths%20for%20stabilizer%20MacWilliams%20extension%20failure%20over%20finite%20fields.pdf)
+
+## Equality in the mutual-visibility Nordhaus--Gaddum bound: odd paths and their complements
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859175](https://doi.org/10.5281/zenodo.24859175)
+- [Equality in the mutual-visibility Nordhaus--Gaddum bound - odd paths and their complements.pdf](papers/equality-in-the-mutual-visibility-nordhaus-gaddum-bound-odd-paths-and-their-complement-5cd21373/v1.0/Equality%20in%20the%20mutual-visibility%20Nordhaus--Gaddum%20bound%20-%20odd%20paths%20and%20their%20complements.pdf)
+
+## Minimum insertion and the Kurkov triangle diagonal for A137550
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859187](https://doi.org/10.5281/zenodo.24859187)
+- [Minimum insertion and the Kurkov triangle diagonal for A137550.pdf](papers/minimum-insertion-and-the-kurkov-triangle-diagonal-for-a137550-a187827f/v1.0/Minimum%20insertion%20and%20the%20Kurkov%20triangle%20diagonal%20for%20A137550.pdf)
+
+## Sign-reversing cancellation for alternating decreasing-subsequence counts in 3412-avoiding involutions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859189](https://doi.org/10.5281/zenodo.24859189)
+- [Sign-reversing cancellation for alternating decreasing-subsequence counts in 3412-avoiding involutions.pdf](papers/sign-reversing-cancellation-for-alternating-decreasing-subsequence-counts-in-3412-avoi-cb04cf92/v1.0/Sign-reversing%20cancellation%20for%20alternating%20decreasing-subsequence%20counts%20in%203412-avoiding%20involutions.pdf)
+
+## A disorder-measurable torus limit for uniform monomer–dimer weights
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859193](https://doi.org/10.5281/zenodo.24859193)
+- [A disorder-measurable torus limit for uniform monomer–dimer weights.pdf](papers/a-disorder-measurable-torus-limit-for-uniform-monomerdimer-weights-b632afd2/v1.0/A%20disorder-measurable%20torus%20limit%20for%20uniform%20monomer%E2%80%93dimer%20weights.pdf)
+
+## An annular operator pencil without a common Fredholm complement
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859199](https://doi.org/10.5281/zenodo.24859199)
+- [An annular operator pencil without a common Fredholm complement.pdf](papers/an-annular-operator-pencil-without-a-common-fredholm-complement-39d6b114/v1.0/An%20annular%20operator%20pencil%20without%20a%20common%20Fredholm%20complement.pdf)
+
+## Equal-norm moving Parseval frames with phase retrieval at every sufficiently large length
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859201](https://doi.org/10.5281/zenodo.24859201)
+- [Equal-norm moving Parseval frames with phase retrieval at every sufficiently large length.pdf](papers/equal-norm-moving-parseval-frames-with-phase-retrieval-at-every-sufficiently-large-len-7dc421a9/v1.0/Equal-norm%20moving%20Parseval%20frames%20with%20phase%20retrieval%20at%20every%20sufficiently%20large%20length.pdf)
+
+## FIFO path pairings and exact rational series at fixed defect in 321-avoiders
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859206](https://doi.org/10.5281/zenodo.24859206)
+- [FIFO path pairings and exact rational series at fixed defect in 321-avoiders.pdf](papers/fifo-path-pairings-and-exact-rational-series-at-fixed-defect-in-321-avoiders-f53533d2/v1.0/FIFO%20path%20pairings%20and%20exact%20rational%20series%20at%20fixed%20defect%20in%20321-avoiders.pdf)
+
+## Endpoint flags and subset residuals for descents of shallow 123-avoiders
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859210](https://doi.org/10.5281/zenodo.24859210)
+- [Endpoint flags and subset residuals for descents of shallow 123-avoiders.pdf](papers/endpoint-flags-and-subset-residuals-for-descents-of-shallow-123-avoiders-152c00a5/v1.0/Endpoint%20flags%20and%20subset%20residuals%20for%20descents%20of%20shallow%20123-avoiders.pdf)
+
+## An effective finite formula for the small-exponent Paley–Wiener point constant
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859214](https://doi.org/10.5281/zenodo.24859214)
+- [An effective finite formula for the small-exponent Paley–Wiener point constant.pdf](papers/an-effective-finite-formula-for-the-small-exponent-paleywiener-point-constant-2f25af0e/v1.0/An%20effective%20finite%20formula%20for%20the%20small-exponent%20Paley%E2%80%93Wiener%20point%20constant.pdf)
+
+## Equality of two quantum conditional relative entropies at a fixed marginal
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859221](https://doi.org/10.5281/zenodo.24859221)
+- [Equality of two quantum conditional relative entropies at a fixed marginal.pdf](papers/equality-of-two-quantum-conditional-relative-entropies-at-a-fixed-marginal-b82ef491/v1.0/Equality%20of%20two%20quantum%20conditional%20relative%20entropies%20at%20a%20fixed%20marginal.pdf)
+
+## Asymptotic Choi optimality for the operational entropy of flat random quantum channels
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859224](https://doi.org/10.5281/zenodo.24859224)
+- [Asymptotic Choi optimality for the operational entropy of flat random quantum channels.pdf](papers/asymptotic-choi-optimality-for-the-operational-entropy-of-flat-random-quantum-channels-a4d42474/v1.0/Asymptotic%20Choi%20optimality%20for%20the%20operational%20entropy%20of%20flat%20random%20quantum%20channels.pdf)
+
+## Exact physical Kraus reconstruction from stationary output of primitive quantum Markov chains
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859228](https://doi.org/10.5281/zenodo.24859228)
+- [Exact physical Kraus reconstruction from stationary output of primitive quantum Markov chains.pdf](papers/exact-physical-kraus-reconstruction-from-stationary-output-of-primitive-quantum-markov-1863728e/v1.0/Exact%20physical%20Kraus%20reconstruction%20from%20stationary%20output%20of%20primitive%20quantum%20Markov%20chains.pdf)
+
+## Explicit finite local bases for two-copy steering of critical Werner states
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859232](https://doi.org/10.5281/zenodo.24859232)
+- [Explicit finite local bases for two-copy steering of critical Werner states.pdf](papers/explicit-finite-local-bases-for-two-copy-steering-of-critical-werner-states-efb5d951/v1.0/Explicit%20finite%20local%20bases%20for%20two-copy%20steering%20of%20critical%20Werner%20states.pdf)
+
+## Shifted positivity need not be toggle-buildable: an exact three-east-step family
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859236](https://doi.org/10.5281/zenodo.24859236)
+- [Shifted positivity need not be toggle-buildable - an exact three-east-step family.pdf](papers/shifted-positivity-need-not-be-toggle-buildable-an-exact-three-east-step-family-d67631ab/v1.0/Shifted%20positivity%20need%20not%20be%20toggle-buildable%20-%20an%20exact%20three-east-step%20family.pdf)
+
+## All right-offset columns of 1324 avoidance: Dyck bands and sharp pole data
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859238](https://doi.org/10.5281/zenodo.24859238)
+- [All right-offset columns of 1324 avoidance - Dyck bands and sharp pole data.pdf](papers/all-right-offset-columns-of-1324-avoidance-dyck-bands-and-sharp-pole-data-91e4e7f3/v1.0/All%20right-offset%20columns%20of%201324%20avoidance%20-%20Dyck%20bands%20and%20sharp%20pole%20data.pdf)
+
+## A direct di-sk tree bijection for the initial ascent of 2413,4213-avoiders
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859244](https://doi.org/10.5281/zenodo.24859244)
+- [A direct di-sk tree bijection for the initial ascent of 2413,4213-avoiders.pdf](papers/a-direct-di-sk-tree-bijection-for-the-initial-ascent-of-2413-4213-avoiders-4b9f8ed6/v1.0/A%20direct%20di-sk%20tree%20bijection%20for%20the%20initial%20ascent%20of%202413%2C4213-avoiders.pdf)
+
+## A direct shifted bijection from two PDVP bans to two-stack-sortable permutations with one 123
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859246](https://doi.org/10.5281/zenodo.24859246)
+- [A direct shifted bijection from two PDVP bans to two-stack-sortable permutations with one 123.pdf](papers/a-direct-shifted-bijection-from-two-pdvp-bans-to-two-stack-sortable-permutations-with-769d3c66/v1.0/A%20direct%20shifted%20bijection%20from%20two%20PDVP%20bans%20to%20two-stack-sortable%20permutations%20with%20one%20123.pdf)
+
+## A mixed-index recurrence and Hanna&#x27;s integrated-reciprocal exponential series
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859248](https://doi.org/10.5281/zenodo.24859248)
+- [A mixed-index recurrence and Hanna&#x27;s integrated-reciprocal exponential series.pdf](papers/a-mixed-index-recurrence-and-hanna-s-integrated-reciprocal-exponential-series-7569f9ea/v1.0/A%20mixed-index%20recurrence%20and%20Hanna%27s%20integrated-reciprocal%20exponential%20series.pdf)
+
+## A finite-configuration limit for the minimum width of high-dimensional Poisson-Voronoi cells
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859250](https://doi.org/10.5281/zenodo.24859250)
+- [A finite-configuration limit for the minimum width of high-dimensional Poisson-Voronoi cells.pdf](papers/a-finite-configuration-limit-for-the-minimum-width-of-high-dimensional-poisson-voronoi-32e886e6/v1.0/A%20finite-configuration%20limit%20for%20the%20minimum%20width%20of%20high-dimensional%20Poisson-Voronoi%20cells.pdf)
+
+## Intrinsic random coverage of manifolds with boundary and Lipschitz metric tensors
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859253](https://doi.org/10.5281/zenodo.24859253)
+- [Intrinsic random coverage of manifolds with boundary and Lipschitz metric tensors.pdf](papers/intrinsic-random-coverage-of-manifolds-with-boundary-and-lipschitz-metric-tensors-760eb8be/v1.0/Intrinsic%20random%20coverage%20of%20manifolds%20with%20boundary%20and%20Lipschitz%20metric%20tensors.pdf)
+
+## Sharp depolarizing masking by coherent erasure: the two-qutrit optimum
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859255](https://doi.org/10.5281/zenodo.24859255)
+- [Sharp depolarizing masking by coherent erasure - the two-qutrit optimum.pdf](papers/sharp-depolarizing-masking-by-coherent-erasure-the-two-qutrit-optimum-3acd820b/v1.0/Sharp%20depolarizing%20masking%20by%20coherent%20erasure%20-%20the%20two-qutrit%20optimum.pdf)
+
+## Global curvature criteria for operator-Fenchel liftability
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859260](https://doi.org/10.5281/zenodo.24859260)
+- [Global curvature criteria for operator-Fenchel liftability.pdf](papers/global-curvature-criteria-for-operator-fenchel-liftability-b9fe154f/v1.0/Global%20curvature%20criteria%20for%20operator-Fenchel%20liftability.pdf)
+
+## Marked geometry and physical-site distance for odd prime-power stabilizer codes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859262](https://doi.org/10.5281/zenodo.24859262)
+- [Marked geometry and physical-site distance for odd prime-power stabilizer codes.pdf](papers/marked-geometry-and-physical-site-distance-for-odd-prime-power-stabilizer-codes-172874e4/v1.0/Marked%20geometry%20and%20physical-site%20distance%20for%20odd%20prime-power%20stabilizer%20codes.pdf)
+
+## A local equality criterion for the tensor product bound for the noncommutative minimum
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859266](https://doi.org/10.5281/zenodo.24859266)
+- [A local equality criterion for the tensor product bound for the noncommutative minimum.pdf](papers/a-local-equality-criterion-for-the-tensor-product-bound-for-the-noncommutative-minimum-0d802cf0/v1.0/A%20local%20equality%20criterion%20for%20the%20tensor%20product%20bound%20for%20the%20noncommutative%20minimum.pdf)
+
+## Unlabeled graphs with no complementary open neighborhoods: exact enumeration by signed partitions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859268](https://doi.org/10.5281/zenodo.24859268)
+- [Unlabeled graphs with no complementary open neighborhoods - exact enumeration by signed partitions.pdf](papers/unlabeled-graphs-with-no-complementary-open-neighborhoods-exact-enumeration-by-signed-cf88fbb5/v1.0/Unlabeled%20graphs%20with%20no%20complementary%20open%20neighborhoods%20-%20exact%20enumeration%20by%20signed%20partitions.pdf)
+
+## Doubly alternating permutations avoiding 1234 and 2134: a two-flag bijection and Catalan counts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859274](https://doi.org/10.5281/zenodo.24859274)
+- [Doubly alternating permutations avoiding 1234 and 2134 - a two-flag bijection and Catalan counts.pdf](papers/doubly-alternating-permutations-avoiding-1234-and-2134-a-two-flag-bijection-and-catala-5064e9e5/v1.0/Doubly%20alternating%20permutations%20avoiding%201234%20and%202134%20-%20a%20two-flag%20bijection%20and%20Catalan%20counts.pdf)
+
+## A Sawin-word bijection for 321 avoidance in shallow permutations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859277](https://doi.org/10.5281/zenodo.24859277)
+- [A Sawin-word bijection for 321 avoidance in shallow permutations.pdf](papers/a-sawin-word-bijection-for-321-avoidance-in-shallow-permutations-c65dfde9/v1.0/A%20Sawin-word%20bijection%20for%20321%20avoidance%20in%20shallow%20permutations.pdf)
+
+## Frequency cascades obstruct uniform high moments for nonautonomous Stokes transport noise
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859281](https://doi.org/10.5281/zenodo.24859281)
+- [Frequency cascades obstruct uniform high moments for nonautonomous Stokes transport noise.pdf](papers/frequency-cascades-obstruct-uniform-high-moments-for-nonautonomous-stokes-transport-no-0a1a7945/v1.0/Frequency%20cascades%20obstruct%20uniform%20high%20moments%20for%20nonautonomous%20Stokes%20transport%20noise.pdf)
+
+## From dyadic lower decoupling to arbitrary tangent sequences
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859284](https://doi.org/10.5281/zenodo.24859284)
+- [From dyadic lower decoupling to arbitrary tangent sequences.pdf](papers/from-dyadic-lower-decoupling-to-arbitrary-tangent-sequences-1c6bfbb1/v1.0/From%20dyadic%20lower%20decoupling%20to%20arbitrary%20tangent%20sequences.pdf)
+
+## An unbounded quasiprobability cost gap for Jordan recovery of quantum observables over time
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859286](https://doi.org/10.5281/zenodo.24859286)
+- [An unbounded quasiprobability cost gap for Jordan recovery of quantum observables over time.pdf](papers/an-unbounded-quasiprobability-cost-gap-for-jordan-recovery-of-quantum-observables-over-7ca944ae/v1.0/An%20unbounded%20quasiprobability%20cost%20gap%20for%20Jordan%20recovery%20of%20quantum%20observables%20over%20time.pdf)
+
+## The growth rate of classical 321-avoiding single cycles is four
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859288](https://doi.org/10.5281/zenodo.24859288)
+- [The growth rate of classical 321-avoiding single cycles is four.pdf](papers/the-growth-rate-of-classical-321-avoiding-single-cycles-is-four-193aa0c9/v1.0/The%20growth%20rate%20of%20classical%20321-avoiding%20single%20cycles%20is%20four.pdf)
+
+## A finite-support density criterion for finely divisible c0 in symmetric function spaces
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859292](https://doi.org/10.5281/zenodo.24859292)
+- [A finite-support density criterion for finely divisible c0 in symmetric function spaces.pdf](papers/a-finite-support-density-criterion-for-finely-divisible-c0-in-symmetric-function-space-972946cb/v1.0/A%20finite-support%20density%20criterion%20for%20finely%20divisible%20c0%20in%20symmetric%20function%20spaces.pdf)
+
+## Effective sharp weighted Hardy comparison on the decreasing cone
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859298](https://doi.org/10.5281/zenodo.24859298)
+- [Effective sharp weighted Hardy comparison on the decreasing cone.pdf](papers/effective-sharp-weighted-hardy-comparison-on-the-decreasing-cone-6cc14182/v1.0/Effective%20sharp%20weighted%20Hardy%20comparison%20on%20the%20decreasing%20cone.pdf)
+
+## Rank-one optimality for dichotomic steering of Werner and isotropic states in every dimension
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859300](https://doi.org/10.5281/zenodo.24859300)
+- [Rank-one optimality for dichotomic steering of Werner and isotropic states in every dimension.pdf](papers/rank-one-optimality-for-dichotomic-steering-of-werner-and-isotropic-states-in-every-di-899effd3/v1.0/Rank-one%20optimality%20for%20dichotomic%20steering%20of%20Werner%20and%20isotropic%20states%20in%20every%20dimension.pdf)
+
+## When are periodic singular strata of irreducible quantum Markov chains nonempty?
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859304](https://doi.org/10.5281/zenodo.24859304)
+- [When are periodic singular strata of irreducible quantum Markov chains nonempty.pdf](papers/when-are-periodic-singular-strata-of-irreducible-quantum-markov-chains-nonempty-97f82210/v1.0/When%20are%20periodic%20singular%20strata%20of%20irreducible%20quantum%20Markov%20chains%20nonempty.pdf)
+
+## Global optimality of equal-angle nonselective projective measurements for pure-state transfer
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859306](https://doi.org/10.5281/zenodo.24859306)
+- [Global optimality of equal-angle nonselective projective measurements for pure-state transfer.pdf](papers/global-optimality-of-equal-angle-nonselective-projective-measurements-for-pure-state-t-1e72b76c/v1.0/Global%20optimality%20of%20equal-angle%20nonselective%20projective%20measurements%20for%20pure-state%20transfer.pdf)
+
+## Reversible Choi--Effros algebras and stable splittings for unital quantum cocycles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859308](https://doi.org/10.5281/zenodo.24859308)
+- [Reversible Choi--Effros algebras and stable splittings for unital quantum cocycles.pdf](papers/reversible-choi-effros-algebras-and-stable-splittings-for-unital-quantum-cocycles-17cb0473/v1.0/Reversible%20Choi--Effros%20algebras%20and%20stable%20splittings%20for%20unital%20quantum%20cocycles.pdf)
+
+## A direct word involution complementing ascents in 021-avoiding inversion sequences
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859312](https://doi.org/10.5281/zenodo.24859312)
+- [A direct word involution complementing ascents in 021-avoiding inversion sequences.pdf](papers/a-direct-word-involution-complementing-ascents-in-021-avoiding-inversion-sequences-8bc7408c/v1.0/A%20direct%20word%20involution%20complementing%20ascents%20in%20021-avoiding%20inversion%20sequences.pdf)
+
+## Intrinsic terminal growth and direct factorial enumeration of the Cayley mesh class X
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859314](https://doi.org/10.5281/zenodo.24859314)
+- [Intrinsic terminal growth and direct factorial enumeration of the Cayley mesh class X.pdf](papers/intrinsic-terminal-growth-and-direct-factorial-enumeration-of-the-cayley-mesh-class-x-d8ec985c/v1.0/Intrinsic%20terminal%20growth%20and%20direct%20factorial%20enumeration%20of%20the%20Cayley%20mesh%20class%20X.pdf)
+
+## Laminar prefix states for all-length enumeration of weakly dotted 123
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859318](https://doi.org/10.5281/zenodo.24859318)
+- [Laminar prefix states for all-length enumeration of weakly dotted 123.pdf](papers/laminar-prefix-states-for-all-length-enumeration-of-weakly-dotted-123-f4db5dbf/v1.0/Laminar%20prefix%20states%20for%20all-length%20enumeration%20of%20weakly%20dotted%20123.pdf)
+
+## A sharp one-line cutoff and compressed enumeration for rooted 321-avoiding cycles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859320](https://doi.org/10.5281/zenodo.24859320)
+- [A sharp one-line cutoff and compressed enumeration for rooted 321-avoiding cycles.pdf](papers/a-sharp-one-line-cutoff-and-compressed-enumeration-for-rooted-321-avoiding-cycles-b01e9852/v1.0/A%20sharp%20one-line%20cutoff%20and%20compressed%20enumeration%20for%20rooted%20321-avoiding%20cycles.pdf)
+
+## Small-volume anti-clustering and minimum laws for Poisson–Delaunay cells in dimensions three and higher
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859326](https://doi.org/10.5281/zenodo.24859326)
+- [Small-volume anti-clustering and minimum laws for Poisson–Delaunay cells in dimensions three and higher.pdf](papers/small-volume-anti-clustering-and-minimum-laws-for-poissondelaunay-cells-in-dimensions-36c0018e/v1.0/Small-volume%20anti-clustering%20and%20minimum%20laws%20for%20Poisson%E2%80%93Delaunay%20cells%20in%20dimensions%20three%20and%20higher.pdf)
+
+## Hunt&#x27;s hypothesis for the Hu–Sun–Zhang lacunary subordinators
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859328](https://doi.org/10.5281/zenodo.24859328)
+- [Hunt&#x27;s hypothesis for the Hu–Sun–Zhang lacunary subordinators.pdf](papers/hunt-s-hypothesis-for-the-husunzhang-lacunary-subordinators-559bed85/v1.0/Hunt%27s%20hypothesis%20for%20the%20Hu%E2%80%93Sun%E2%80%93Zhang%20lacunary%20subordinators.pdf)
+
+## Multivariate convex order under nonzero radial tail envelopes: upper bounds but no least one
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859330](https://doi.org/10.5281/zenodo.24859330)
+- [Multivariate convex order under nonzero radial tail envelopes - upper bounds but no least one.pdf](papers/multivariate-convex-order-under-nonzero-radial-tail-envelopes-upper-bounds-but-no-leas-0f33c810/v1.0/Multivariate%20convex%20order%20under%20nonzero%20radial%20tail%20envelopes%20-%20upper%20bounds%20but%20no%20least%20one.pdf)
+
+## The full low-temperature Gibbs information spectrum with a degenerate ground space
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859334](https://doi.org/10.5281/zenodo.24859334)
+- [The full low-temperature Gibbs information spectrum with a degenerate ground space.pdf](papers/the-full-low-temperature-gibbs-information-spectrum-with-a-degenerate-ground-space-b793f35b/v1.0/The%20full%20low-temperature%20Gibbs%20information%20spectrum%20with%20a%20degenerate%20ground%20space.pdf)
+
+## Fixed Gaussian gate norms cannot reproduce the local one-mode Bures metric under canonical purification
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859338](https://doi.org/10.5281/zenodo.24859338)
+- [Fixed Gaussian gate norms cannot reproduce the local one-mode Bures metric under canonical purification.pdf](papers/fixed-gaussian-gate-norms-cannot-reproduce-the-local-one-mode-bures-metric-under-canon-3b86a4b5/v1.0/Fixed%20Gaussian%20gate%20norms%20cannot%20reproduce%20the%20local%20one-mode%20Bures%20metric%20under%20canonical%20purification.pdf)
+
+## Exact photon allocation for Fourier bunching enhancement at fixed total photon number
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859342](https://doi.org/10.5281/zenodo.24859342)
+- [Exact photon allocation for Fourier bunching enhancement at fixed total photon number.pdf](papers/exact-photon-allocation-for-fourier-bunching-enhancement-at-fixed-total-photon-number-7268c1f7/v1.0/Exact%20photon%20allocation%20for%20Fourier%20bunching%20enhancement%20at%20fixed%20total%20photon%20number.pdf)
+
+## Arbitrarily weak on-site erasure destroys asymptotic Markovianity at sublinear block scales
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859344](https://doi.org/10.5281/zenodo.24859344)
+- [Arbitrarily weak on-site erasure destroys asymptotic Markovianity at sublinear block scales.pdf](papers/arbitrarily-weak-on-site-erasure-destroys-asymptotic-markovianity-at-sublinear-block-s-36b43000/v1.0/Arbitrarily%20weak%20on-site%20erasure%20destroys%20asymptotic%20Markovianity%20at%20sublinear%20block%20scales.pdf)
+
+## A signed weighted-walk proof of the descent continued fraction for 4321- and 4231-avoiding involutions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859346](https://doi.org/10.5281/zenodo.24859346)
+- [A signed weighted-walk proof of the descent continued fraction for 4321- and 4231-avoiding involutions.pdf](papers/a-signed-weighted-walk-proof-of-the-descent-continued-fraction-for-4321-and-4231-avoid-0dbeb580/v1.0/A%20signed%20weighted-walk%20proof%20of%20the%20descent%20continued%20fraction%20for%204321-%20and%204231-avoiding%20involutions.pdf)
+
+## Layer-order symmetry for 3412-avoiding involutions refined by two-cycles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859348](https://doi.org/10.5281/zenodo.24859348)
+- [Layer-order symmetry for 3412-avoiding involutions refined by two-cycles.pdf](papers/layer-order-symmetry-for-3412-avoiding-involutions-refined-by-two-cycles-18719ca3/v1.0/Layer-order%20symmetry%20for%203412-avoiding%20involutions%20refined%20by%20two-cycles.pdf)
+
+## Serial versus parallel stack sorting: fixed priority and pattern avoidance in REGS Conjecture 6
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859352](https://doi.org/10.5281/zenodo.24859352)
+- [Serial versus parallel stack sorting - fixed priority and pattern avoidance in REGS Conjecture 6.pdf](papers/serial-versus-parallel-stack-sorting-fixed-priority-and-pattern-avoidance-in-regs-conj-b7d0985a/v1.0/Serial%20versus%20parallel%20stack%20sorting%20-%20fixed%20priority%20and%20pattern%20avoidance%20in%20REGS%20Conjecture%206.pdf)
+
+## An explicit linear improvement for Paley--Wiener point evaluation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24859356](https://doi.org/10.5281/zenodo.24859356)
+- [An explicit linear improvement for Paley--Wiener point evaluation.pdf](papers/an-explicit-linear-improvement-for-paley-wiener-point-evaluation-3b98e67d/v1.0/An%20explicit%20linear%20improvement%20for%20Paley--Wiener%20point%20evaluation.pdf)
