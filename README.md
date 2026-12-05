@@ -24541,3 +24541,451 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-04. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24848358](https://doi.org/10.5281/zenodo.24848358)
 - [Quantum communication through a balanced beam splitter with strictly Wigner-positive environments.pdf](papers/balanced-beam-splitter/v1.1/Quantum%20communication%20through%20a%20balanced%20beam%20splitter%20with%20strictly%20Wigner-positive%20environments.pdf)
+
+## Simultaneous lexicographic cooling increments occur only at one and three
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858569](https://doi.org/10.5281/zenodo.24858569)
+- [Simultaneous lexicographic cooling increments occur only at one and three.pdf](papers/simultaneous-lexicographic-cooling-increments-occur-only-at-one-and-three-9e8f4c41/v1.0/Simultaneous%20lexicographic%20cooling%20increments%20occur%20only%20at%20one%20and%20three.pdf)
+
+## A degree-three integer hole in the 123-avoiding Birkhoff polytope
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858571](https://doi.org/10.5281/zenodo.24858571)
+- [A degree-three integer hole in the 123-avoiding Birkhoff polytope.pdf](papers/a-degree-three-integer-hole-in-the-123-avoiding-birkhoff-polytope-ecea6317/v1.0/A%20degree-three%20integer%20hole%20in%20the%20123-avoiding%20Birkhoff%20polytope.pdf)
+
+## Recognizing contextual hypergraphs by incident edge pairs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858575](https://doi.org/10.5281/zenodo.24858575)
+- [Recognizing contextual hypergraphs by incident edge pairs.pdf](papers/recognizing-contextual-hypergraphs-by-incident-edge-pairs-10f13bbe/v1.0/Recognizing%20contextual%20hypergraphs%20by%20incident%20edge%20pairs.pdf)
+
+## An Eulerian limit for local Ehrhart polynomials at large lattice width
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858577](https://doi.org/10.5281/zenodo.24858577)
+- [An Eulerian limit for local Ehrhart polynomials at large lattice width.pdf](papers/an-eulerian-limit-for-local-ehrhart-polynomials-at-large-lattice-width-ab96f539/v1.0/An%20Eulerian%20limit%20for%20local%20Ehrhart%20polynomials%20at%20large%20lattice%20width.pdf)
+
+## Equal ordinary face vectors and different flag vectors for connected split matroid base polytopes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858579](https://doi.org/10.5281/zenodo.24858579)
+- [Equal ordinary face vectors and different flag vectors for connected split matroid base polytopes.pdf](papers/equal-ordinary-face-vectors-and-different-flag-vectors-for-connected-split-matroid-bas-b19b6625/v1.0/Equal%20ordinary%20face%20vectors%20and%20different%20flag%20vectors%20for%20connected%20split%20matroid%20base%20polytopes.pdf)
+
+## Counterexamples to the balanced-spider conjecture for the signless Laplacian to degree-ratio Sombor quotient
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858581](https://doi.org/10.5281/zenodo.24858581)
+- [Counterexamples to the balanced-spider conjecture for the signless Laplacian to degree-ratio Sombor quotient.pdf](papers/counterexamples-to-the-balanced-spider-conjecture-for-the-signless-laplacian-to-degree-d30df360/v1.0/Counterexamples%20to%20the%20balanced-spider%20conjecture%20for%20the%20signless%20Laplacian%20to%20degree-ratio%20Sombor%20quotient.pdf)
+
+## When do the generalized flip order and the facial weak order coincide on hypergraph polytopes?
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858588](https://doi.org/10.5281/zenodo.24858588)
+- [When do the generalized flip order and the facial weak order coincide on hypergraph polytopes.pdf](papers/when-do-the-generalized-flip-order-and-the-facial-weak-order-coincide-on-hypergraph-po-1193cf15/v1.0/When%20do%20the%20generalized%20flip%20order%20and%20the%20facial%20weak%20order%20coincide%20on%20hypergraph%20polytopes.pdf)
+
+## Ultra-log-concavity of Braun–Solus inhibition-diagram independence polynomials
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858590](https://doi.org/10.5281/zenodo.24858590)
+- [Ultra-log-concavity of Braun–Solus inhibition-diagram independence polynomials.pdf](papers/ultra-log-concavity-of-braunsolus-inhibition-diagram-independence-polynomials-c8c972f1/v1.0/Ultra-log-concavity%20of%20Braun%E2%80%93Solus%20inhibition-diagram%20independence%20polynomials.pdf)
+
+## Interval shuffle formulas with hereditary ordering only on participating hypergraphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858594](https://doi.org/10.5281/zenodo.24858594)
+- [Interval shuffle formulas with hereditary ordering only on participating hypergraphs.pdf](papers/interval-shuffle-formulas-with-hereditary-ordering-only-on-participating-hypergraphs-0ec672bf/v1.0/Interval%20shuffle%20formulas%20with%20hereditary%20ordering%20only%20on%20participating%20hypergraphs.pdf)
+
+## Constant vertex Seidel energy: integer closed-walk equations and their Galois rank
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858596](https://doi.org/10.5281/zenodo.24858596)
+- [Constant vertex Seidel energy - integer closed-walk equations and their Galois rank.pdf](papers/constant-vertex-seidel-energy-integer-closed-walk-equations-and-their-galois-rank-7de884de/v1.0/Constant%20vertex%20Seidel%20energy%20-%20integer%20closed-walk%20equations%20and%20their%20Galois%20rank.pdf)
+
+## Counting all TF-cousins of Mizzi&#x27;s claw graphs for odd parameters
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858598](https://doi.org/10.5281/zenodo.24858598)
+- [Counting all TF-cousins of Mizzi&#x27;s claw graphs for odd parameters.pdf](papers/counting-all-tf-cousins-of-mizzi-s-claw-graphs-for-odd-parameters-4a89666f/v1.0/Counting%20all%20TF-cousins%20of%20Mizzi%27s%20claw%20graphs%20for%20odd%20parameters.pdf)
+
+## A strict asymptotic gap between strong square saturation and semisaturation in the hypercube
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858602](https://doi.org/10.5281/zenodo.24858602)
+- [A strict asymptotic gap between strong square saturation and semisaturation in the hypercube.pdf](papers/a-strict-asymptotic-gap-between-strong-square-saturation-and-semisaturation-in-the-hyp-5e45ceea/v1.0/A%20strict%20asymptotic%20gap%20between%20strong%20square%20saturation%20and%20semisaturation%20in%20the%20hypercube.pdf)
+
+## A compatibility language for all labelled exact-five leaf roots of theta graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858606](https://doi.org/10.5281/zenodo.24858606)
+- [A compatibility language for all labelled exact-five leaf roots of theta graphs.pdf](papers/a-compatibility-language-for-all-labelled-exact-five-leaf-roots-of-theta-graphs-59cdf6ec/v1.0/A%20compatibility%20language%20for%20all%20labelled%20exact-five%20leaf%20roots%20of%20theta%20graphs.pdf)
+
+## Mutual-visibility coloring bounds for Cartesian products of complete graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858609](https://doi.org/10.5281/zenodo.24858609)
+- [Mutual-visibility coloring bounds for Cartesian products of complete graphs.pdf](papers/mutual-visibility-coloring-bounds-for-cartesian-products-of-complete-graphs-06829e9d/v1.0/Mutual-visibility%20coloring%20bounds%20for%20Cartesian%20products%20of%20complete%20graphs.pdf)
+
+## Minimum signing spectral radius of paired odd-cycle bouquets: all minimizers and a four-triangle obstruction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858614](https://doi.org/10.5281/zenodo.24858614)
+- [Minimum signing spectral radius of paired odd-cycle bouquets - all minimizers and a four-triangle obstruction.pdf](papers/minimum-signing-spectral-radius-of-paired-odd-cycle-bouquets-all-minimizers-and-a-four-0725ce73/v1.0/Minimum%20signing%20spectral%20radius%20of%20paired%20odd-cycle%20bouquets%20-%20all%20minimizers%20and%20a%20four-triangle%20obstruction.pdf)
+
+## An unbounded ratio of two-fold isomorphism class size to graph automorphism order
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858617](https://doi.org/10.5281/zenodo.24858617)
+- [An unbounded ratio of two-fold isomorphism class size to graph automorphism order.pdf](papers/an-unbounded-ratio-of-two-fold-isomorphism-class-size-to-graph-automorphism-order-56567b39/v1.0/An%20unbounded%20ratio%20of%20two-fold%20isomorphism%20class%20size%20to%20graph%20automorphism%20order.pdf)
+
+## One-point completion of Type II spherical sets and an obstruction to preserving two distances
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858619](https://doi.org/10.5281/zenodo.24858619)
+- [One-point completion of Type II spherical sets and an obstruction to preserving two distances.pdf](papers/one-point-completion-of-type-ii-spherical-sets-and-an-obstruction-to-preserving-two-di-d0c200c9/v1.0/One-point%20completion%20of%20Type%20II%20spherical%20sets%20and%20an%20obstruction%20to%20preserving%20two%20distances.pdf)
+
+## Approaching the worst-case centroid-aligned overlap requires at least as many convex bodies as dimensions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858624](https://doi.org/10.5281/zenodo.24858624)
+- [Approaching the worst-case centroid-aligned overlap requires at least as many convex bodies as dimensions.pdf](papers/approaching-the-worst-case-centroid-aligned-overlap-requires-at-least-as-many-convex-b-4589d5c1/v1.0/Approaching%20the%20worst-case%20centroid-aligned%20overlap%20requires%20at%20least%20as%20many%20convex%20bodies%20as%20dimensions.pdf)
+
+## A dimension-uniform simplex coefficient limit for the largest inner Euclidean ball n-distance
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858628](https://doi.org/10.5281/zenodo.24858628)
+- [A dimension-uniform simplex coefficient limit for the largest inner Euclidean ball n-distance.pdf](papers/a-dimension-uniform-simplex-coefficient-limit-for-the-largest-inner-euclidean-ball-n-d-8a5e59af/v1.0/A%20dimension-uniform%20simplex%20coefficient%20limit%20for%20the%20largest%20inner%20Euclidean%20ball%20n-distance.pdf)
+
+## Feldman&#x27;s offcenter core of convex bodies: exact formula and equality cases
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858631](https://doi.org/10.5281/zenodo.24858631)
+- [Feldman&#x27;s offcenter core of convex bodies - exact formula and equality cases.pdf](papers/feldman-s-offcenter-core-of-convex-bodies-exact-formula-and-equality-cases-4297f569/v1.0/Feldman%27s%20offcenter%20core%20of%20convex%20bodies%20-%20exact%20formula%20and%20equality%20cases.pdf)
+
+## Exponential Markov equivalence classes under reversed affine attachment
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858634](https://doi.org/10.5281/zenodo.24858634)
+- [Exponential Markov equivalence classes under reversed affine attachment.pdf](papers/exponential-markov-equivalence-classes-under-reversed-affine-attachment-1a1e6f89/v1.0/Exponential%20Markov%20equivalence%20classes%20under%20reversed%20affine%20attachment.pdf)
+
+## Why Trinh&#x27;s free immersion has a constant osculating determinant
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858637](https://doi.org/10.5281/zenodo.24858637)
+- [Why Trinh&#x27;s free immersion has a constant osculating determinant.pdf](papers/why-trinh-s-free-immersion-has-a-constant-osculating-determinant-5788ab34/v1.0/Why%20Trinh%27s%20free%20immersion%20has%20a%20constant%20osculating%20determinant.pdf)
+
+## Both Neumann-surplus bounds fail on complete metric graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858639](https://doi.org/10.5281/zenodo.24858639)
+- [Both Neumann-surplus bounds fail on complete metric graphs.pdf](papers/both-neumann-surplus-bounds-fail-on-complete-metric-graphs-805e4c9c/v1.0/Both%20Neumann-surplus%20bounds%20fail%20on%20complete%20metric%20graphs.pdf)
+
+## Nonnormal lattice hulls of Euclidean balls centred at lattice points
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858643](https://doi.org/10.5281/zenodo.24858643)
+- [Nonnormal lattice hulls of Euclidean balls centred at lattice points.pdf](papers/nonnormal-lattice-hulls-of-euclidean-balls-centred-at-lattice-points-62a354b3/v1.0/Nonnormal%20lattice%20hulls%20of%20Euclidean%20balls%20centred%20at%20lattice%20points.pdf)
+
+## Canonical ideal cuts characterize echelon-independent finite posets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858645](https://doi.org/10.5281/zenodo.24858645)
+- [Canonical ideal cuts characterize echelon-independent finite posets.pdf](papers/canonical-ideal-cuts-characterize-echelon-independent-finite-posets-4730c7bf/v1.0/Canonical%20ideal%20cuts%20characterize%20echelon-independent%20finite%20posets.pdf)
+
+## Largest prime components of random weak rectangulations: Gaussian giants and lattice extremes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858647](https://doi.org/10.5281/zenodo.24858647)
+- [Largest prime components of random weak rectangulations - Gaussian giants and lattice extremes.pdf](papers/largest-prime-components-of-random-weak-rectangulations-gaussian-giants-and-lattice-ex-324201a8/v1.0/Largest%20prime%20components%20of%20random%20weak%20rectangulations%20-%20Gaussian%20giants%20and%20lattice%20extremes.pdf)
+
+## Uninsertable lattice polytopes in dimension three: an integer lift for unbounded vertex counts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858649](https://doi.org/10.5281/zenodo.24858649)
+- [Uninsertable lattice polytopes in dimension three - an integer lift for unbounded vertex counts.pdf](papers/uninsertable-lattice-polytopes-in-dimension-three-an-integer-lift-for-unbounded-vertex-64b4cb85/v1.0/Uninsertable%20lattice%20polytopes%20in%20dimension%20three%20-%20an%20integer%20lift%20for%20unbounded%20vertex%20counts.pdf)
+
+## Second distinct extrema of connected-set counts in cacti: a quadratic candidate rule and closed formulas
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858657](https://doi.org/10.5281/zenodo.24858657)
+- [Second distinct extrema of connected-set counts in cacti - a quadratic candidate rule and closed formulas.pdf](papers/second-distinct-extrema-of-connected-set-counts-in-cacti-a-quadratic-candidate-rule-an-5539c04f/v1.0/Second%20distinct%20extrema%20of%20connected-set%20counts%20in%20cacti%20-%20a%20quadratic%20candidate%20rule%20and%20closed%20formulas.pdf)
+
+## A smaller universal upper bound on geodesic path counts in connected graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858661](https://doi.org/10.5281/zenodo.24858661)
+- [A smaller universal upper bound on geodesic path counts in connected graphs.pdf](papers/a-smaller-universal-upper-bound-on-geodesic-path-counts-in-connected-graphs-7c3961dc/v1.0/A%20smaller%20universal%20upper%20bound%20on%20geodesic%20path%20counts%20in%20connected%20graphs.pdf)
+
+## Positive Lin–Lu–Yau curvature and unbounded minimum degree in four-cube-free graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858663](https://doi.org/10.5281/zenodo.24858663)
+- [Positive Lin–Lu–Yau curvature and unbounded minimum degree in four-cube-free graphs.pdf](papers/positive-linluyau-curvature-and-unbounded-minimum-degree-in-four-cube-free-graphs-4b826865/v1.0/Positive%20Lin%E2%80%93Lu%E2%80%93Yau%20curvature%20and%20unbounded%20minimum%20degree%20in%20four-cube-free%20graphs.pdf)
+
+## Exact sign of the energy change under a signed edge flip
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858665](https://doi.org/10.5281/zenodo.24858665)
+- [Exact sign of the energy change under a signed edge flip.pdf](papers/exact-sign-of-the-energy-change-under-a-signed-edge-flip-13642bd3/v1.0/Exact%20sign%20of%20the%20energy%20change%20under%20a%20signed%20edge%20flip.pdf)
+
+## A Brouwer counterexample with no clique-neighborhood minimum cut
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858667](https://doi.org/10.5281/zenodo.24858667)
+- [A Brouwer counterexample with no clique-neighborhood minimum cut.pdf](papers/a-brouwer-counterexample-with-no-clique-neighborhood-minimum-cut-778978da/v1.0/A%20Brouwer%20counterexample%20with%20no%20clique-neighborhood%20minimum%20cut.pdf)
+
+## Odd-cycle balance without spectral symmetry in complete signed graphs: the smallest order
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858673](https://doi.org/10.5281/zenodo.24858673)
+- [Odd-cycle balance without spectral symmetry in complete signed graphs - the smallest order.pdf](papers/odd-cycle-balance-without-spectral-symmetry-in-complete-signed-graphs-the-smallest-ord-c07aaf78/v1.0/Odd-cycle%20balance%20without%20spectral%20symmetry%20in%20complete%20signed%20graphs%20-%20the%20smallest%20order.pdf)
+
+## A shared palette for equal ordinary and mutual-visibility chromatic numbers at diameter two
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858676](https://doi.org/10.5281/zenodo.24858676)
+- [A shared palette for equal ordinary and mutual-visibility chromatic numbers at diameter two.pdf](papers/a-shared-palette-for-equal-ordinary-and-mutual-visibility-chromatic-numbers-at-diamete-d376a178/v1.0/A%20shared%20palette%20for%20equal%20ordinary%20and%20mutual-visibility%20chromatic%20numbers%20at%20diameter%20two.pdf)
+
+## A finite block-cut compatibility criterion for exact six-leaf powers with complete multipartite blocks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858682](https://doi.org/10.5281/zenodo.24858682)
+- [A finite block-cut compatibility criterion for exact six-leaf powers with complete multipartite blocks.pdf](papers/a-finite-block-cut-compatibility-criterion-for-exact-six-leaf-powers-with-complete-mul-e79a7793/v1.0/A%20finite%20block-cut%20compatibility%20criterion%20for%20exact%20six-leaf%20powers%20with%20complete%20multipartite%20blocks.pdf)
+
+## Rainbow four-edge colorings of Klein-bottle honeycomb prisms: two face types and a glide obstruction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858686](https://doi.org/10.5281/zenodo.24858686)
+- [Rainbow four-edge colorings of Klein-bottle honeycomb prisms - two face types and a glide obstruction.pdf](papers/rainbow-four-edge-colorings-of-klein-bottle-honeycomb-prisms-two-face-types-and-a-glid-754772fd/v1.0/Rainbow%20four-edge%20colorings%20of%20Klein-bottle%20honeycomb%20prisms%20-%20two%20face%20types%20and%20a%20glide%20obstruction.pdf)
+
+## An induced-P5-free graph forcing at least five distinct eigenvalues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858688](https://doi.org/10.5281/zenodo.24858688)
+- [An induced-P5-free graph forcing at least five distinct eigenvalues.pdf](papers/an-induced-p5-free-graph-forcing-at-least-five-distinct-eigenvalues-75a4335c/v1.0/An%20induced-P5-free%20graph%20forcing%20at%20least%20five%20distinct%20eigenvalues.pdf)
+
+## Exact typical edit distances to two-fold symmetry in uniform random graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858695](https://doi.org/10.5281/zenodo.24858695)
+- [Exact typical edit distances to two-fold symmetry in uniform random graphs.pdf](papers/exact-typical-edit-distances-to-two-fold-symmetry-in-uniform-random-graphs-c7d4a426/v1.0/Exact%20typical%20edit%20distances%20to%20two-fold%20symmetry%20in%20uniform%20random%20graphs.pdf)
+
+## Extension rigidity of long additive codes at fixed defect
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858697](https://doi.org/10.5281/zenodo.24858697)
+- [Extension rigidity of long additive codes at fixed defect.pdf](papers/extension-rigidity-of-long-additive-codes-at-fixed-defect-bd82fd6f/v1.0/Extension%20rigidity%20of%20long%20additive%20codes%20at%20fixed%20defect.pdf)
+
+## The exact simplex constant for counting distinct affine lines
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858700](https://doi.org/10.5281/zenodo.24858700)
+- [The exact simplex constant for counting distinct affine lines.pdf](papers/the-exact-simplex-constant-for-counting-distinct-affine-lines-2f4a167c/v1.0/The%20exact%20simplex%20constant%20for%20counting%20distinct%20affine%20lines.pdf)
+
+## A simplex inequality for powers of distance products in metric spaces
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858703](https://doi.org/10.5281/zenodo.24858703)
+- [A simplex inequality for powers of distance products in metric spaces.pdf](papers/a-simplex-inequality-for-powers-of-distance-products-in-metric-spaces-8e96c495/v1.0/A%20simplex%20inequality%20for%20powers%20of%20distance%20products%20in%20metric%20spaces.pdf)
+
+## Lipschitz extension for the printed Alexandrov comparison: coefficients below one force intervals
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858709](https://doi.org/10.5281/zenodo.24858709)
+- [Lipschitz extension for the printed Alexandrov comparison - coefficients below one force intervals.pdf](papers/lipschitz-extension-for-the-printed-alexandrov-comparison-coefficients-below-one-force-4a25dffb/v1.0/Lipschitz%20extension%20for%20the%20printed%20Alexandrov%20comparison%20-%20coefficients%20below%20one%20force%20intervals.pdf)
+
+## A free immersion of the sphere times a circle into nine-dimensional Euclidean space
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858713](https://doi.org/10.5281/zenodo.24858713)
+- [A free immersion of the sphere times a circle into nine-dimensional Euclidean space.pdf](papers/a-free-immersion-of-the-sphere-times-a-circle-into-nine-dimensional-euclidean-space-aae152f5/v1.0/A%20free%20immersion%20of%20the%20sphere%20times%20a%20circle%20into%20nine-dimensional%20Euclidean%20space.pdf)
+
+## Connectivity at d+2 and d+3 vertices in the lattice-polytope graph
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858715](https://doi.org/10.5281/zenodo.24858715)
+- [Connectivity at d+2 and d+3 vertices in the lattice-polytope graph.pdf](papers/connectivity-at-d-2-and-d-3-vertices-in-the-lattice-polytope-graph-080e846e/v1.0/Connectivity%20at%20d%2B2%20and%20d%2B3%20vertices%20in%20the%20lattice-polytope%20graph.pdf)
+
+## Signed affine minors determine lattice-polytope move components in convex containers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858717](https://doi.org/10.5281/zenodo.24858717)
+- [Signed affine minors determine lattice-polytope move components in convex containers.pdf](papers/signed-affine-minors-determine-lattice-polytope-move-components-in-convex-containers-30249c80/v1.0/Signed%20affine%20minors%20determine%20lattice-polytope%20move%20components%20in%20convex%20containers.pdf)
+
+## Vanishing normalized and vertex expansion in lattice polytope move graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858723](https://doi.org/10.5281/zenodo.24858723)
+- [Vanishing normalized and vertex expansion in lattice polytope move graphs.pdf](papers/vanishing-normalized-and-vertex-expansion-in-lattice-polytope-move-graphs-a51e81ac/v1.0/Vanishing%20normalized%20and%20vertex%20expansion%20in%20lattice%20polytope%20move%20graphs.pdf)
+
+## Reconstructing finite distributive lattices from unpointed rowmotion multiplication tables
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858729](https://doi.org/10.5281/zenodo.24858729)
+- [Reconstructing finite distributive lattices from unpointed rowmotion multiplication tables.pdf](papers/reconstructing-finite-distributive-lattices-from-unpointed-rowmotion-multiplication-ta-4f38da90/v1.0/Reconstructing%20finite%20distributive%20lattices%20from%20unpointed%20rowmotion%20multiplication%20tables.pdf)
+
+## Connectivity of the elementary-move graph of real polytopes in a volume interval
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858731](https://doi.org/10.5281/zenodo.24858731)
+- [Connectivity of the elementary-move graph of real polytopes in a volume interval.pdf](papers/connectivity-of-the-elementary-move-graph-of-real-polytopes-in-a-volume-interval-5922c3b5/v1.0/Connectivity%20of%20the%20elementary-move%20graph%20of%20real%20polytopes%20in%20a%20volume%20interval.pdf)
+
+## Connected vertex set extrema at fixed simple cycle count or cycle rank: a bounded kernel construction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858733](https://doi.org/10.5281/zenodo.24858733)
+- [Connected vertex set extrema at fixed simple cycle count or cycle rank - a bounded kernel construction.pdf](papers/connected-vertex-set-extrema-at-fixed-simple-cycle-count-or-cycle-rank-a-bounded-kerne-2804b76d/v1.0/Connected%20vertex%20set%20extrema%20at%20fixed%20simple%20cycle%20count%20or%20cycle%20rank%20-%20a%20bounded%20kernel%20construction.pdf)
+
+## A three-vertex EL-labeling obstruction for generalized flip orders of right-filled hypergraphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858742](https://doi.org/10.5281/zenodo.24858742)
+- [A three-vertex EL-labeling obstruction for generalized flip orders of right-filled hypergraphs.pdf](papers/a-three-vertex-el-labeling-obstruction-for-generalized-flip-orders-of-right-filled-hyp-c66ed9ab/v1.0/A%20three-vertex%20EL-labeling%20obstruction%20for%20generalized%20flip%20orders%20of%20right-filled%20hypergraphs.pdf)
+
+## Hamiltonian path counts in semicomplete digraphs are exactly the positive integers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858750](https://doi.org/10.5281/zenodo.24858750)
+- [Hamiltonian path counts in semicomplete digraphs are exactly the positive integers.pdf](papers/hamiltonian-path-counts-in-semicomplete-digraphs-are-exactly-the-positive-integers-9d4c78c2/v1.0/Hamiltonian%20path%20counts%20in%20semicomplete%20digraphs%20are%20exactly%20the%20positive%20integers.pdf)
+
+## Exact edit distances, converse symmetry and Hamiltonian-path changes in ternary flip metagraphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858754](https://doi.org/10.5281/zenodo.24858754)
+- [Exact edit distances, converse symmetry and Hamiltonian-path changes in ternary flip metagraphs.pdf](papers/exact-edit-distances-converse-symmetry-and-hamiltonian-path-changes-in-ternary-flip-me-022ea509/v1.0/Exact%20edit%20distances%2C%20converse%20symmetry%20and%20Hamiltonian-path%20changes%20in%20ternary%20flip%20metagraphs.pdf)
+
+## Closed convex realizability of five-neuron codes on the four-facet complex of C4
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858756](https://doi.org/10.5281/zenodo.24858756)
+- [Closed convex realizability of five-neuron codes on the four-facet complex of C4.pdf](papers/closed-convex-realizability-of-five-neuron-codes-on-the-four-facet-complex-of-c4-3bada71e/v1.0/Closed%20convex%20realizability%20of%20five-neuron%20codes%20on%20the%20four-facet%20complex%20of%20C4.pdf)
+
+## The sharp order threshold of 14 for the common-neighborhood alternative on induced four-cycles in conference graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858760](https://doi.org/10.5281/zenodo.24858760)
+- [The sharp order threshold of 14 for the common-neighborhood alternative on induced four-cycles in conference graphs.pdf](papers/the-sharp-order-threshold-of-14-for-the-common-neighborhood-alternative-on-induced-fou-7040b4f1/v1.0/The%20sharp%20order%20threshold%20of%2014%20for%20the%20common-neighborhood%20alternative%20on%20induced%20four-cycles%20in%20conference%20graphs.pdf)
+
+## Classifying minimum non-singleton vertex cuts in elliptic quadric graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858764](https://doi.org/10.5281/zenodo.24858764)
+- [Classifying minimum non-singleton vertex cuts in elliptic quadric graphs.pdf](papers/classifying-minimum-non-singleton-vertex-cuts-in-elliptic-quadric-graphs-7546ada7/v1.0/Classifying%20minimum%20non-singleton%20vertex%20cuts%20in%20elliptic%20quadric%20graphs.pdf)
+
+## Consecutive-order growth of minimal fort counts above the cube root of three
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858766](https://doi.org/10.5281/zenodo.24858766)
+- [Consecutive-order growth of minimal fort counts above the cube root of three.pdf](papers/consecutive-order-growth-of-minimal-fort-counts-above-the-cube-root-of-three-5506e628/v1.0/Consecutive-order%20growth%20of%20minimal%20fort%20counts%20above%20the%20cube%20root%20of%20three.pdf)
+
+## The order of induced vertex saturation by fixed subcubes in hypercubes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858772](https://doi.org/10.5281/zenodo.24858772)
+- [The order of induced vertex saturation by fixed subcubes in hypercubes.pdf](papers/the-order-of-induced-vertex-saturation-by-fixed-subcubes-in-hypercubes-12df034b/v1.0/The%20order%20of%20induced%20vertex%20saturation%20by%20fixed%20subcubes%20in%20hypercubes.pdf)
+
+## A light-neighbor threshold of 17 for planar graphs of minimum degree at least three
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858776](https://doi.org/10.5281/zenodo.24858776)
+- [A light-neighbor threshold of 17 for planar graphs of minimum degree at least three.pdf](papers/a-light-neighbor-threshold-of-17-for-planar-graphs-of-minimum-degree-at-least-three-ca620bb0/v1.0/A%20light-neighbor%20threshold%20of%2017%20for%20planar%20graphs%20of%20minimum%20degree%20at%20least%20three.pdf)
+
+## Transitive graph realizations of marked two-fold automorphism groups: a finite criterion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858780](https://doi.org/10.5281/zenodo.24858780)
+- [Transitive graph realizations of marked two-fold automorphism groups - a finite criterion.pdf](papers/transitive-graph-realizations-of-marked-two-fold-automorphism-groups-a-finite-criterio-5401fda9/v1.0/Transitive%20graph%20realizations%20of%20marked%20two-fold%20automorphism%20groups%20-%20a%20finite%20criterion.pdf)
+
+## A cardinality-only bound on periodic tiling dimension for finite subsets of the integer line
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858785](https://doi.org/10.5281/zenodo.24858785)
+- [A cardinality-only bound on periodic tiling dimension for finite subsets of the integer line.pdf](papers/a-cardinality-only-bound-on-periodic-tiling-dimension-for-finite-subsets-of-the-intege-eeaebb47/v1.0/A%20cardinality-only%20bound%20on%20periodic%20tiling%20dimension%20for%20finite%20subsets%20of%20the%20integer%20line.pdf)
+
+## Smallest enclosing ball volume: dimension-dependent counterexamples and the sharp three-point simplex constant
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858788](https://doi.org/10.5281/zenodo.24858788)
+- [Smallest enclosing ball volume - dimension-dependent counterexamples and the sharp three-point simplex constant.pdf](papers/smallest-enclosing-ball-volume-dimension-dependent-counterexamples-and-the-sharp-three-c1c25907/v1.0/Smallest%20enclosing%20ball%20volume%20-%20dimension-dependent%20counterexamples%20and%20the%20sharp%20three-point%20simplex%20constant.pdf)
+
+## Euclidean minimum spanning tree distances are nonstandard from three arguments onward
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858792](https://doi.org/10.5281/zenodo.24858792)
+- [Euclidean minimum spanning tree distances are nonstandard from three arguments onward.pdf](papers/euclidean-minimum-spanning-tree-distances-are-nonstandard-from-three-arguments-onward-48cf9364/v1.0/Euclidean%20minimum%20spanning%20tree%20distances%20are%20nonstandard%20from%20three%20arguments%20onward.pdf)
+
+## Critical free immersions of torus products with the three-sphere and real projective three-space
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858796](https://doi.org/10.5281/zenodo.24858796)
+- [Critical free immersions of torus products with the three-sphere and real projective three-space.pdf](papers/critical-free-immersions-of-torus-products-with-the-three-sphere-and-real-projective-t-45e21762/v1.0/Critical%20free%20immersions%20of%20torus%20products%20with%20the%20three-sphere%20and%20real%20projective%20three-space.pdf)
+
+## The minimum number of centroid-preserving great sections of spherical convex bodies in dimensions three and four
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-05. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24858802](https://doi.org/10.5281/zenodo.24858802)
+- [The minimum number of centroid-preserving great sections of spherical convex bodies in dimensions three and four.pdf](papers/the-minimum-number-of-centroid-preserving-great-sections-of-spherical-convex-bodies-in-8ed5d4b8/v1.0/The%20minimum%20number%20of%20centroid-preserving%20great%20sections%20of%20spherical%20convex%20bodies%20in%20dimensions%20three%20and%20four.pdf)
