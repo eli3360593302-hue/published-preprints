@@ -29331,3 +29331,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24913994](https://doi.org/10.5281/zenodo.24913994)
 - [When a Rips complex is an exact good-cover nerve on its manifold.pdf](papers/n1206n3-r-exact-rips-nerve-dimension/v1.0/When%20a%20Rips%20complex%20is%20an%20exact%20good-cover%20nerve%20on%20its%20manifold.pdf)
+
+## Exact state-dependent thresholds for planar and conical Leggett tests
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24914061](https://doi.org/10.5281/zenodo.24914061)
+- [Exact state-dependent thresholds for planar and conical Leggett tests.pdf](papers/n1205b1-qm-leggett-geometry/v1.0/Exact%20state-dependent%20thresholds%20for%20planar%20and%20conical%20Leggett%20tests.pdf)
