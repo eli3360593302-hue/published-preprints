@@ -28505,3 +28505,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24911897](https://doi.org/10.5281/zenodo.24911897)
 - [Sharp leading NPA thresholds for toric codes and planar-grid games.pdf](papers/n1206n1-m-quantum-npa-thresholds/v1.0/Sharp%20leading%20NPA%20thresholds%20for%20toric%20codes%20and%20planar-grid%20games.pdf)
+
+## Exact spectral risk, acquisition time and grid bias for relaxing-qubit readout
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912082](https://doi.org/10.5281/zenodo.24912082)
+- [Exact spectral risk, acquisition time and grid bias for relaxing-qubit readout.pdf](papers/n1206b2-qo-finite-window-spectral-risk/v1.1/Exact%20spectral%20risk%2C%20acquisition%20time%20and%20grid%20bias%20for%20relaxing-qubit%20readout.pdf)
