@@ -28582,3 +28582,38 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24912256](https://doi.org/10.5281/zenodo.24912256)
 - [Rank-one perturbations and convolution norm attainment.pdf](papers/n1206n1-m-rank-one-norm-attainment/v1.0/Rank-one%20perturbations%20and%20convolution%20norm%20attainment.pdf)
+
+## Stationary limits of heavy-batch queues without abandonment
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912297](https://doi.org/10.5281/zenodo.24912297)
+- [Stationary limits of heavy-batch queues without abandonment.pdf](papers/n1206n3-p-batch-queue-zero-abandonment/v1.0/Stationary%20limits%20of%20heavy-batch%20queues%20without%20abandonment.pdf)
+
+## The exact critical criterion for independent-selector pair correlations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912299](https://doi.org/10.5281/zenodo.24912299)
+- [The exact critical criterion for independent-selector pair correlations.pdf](papers/n1206n3-p-critical-selector-ppc/v1.0/The%20exact%20critical%20criterion%20for%20independent-selector%20pair%20correlations.pdf)
+
+## Ultra-log-concavity of domination counts near the complete-graph limit
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912301](https://doi.org/10.5281/zenodo.24912301)
+- [Ultra-log-concavity of domination counts near the complete-graph limit.pdf](papers/n1206n3-p-dense-random-domination-ulc/v1.0/Ultra-log-concavity%20of%20domination%20counts%20near%20the%20complete-graph%20limit.pdf)
+
+## The joint critical law of domination and isolation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912303](https://doi.org/10.5281/zenodo.24912303)
+- [The joint critical law of domination and isolation.pdf](papers/n1206n3-p-domination-isolation-joint-gap/v1.0/The%20joint%20critical%20law%20of%20domination%20and%20isolation.pdf)
+
+## Convolution extremizers on unimodular groups and their sharp Euclidean tails
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912305](https://doi.org/10.5281/zenodo.24912305)
+- [Convolution extremizers on unimodular groups and their sharp Euclidean tails.pdf](papers/n1206n1-m-convolution-compactness-tails/v1.0/Convolution%20extremizers%20on%20unimodular%20groups%20and%20their%20sharp%20Euclidean%20tails.pdf)
