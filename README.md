@@ -28673,3 +28673,31 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24912707](https://doi.org/10.5281/zenodo.24912707)
 - [Complexity and limits of probability-preserving finite corrections to geometric sums.pdf](papers/n1206n1-m-geometric-finite-corrections/v1.0/Complexity%20and%20limits%20of%20probability-preserving%20finite%20corrections%20to%20geometric%20sums.pdf)
+
+## Continuous capture of an autonomous OU target: reset plateaux and an interior evasion optimum
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912768](https://doi.org/10.5281/zenodo.24912768)
+- [Continuous capture of an autonomous OU target - reset plateaux and an interior evasion optimum.pdf](papers/n1206n3-p-ou-target-capture-limits/v1.0/Continuous%20capture%20of%20an%20autonomous%20OU%20target%20-%20reset%20plateaux%20and%20an%20interior%20evasion%20optimum.pdf)
+
+## Ultra-log-concavity for domination in powers of paths and cycles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912772](https://doi.org/10.5281/zenodo.24912772)
+- [Ultra-log-concavity for domination in powers of paths and cycles.pdf](papers/n1206n3-p-path-cycle-domination-ulc/v1.0/Ultra-log-concavity%20for%20domination%20in%20powers%20of%20paths%20and%20cycles.pdf)
+
+## The graph boundary for attained parent-local entropic bicausal duality
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912774](https://doi.org/10.5281/zenodo.24912774)
+- [The graph boundary for attained parent-local entropic bicausal duality.pdf](papers/n1206n3-p-perfect-dag-entropic-dual/v1.0/The%20graph%20boundary%20for%20attained%20parent-local%20entropic%20bicausal%20duality.pdf)
+
+## Catalyst-free pure-state thermal conversion for arbitrary finite spectra
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912776](https://doi.org/10.5281/zenodo.24912776)
+- [Catalyst-free pure-state thermal conversion for arbitrary finite spectra.pdf](papers/n1206n3-r-general-pure-thermal-rate/v1.0/Catalyst-free%20pure-state%20thermal%20conversion%20for%20arbitrary%20finite%20spectra.pdf)
