@@ -28512,3 +28512,31 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24912082](https://doi.org/10.5281/zenodo.24912082)
 - [Exact spectral risk, acquisition time and grid bias for relaxing-qubit readout.pdf](papers/n1206b2-qo-finite-window-spectral-risk/v1.1/Exact%20spectral%20risk%2C%20acquisition%20time%20and%20grid%20bias%20for%20relaxing-qubit%20readout.pdf)
+
+## Exact Pólya order with repeated slow rates and no uniform fast gap
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912131](https://doi.org/10.5281/zenodo.24912131)
+- [Exact Pólya order with repeated slow rates and no uniform fast gap.pdf](papers/n1206n1-m-polya-joint-gap/v1.0/Exact%20P%C3%B3lya%20order%20with%20repeated%20slow%20rates%20and%20no%20uniform%20fast%20gap.pdf)
+
+## Sharp metric packing and general position in polynomially sparse random graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912135](https://doi.org/10.5281/zenodo.24912135)
+- [Sharp metric packing and general position in polynomially sparse random graphs.pdf](papers/n1206n2-p-random-graph-metric-packing/v1.0/Sharp%20metric%20packing%20and%20general%20position%20in%20polynomially%20sparse%20random%20graphs.pdf)
+
+## Two endpoint laws for the ultimate elephant-walk return
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912139](https://doi.org/10.5281/zenodo.24912139)
+- [Two endpoint laws for the ultimate elephant-walk return.pdf](papers/n1206n3-p-elephant-endpoint-last-return/v1.0/Two%20endpoint%20laws%20for%20the%20ultimate%20elephant-walk%20return.pdf)
+
+## A finite-time counterexample to the odd-power free-diffusion bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912141](https://doi.org/10.5281/zenodo.24912141)
+- [A finite-time counterexample to the odd-power free-diffusion bound.pdf](papers/n1206n3-p-odd-power-free-diffusion-counterexample/v1.0/A%20finite-time%20counterexample%20to%20the%20odd-power%20free-diffusion%20bound.pdf)
