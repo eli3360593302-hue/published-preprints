@@ -28617,3 +28617,31 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24912305](https://doi.org/10.5281/zenodo.24912305)
 - [Convolution extremizers on unimodular groups and their sharp Euclidean tails.pdf](papers/n1206n1-m-convolution-compactness-tails/v1.0/Convolution%20extremizers%20on%20unimodular%20groups%20and%20their%20sharp%20Euclidean%20tails.pdf)
+
+## Unit leading constants for two Boolean Lasserre rank families
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912378](https://doi.org/10.5281/zenodo.24912378)
+- [Unit leading constants for two Boolean Lasserre rank families.pdf](papers/n1206n1-m-boolean-lasserre-rank/v1.0/Unit%20leading%20constants%20for%20two%20Boolean%20Lasserre%20rank%20families.pdf)
+
+## Fixed population tails and the critical logarithmic correction in boundary catalytic branching
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912381](https://doi.org/10.5281/zenodo.24912381)
+- [Fixed population tails and the critical logarithmic correction in boundary catalytic branching.pdf](papers/n1206n3-p-critical-catalytic-counts-correction/v1.0/Fixed%20population%20tails%20and%20the%20critical%20logarithmic%20correction%20in%20boundary%20catalytic%20branching.pdf)
+
+## The sharp total-visit tail of a superdiffusive elephant walk
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912383](https://doi.org/10.5281/zenodo.24912383)
+- [The sharp total-visit tail of a superdiffusive elephant walk.pdf](papers/n1206n3-p-elephant-total-visit-tail/v1.0/The%20sharp%20total-visit%20tail%20of%20a%20superdiffusive%20elephant%20walk.pdf)
+
+## An effective common integer sequence for algebraic and metric pair correlations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912388](https://doi.org/10.5281/zenodo.24912388)
+- [An effective common integer sequence for algebraic and metric pair correlations.pdf](papers/n1206n3-p-explicit-algebraic-ppc/v1.0/An%20effective%20common%20integer%20sequence%20for%20algebraic%20and%20metric%20pair%20correlations.pdf)
