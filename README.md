@@ -30500,3 +30500,11 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24914971](https://doi.org/10.5281/zenodo.24914971)
 - [Full local facetness of parity GYNI.pdf](papers/n1206n3-q-gyni-even-facets/v1.0/Full%20local%20facetness%20of%20parity%20GYNI.pdf)
+
+## Unscaled contractions for balanced integer holographic inequalities on at most five regions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24941829](https://doi.org/10.5281/zenodo.24941829)
+- [Unscaled contractions for balanced integer holographic inequalities on at most five regions.pdf](papers/n1206n1-r-five-region-contractions/v1.0/Unscaled%20contractions%20for%20balanced%20integer%20holographic%20inequalities%20on%20at%20most%20five%20regions.pdf)
+- [hec5-certificates.zip](papers/n1206n1-r-five-region-contractions/v1.0/hec5-certificates.zip)
