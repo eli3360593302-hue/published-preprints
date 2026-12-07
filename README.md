@@ -28659,3 +28659,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24912468](https://doi.org/10.5281/zenodo.24912468)
 - [A sharp dimension-to-sample power in the rank-one sup-norm central limit theorem.pdf](papers/n1206n3-p-rank-one-clt-half-power/v1.0/A%20sharp%20dimension-to-sample%20power%20in%20the%20rank-one%20sup-norm%20central%20limit%20theorem.pdf)
+
+## A certified quartic counterexample to regular-grid lemniscate minimization
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912526](https://doi.org/10.5281/zenodo.24912526)
+- [A certified quartic counterexample to regular-grid lemniscate minimization.pdf](papers/n1206n1-m-quartic-grid-counterexample/v1.0/A%20certified%20quartic%20counterexample%20to%20regular-grid%20lemniscate%20minimization.pdf)
