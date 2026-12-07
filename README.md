@@ -28568,3 +28568,17 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24912208](https://doi.org/10.5281/zenodo.24912208)
 - [The sharp covariance gap of anisotropic band tori near connectivity.pdf](papers/n1206n2-p-torus-covariance-gap/v1.0/The%20sharp%20covariance%20gap%20of%20anisotropic%20band%20tori%20near%20connectivity.pdf)
+
+## Explicit Gaussian separation for the Laplace convolution kernel
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912254](https://doi.org/10.5281/zenodo.24912254)
+- [Explicit Gaussian separation for the Laplace convolution kernel.pdf](papers/n1206n1-m-gaussian-separation/v1.0/Explicit%20Gaussian%20separation%20for%20the%20Laplace%20convolution%20kernel.pdf)
+
+## Rank-one perturbations and convolution norm attainment
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912256](https://doi.org/10.5281/zenodo.24912256)
+- [Rank-one perturbations and convolution norm attainment.pdf](papers/n1206n1-m-rank-one-norm-attainment/v1.0/Rank-one%20perturbations%20and%20convolution%20norm%20attainment.pdf)
