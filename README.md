@@ -28701,3 +28701,24 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24912776](https://doi.org/10.5281/zenodo.24912776)
 - [Catalyst-free pure-state thermal conversion for arbitrary finite spectra.pdf](papers/n1206n3-r-general-pure-thermal-rate/v1.0/Catalyst-free%20pure-state%20thermal%20conversion%20for%20arbitrary%20finite%20spectra.pdf)
+
+## Bounded sparse dual attainment and finite-sweep certificates for entropic bicausal transport
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912928](https://doi.org/10.5281/zenodo.24912928)
+- [Bounded sparse dual attainment and finite-sweep certificates for entropic bicausal transport.pdf](papers/n1206n3-p-sparse-bicausal-gibbs-certificates/v1.0/Bounded%20sparse%20dual%20attainment%20and%20finite-sweep%20certificates%20for%20entropic%20bicausal%20transport.pdf)
+
+## Certified classical-feedback rates for phase sensing and qubit thermometry
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912933](https://doi.org/10.5281/zenodo.24912933)
+- [Certified classical-feedback rates for phase sensing and qubit thermometry.pdf](papers/n1206n3-r-classical-feedback-rates/v1.0/Certified%20classical-feedback%20rates%20for%20phase%20sensing%20and%20qubit%20thermometry.pdf)
+
+## Sharp connectivity in Horadam–Lucas cubes and Lucas p-cubes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912935](https://doi.org/10.5281/zenodo.24912935)
+- [Sharp connectivity in Horadam–Lucas cubes and Lucas p-cubes.pdf](papers/n1206n3-r-cyclic-cube-connectivity/v1.0/Sharp%20connectivity%20in%20Horadam%E2%80%93Lucas%20cubes%20and%20Lucas%20p-cubes.pdf)
