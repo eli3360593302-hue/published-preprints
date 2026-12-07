@@ -28449,3 +28449,17 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24909880](https://doi.org/10.5281/zenodo.24909880)
 - [Directional kernels and minimal witnesses for principal matrix-power defects.pdf](papers/n1206b3-as-compression-kernels/v1.0/Directional%20kernels%20and%20minimal%20witnesses%20for%20principal%20matrix-power%20defects.pdf)
+
+## All-history robustness at the side-length scale on periodic grids
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24911350](https://doi.org/10.5281/zenodo.24911350)
+- [All-history robustness at the side-length scale on periodic grids.pdf](papers/n1206n2-p-torus-adversarial-length-scale/v1.0/All-history%20robustness%20at%20the%20side-length%20scale%20on%20periodic%20grids.pdf)
+
+## A positive MMSE jump at the first loss of hypermatching recovery
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24911352](https://doi.org/10.5281/zenodo.24911352)
+- [A positive MMSE jump at the first loss of hypermatching recovery.pdf](papers/n1206n3-p-hypermatching-first-onset-jump/v1.0/A%20positive%20MMSE%20jump%20at%20the%20first%20loss%20of%20hypermatching%20recovery.pdf)
