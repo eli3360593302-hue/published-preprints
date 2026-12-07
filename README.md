@@ -29233,3 +29233,73 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24913781](https://doi.org/10.5281/zenodo.24913781)
 - [Conditional order and Poisson domination.pdf](papers/n1206n2-p-conditional-order-poisson/v1.0/Conditional%20order%20and%20Poisson%20domination.pdf)
+
+## Odd dispersion and the scope of dissipative quasiparticle entropy
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913864](https://doi.org/10.5281/zenodo.24913864)
+- [Odd dispersion and the scope of dissipative quasiparticle entropy.pdf](papers/n1206n2-r-boson-odd-dispersion/v1.0/Odd%20dispersion%20and%20the%20scope%20of%20dissipative%20quasiparticle%20entropy.pdf)
+
+## A real line-gap boundary index for nonnormal bosonic squeezing systems
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913872](https://doi.org/10.5281/zenodo.24913872)
+- [A real line-gap boundary index for nonnormal bosonic squeezing systems.pdf](papers/n1206n2-r-boson-real-line-boundary/v1.0/A%20real%20line-gap%20boundary%20index%20for%20nonnormal%20bosonic%20squeezing%20systems.pdf)
+
+## A direct all-order boundary-cancellation proof for discrete adiabatic walks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913874](https://doi.org/10.5281/zenodo.24913874)
+- [A direct all-order boundary-cancellation proof for discrete adiabatic walks.pdf](papers/n1206n2-r-discrete-all-order-cancellation/v1.0/A%20direct%20all-order%20boundary-cancellation%20proof%20for%20discrete%20adiabatic%20walks.pdf)
+
+## Energy tolerances from a Gibbs sampler’s native trajectory record
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913877](https://doi.org/10.5281/zenodo.24913877)
+- [Energy tolerances from a Gibbs sampler’s native trajectory record.pdf](papers/n1206n2-r-gibbs-record-energy/v1.0/Energy%20tolerances%20from%20a%20Gibbs%20sampler%E2%80%99s%20native%20trajectory%20record.pdf)
+
+## Heat-cumulant memory of a removed complex slow pair
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913879](https://doi.org/10.5281/zenodo.24913879)
+- [Heat-cumulant memory of a removed complex slow pair.pdf](papers/n1206n2-r-heat-complex-slow-pair/v1.0/Heat-cumulant%20memory%20of%20a%20removed%20complex%20slow%20pair.pdf)
+
+## Exact local squeezing precision for finite-energy hyperbolic grid probes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913883](https://doi.org/10.5281/zenodo.24913883)
+- [Exact local squeezing precision for finite-energy hyperbolic grid probes.pdf](papers/n1206n2-r-ihgc-squeeze-sensing/v1.0/Exact%20local%20squeezing%20precision%20for%20finite-energy%20hyperbolic%20grid%20probes.pdf)
+
+## The zero inverse-temperature endpoint of the LHPST walk
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913885](https://doi.org/10.5281/zenodo.24913885)
+- [The zero inverse-temperature endpoint of the LHPST walk.pdf](papers/n1206n2-r-lhpst-warm-endpoint/v1.0/The%20zero%20inverse-temperature%20endpoint%20of%20the%20LHPST%20walk.pdf)
+
+## Invariant structures at quantum Markov spectral boundaries
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913887](https://doi.org/10.5281/zenodo.24913887)
+- [Invariant structures at quantum Markov spectral boundaries.pdf](papers/n1206n2-r-markov-spectral-equality/v1.0/Invariant%20structures%20at%20quantum%20Markov%20spectral%20boundaries.pdf)
+
+## Finite principal deletion of the Hilbert matrix: norm and negative index
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913889](https://doi.org/10.5281/zenodo.24913889)
+- [Finite principal deletion of the Hilbert matrix - norm and negative index.pdf](papers/n1206n3-m-hilbert-principal-deletion-spectrum/v1.0/Finite%20principal%20deletion%20of%20the%20Hilbert%20matrix%20-%20norm%20and%20negative%20index.pdf)
+
+## Real averaged circulant curvature and its complex boundary
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913893](https://doi.org/10.5281/zenodo.24913893)
+- [Real averaged circulant curvature and its complex boundary.pdf](papers/n1206n3-m-real-circulant-average-curvature/v1.0/Real%20averaged%20circulant%20curvature%20and%20its%20complex%20boundary.pdf)
