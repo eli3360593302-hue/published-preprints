@@ -28540,3 +28540,31 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24912141](https://doi.org/10.5281/zenodo.24912141)
 - [A finite-time counterexample to the odd-power free-diffusion bound.pdf](papers/n1206n3-p-odd-power-free-diffusion-counterexample/v1.0/A%20finite-time%20counterexample%20to%20the%20odd-power%20free-diffusion%20bound.pdf)
+
+## The online minimum spanning-tree limit through finite controlled coalescence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912202](https://doi.org/10.5281/zenodo.24912202)
+- [The online minimum spanning-tree limit through finite controlled coalescence.pdf](papers/n1206n1-p-online-mst-limit/v1.0/The%20online%20minimum%20spanning-tree%20limit%20through%20finite%20controlled%20coalescence.pdf)
+
+## Sharp affinity regimes for entropy first-passage fluctuations in Markov rings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912204](https://doi.org/10.5281/zenodo.24912204)
+- [Sharp affinity regimes for entropy first-passage fluctuations in Markov rings.pdf](papers/n1206n2-p-ring-first-passage-envelopes/v1.0/Sharp%20affinity%20regimes%20for%20entropy%20first-passage%20fluctuations%20in%20Markov%20rings.pdf)
+
+## The complete conditional attractor of a nonreversible optimal strong stationary time
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912206](https://doi.org/10.5281/zenodo.24912206)
+- [The complete conditional attractor of a nonreversible optimal strong stationary time.pdf](papers/n1206n2-p-sst-spectral-attractor/v1.0/The%20complete%20conditional%20attractor%20of%20a%20nonreversible%20optimal%20strong%20stationary%20time.pdf)
+
+## The sharp covariance gap of anisotropic band tori near connectivity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912208](https://doi.org/10.5281/zenodo.24912208)
+- [The sharp covariance gap of anisotropic band tori near connectivity.pdf](papers/n1206n2-p-torus-covariance-gap/v1.0/The%20sharp%20covariance%20gap%20of%20anisotropic%20band%20tori%20near%20connectivity.pdf)
