@@ -28953,3 +28953,59 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24913287](https://doi.org/10.5281/zenodo.24913287)
 - [Which passive thermal channels admit completely free Kraus access.pdf](papers/n1206n1-q-passive-free-kraus/v1.0/Which%20passive%20thermal%20channels%20admit%20completely%20free%20Kraus%20access.pdf)
+
+## A parameter-uniform finite window for the exact Bessel Stein size factor
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913392](https://doi.org/10.5281/zenodo.24913392)
+- [A parameter-uniform finite window for the exact Bessel Stein size factor.pdf](papers/n1206n2-m-bessel-absolute-window/v1.0/A%20parameter-uniform%20finite%20window%20for%20the%20exact%20Bessel%20Stein%20size%20factor.pdf)
+
+## Uniform stability and the next local maximum for central cube sections
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913394](https://doi.org/10.5281/zenodo.24913394)
+- [Uniform stability and the next local maximum for central cube sections.pdf](papers/n1206n2-m-cube-stability-local-heights/v1.0/Uniform%20stability%20and%20the%20next%20local%20maximum%20for%20central%20cube%20sections.pdf)
+
+## A finite exact test for the skewness region of the Dirichlet family
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913398](https://doi.org/10.5281/zenodo.24913398)
+- [A finite exact test for the skewness region of the Dirichlet family.pdf](papers/n1206n2-m-dirichlet-skewness-region/v1.0/A%20finite%20exact%20test%20for%20the%20skewness%20region%20of%20the%20Dirichlet%20family.pdf)
+
+## Exponential leftover-chord tilting and a nonmonotone mean distance
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913402](https://doi.org/10.5281/zenodo.24913402)
+- [Exponential leftover-chord tilting and a nonmonotone mean distance.pdf](papers/n1206n2-m-exponential-chord-tilt/v1.0/Exponential%20leftover-chord%20tilting%20and%20a%20nonmonotone%20mean%20distance.pdf)
+
+## Large and consecutive critical sets of full multiset Latin squares
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913404](https://doi.org/10.5281/zenodo.24913404)
+- [Large and consecutive critical sets of full multiset Latin squares.pdf](papers/n1206n2-m-full-latin-critical-spectrum/v1.0/Large%20and%20consecutive%20critical%20sets%20of%20full%20multiset%20Latin%20squares.pdf)
+
+## The exact covariant curvature derivative of the Gaussian Fisher manifold
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913406](https://doi.org/10.5281/zenodo.24913406)
+- [The exact covariant curvature derivative of the Gaussian Fisher manifold.pdf](papers/n1206n2-m-gaussian-curvature-derivative/v1.0/The%20exact%20covariant%20curvature%20derivative%20of%20the%20Gaussian%20Fisher%20manifold.pdf)
+
+## Uniform heat-scale comparison and directional crossover for high-(p) ball projections
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913408](https://doi.org/10.5281/zenodo.24913408)
+- [Uniform heat-scale comparison and directional crossover for high-(p) ball projections.pdf](papers/n1206n2-m-high-p-heat-directional-crossover/v1.0/Uniform%20heat-scale%20comparison%20and%20directional%20crossover%20for%20high-%28p%29%20ball%20projections.pdf)
+
+## Sharp hyper-negative-binomial Stein factors and dense margin limits
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913412](https://doi.org/10.5281/zenodo.24913412)
+- [Sharp hyper-negative-binomial Stein factors and dense margin limits.pdf](papers/n1206n2-m-hnb-sharp-factors-dense-margins/v1.0/Sharp%20hyper-negative-binomial%20Stein%20factors%20and%20dense%20margin%20limits.pdf)
