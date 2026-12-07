@@ -30516,3 +30516,31 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 - [Zenodo version DOI: 10.5281/zenodo.24942069](https://doi.org/10.5281/zenodo.24942069)
 - [Exact query-order and output boundaries for promised qubit quantum switches.pdf](papers/n1206n2-q-promised-switch-boundaries/v1.0/Exact%20query-order%20and%20output%20boundaries%20for%20promised%20qubit%20quantum%20switches.pdf)
 - [quantum-switch-certificates.zip](papers/n1206n2-q-promised-switch-boundaries/v1.0/quantum-switch-certificates.zip)
+
+## Multiples in reduced harmonic denominators at indices at most the modulus
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956167](https://doi.org/10.5281/zenodo.24956167)
+- [Multiples in reduced harmonic denominators at indices at most the modulus.pdf](papers/portfolio-14/v1.0/Multiples%20in%20reduced%20harmonic%20denominators%20at%20indices%20at%20most%20the%20modulus.pdf)
+
+## Down-degree averages of rowmotion on path-defined Tamari lattices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956177](https://doi.org/10.5281/zenodo.24956177)
+- [Down-degree averages of rowmotion on path-defined Tamari lattices.pdf](papers/portfolio-10/v1.0/Down-degree%20averages%20of%20rowmotion%20on%20path-defined%20Tamari%20lattices.pdf)
+
+## Gaussian channels that never increase the real part of Wigner relative entropy
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956187](https://doi.org/10.5281/zenodo.24956187)
+- [Gaussian channels that never increase the real part of Wigner relative entropy.pdf](papers/portfolio-08/v1.0/Gaussian%20channels%20that%20never%20increase%20the%20real%20part%20of%20Wigner%20relative%20entropy.pdf)
+
+## A window-length threshold for mean frequencies of consecutive patterns in uniformly sampled avoiders
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956191](https://doi.org/10.5281/zenodo.24956191)
+- [A window-length threshold for mean frequencies of consecutive patterns in uniformly sampled avoiders.pdf](papers/hassler-kirgizov-popularity/v1.0/A%20window-length%20threshold%20for%20mean%20frequencies%20of%20consecutive%20patterns%20in%20uniformly%20sampled%20avoiders.pdf)
