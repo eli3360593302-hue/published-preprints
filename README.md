@@ -28666,3 +28666,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24912526](https://doi.org/10.5281/zenodo.24912526)
 - [A certified quartic counterexample to regular-grid lemniscate minimization.pdf](papers/n1206n1-m-quartic-grid-counterexample/v1.0/A%20certified%20quartic%20counterexample%20to%20regular-grid%20lemniscate%20minimization.pdf)
+
+## Complexity and limits of probability-preserving finite corrections to geometric sums
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912707](https://doi.org/10.5281/zenodo.24912707)
+- [Complexity and limits of probability-preserving finite corrections to geometric sums.pdf](papers/n1206n1-m-geometric-finite-corrections/v1.0/Complexity%20and%20limits%20of%20probability-preserving%20finite%20corrections%20to%20geometric%20sums.pdf)
