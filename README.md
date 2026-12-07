@@ -30614,3 +30614,80 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24956734](https://doi.org/10.5281/zenodo.24956734)
 - [All-order spectral contraction of common-conjugation channel averages from a unitary two-design.pdf](papers/portfolio-19/v1.0/All-order%20spectral%20contraction%20of%20common-conjugation%20channel%20averages%20from%20a%20unitary%20two-design.pdf)
+
+## The sharp Wigner–Rényi threshold for balanced beam-splitter states
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956875](https://doi.org/10.5281/zenodo.24956875)
+- [The sharp Wigner–Rényi threshold for balanced beam-splitter states.pdf](papers/balanced-renyi/v1.0/The%20sharp%20Wigner%E2%80%93R%C3%A9nyi%20threshold%20for%20balanced%20beam-splitter%20states.pdf)
+
+## Symmetric and coherent inputs can fail to minimize bosonic output entropy
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956878](https://doi.org/10.5281/zenodo.24956878)
+- [Symmetric and coherent inputs can fail to minimize bosonic output entropy.pdf](papers/bosonic-entropy-symmetry/v1.0/Symmetric%20and%20coherent%20inputs%20can%20fail%20to%20minimize%20bosonic%20output%20entropy.pdf)
+
+## When does one operator represent all joint probabilities of sequential Lüders projective measurements?
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956882](https://doi.org/10.5281/zenodo.24956882)
+- [When does one operator represent all joint probabilities of sequential Lüders projective measurements.pdf](papers/portfolio-07/v1.0/When%20does%20one%20operator%20represent%20all%20joint%20probabilities%20of%20sequential%20L%C3%BCders%20projective%20measurements.pdf)
+
+## Rényi-2 optimal purifications at the symmetric Werner endpoint and their stability
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956884](https://doi.org/10.5281/zenodo.24956884)
+- [Rényi-2 optimal purifications at the symmetric Werner endpoint and their stability.pdf](papers/portfolio-09/v1.0/R%C3%A9nyi-2%20optimal%20purifications%20at%20the%20symmetric%20Werner%20endpoint%20and%20their%20stability.pdf)
+
+## Estimating diffusion boundary separation when squared dimensionless drifts are close
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956886](https://doi.org/10.5281/zenodo.24956886)
+- [Estimating diffusion boundary separation when squared dimensionless drifts are close.pdf](papers/portfolio-16/v1.0/Estimating%20diffusion%20boundary%20separation%20when%20squared%20dimensionless%20drifts%20are%20close.pdf)
+
+## Wilf classes of weak ascent sequences avoiding pairs and triples of length-three patterns
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956888](https://doi.org/10.5281/zenodo.24956888)
+- [Wilf classes of weak ascent sequences avoiding pairs and triples of length-three patterns.pdf](papers/weak-ascent-wilf/v1.0/Wilf%20classes%20of%20weak%20ascent%20sequences%20avoiding%20pairs%20and%20triples%20of%20length-three%20patterns.pdf)
+
+## Real-power joint moments of disjoint principal Wishart minors
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956892](https://doi.org/10.5281/zenodo.24956892)
+- [Real-power joint moments of disjoint principal Wishart minors.pdf](papers/wishart-block-moments/v1.0/Real-power%20joint%20moments%20of%20disjoint%20principal%20Wishart%20minors.pdf)
+
+## Adjacency-cospectral mates of clique joins and their complements
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956894](https://doi.org/10.5281/zenodo.24956894)
+- [Adjacency-cospectral mates of clique joins and their complements.pdf](papers/portfolio-11/v1.0/Adjacency-cospectral%20mates%20of%20clique%20joins%20and%20their%20complements.pdf)
+
+## Cross Tamari canonical joins and vertex decomposability of moon-polyomino box complexes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956898](https://doi.org/10.5281/zenodo.24956898)
+- [Cross Tamari canonical joins and vertex decomposability of moon-polyomino box complexes.pdf](papers/portfolio-28/v1.0/Cross%20Tamari%20canonical%20joins%20and%20vertex%20decomposability%20of%20moon-polyomino%20box%20complexes.pdf)
+
+## Vertex-measurement transfer and exact transfer to face and arc-reversed vertex states in vertex–face quantum walks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956904](https://doi.org/10.5281/zenodo.24956904)
+- [Vertex-measurement transfer and exact transfer to face and arc-reversed vertex states in vertex–face quantum walks.pdf](papers/portfolio-34/v1.0/Vertex-measurement%20transfer%20and%20exact%20transfer%20to%20face%20and%20arc-reversed%20vertex%20states%20in%20vertex%E2%80%93face%20quantum%20walks.pdf)
+
+## Toeplitz states entangled across every eligible cut at each group count
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956908](https://doi.org/10.5281/zenodo.24956908)
+- [Toeplitz states entangled across every eligible cut at each group count.pdf](papers/toeplitz-all-cuts/v1.0/Toeplitz%20states%20entangled%20across%20every%20eligible%20cut%20at%20each%20group%20count.pdf)
