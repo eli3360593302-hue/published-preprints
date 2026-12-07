@@ -28491,3 +28491,17 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24911800](https://doi.org/10.5281/zenodo.24911800)
 - [Exact real fibres and crossing-sensitive Hausdorff stability of planar stiffness recovery.pdf](papers/n1206b3-as-geometric-slowness-stability/v1.1/Exact%20real%20fibres%20and%20crossing-sensitive%20Hausdorff%20stability%20of%20planar%20stiffness%20recovery.pdf)
+
+## Exact rational convergence powers in the Gaussian SOS upper hierarchy
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24911892](https://doi.org/10.5281/zenodo.24911892)
+- [Exact rational convergence powers in the Gaussian SOS upper hierarchy.pdf](papers/n1206n1-m-gaussian-sos-rational-rates/v1.0/Exact%20rational%20convergence%20powers%20in%20the%20Gaussian%20SOS%20upper%20hierarchy.pdf)
+
+## Sharp leading NPA thresholds for toric codes and planar-grid games
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24911897](https://doi.org/10.5281/zenodo.24911897)
+- [Sharp leading NPA thresholds for toric codes and planar-grid games.pdf](papers/n1206n1-m-quantum-npa-thresholds/v1.0/Sharp%20leading%20NPA%20thresholds%20for%20toric%20codes%20and%20planar-grid%20games.pdf)
