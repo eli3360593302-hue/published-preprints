@@ -28827,3 +28827,31 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24913079](https://doi.org/10.5281/zenodo.24913079)
 - [Two binary measurements can require a diffuse classical register beside a qubit.pdf](papers/n1206n1-q-hybrid-choi-diffuse-binary/v1.0/Two%20binary%20measurements%20can%20require%20a%20diffuse%20classical%20register%20beside%20a%20qubit.pdf)
+
+## Angle and altitude extremes in high-dimensional Poisson–Delaunay tessellations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913167](https://doi.org/10.5281/zenodo.24913167)
+- [Angle and altitude extremes in high-dimensional Poisson–Delaunay tessellations.pdf](papers/n1206n3-p-poisson-delaunay-shape-extremes/v1.0/Angle%20and%20altitude%20extremes%20in%20high-dimensional%20Poisson%E2%80%93Delaunay%20tessellations.pdf)
+
+## A two-contact Bayesian thermometry advantage over classical inter-query control
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913171](https://doi.org/10.5281/zenodo.24913171)
+- [A two-contact Bayesian thermometry advantage over classical inter-query control.pdf](papers/n1206n3-r-bayesian-two-contact-advantage/v1.0/A%20two-contact%20Bayesian%20thermometry%20advantage%20over%20classical%20inter-query%20control.pdf)
+
+## Locally finite degree and Gromov–Hausdorff gaps on complete manifolds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913175](https://doi.org/10.5281/zenodo.24913175)
+- [Locally finite degree and Gromov–Hausdorff gaps on complete manifolds.pdf](papers/n1206n3-r-complete-manifold-locally-finite-gh/v1.0/Locally%20finite%20degree%20and%20Gromov%E2%80%93Hausdorff%20gaps%20on%20complete%20manifolds.pdf)
+
+## Positive erasure costs in the zero-private-noise limit of a Gaussian recorder
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913179](https://doi.org/10.5281/zenodo.24913179)
+- [Positive erasure costs in the zero-private-noise limit of a Gaussian recorder.pdf](papers/n1206n3-r-reference-coupled-erasure-floor/v1.0/Positive%20erasure%20costs%20in%20the%20zero-private-noise%20limit%20of%20a%20Gaussian%20recorder.pdf)
