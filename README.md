@@ -30544,3 +30544,45 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24956191](https://doi.org/10.5281/zenodo.24956191)
 - [A window-length threshold for mean frequencies of consecutive patterns in uniformly sampled avoiders.pdf](papers/hassler-kirgizov-popularity/v1.0/A%20window-length%20threshold%20for%20mean%20frequencies%20of%20consecutive%20patterns%20in%20uniformly%20sampled%20avoiders.pdf)
+
+## An entanglement-breaking Pauli channel with a nonstabilizer output
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956552](https://doi.org/10.5281/zenodo.24956552)
+- [An entanglement-breaking Pauli channel with a nonstabilizer output.pdf](papers/pauli-entanglement-breaking-magic/v1.0/An%20entanglement-breaking%20Pauli%20channel%20with%20a%20nonstabilizer%20output.pdf)
+
+## Two binomial determinants for inversion sequences avoiding 100, 101 and 201
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956554](https://doi.org/10.5281/zenodo.24956554)
+- [Two binomial determinants for inversion sequences avoiding 100, 101 and 201.pdf](papers/class2106-determinants/v1.0/Two%20binomial%20determinants%20for%20inversion%20sequences%20avoiding%20100%2C%20101%20and%20201.pdf)
+
+## From Fishburn permutations to binary words and Motzkin paths
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956562](https://doi.org/10.5281/zenodo.24956562)
+- [From Fishburn permutations to binary words and Motzkin paths.pdf](papers/fishburn-bijections/v1.0/From%20Fishburn%20permutations%20to%20binary%20words%20and%20Motzkin%20paths.pdf)
+
+## Site recurrence and holding-operator design for homogeneous open quantum walks on the line
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956564](https://doi.org/10.5281/zenodo.24956564)
+- [Site recurrence and holding-operator design for homogeneous open quantum walks on the line.pdf](papers/open-walk-return-and-holding/v1.0/Site%20recurrence%20and%20holding-operator%20design%20for%20homogeneous%20open%20quantum%20walks%20on%20the%20line.pdf)
+
+## When output measurements decide quantum channel compatibility
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956568](https://doi.org/10.5281/zenodo.24956568)
+- [When output measurements decide quantum channel compatibility.pdf](papers/channel-compatibility-tests/v1.0/When%20output%20measurements%20decide%20quantum%20channel%20compatibility.pdf)
+
+## Four-setting minima for three-qubit UPB projectors and the Qian–Zhang witness
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956570](https://doi.org/10.5281/zenodo.24956570)
+- [Four-setting minima for three-qubit UPB projectors and the Qian–Zhang witness.pdf](papers/upb-product-settings/v1.0/Four-setting%20minima%20for%20three-qubit%20UPB%20projectors%20and%20the%20Qian%E2%80%93Zhang%20witness.pdf)
