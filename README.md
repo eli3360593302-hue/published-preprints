@@ -29128,3 +29128,108 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24913659](https://doi.org/10.5281/zenodo.24913659)
 - [Continuous photonic estimators on trees and efficient exact multiphoton block draws.pdf](papers/n1206n1-q-photonic-husimi-trees-blocks/v1.0/Continuous%20photonic%20estimators%20on%20trees%20and%20efficient%20exact%20multiphoton%20block%20draws.pdf)
+
+## Connected induced extensions with a prescribed Sudoku number and a controlled vertex budget
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913732](https://doi.org/10.5281/zenodo.24913732)
+- [Connected induced extensions with a prescribed Sudoku number and a controlled vertex budget.pdf](papers/n1206n2-m-connected-sudoku-extensions/v1.0/Connected%20induced%20extensions%20with%20a%20prescribed%20Sudoku%20number%20and%20a%20controlled%20vertex%20budget.pdf)
+
+## Exact tilted vertex-isoperimetric optimization on the hypercube
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913734](https://doi.org/10.5281/zenodo.24913734)
+- [Exact tilted vertex-isoperimetric optimization on the hypercube.pdf](papers/n1206n2-m-cube-critical-size-optimization/v1.0/Exact%20tilted%20vertex-isoperimetric%20optimization%20on%20the%20hypercube.pdf)
+
+## Signed column certificates for conditional hypergeometric negative-binomial approximation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913738](https://doi.org/10.5281/zenodo.24913738)
+- [Signed column certificates for conditional hypergeometric negative-binomial approximation.pdf](papers/n1206n2-m-hnb-signed-column-certificates/v1.0/Signed%20column%20certificates%20for%20conditional%20hypergeometric%20negative-binomial%20approximation.pdf)
+
+## A dimension-only inclusion threshold for volume and counterexamples for proper intrinsic volumes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913741](https://doi.org/10.5281/zenodo.24913741)
+- [A dimension-only inclusion threshold for volume and counterexamples for proper intrinsic volumes.pdf](papers/n1206n2-m-inclusion-volume-intrinsic-boundary/v1.0/A%20dimension-only%20inclusion%20threshold%20for%20volume%20and%20counterexamples%20for%20proper%20intrinsic%20volumes.pdf)
+
+## Exact counting and uniform sampling of equitable increasing decompositions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913743](https://doi.org/10.5281/zenodo.24913743)
+- [Exact counting and uniform sampling of equitable increasing decompositions.pdf](papers/n1206n2-m-increasing-root-exact-counts/v1.0/Exact%20counting%20and%20uniform%20sampling%20of%20equitable%20increasing%20decompositions.pdf)
+
+## Exact occupancy interpolation and stability for product-weighted Johnson operators
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913747](https://doi.org/10.5281/zenodo.24913747)
+- [Exact occupancy interpolation and stability for product-weighted Johnson operators.pdf](papers/n1206n2-m-johnson-occupancy-phase-diagram/v1.0/Exact%20occupancy%20interpolation%20and%20stability%20for%20product-weighted%20Johnson%20operators.pdf)
+
+## What maximal section perimeters fail to determine
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913751](https://doi.org/10.5281/zenodo.24913751)
+- [What maximal section perimeters fail to determine.pdf](papers/n1206n2-m-maximal-perimeter-nonuniqueness/v1.0/What%20maximal%20section%20perimeters%20fail%20to%20determine.pdf)
+
+## Moment-indistinguishable lattice fibers and separate height-transport costs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913753](https://doi.org/10.5281/zenodo.24913753)
+- [Moment-indistinguishable lattice fibers and separate height-transport costs.pdf](papers/n1206n2-m-moment-invisible-fiber-costs/v1.0/Moment-indistinguishable%20lattice%20fibers%20and%20separate%20height-transport%20costs.pdf)
+
+## Local affinity from the weighted Shannon deficit and the exact zero-lift class
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913755](https://doi.org/10.5281/zenodo.24913755)
+- [Local affinity from the weighted Shannon deficit and the exact zero-lift class.pdf](papers/n1206n2-m-shannon-channel-affinity/v1.0/Local%20affinity%20from%20the%20weighted%20Shannon%20deficit%20and%20the%20exact%20zero-lift%20class.pdf)
+
+## The sharp Ricci lower bound for arbitrary cubic cumulants
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913757](https://doi.org/10.5281/zenodo.24913757)
+- [The sharp Ricci lower bound for arbitrary cubic cumulants.pdf](papers/n1206n2-m-sharp-ricci-cubic-cumulants/v1.0/The%20sharp%20Ricci%20lower%20bound%20for%20arbitrary%20cubic%20cumulants.pdf)
+
+## Sixteen bond types for the small rhombicuboctahedron and the truncated cube
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913761](https://doi.org/10.5281/zenodo.24913761)
+- [Sixteen bond types for the small rhombicuboctahedron and the truncated cube.pdf](papers/n1206n2-m-sixteen-colour-assembly/v1.0/Sixteen%20bond%20types%20for%20the%20small%20rhombicuboctahedron%20and%20the%20truncated%20cube.pdf)
+
+## Subspace-restricted curves for weighted inertia gaps in graph squares
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913763](https://doi.org/10.5281/zenodo.24913763)
+- [Subspace-restricted curves for weighted inertia gaps in graph squares.pdf](papers/n1206n2-m-weighted-graph-square-separation/v1.0/Subspace-restricted%20curves%20for%20weighted%20inertia%20gaps%20in%20graph%20squares.pdf)
+
+## No universal crossing of active-Brownian first-passage anisotropy
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913765](https://doi.org/10.5281/zenodo.24913765)
+- [No universal crossing of active-Brownian first-passage anisotropy.pdf](papers/n1206n2-p-abp-no-universal-crossing/v1.0/No%20universal%20crossing%20of%20active-Brownian%20first-passage%20anisotropy.pdf)
+
+## Exponential clock rigidity for accelerated Brownian returns
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913771](https://doi.org/10.5281/zenodo.24913771)
+- [Exponential clock rigidity for accelerated Brownian returns.pdf](papers/n1206n2-p-accelerated-return-clock/v1.0/Exponential%20clock%20rigidity%20for%20accelerated%20Brownian%20returns.pdf)
+
+## Conditional order and Poisson domination
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913781](https://doi.org/10.5281/zenodo.24913781)
+- [Conditional order and Poisson domination.pdf](papers/n1206n2-p-conditional-order-poisson/v1.0/Conditional%20order%20and%20Poisson%20domination.pdf)
