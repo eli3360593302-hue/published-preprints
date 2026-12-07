@@ -28855,3 +28855,101 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24913179](https://doi.org/10.5281/zenodo.24913179)
 - [Positive erasure costs in the zero-private-noise limit of a Gaussian recorder.pdf](papers/n1206n3-r-reference-coupled-erasure-floor/v1.0/Positive%20erasure%20costs%20in%20the%20zero-private-noise%20limit%20of%20a%20Gaussian%20recorder.pdf)
+
+## Positive bounded-block bias is characterized by nonnegative Newton coefficients
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913254](https://doi.org/10.5281/zenodo.24913254)
+- [Positive bounded-block bias is characterized by nonnegative Newton coefficients.pdf](papers/n1206n1-m-positive-block-bias/v1.0/Positive%20bounded-block%20bias%20is%20characterized%20by%20nonnegative%20Newton%20coefficients.pdf)
+
+## Forest invasion and background instability in the spatial FGBA model
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913256](https://doi.org/10.5281/zenodo.24913256)
+- [Forest invasion and background instability in the spatial FGBA model.pdf](papers/n1206n1-p-fgba-spatial-stability/v1.0/Forest%20invasion%20and%20background%20instability%20in%20the%20spatial%20FGBA%20model.pdf)
+
+## The complete amplitude boundary for finite-time negativity freezing
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913258](https://doi.org/10.5281/zenodo.24913258)
+- [The complete amplitude boundary for finite-time negativity freezing.pdf](papers/n1206n1-p-gaussian-negativity-boundary/v1.0/The%20complete%20amplitude%20boundary%20for%20finite-time%20negativity%20freezing.pdf)
+
+## Adding edges can reduce a hypergraph characteristic-coefficient threshold
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913260](https://doi.org/10.5281/zenodo.24913260)
+- [Adding edges can reduce a hypergraph characteristic-coefficient threshold.pdf](papers/n1206n1-p-hypergraph-threshold-drop/v1.0/Adding%20edges%20can%20reduce%20a%20hypergraph%20characteristic-coefficient%20threshold.pdf)
+
+## Local information and unavoidable coding redundancy in named expanders
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913262](https://doi.org/10.5281/zenodo.24913262)
+- [Local information and unavoidable coding redundancy in named expanders.pdf](papers/n1206n1-p-named-expander-entropy/v1.0/Local%20information%20and%20unavoidable%20coding%20redundancy%20in%20named%20expanders.pdf)
+
+## Closure and exact preparation-game duality for finite quantum memory with infinite outputs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913264](https://doi.org/10.5281/zenodo.24913264)
+- [Closure and exact preparation-game duality for finite quantum memory with infinite outputs.pdf](papers/n1206n1-q-cv-memory-closure-games/v1.0/Closure%20and%20exact%20preparation-game%20duality%20for%20finite%20quantum%20memory%20with%20infinite%20outputs.pdf)
+
+## Effective construction and structure of negative reliability gadgets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913266](https://doi.org/10.5281/zenodo.24913266)
+- [Effective construction and structure of negative reliability gadgets.pdf](papers/n1206n1-q-effective-negative-reliability-roots/v1.0/Effective%20construction%20and%20structure%20of%20negative%20reliability%20gadgets.pdf)
+
+## Alphabet-uniform continuity at the axes of the fixed-source Ingleton boundary
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913268](https://doi.org/10.5281/zenodo.24913268)
+- [Alphabet-uniform continuity at the axes of the fixed-source Ingleton boundary.pdf](papers/n1206n1-q-ingleton-axis-continuity/v1.0/Alphabet-uniform%20continuity%20at%20the%20axes%20of%20the%20fixed-source%20Ingleton%20boundary.pdf)
+
+## When a quantum instrument retains all of its Kraus-branch information
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913271](https://doi.org/10.5281/zenodo.24913271)
+- [When a quantum instrument retains all of its Kraus-branch information.pdf](papers/n1206n1-q-instrument-orthogonal-refinement/v1.0/When%20a%20quantum%20instrument%20retains%20all%20of%20its%20Kraus-branch%20information.pdf)
+
+## Nearly maximal IQP sampling error after exact local marginals and global parity repair
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913275](https://doi.org/10.5281/zenodo.24913275)
+- [Nearly maximal IQP sampling error after exact local marginals and global parity repair.pdf](papers/n1206n1-q-iqp-hidden-boundary-parities/v1.0/Nearly%20maximal%20IQP%20sampling%20error%20after%20exact%20local%20marginals%20and%20global%20parity%20repair.pdf)
+
+## Exact work fluctuations and sharp bounds for multistroke thermal permutation networks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913279](https://doi.org/10.5281/zenodo.24913279)
+- [Exact work fluctuations and sharp bounds for multistroke thermal permutation networks.pdf](papers/n1206n1-q-multistroke-work-fluctuations/v1.0/Exact%20work%20fluctuations%20and%20sharp%20bounds%20for%20multistroke%20thermal%20permutation%20networks.pdf)
+
+## Sharp one-sided concentration for reversible chains and the failure of a cubic resolvent criterion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913282](https://doi.org/10.5281/zenodo.24913282)
+- [Sharp one-sided concentration for reversible chains and the failure of a cubic resolvent criterion.pdf](papers/n1206n1-q-one-sided-markov-moments/v1.0/Sharp%20one-sided%20concentration%20for%20reversible%20chains%20and%20the%20failure%20of%20a%20cubic%20resolvent%20criterion.pdf)
+
+## A fixed-prior failure of exact one-pass Gaussian posterior projection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913285](https://doi.org/10.5281/zenodo.24913285)
+- [A fixed-prior failure of exact one-pass Gaussian posterior projection.pdf](papers/n1206n1-q-online-bvm-fixed-prior/v1.0/A%20fixed-prior%20failure%20of%20exact%20one-pass%20Gaussian%20posterior%20projection.pdf)
+
+## Which passive thermal channels admit completely free Kraus access?
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913287](https://doi.org/10.5281/zenodo.24913287)
+- [Which passive thermal channels admit completely free Kraus access.pdf](papers/n1206n1-q-passive-free-kraus/v1.0/Which%20passive%20thermal%20channels%20admit%20completely%20free%20Kraus%20access.pdf)
