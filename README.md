@@ -29107,3 +29107,24 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24913560](https://doi.org/10.5281/zenodo.24913560)
 - [No positive Gaussian multiplier restores PF5 for the de Bruijn–Newman kernel.pdf](papers/n1206n1-m-gaussian-multiplier-pf-nogo/v1.0/No%20positive%20Gaussian%20multiplier%20restores%20PF5%20for%20the%20de%20Bruijn%E2%80%93Newman%20kernel.pdf)
+
+## Exact worst-case cost of simultaneous zero-cyclic equalisation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913653](https://doi.org/10.5281/zenodo.24913653)
+- [Exact worst-case cost of simultaneous zero-cyclic equalisation.pdf](papers/n1206n1-p-zero-cyclic-equalization/v1.0/Exact%20worst-case%20cost%20of%20simultaneous%20zero-cyclic%20equalisation.pdf)
+
+## Integrated reliability of connected random graphs across sparse-kernel and connectivity regimes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913655](https://doi.org/10.5281/zenodo.24913655)
+- [Integrated reliability of connected random graphs across sparse-kernel and connectivity regimes.pdf](papers/n1206n1-q-connected-random-graph-reliability/v1.0/Integrated%20reliability%20of%20connected%20random%20graphs%20across%20sparse-kernel%20and%20connectivity%20regimes.pdf)
+
+## Continuous photonic estimators on trees and efficient exact multiphoton block draws
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913659](https://doi.org/10.5281/zenodo.24913659)
+- [Continuous photonic estimators on trees and efficient exact multiphoton block draws.pdf](papers/n1206n1-q-photonic-husimi-trees-blocks/v1.0/Continuous%20photonic%20estimators%20on%20trees%20and%20efficient%20exact%20multiphoton%20block%20draws.pdf)
