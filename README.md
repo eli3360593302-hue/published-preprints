@@ -29303,3 +29303,31 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24913893](https://doi.org/10.5281/zenodo.24913893)
 - [Real averaged circulant curvature and its complex boundary.pdf](papers/n1206n3-m-real-circulant-average-curvature/v1.0/Real%20averaged%20circulant%20curvature%20and%20its%20complex%20boundary.pdf)
+
+## The exact erasure optimum for arbitrary seven-qubit encodings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913983](https://doi.org/10.5281/zenodo.24913983)
+- [The exact erasure optimum for arbitrary seven-qubit encodings.pdf](papers/n1206n3-q-seven-qubit-erasure-optimum/v1.0/The%20exact%20erasure%20optimum%20for%20arbitrary%20seven-qubit%20encodings.pdf)
+
+## Compact strict Rips shadows need not be locally connected
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913985](https://doi.org/10.5281/zenodo.24913985)
+- [Compact strict Rips shadows need not be locally connected.pdf](papers/n1206n3-r-compact-shadow-nonanr/v1.0/Compact%20strict%20Rips%20shadows%20need%20not%20be%20locally%20connected.pdf)
+
+## The unique target threshold for constant-generator qubit transport
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913988](https://doi.org/10.5281/zenodo.24913988)
+- [The unique target threshold for constant-generator qubit transport.pdf](papers/n1206n3-r-constant-qubit-switch/v1.0/The%20unique%20target%20threshold%20for%20constant-generator%20qubit%20transport.pdf)
+
+## When a Rips complex is an exact good-cover nerve on its manifold
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913994](https://doi.org/10.5281/zenodo.24913994)
+- [When a Rips complex is an exact good-cover nerve on its manifold.pdf](papers/n1206n3-r-exact-rips-nerve-dimension/v1.0/When%20a%20Rips%20complex%20is%20an%20exact%20good-cover%20nerve%20on%20its%20manifold.pdf)
