@@ -28722,3 +28722,108 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24912935](https://doi.org/10.5281/zenodo.24912935)
 - [Sharp connectivity in Horadam–Lucas cubes and Lucas p-cubes.pdf](papers/n1206n3-r-cyclic-cube-connectivity/v1.0/Sharp%20connectivity%20in%20Horadam%E2%80%93Lucas%20cubes%20and%20Lucas%20p-cubes.pdf)
+
+## A fixed compact set forcing a logarithmic SOS density loss
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913018](https://doi.org/10.5281/zenodo.24913018)
+- [A fixed compact set forcing a logarithmic SOS density loss.pdf](papers/n1206n1-m-nonconvex-sos-log-loss/v1.0/A%20fixed%20compact%20set%20forcing%20a%20logarithmic%20SOS%20density%20loss.pdf)
+
+## Rational matrices for numerical semigroups of multiplicity four
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913020](https://doi.org/10.5281/zenodo.24913020)
+- [Rational matrices for numerical semigroups of multiplicity four.pdf](papers/n1206n1-m-semigroup-multiplicity-four/v1.0/Rational%20matrices%20for%20numerical%20semigroups%20of%20multiplicity%20four.pdf)
+
+## Exact convolution norms and phase families for separated Fourier bands
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913023](https://doi.org/10.5281/zenodo.24913023)
+- [Exact convolution norms and phase families for separated Fourier bands.pdf](papers/n1206n1-m-separated-band-norms/v1.0/Exact%20convolution%20norms%20and%20phase%20families%20for%20separated%20Fourier%20bands.pdf)
+
+## Sharp quadratic rates for polynomial-square densities on compact matrix orbits
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913025](https://doi.org/10.5281/zenodo.24913025)
+- [Sharp quadratic rates for polynomial-square densities on compact matrix orbits.pdf](papers/n1206n1-m-sos-orbit-sharp-rates/v1.0/Sharp%20quadratic%20rates%20for%20polynomial-square%20densities%20on%20compact%20matrix%20orbits.pdf)
+
+## Resistance-sensitive concentration for posterior graph Laplacians
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913028](https://doi.org/10.5281/zenodo.24913028)
+- [Resistance-sensitive concentration for posterior graph Laplacians.pdf](papers/n1206n1-p-bayesian-laplacian/v1.0/Resistance-sensitive%20concentration%20for%20posterior%20graph%20Laplacians.pdf)
+
+## Identical measurement bases are optimal for symmetric qubits but can fail for qutrits
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913030](https://doi.org/10.5281/zenodo.24913030)
+- [Identical measurement bases are optimal for symmetric qubits but can fail for qutrits.pdf](papers/n1206n1-p-cc-discord-dimension/v1.0/Identical%20measurement%20bases%20are%20optimal%20for%20symmetric%20qubits%20but%20can%20fail%20for%20qutrits.pdf)
+
+## Changing states with constant genuine negativity and Bell violation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913032](https://doi.org/10.5281/zenodo.24913032)
+- [Changing states with constant genuine negativity and Bell violation.pdf](papers/n1206n1-p-collective-dephasing-invariants/v1.0/Changing%20states%20with%20constant%20genuine%20negativity%20and%20Bell%20violation.pdf)
+
+## Bounds and equality certificates for the cost of directed postman tours
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913039](https://doi.org/10.5281/zenodo.24913039)
+- [Bounds and equality certificates for the cost of directed postman tours.pdf](papers/n1206n1-p-directed-postman-cost/v1.0/Bounds%20and%20equality%20certificates%20for%20the%20cost%20of%20directed%20postman%20tours.pdf)
+
+## A uniformly distributed set can have a logarithmically sparse binary reciprocal
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913043](https://doi.org/10.5281/zenodo.24913043)
+- [A uniformly distributed set can have a logarithmically sparse binary reciprocal.pdf](papers/n1206n1-p-dyadic-uniform-reciprocal/v1.0/A%20uniformly%20distributed%20set%20can%20have%20a%20logarithmically%20sparse%20binary%20reciprocal.pdf)
+
+## Exact selection cost for two complete Poisson batches
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913048](https://doi.org/10.5281/zenodo.24913048)
+- [Exact selection cost for two complete Poisson batches.pdf](papers/n1206n1-p-two-batch-poisson/v1.0/Exact%20selection%20cost%20for%20two%20complete%20Poisson%20batches.pdf)
+
+## Machine eligibility can make two reservations arbitrarily costly
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913052](https://doi.org/10.5281/zenodo.24913052)
+- [Machine eligibility can make two reservations arbitrarily costly.pdf](papers/n1206n1-p-two-reservations/v1.0/Machine%20eligibility%20can%20make%20two%20reservations%20arbitrarily%20costly.pdf)
+
+## Cascade decay and invariant measures can separate in variable-length memory chains
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913059](https://doi.org/10.5281/zenodo.24913059)
+- [Cascade decay and invariant measures can separate in variable-length memory chains.pdf](papers/n1206n1-p-vlmc-cascade-boundaries/v1.0/Cascade%20decay%20and%20invariant%20measures%20can%20separate%20in%20variable-length%20memory%20chains.pdf)
+
+## Projective thresholds and general measurements for Werner–Leggett models
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913065](https://doi.org/10.5281/zenodo.24913065)
+- [Projective thresholds and general measurements for Werner–Leggett models.pdf](papers/n1206n1-p-werner-leggett-models/v1.0/Projective%20thresholds%20and%20general%20measurements%20for%20Werner%E2%80%93Leggett%20models.pdf)
+
+## A strict information-rate gap for bounded coherent memory in unflagged phase sensing
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913075](https://doi.org/10.5281/zenodo.24913075)
+- [A strict information-rate gap for bounded coherent memory in unflagged phase sensing.pdf](papers/n1206n1-q-bounded-coherent-memory/v1.0/A%20strict%20information-rate%20gap%20for%20bounded%20coherent%20memory%20in%20unflagged%20phase%20sensing.pdf)
+
+## Two binary measurements can require a diffuse classical register beside a qubit
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913079](https://doi.org/10.5281/zenodo.24913079)
+- [Two binary measurements can require a diffuse classical register beside a qubit.pdf](papers/n1206n1-q-hybrid-choi-diffuse-binary/v1.0/Two%20binary%20measurements%20can%20require%20a%20diffuse%20classical%20register%20beside%20a%20qubit.pdf)
