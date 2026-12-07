@@ -28484,3 +28484,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24911430](https://doi.org/10.5281/zenodo.24911430)
 - [A strict state-count gap for Markov oscillation efficiency.pdf](papers/n1206n2-p-oscillation-strict-gap/v1.0/A%20strict%20state-count%20gap%20for%20Markov%20oscillation%20efficiency.pdf)
+
+## Exact real fibres and crossing-sensitive Hausdorff stability of planar stiffness recovery
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24911800](https://doi.org/10.5281/zenodo.24911800)
+- [Exact real fibres and crossing-sensitive Hausdorff stability of planar stiffness recovery.pdf](papers/n1206b3-as-geometric-slowness-stability/v1.1/Exact%20real%20fibres%20and%20crossing-sensitive%20Hausdorff%20stability%20of%20planar%20stiffness%20recovery.pdf)
