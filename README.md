@@ -28645,3 +28645,17 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24912388](https://doi.org/10.5281/zenodo.24912388)
 - [An effective common integer sequence for algebraic and metric pair correlations.pdf](papers/n1206n3-p-explicit-algebraic-ppc/v1.0/An%20effective%20common%20integer%20sequence%20for%20algebraic%20and%20metric%20pair%20correlations.pdf)
+
+## Global distance cutoffs for beneficial resetting of Feller diffusion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912465](https://doi.org/10.5281/zenodo.24912465)
+- [Global distance cutoffs for beneficial resetting of Feller diffusion.pdf](papers/n1206n3-p-feller-distance-reset-cutoffs/v1.0/Global%20distance%20cutoffs%20for%20beneficial%20resetting%20of%20Feller%20diffusion.pdf)
+
+## A sharp dimension-to-sample power in the rank-one sup-norm central limit theorem
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24912468](https://doi.org/10.5281/zenodo.24912468)
+- [A sharp dimension-to-sample power in the rank-one sup-norm central limit theorem.pdf](papers/n1206n3-p-rank-one-clt-half-power/v1.0/A%20sharp%20dimension-to-sample%20power%20in%20the%20rank-one%20sup-norm%20central%20limit%20theorem.pdf)
