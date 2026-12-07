@@ -29009,3 +29009,101 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24913412](https://doi.org/10.5281/zenodo.24913412)
 - [Sharp hyper-negative-binomial Stein factors and dense margin limits.pdf](papers/n1206n2-m-hnb-sharp-factors-dense-margins/v1.0/Sharp%20hyper-negative-binomial%20Stein%20factors%20and%20dense%20margin%20limits.pdf)
+
+## Boundary clocks and synchronization in state-dependent Jackson limits
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913518](https://doi.org/10.5281/zenodo.24913518)
+- [Boundary clocks and synchronization in state-dependent Jackson limits.pdf](papers/n1206b3-ps-jackson-boundary-clock/v1.0/Boundary%20clocks%20and%20synchronization%20in%20state-dependent%20Jackson%20limits.pdf)
+
+## Conditional Bessel approximation: dependence costs and limits of fiber regularity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913520](https://doi.org/10.5281/zenodo.24913520)
+- [Conditional Bessel approximation - dependence costs and limits of fiber regularity.pdf](papers/n1206n1-m-conditional-bessel-certificates/v1.0/Conditional%20Bessel%20approximation%20-%20dependence%20costs%20and%20limits%20of%20fiber%20regularity.pdf)
+
+## Identical heavy-tailed rates can have opposite first-passage means
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913524](https://doi.org/10.5281/zenodo.24913524)
+- [Identical heavy-tailed rates can have opposite first-passage means.pdf](papers/n1206n3-p-marginal-tail-activity-clock/v1.0/Identical%20heavy-tailed%20rates%20can%20have%20opposite%20first-passage%20means.pdf)
+
+## Horadam–Lucas cubes as whole resonance graphs of simple subcubic surface graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913528](https://doi.org/10.5281/zenodo.24913528)
+- [Horadam–Lucas cubes as whole resonance graphs of simple subcubic surface graphs.pdf](papers/n1206n3-r-horadam-surface-resonance/v1.0/Horadam%E2%80%93Lucas%20cubes%20as%20whole%20resonance%20graphs%20of%20simple%20subcubic%20surface%20graphs.pdf)
+
+## Exact infimal-time certificates for finite Markov controls under rate-vector norms
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913530](https://doi.org/10.5281/zenodo.24913530)
+- [Exact infimal-time certificates for finite Markov controls under rate-vector norms.pdf](papers/n1206n3-r-individual-rate-minimum-time/v1.0/Exact%20infimal-time%20certificates%20for%20finite%20Markov%20controls%20under%20rate-vector%20norms.pdf)
+
+## Pair and triple interactions give distinct long-time magic plateaus
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913534](https://doi.org/10.5281/zenodo.24913534)
+- [Pair and triple interactions give distinct long-time magic plateaus.pdf](papers/n1206n3-r-lbit-magic-plateaus/v1.0/Pair%20and%20triple%20interactions%20give%20distinct%20long-time%20magic%20plateaus.pdf)
+
+## Extensive work locking in independent mixed inputs with bounded varying gaps
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913536](https://doi.org/10.5281/zenodo.24913536)
+- [Extensive work locking in independent mixed inputs with bounded varying gaps.pdf](papers/n1206n3-r-noniid-work-locking/v1.0/Extensive%20work%20locking%20in%20independent%20mixed%20inputs%20with%20bounded%20varying%20gaps.pdf)
+
+## Closed topology and the limits of reach-based distance comparisons
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913541](https://doi.org/10.5281/zenodo.24913541)
+- [Closed topology and the limits of reach-based distance comparisons.pdf](papers/n1206n3-r-topology-of-reach-comparisons/v1.0/Closed%20topology%20and%20the%20limits%20of%20reach-based%20distance%20comparisons.pdf)
+
+## Attainment and cutoff approximation of single-mode loss information
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913543](https://doi.org/10.5281/zenodo.24913543)
+- [Attainment and cutoff approximation of single-mode loss information.pdf](papers/n1206n3-r-untagged-loss-attainment/v1.0/Attainment%20and%20cutoff%20approximation%20of%20single-mode%20loss%20information.pdf)
+
+## Endpoint and coefficient positivity for terminating hypergeometric polynomials
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913547](https://doi.org/10.5281/zenodo.24913547)
+- [Endpoint and coefficient positivity for terminating hypergeometric polynomials.pdf](papers/n1206b2-cb-dencil-positivity/v1.0/Endpoint%20and%20coefficient%20positivity%20for%20terminating%20hypergeometric%20polynomials.pdf)
+
+## Terminal optima and finite-grid limits of Lindblad trajectory variance
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913551](https://doi.org/10.5281/zenodo.24913551)
+- [Terminal optima and finite-grid limits of Lindblad trajectory variance.pdf](papers/n1206b2-qo-terminal-trajectory-variance/v1.0/Terminal%20optima%20and%20finite-grid%20limits%20of%20Lindblad%20trajectory%20variance.pdf)
+
+## High-degree soft overlap for planted hypermatchings with arbitrary likelihood tails
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913555](https://doi.org/10.5281/zenodo.24913555)
+- [High-degree soft overlap for planted hypermatchings with arbitrary likelihood tails.pdf](papers/n1206b3-ps-hypermatching-mmse-tail/v1.0/High-degree%20soft%20overlap%20for%20planted%20hypermatchings%20with%20arbitrary%20likelihood%20tails.pdf)
+
+## Relative local smoothing for Bessel laws under finite-block changes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913557](https://doi.org/10.5281/zenodo.24913557)
+- [Relative local smoothing for Bessel laws under finite-block changes.pdf](papers/n1206n1-m-bessel-relative-local/v1.0/Relative%20local%20smoothing%20for%20Bessel%20laws%20under%20finite-block%20changes.pdf)
+
+## No positive Gaussian multiplier restores PF5 for the de Bruijn–Newman kernel
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24913560](https://doi.org/10.5281/zenodo.24913560)
+- [No positive Gaussian multiplier restores PF5 for the de Bruijn–Newman kernel.pdf](papers/n1206n1-m-gaussian-multiplier-pf-nogo/v1.0/No%20positive%20Gaussian%20multiplier%20restores%20PF5%20for%20the%20de%20Bruijn%E2%80%93Newman%20kernel.pdf)
