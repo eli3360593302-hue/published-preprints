@@ -30586,3 +30586,31 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24956570](https://doi.org/10.5281/zenodo.24956570)
 - [Four-setting minima for three-qubit UPB projectors and the Qian–Zhang witness.pdf](papers/upb-product-settings/v1.0/Four-setting%20minima%20for%20three-qubit%20UPB%20projectors%20and%20the%20Qian%E2%80%93Zhang%20witness.pdf)
+
+## Extreme rays of quartic trace inequalities for Hermitian matrices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956716](https://doi.org/10.5281/zenodo.24956716)
+- [Extreme rays of quartic trace inequalities for Hermitian matrices.pdf](papers/portfolio-15/v1.0/Extreme%20rays%20of%20quartic%20trace%20inequalities%20for%20Hermitian%20matrices.pdf)
+
+## The Husimi Rényi entropy excess fails to bound Wigner logarithmic negativity above order one half
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956721](https://doi.org/10.5281/zenodo.24956721)
+- [The Husimi Rényi entropy excess fails to bound Wigner logarithmic negativity above order one half.pdf](papers/portfolio-17/v1.0/The%20Husimi%20R%C3%A9nyi%20entropy%20excess%20fails%20to%20bound%20Wigner%20logarithmic%20negativity%20above%20order%20one%20half.pdf)
+
+## Entanglement after photon addition or subtraction on a second mode
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956726](https://doi.org/10.5281/zenodo.24956726)
+- [Entanglement after photon addition or subtraction on a second mode.pdf](papers/portfolio-18/v1.0/Entanglement%20after%20photon%20addition%20or%20subtraction%20on%20a%20second%20mode.pdf)
+
+## All-order spectral contraction of common-conjugation channel averages from a unitary two-design
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24956734](https://doi.org/10.5281/zenodo.24956734)
+- [All-order spectral contraction of common-conjugation channel averages from a unitary two-design.pdf](papers/portfolio-19/v1.0/All-order%20spectral%20contraction%20of%20common-conjugation%20channel%20averages%20from%20a%20unitary%20two-design.pdf)
