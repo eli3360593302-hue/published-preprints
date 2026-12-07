@@ -28463,3 +28463,24 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24911352](https://doi.org/10.5281/zenodo.24911352)
 - [A positive MMSE jump at the first loss of hypermatching recovery.pdf](papers/n1206n3-p-hypermatching-first-onset-jump/v1.0/A%20positive%20MMSE%20jump%20at%20the%20first%20loss%20of%20hypermatching%20recovery.pdf)
+
+## Sharp entropy growth for differences of iid log-concave integer variables
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24911424](https://doi.org/10.5281/zenodo.24911424)
+- [Sharp entropy growth for differences of iid log-concave integer variables.pdf](papers/n1206n1-m-discrete-difference-entropy/v1.0/Sharp%20entropy%20growth%20for%20differences%20of%20iid%20log-concave%20integer%20variables.pdf)
+
+## Cauchy fluctuations at the critical resetting exponent
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24911426](https://doi.org/10.5281/zenodo.24911426)
+- [Cauchy fluctuations at the critical resetting exponent.pdf](papers/n1206n2-p-critical-half-occupation/v1.0/Cauchy%20fluctuations%20at%20the%20critical%20resetting%20exponent.pdf)
+
+## A strict state-count gap for Markov oscillation efficiency
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24911430](https://doi.org/10.5281/zenodo.24911430)
+- [A strict state-count gap for Markov oscillation efficiency.pdf](papers/n1206n2-p-oscillation-strict-gap/v1.0/A%20strict%20state-count%20gap%20for%20Markov%20oscillation%20efficiency.pdf)
