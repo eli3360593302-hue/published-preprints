@@ -30508,3 +30508,11 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
 - [Zenodo version DOI: 10.5281/zenodo.24941829](https://doi.org/10.5281/zenodo.24941829)
 - [Unscaled contractions for balanced integer holographic inequalities on at most five regions.pdf](papers/n1206n1-r-five-region-contractions/v1.0/Unscaled%20contractions%20for%20balanced%20integer%20holographic%20inequalities%20on%20at%20most%20five%20regions.pdf)
 - [hec5-certificates.zip](papers/n1206n1-r-five-region-contractions/v1.0/hec5-certificates.zip)
+
+## Exact query-order and output boundaries for promised qubit quantum switches
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-07. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24942069](https://doi.org/10.5281/zenodo.24942069)
+- [Exact query-order and output boundaries for promised qubit quantum switches.pdf](papers/n1206n2-q-promised-switch-boundaries/v1.0/Exact%20query-order%20and%20output%20boundaries%20for%20promised%20qubit%20quantum%20switches.pdf)
+- [quantum-switch-certificates.zip](papers/n1206n2-q-promised-switch-boundaries/v1.0/quantum-switch-certificates.zip)
