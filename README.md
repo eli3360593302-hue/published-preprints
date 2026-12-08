@@ -31803,3 +31803,31 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24981460](https://doi.org/10.5281/zenodo.24981460)
 - [A certified speed above the linear value for a competition front.pdf](papers/certified-cauchy-front-at-d50/v1.0/A%20certified%20speed%20above%20the%20linear%20value%20for%20a%20competition%20front.pdf)
+
+## Quantitative separable gaps for two prepare-and-measure witnesses
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981710](https://doi.org/10.5281/zenodo.24981710)
+- [Quantitative separable gaps for two prepare-and-measure witnesses.pdf](papers/two-qubit-witness-separable-gaps/v1.0/Quantitative%20separable%20gaps%20for%20two%20prepare-and-measure%20witnesses.pdf)
+
+## A qutrit measurement with less maximal intrinsic randomness than a SIC
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981712](https://doi.org/10.5281/zenodo.24981712)
+- [A qutrit measurement with less maximal intrinsic randomness than a SIC.pdf](papers/qutrit-mic-sic-randomness-counterexample/v1.0/A%20qutrit%20measurement%20with%20less%20maximal%20intrinsic%20randomness%20than%20a%20SIC.pdf)
+
+## Weyl-covariant scissors paths through any cyclic Weyl SIC
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981718](https://doi.org/10.5281/zenodo.24981718)
+- [Weyl-covariant scissors paths through any cyclic Weyl SIC.pdf](papers/weyl-sic-scissors-paths/v1.0/Weyl-covariant%20scissors%20paths%20through%20any%20cyclic%20Weyl%20SIC.pdf)
+
+## Energy-constrained min-entropy certificates for infinite-dimensional messages
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981720](https://doi.org/10.5281/zenodo.24981720)
+- [Energy-constrained min-entropy certificates for infinite-dimensional messages.pdf](papers/infinite-dimensional-energy-entropy-certificate/v1.0/Energy-constrained%20min-entropy%20certificates%20for%20infinite-dimensional%20messages.pdf)
