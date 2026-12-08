@@ -31615,3 +31615,31 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24958959](https://doi.org/10.5281/zenodo.24958959)
 - [Two harmonic refinements and the missing lower endpoint in Sun’s Conjecture 5.7.pdf](papers/n1204-harmonic-endpoint-9791/v1.0/Two%20harmonic%20refinements%20and%20the%20missing%20lower%20endpoint%20in%20Sun%E2%80%99s%20Conjecture%205.7.pdf)
+
+## Canonical deletion and exact Schröder intervals
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24961831](https://doi.org/10.5281/zenodo.24961831)
+- [Canonical deletion and exact Schröder intervals.pdf](papers/c2-4566/v1.1/Canonical%20deletion%20and%20exact%20Schr%C3%B6der%20intervals.pdf)
+
+## Higher Hasse indices of Dyck, Motzkin and Schröder lattices
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24961901](https://doi.org/10.5281/zenodo.24961901)
+- [Higher Hasse indices of Dyck, Motzkin and Schröder lattices.pdf](papers/s6-i1230-28441/v1.1/Higher%20Hasse%20indices%20of%20Dyck%2C%20Motzkin%20and%20Schr%C3%B6der%20lattices.pdf)
+
+## Square-depth cascade bounds on a one-branch context tree
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24962017](https://doi.org/10.5281/zenodo.24962017)
+- [Square-depth cascade bounds on a one-branch context tree.pdf](papers/legacy-qdl31421-square-depth-cascades/v1.0/Square-depth%20cascade%20bounds%20on%20a%20one-branch%20context%20tree.pdf)
+
+## A logical gate obstruction for higher quadric tower codes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24962021](https://doi.org/10.5281/zenodo.24962021)
+- [A logical gate obstruction for higher quadric tower codes.pdf](papers/legacy-qdl27220-quadric-tower-gates/v1.0/A%20logical%20gate%20obstruction%20for%20higher%20quadric%20tower%20codes.pdf)
