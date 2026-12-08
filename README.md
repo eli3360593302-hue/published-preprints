@@ -31678,3 +31678,10 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-08. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24962761](https://doi.org/10.5281/zenodo.24962761)
 - [Regularity of distance profiles of conditioned trees and the Brownian continuum tree.pdf](papers/s6-b2-rp-27973/v1.1/Regularity%20of%20distance%20profiles%20of%20conditioned%20trees%20and%20the%20Brownian%20continuum%20tree.pdf)
+
+## Exponential leftover-chord tilting and a nonmonotone mean distance
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24962861](https://doi.org/10.5281/zenodo.24962861)
+- [Exponential leftover-chord tilting and a nonmonotone mean distance.pdf](papers/n1206n2-m-exponential-chord-tilt/v1.1/Exponential%20leftover-chord%20tilting%20and%20a%20nonmonotone%20mean%20distance.pdf)
