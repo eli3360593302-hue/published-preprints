@@ -31873,3 +31873,94 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24981837](https://doi.org/10.5281/zenodo.24981837)
 - [Four states are necessary and sufficient for a mixed two-qubit absolutely entangled set.pdf](papers/mixed-two-qubit-aes-cardinality/v1.0/Four%20states%20are%20necessary%20and%20sufficient%20for%20a%20mixed%20two-qubit%20absolutely%20entangled%20set.pdf)
+
+## Three separations for the conditional entropies of noisy projective measurements
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981940](https://doi.org/10.5281/zenodo.24981940)
+- [Three separations for the conditional entropies of noisy projective measurements.pdf](papers/noisy-pvm-entropy-separations/v1.0/Three%20separations%20for%20the%20conditional%20entropies%20of%20noisy%20projective%20measurements.pdf)
+
+## An explicit analytic spectrum of a defect-sector Majorana matrix
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981942](https://doi.org/10.5281/zenodo.24981942)
+- [An explicit analytic spectrum of a defect-sector Majorana matrix.pdf](papers/majorana-defect-spectrum-series/v1.0/An%20explicit%20analytic%20spectrum%20of%20a%20defect-sector%20Majorana%20matrix.pdf)
+
+## Local density bounds do not control inverse singular-value moments
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981948](https://doi.org/10.5281/zenodo.24981948)
+- [Local density bounds do not control inverse singular-value moments.pdf](papers/local-density-inverse-singular-moments/v1.0/Local%20density%20bounds%20do%20not%20control%20inverse%20singular-value%20moments.pdf)
+
+## Rank-one tensor recovery can require order times log order Gaussian measurements
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981952](https://doi.org/10.5281/zenodo.24981952)
+- [Rank-one tensor recovery can require order times log order Gaussian measurements.pdf](papers/tensor-order-log-recovery-lower-bound/v1.0/Rank-one%20tensor%20recovery%20can%20require%20order%20times%20log%20order%20Gaussian%20measurements.pdf)
+
+## When a finite resetting rate is optimal with noisy return
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981954](https://doi.org/10.5281/zenodo.24981954)
+- [When a finite resetting rate is optimal with noisy return.pdf](papers/noisy-return-finite-rate-attainment/v1.0/When%20a%20finite%20resetting%20rate%20is%20optimal%20with%20noisy%20return.pdf)
+
+## A column transfer for negative entries in alternating sign matrices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981958](https://doi.org/10.5281/zenodo.24981958)
+- [A column transfer for negative entries in alternating sign matrices.pdf](papers/asm-negative-column-profile-transfer/v1.0/A%20column%20transfer%20for%20negative%20entries%20in%20alternating%20sign%20matrices.pdf)
+
+## Uniform-matroid Chow coefficients as descent counts of permutations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981962](https://doi.org/10.5281/zenodo.24981962)
+- [Uniform-matroid Chow coefficients as descent counts of permutations.pdf](papers/uniform-matroid-chow-permutations/v1.0/Uniform-matroid%20Chow%20coefficients%20as%20descent%20counts%20of%20permutations.pdf)
+
+## A residue-queue count for parity-preserving pattern avoidance
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981967](https://doi.org/10.5281/zenodo.24981967)
+- [A residue-queue count for parity-preserving pattern avoidance.pdf](papers/parity-avoiding-permutations-frontier/v1.0/A%20residue-queue%20count%20for%20parity-preserving%20pattern%20avoidance.pdf)
+
+## Permutohedral face formulas for mixed cumulant derivatives
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981969](https://doi.org/10.5281/zenodo.24981969)
+- [Permutohedral face formulas for mixed cumulant derivatives.pdf](papers/marked-cumulant-block-derivatives/v1.0/Permutohedral%20face%20formulas%20for%20mixed%20cumulant%20derivatives.pdf)
+
+## Independent homodyne and adaptive readout of a distributed squeezed pair
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981974](https://doi.org/10.5281/zenodo.24981974)
+- [Independent homodyne and adaptive readout of a distributed squeezed pair.pdf](papers/tmss-tree-local-phase-readout/v1.0/Independent%20homodyne%20and%20adaptive%20readout%20of%20a%20distributed%20squeezed%20pair.pdf)
+
+## Quantum metrology with a time cost per sensing call
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981976](https://doi.org/10.5281/zenodo.24981976)
+- [Quantum metrology with a time cost per sensing call.pdf](papers/metrology-paid-control-cadence/v1.0/Quantum%20metrology%20with%20a%20time%20cost%20per%20sensing%20call.pdf)
+
+## A Bohr gap does not bound the cost of exact terminal error cancellation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981980](https://doi.org/10.5281/zenodo.24981980)
+- [A Bohr gap does not bound the cost of exact terminal error cancellation.pdf](papers/terminal-pec-bohr-gap-counterexample/v1.0/A%20Bohr%20gap%20does%20not%20bound%20the%20cost%20of%20exact%20terminal%20error%20cancellation.pdf)
+
+## The center and target purities of the shared open Ising chain
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981983](https://doi.org/10.5281/zenodo.24981983)
+- [The center and target purities of the shared open Ising chain.pdf](papers/shared-tfim-target-purity/v1.0/The%20center%20and%20target%20purities%20of%20the%20shared%20open%20Ising%20chain.pdf)
