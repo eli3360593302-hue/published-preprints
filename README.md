@@ -31699,3 +31699,51 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-08. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24962946](https://doi.org/10.5281/zenodo.24962946)
 - [Contents and chronology in bounded-displacement parking.pdf](papers/c2-3860/v1.1/Contents%20and%20chronology%20in%20bounded-displacement%20parking.pdf)
+
+## Condensed Moore–Schmidt as an isomorphism on all test objects
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767764](https://doi.org/10.5281/zenodo.24767764)
+- [Condensed Moore–Schmidt as an isomorphism on all test objects.pdf](papers/zenodo-24767763/record-24767764/Condensed%20Moore%E2%80%93Schmidt%20as%20an%20isomorphism%20on%20all%20test%20objects.pdf)
+- [Zenodo record](https://zenodo.org/records/24767764)
+
+## When the linear-programming flow has a Hurwitz Jacobian
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24767799](https://doi.org/10.5281/zenodo.24767799)
+- [When the linear-programming flow has a Hurwitz Jacobian.pdf](papers/zenodo-24767798/record-24767799/When%20the%20linear-programming%20flow%20has%20a%20Hurwitz%20Jacobian.pdf)
+- [Zenodo record](https://zenodo.org/records/24767799)
+
+## Robust finite-time stabilization without local virtual-subsystem factorization
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794338](https://doi.org/10.5281/zenodo.24794338)
+- [Robust finite-time stabilization without local virtual-subsystem factorization.pdf](papers/zenodo-24794337/record-24794338/Robust%20finite-time%20stabilization%20without%20local%20virtual-subsystem%20factorization.pdf)
+- [Zenodo record](https://zenodo.org/records/24794338)
+
+## The exact maximum discrepancy of binary de Bruijn cycles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794418](https://doi.org/10.5281/zenodo.24794418)
+- [The exact maximum discrepancy of binary de Bruijn cycles.pdf](papers/zenodo-24794417/record-24794418/The%20exact%20maximum%20discrepancy%20of%20binary%20de%20Bruijn%20cycles.pdf)
+- [Zenodo record](https://zenodo.org/records/24794418)
+
+## Sharp periods for sequences avoiding their letterwise involutes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794439](https://doi.org/10.5281/zenodo.24794439)
+- [Sharp periods for sequences avoiding their letterwise involutes.pdf](papers/zenodo-24794438/record-24794439/Sharp%20periods%20for%20sequences%20avoiding%20their%20letterwise%20involutes.pdf)
+- [Zenodo record](https://zenodo.org/records/24794439)
+
+## Vanishing Glauber gaps without sparse reconstruction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24794551](https://doi.org/10.5281/zenodo.24794551)
+- [Vanishing Glauber gaps without sparse reconstruction.pdf](papers/zenodo-24794550/record-24794551/Vanishing%20Glauber%20gaps%20without%20sparse%20reconstruction.pdf)
+- [Zenodo record](https://zenodo.org/records/24794551)
