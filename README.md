@@ -31789,3 +31789,17 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24981216](https://doi.org/10.5281/zenodo.24981216)
 - [An analytic randomness bound from the original Bell score deficit.pdf](papers/global-randomness-original-bell-deficit/v1.0/An%20analytic%20randomness%20bound%20from%20the%20original%20Bell%20score%20deficit.pdf)
+
+## The hexagonal lattice minimizes high-order Gaussian moments
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981457](https://doi.org/10.5281/zenodo.24981457)
+- [The hexagonal lattice minimizes high-order Gaussian moments.pdf](papers/hexagonal-high-order-gaussian-moments/v1.0/The%20hexagonal%20lattice%20minimizes%20high-order%20Gaussian%20moments.pdf)
+
+## A certified speed above the linear value for a competition front
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981460](https://doi.org/10.5281/zenodo.24981460)
+- [A certified speed above the linear value for a competition front.pdf](papers/certified-cauchy-front-at-d50/v1.0/A%20certified%20speed%20above%20the%20linear%20value%20for%20a%20competition%20front.pdf)
