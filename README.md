@@ -31643,3 +31643,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24962021](https://doi.org/10.5281/zenodo.24962021)
 - [A logical gate obstruction for higher quadric tower codes.pdf](papers/legacy-qdl27220-quadric-tower-gates/v1.0/A%20logical%20gate%20obstruction%20for%20higher%20quadric%20tower%20codes.pdf)
+
+## Exact finite-query Bayesian phase risk from spectral matrix measures
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24962237](https://doi.org/10.5281/zenodo.24962237)
+- [Exact finite-query Bayesian phase risk from spectral matrix measures.pdf](papers/legacy-qdl31318-spectral-bayesian-phase-risk/v1.0/Exact%20finite-query%20Bayesian%20phase%20risk%20from%20spectral%20matrix%20measures.pdf)
