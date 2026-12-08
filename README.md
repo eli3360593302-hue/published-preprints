@@ -31768,3 +31768,24 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24980997](https://doi.org/10.5281/zenodo.24980997)
 - [Quantum examples recover Boolean quadratics under biased product laws.pdf](papers/biased-quadratic-quantum-examples/v1.0/Quantum%20examples%20recover%20Boolean%20quadratics%20under%20biased%20product%20laws.pdf)
+
+## A quantum query bound for finite-label multiclass PAC learning
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981207](https://doi.org/10.5281/zenodo.24981207)
+- [A quantum query bound for finite-label multiclass PAC learning.pdf](papers/white-box-multiclass-pac/v1.0/A%20quantum%20query%20bound%20for%20finite-label%20multiclass%20PAC%20learning.pdf)
+
+## The randomness supremum with one projective Bell party
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981212](https://doi.org/10.5281/zenodo.24981212)
+- [The randomness supremum with one projective Bell party.pdf](papers/global-randomness-one-projective-party/v1.0/The%20randomness%20supremum%20with%20one%20projective%20Bell%20party.pdf)
+
+## An analytic randomness bound from the original Bell score deficit
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981216](https://doi.org/10.5281/zenodo.24981216)
+- [An analytic randomness bound from the original Bell score deficit.pdf](papers/global-randomness-original-bell-deficit/v1.0/An%20analytic%20randomness%20bound%20from%20the%20original%20Bell%20score%20deficit.pdf)
