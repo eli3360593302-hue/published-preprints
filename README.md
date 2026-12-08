@@ -31831,3 +31831,45 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24981720](https://doi.org/10.5281/zenodo.24981720)
 - [Energy-constrained min-entropy certificates for infinite-dimensional messages.pdf](papers/infinite-dimensional-energy-entropy-certificate/v1.0/Energy-constrained%20min-entropy%20certificates%20for%20infinite-dimensional%20messages.pdf)
+
+## Observable separation and pure-order rigidity for quantum-controlled processes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981815](https://doi.org/10.5281/zenodo.24981815)
+- [Observable separation and pure-order rigidity for quantum-controlled processes.pdf](papers/qc-niqc-purity-and-correlations/v1.0/Observable%20separation%20and%20pure-order%20rigidity%20for%20quantum-controlled%20processes.pdf)
+
+## Flat extreme measurements and the attainment of intrinsic randomness
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981820](https://doi.org/10.5281/zenodo.24981820)
+- [Flat extreme measurements and the attainment of intrinsic randomness.pdf](papers/flat-extremal-measurements/v1.0/Flat%20extreme%20measurements%20and%20the%20attainment%20of%20intrinsic%20randomness.pdf)
+
+## Loss thresholds for partially jointly measurable qubit measurements
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981824](https://doi.org/10.5281/zenodo.24981824)
+- [Loss thresholds for partially jointly measurable qubit measurements.pdf](papers/lossy-qubit-partial-jm-thresholds/v1.0/Loss%20thresholds%20for%20partially%20jointly%20measurable%20qubit%20measurements.pdf)
+
+## Equality encodings for codeword-stabilized Choi magic
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981828](https://doi.org/10.5281/zenodo.24981828)
+- [Equality encodings for codeword-stabilized Choi magic.pdf](papers/cws-choi-equality-encodings/v1.0/Equality%20encodings%20for%20codeword-stabilized%20Choi%20magic.pdf)
+
+## Boundary cancellation for product gates on codeword-stabilized codes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981834](https://doi.org/10.5281/zenodo.24981834)
+- [Boundary cancellation for product gates on codeword-stabilized codes.pdf](papers/cws-product-gate-boundary-cancellation/v1.0/Boundary%20cancellation%20for%20product%20gates%20on%20codeword-stabilized%20codes.pdf)
+
+## Four states are necessary and sufficient for a mixed two-qubit absolutely entangled set
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24981837](https://doi.org/10.5281/zenodo.24981837)
+- [Four states are necessary and sufficient for a mixed two-qubit absolutely entangled set.pdf](papers/mixed-two-qubit-aes-cardinality/v1.0/Four%20states%20are%20necessary%20and%20sufficient%20for%20a%20mixed%20two-qubit%20absolutely%20entangled%20set.pdf)
