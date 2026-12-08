@@ -31685,3 +31685,17 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-08. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24962861](https://doi.org/10.5281/zenodo.24962861)
 - [Exponential leftover-chord tilting and a nonmonotone mean distance.pdf](papers/n1206n2-m-exponential-chord-tilt/v1.1/Exponential%20leftover-chord%20tilting%20and%20a%20nonmonotone%20mean%20distance.pdf)
+
+## Uniform-neighbor cover times are maximal on complete bipartite unions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24962897](https://doi.org/10.5281/zenodo.24962897)
+- [Uniform-neighbor cover times are maximal on complete bipartite unions.pdf](papers/uniform-neighbor-cover-bipartite-extremality/v1.0/Uniform-neighbor%20cover%20times%20are%20maximal%20on%20complete%20bipartite%20unions.pdf)
+
+## Contents and chronology in bounded-displacement parking
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24962946](https://doi.org/10.5281/zenodo.24962946)
+- [Contents and chronology in bounded-displacement parking.pdf](papers/c2-3860/v1.1/Contents%20and%20chronology%20in%20bounded-displacement%20parking.pdf)
