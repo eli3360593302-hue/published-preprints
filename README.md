@@ -31747,3 +31747,24 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-03. License: cc-by-4.0.
 - [Zenodo version DOI: 10.5281/zenodo.24794551](https://doi.org/10.5281/zenodo.24794551)
 - [Vanishing Glauber gaps without sparse reconstruction.pdf](papers/zenodo-24794550/record-24794551/Vanishing%20Glauber%20gaps%20without%20sparse%20reconstruction.pdf)
 - [Zenodo record](https://zenodo.org/records/24794551)
+
+## Complex conjugation obstructs strict self-testing of a two-qubit channel
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24980991](https://doi.org/10.5281/zenodo.24980991)
+- [Complex conjugation obstructs strict self-testing of a two-qubit channel.pdf](papers/strict-channel-self-test-conjugation/v1.0/Complex%20conjugation%20obstructs%20strict%20self-testing%20of%20a%20two-qubit%20channel.pdf)
+
+## Selectable seeds and independent samples in classical PAC learning
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24980995](https://doi.org/10.5281/zenodo.24980995)
+- [Selectable seeds and independent samples in classical PAC learning.pdf](papers/selectable-seed-pac/v1.0/Selectable%20seeds%20and%20independent%20samples%20in%20classical%20PAC%20learning.pdf)
+
+## Quantum examples recover Boolean quadratics under biased product laws
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24980997](https://doi.org/10.5281/zenodo.24980997)
+- [Quantum examples recover Boolean quadratics under biased product laws.pdf](papers/biased-quadratic-quantum-examples/v1.0/Quantum%20examples%20recover%20Boolean%20quadratics%20under%20biased%20product%20laws.pdf)
