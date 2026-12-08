@@ -31608,3 +31608,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24959171](https://doi.org/10.5281/zenodo.24959171)
 - [Logarithmic operator Schmidt rank for approximating bipartite evolution in operator norm when the interaction has bounded spectral entangling strength.pdf](papers/single-log-operator-schmidt-rank/v1.0/Logarithmic%20operator%20Schmidt%20rank%20for%20approximating%20bipartite%20evolution%20in%20operator%20norm%20when%20the%20interaction%20has%20bounded%20spectral%20entangling%20strength.pdf)
+
+## Two harmonic refinements and the missing lower endpoint in Sun’s Conjecture 5.7
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24958959](https://doi.org/10.5281/zenodo.24958959)
+- [Two harmonic refinements and the missing lower endpoint in Sun’s Conjecture 5.7.pdf](papers/n1204-harmonic-endpoint-9791/v1.0/Two%20harmonic%20refinements%20and%20the%20missing%20lower%20endpoint%20in%20Sun%E2%80%99s%20Conjecture%205.7.pdf)
