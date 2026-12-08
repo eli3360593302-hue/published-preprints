@@ -31664,3 +31664,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24962521](https://doi.org/10.5281/zenodo.24962521)
 - [An unbounded genus-three Boussinesq wave at the prescribed Riemann phase.pdf](papers/legacy-qdl20740-boussinesq-prescribed-phase/v1.0/An%20unbounded%20genus-three%20Boussinesq%20wave%20at%20the%20prescribed%20Riemann%20phase.pdf)
+
+## The sharp chromatic zero-free disk at one for series–parallel graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24962608](https://doi.org/10.5281/zenodo.24962608)
+- [The sharp chromatic zero-free disk at one for series–parallel graphs.pdf](papers/series-parallel-punctured-chromatic-disk/v1.0/The%20sharp%20chromatic%20zero-free%20disk%20at%20one%20for%20series%E2%80%93parallel%20graphs.pdf)
