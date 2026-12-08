@@ -31650,3 +31650,17 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.24962237](https://doi.org/10.5281/zenodo.24962237)
 - [Exact finite-query Bayesian phase risk from spectral matrix measures.pdf](papers/legacy-qdl31318-spectral-bayesian-phase-risk/v1.0/Exact%20finite-query%20Bayesian%20phase%20risk%20from%20spectral%20matrix%20measures.pdf)
+
+## The complexity of Steiner general position
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24962515](https://doi.org/10.5281/zenodo.24962515)
+- [The complexity of Steiner general position.pdf](papers/legacy-qdl7122-steiner-general-position-complexity/v1.0/The%20complexity%20of%20Steiner%20general%20position.pdf)
+
+## An unbounded genus-three Boussinesq wave at the prescribed Riemann phase
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-08. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.24962521](https://doi.org/10.5281/zenodo.24962521)
+- [An unbounded genus-three Boussinesq wave at the prescribed Riemann phase.pdf](papers/legacy-qdl20740-boussinesq-prescribed-phase/v1.0/An%20unbounded%20genus-three%20Boussinesq%20wave%20at%20the%20prescribed%20Riemann%20phase.pdf)
