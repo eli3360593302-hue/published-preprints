@@ -48176,3 +48176,59 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25065334](https://doi.org/10.5281/zenodo.25065334)
 - [Quadratic confinement gives sharp inverse-square ground-state decay.pdf](papers/n1208p2-b07-quadratic-confinement-endpoint-decay/v1.0/Quadratic%20confinement%20gives%20sharp%20inverse-square%20ground-state%20decay.pdf)
+
+## The final 5-adic digit in four Apéry supercongruences
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065447](https://doi.org/10.5281/zenodo.25065447)
+- [The final 5-adic digit in four Apéry supercongruences.pdf](papers/portfolio-31/v1.1/The%20final%205-adic%20digit%20in%20four%20Ap%C3%A9ry%20supercongruences.pdf)
+
+## Weak ascent sequences with drops of at most one and two analytic sheets of an inversion-sequence series
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065450](https://doi.org/10.5281/zenodo.25065450)
+- [Weak ascent sequences with drops of at most one and two analytic sheets of an inversion-sequence series.pdf](papers/unit-drop-class1509/v1.1/Weak%20ascent%20sequences%20with%20drops%20of%20at%20most%20one%20and%20two%20analytic%20sheets%20of%20an%20inversion-sequence%20series.pdf)
+
+## Entanglement-breaking Pauli outputs and stabilizer marginals
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065451](https://doi.org/10.5281/zenodo.25065451)
+- [Entanglement-breaking Pauli outputs and stabilizer marginals.pdf](papers/pauli-entanglement-breaking-magic/v1.1/Entanglement-breaking%20Pauli%20outputs%20and%20stabilizer%20marginals.pdf)
+
+## Gaussian reversibility and negative heat derivatives of real Wigner entropy
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065454](https://doi.org/10.5281/zenodo.25065454)
+- [Gaussian reversibility and negative heat derivatives of real Wigner entropy.pdf](papers/portfolio-08/v1.1/Gaussian%20reversibility%20and%20negative%20heat%20derivatives%20of%20real%20Wigner%20entropy.pdf)
+
+## Cospectral graph constructions for joins and their complements
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065455](https://doi.org/10.5281/zenodo.25065455)
+- [Cospectral graph constructions for joins and their complements.pdf](papers/portfolio-11/v1.1/Cospectral%20graph%20constructions%20for%20joins%20and%20their%20complements.pdf)
+
+## Harmonic denominators and equality in the first divisibility index
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065456](https://doi.org/10.5281/zenodo.25065456)
+- [Harmonic denominators and equality in the first divisibility index.pdf](papers/portfolio-14/v1.1/Harmonic%20denominators%20and%20equality%20in%20the%20first%20divisibility%20index.pdf)
+
+## Husimi Rényi bounds on Wigner negativity: a weak multimode theorem and two obstruction families
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065460](https://doi.org/10.5281/zenodo.25065460)
+- [Husimi Rényi bounds on Wigner negativity - a weak multimode theorem and two obstruction families.pdf](papers/portfolio-17/v1.1/Husimi%20R%C3%A9nyi%20bounds%20on%20Wigner%20negativity%20-%20a%20weak%20multimode%20theorem%20and%20two%20obstruction%20families.pdf)
+
+## All-order channel contraction from exact and approximate unitary two-designs
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065463](https://doi.org/10.5281/zenodo.25065463)
+- [All-order channel contraction from exact and approximate unitary two-designs.pdf](papers/portfolio-19/v1.1/All-order%20channel%20contraction%20from%20exact%20and%20approximate%20unitary%20two-designs.pdf)
