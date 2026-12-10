@@ -48428,3 +48428,17 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25065906](https://doi.org/10.5281/zenodo.25065906)
 - [Exact parity-constrained formation of two isotropic thermal Cooper pairs.pdf](papers/n1208p2-b07-thermal-cooper-pair-formation/v1.0/Exact%20parity-constrained%20formation%20of%20two%20isotropic%20thermal%20Cooper%20pairs.pdf)
+
+## Dimension witnesses and perfect strategies in the Tavakoli multipartite game
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065878](https://doi.org/10.5281/zenodo.25065878)
+- [Dimension witnesses and perfect strategies in the Tavakoli multipartite game.pdf](papers/portfolio-20/v1.1/Dimension%20witnesses%20and%20perfect%20strategies%20in%20the%20Tavakoli%20multipartite%20game.pdf)
+
+## Haar optical channels: finite-energy two-way capacity, thermal separation and bounded spectral remainder
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065879](https://doi.org/10.5281/zenodo.25065879)
+- [Haar optical channels - finite-energy two-way capacity, thermal separation and bounded spectral remainder.pdf](papers/haar-loss-two-way-capacity/v1.1/Haar%20optical%20channels%20-%20finite-energy%20two-way%20capacity%2C%20thermal%20separation%20and%20bounded%20spectral%20remainder.pdf)
