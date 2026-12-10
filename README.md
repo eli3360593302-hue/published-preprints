@@ -48351,3 +48351,80 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25065625](https://doi.org/10.5281/zenodo.25065625)
 - [The exact first-order modulus of differentiable weak quasiconvexity.pdf](papers/n1207-p-33226-weak-quasiconvex-modulus/v1.0/The%20exact%20first-order%20modulus%20of%20differentiable%20weak%20quasiconvexity.pdf)
+
+## An anchored factorial sum for derangements without unsigned successions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065871](https://doi.org/10.5281/zenodo.25065871)
+- [An anchored factorial sum for derangements without unsigned successions.pdf](papers/n1204b6-ag-anchored-factorial-derangements/v1.0/An%20anchored%20factorial%20sum%20for%20derangements%20without%20unsigned%20successions.pdf)
+
+## No forbidden induced subgraph characterization of D4 in maximal triangle-free graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065877](https://doi.org/10.5281/zenodo.25065877)
+- [No forbidden induced subgraph characterization of D4 in maximal triangle-free graphs.pdf](papers/n1204b6-ag-d4-nonhereditary/v1.0/No%20forbidden%20induced%20subgraph%20characterization%20of%20D4%20in%20maximal%20triangle-free%20graphs.pdf)
+
+## Sharp drift tangent orders under low regularity in scalar control-affine systems
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065881](https://doi.org/10.5281/zenodo.25065881)
+- [Sharp drift tangent orders under low regularity in scalar control-affine systems.pdf](papers/n1204b6-drift-tangent-regularity/v1.0/Sharp%20drift%20tangent%20orders%20under%20low%20regularity%20in%20scalar%20control-affine%20systems.pdf)
+
+## Uniform stability of randomly slowed shrinkers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065883](https://doi.org/10.5281/zenodo.25065883)
+- [Uniform stability of randomly slowed shrinkers.pdf](papers/n1204b6-slowed-shrinker-uniform-stability/v1.0/Uniform%20stability%20of%20randomly%20slowed%20shrinkers.pdf)
+
+## Mixed Steklov Green expansions and the principal-branch corrector
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065885](https://doi.org/10.5281/zenodo.25065885)
+- [Mixed Steklov Green expansions and the principal-branch corrector.pdf](papers/n1205b1-bs-mixed-green/v1.0/Mixed%20Steklov%20Green%20expansions%20and%20the%20principal-branch%20corrector.pdf)
+
+## Retained displacement changes square-GKP decoding and cancellation cost
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065889](https://doi.org/10.5281/zenodo.25065889)
+- [Retained displacement changes square-GKP decoding and cancellation cost.pdf](papers/q2-6809/v1.0/Retained%20displacement%20changes%20square-GKP%20decoding%20and%20cancellation%20cost.pdf)
+
+## Minimum dimensions for sharp contraction modulus inequalities
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065893](https://doi.org/10.5281/zenodo.25065893)
+- [Minimum dimensions for sharp contraction modulus inequalities.pdf](papers/n1208p2-b07-sharp-modulus-minimum-dimension/v1.0/Minimum%20dimensions%20for%20sharp%20contraction%20modulus%20inequalities.pdf)
+
+## A small-dimensional channel pair with Rényi-additivity violations on both sides of one
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065895](https://doi.org/10.5281/zenodo.25065895)
+- [A small-dimensional channel pair with Rényi-additivity violations on both sides of one.pdf](papers/n1208p2-b07-small-dimension-two-sided-renyi-additivity/v1.0/A%20small-dimensional%20channel%20pair%20with%20R%C3%A9nyi-additivity%20violations%20on%20both%20sides%20of%20one.pdf)
+
+## Exact integer-grid volumes for spatial complete-graph drawings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065897](https://doi.org/10.5281/zenodo.25065897)
+- [Exact integer-grid volumes for spatial complete-graph drawings.pdf](papers/n1208p2-b07-spatial-clique-grid-volumes/v1.0/Exact%20integer-grid%20volumes%20for%20spatial%20complete-graph%20drawings.pdf)
+
+## The star uniquely minimises trace-normalised Laplacian entropy
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065900](https://doi.org/10.5281/zenodo.25065900)
+- [The star uniquely minimises trace-normalised Laplacian entropy.pdf](papers/n1208p2-b07-star-laplacian-entropy-minimum/v1.0/The%20star%20uniquely%20minimises%20trace-normalised%20Laplacian%20entropy.pdf)
+
+## Exact parity-constrained formation of two isotropic thermal Cooper pairs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065906](https://doi.org/10.5281/zenodo.25065906)
+- [Exact parity-constrained formation of two isotropic thermal Cooper pairs.pdf](papers/n1208p2-b07-thermal-cooper-pair-formation/v1.0/Exact%20parity-constrained%20formation%20of%20two%20isotropic%20thermal%20Cooper%20pairs.pdf)
