@@ -50766,3 +50766,115 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25068364](https://doi.org/10.5281/zenodo.25068364)
 - [A smoothly embedded four-ball with open ball and boundary projections.pdf](papers/n1208p1-c211-q34946-smooth-ball-open-projection/v1.0/A%20smoothly%20embedded%20four-ball%20with%20open%20ball%20and%20boundary%20projections.pdf)
+
+## Local centered moments determine the early purity correction in reflection-supported ensembles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068456](https://doi.org/10.5281/zenodo.25068456)
+- [Local centered moments determine the early purity correction in reflection-supported ensembles.pdf](papers/n1207-p-33306-local-purity-cancellation/v1.0/Local%20centered%20moments%20determine%20the%20early%20purity%20correction%20in%20reflection-supported%20ensembles.pdf)
+
+## Forward-only fixed-duration queries attain dimension-free Heisenberg-time distinction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068464](https://doi.org/10.5281/zenodo.25068464)
+- [Forward-only fixed-duration queries attain dimension-free Heisenberg-time distinction.pdf](papers/n1207-p-33307-forward-fixed-duration/v1.0/Forward-only%20fixed-duration%20queries%20attain%20dimension-free%20Heisenberg-time%20distinction.pdf)
+
+## Cyclicity classes and local invariant factors of directed wheel graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068471](https://doi.org/10.5281/zenodo.25068471)
+- [Cyclicity classes and local invariant factors of directed wheel graphs.pdf](papers/n1207-p-33353-wheel-cyclicity/v1.0/Cyclicity%20classes%20and%20local%20invariant%20factors%20of%20directed%20wheel%20graphs.pdf)
+
+## Parity-dependent leading constants for late-growing permutations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068474](https://doi.org/10.5281/zenodo.25068474)
+- [Parity-dependent leading constants for late-growing permutations.pdf](papers/n1207-p-33372-late-growing-parity-constants/v1.0/Parity-dependent%20leading%20constants%20for%20late-growing%20permutations.pdf)
+
+## Seven gates and three layers are optimal for the six-qubit AME graph state
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068476](https://doi.org/10.5281/zenodo.25068476)
+- [Seven gates and three layers are optimal for the six-qubit AME graph state.pdf](papers/n1207-p-33374-ame6-gate-optimality/v1.0/Seven%20gates%20and%20three%20layers%20are%20optimal%20for%20the%20six-qubit%20AME%20graph%20state.pdf)
+
+## Support criteria for two-word gambler’s ruin in finite Markov chains
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068478](https://doi.org/10.5281/zenodo.25068478)
+- [Support criteria for two-word gambler’s ruin in finite Markov chains.pdf](papers/n1207-p-32427-word-ruin-support-criterion/v1.0/Support%20criteria%20for%20two-word%20gambler%E2%80%99s%20ruin%20in%20finite%20Markov%20chains.pdf)
+
+## Uniform single-interval measurement advantage at the centered weak-contrast boundary
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068480](https://doi.org/10.5281/zenodo.25068480)
+- [Uniform single-interval measurement advantage at the centered weak-contrast boundary.pdf](papers/n1207-s-4602-centered-weak-contrast/v1.0/Uniform%20single-interval%20measurement%20advantage%20at%20the%20centered%20weak-contrast%20boundary.pdf)
+
+## An exact parameter-set criterion for Hellinger and chi-square comparison of Poisson mixtures
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068482](https://doi.org/10.5281/zenodo.25068482)
+- [An exact parameter-set criterion for Hellinger and chi-square comparison of Poisson mixtures.pdf](papers/o386-b02-poisson-mixture-divergence/v1.0/An%20exact%20parameter-set%20criterion%20for%20Hellinger%20and%20chi-square%20comparison%20of%20Poisson%20mixtures.pdf)
+
+## Crossover and sparse limit in capped exponential Poisson designs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068492](https://doi.org/10.5281/zenodo.25068492)
+- [Crossover and sparse limit in capped exponential Poisson designs.pdf](papers/o386-b02-poisson-subsampling/v1.0/Crossover%20and%20sparse%20limit%20in%20capped%20exponential%20Poisson%20designs.pdf)
+
+## Gram-interface synthesis of every flattest multi-output deep linear minimum
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068494](https://doi.org/10.5281/zenodo.25068494)
+- [Gram-interface synthesis of every flattest multi-output deep linear minimum.pdf](papers/n1207-p-33315-all-flat-linear-minima/v1.0/Gram-interface%20synthesis%20of%20every%20flattest%20multi-output%20deep%20linear%20minimum.pdf)
+
+## Negative magnitude weights can violate fractional scaling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068498](https://doi.org/10.5281/zenodo.25068498)
+- [Negative magnitude weights can violate fractional scaling.pdf](papers/n1207-p-33323-fractional-scaling/v1.0/Negative%20magnitude%20weights%20can%20violate%20fractional%20scaling.pdf)
+
+## Exact nonperfect dual perturbations of AME tensors across dimensions and cuts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068500](https://doi.org/10.5281/zenodo.25068500)
+- [Exact nonperfect dual perturbations of AME tensors across dimensions and cuts.pdf](papers/n1207-p-33336-nonperfect-ame-approach/v1.0/Exact%20nonperfect%20dual%20perturbations%20of%20AME%20tensors%20across%20dimensions%20and%20cuts.pdf)
+
+## Zero-threshold resonances in the two-heavy-particle lattice Hamiltonian
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068505](https://doi.org/10.5281/zenodo.25068505)
+- [Zero-threshold resonances in the two-heavy-particle lattice Hamiltonian.pdf](papers/n1207-p-33349-low-dimensional-threshold/v1.0/Zero-threshold%20resonances%20in%20the%20two-heavy-particle%20lattice%20Hamiltonian.pdf)
+
+## Collective reset of the sequential Maxwell-refrigerator output tape
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068511](https://doi.org/10.5281/zenodo.25068511)
+- [Collective reset of the sequential Maxwell-refrigerator output tape.pdf](papers/n1207-p-33352-collective-reset-sequential/v1.0/Collective%20reset%20of%20the%20sequential%20Maxwell-refrigerator%20output%20tape.pdf)
+
+## Local magic geometry at eight ququint Clifford eigenrays
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068513](https://doi.org/10.5281/zenodo.25068513)
+- [Local magic geometry at eight ququint Clifford eigenrays.pdf](papers/n1208p2-b07-ququint-clifford-local-magic/v1.0/Local%20magic%20geometry%20at%20eight%20ququint%20Clifford%20eigenrays.pdf)
+
+## Pochhammer admissible shifts: the exact quartic interval and sharp even-degree radii
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068515](https://doi.org/10.5281/zenodo.25068515)
+- [Pochhammer admissible shifts - the exact quartic interval and sharp even-degree radii.pdf](papers/n1204b5-ser-pochhammer-even-radius/v1.0/Pochhammer%20admissible%20shifts%20-%20the%20exact%20quartic%20interval%20and%20sharp%20even-degree%20radii.pdf)
