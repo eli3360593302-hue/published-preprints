@@ -35422,3 +35422,360 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25028154](https://doi.org/10.5281/zenodo.25028154)
 - [Sharp projective degree and a local obstruction for simplex-monomial models.pdf](papers/s6-r2-original-12067/v1.1/Sharp%20projective%20degree%20and%20a%20local%20obstruction%20for%20simplex-monomial%20models.pdf)
+
+## Saddle periodic orbits characterize zero variance for complex Hénon maps at maximal entropy
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029134](https://doi.org/10.5281/zenodo.25029134)
+- [Saddle periodic orbits characterize zero variance for complex Hénon maps at maximal entropy.pdf](papers/n1204b6-dyn-henon-zero-variance/v1.0/Saddle%20periodic%20orbits%20characterize%20zero%20variance%20for%20complex%20H%C3%A9non%20maps%20at%20maximal%20entropy.pdf)
+
+## Irrational maximal density in two-dimensional binary hereditary shifts of finite type
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029136](https://doi.org/10.5281/zenodo.25029136)
+- [Irrational maximal density in two-dimensional binary hereditary shifts of finite type.pdf](papers/n1204b6-dyn-hereditary-irrational-density/v1.0/Irrational%20maximal%20density%20in%20two-dimensional%20binary%20hereditary%20shifts%20of%20finite%20type.pdf)
+
+## Dense diameter-mean equicontinuity in measure and hyperspace dynamics need not descend to the base
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029138](https://doi.org/10.5281/zenodo.25029138)
+- [Dense diameter-mean equicontinuity in measure and hyperspace dynamics need not descend to the base.pdf](papers/n1204b6-dyn-induced-mean-converses/v1.0/Dense%20diameter-mean%20equicontinuity%20in%20measure%20and%20hyperspace%20dynamics%20need%20not%20descend%20to%20the%20base.pdf)
+
+## Infinite-dimensional symbolic quotients with a relatively sofic denominator
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029140](https://doi.org/10.5281/zenodo.25029140)
+- [Infinite-dimensional symbolic quotients with a relatively sofic denominator.pdf](papers/n1204b6-dyn-infinite-dimension-relative-sofic/v1.0/Infinite-dimensional%20symbolic%20quotients%20with%20a%20relatively%20sofic%20denominator.pdf)
+
+## An injunctive but not surjunctive two-sided subshift on six symbols
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029142](https://doi.org/10.5281/zenodo.25029142)
+- [An injunctive but not surjunctive two-sided subshift on six symbols.pdf](papers/n1204b6-dyn-injunctive-nonsurjunctive-subshift/v1.0/An%20injunctive%20but%20not%20surjunctive%20two-sided%20subshift%20on%20six%20symbols.pdf)
+
+## A strongly mixing minimal subshift with bounded topological mean complexity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029144](https://doi.org/10.5281/zenodo.25029144)
+- [A strongly mixing minimal subshift with bounded topological mean complexity.pdf](papers/n1204b6-dyn-minimal-strong-mixing-mean-complexity/v1.0/A%20strongly%20mixing%20minimal%20subshift%20with%20bounded%20topological%20mean%20complexity.pdf)
+
+## Topologically mixing reversible cellular automata can have nontransitive reversible limits in the uniform Bernoulli metric
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029149](https://doi.org/10.5281/zenodo.25029149)
+- [Topologically mixing reversible cellular automata can have nontransitive reversible limits in the uniform Bernoulli metric.pdf](papers/n1204b6-dyn-mixing-ca-bernoulli-nonclosed/v1.0/Topologically%20mixing%20reversible%20cellular%20automata%20can%20have%20nontransitive%20reversible%20limits%20in%20the%20uniform%20Bernoulli%20metric.pdf)
+
+## A mixing modular lattice shift of finite type with no cellwise recoding
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029153](https://doi.org/10.5281/zenodo.25029153)
+- [A mixing modular lattice shift of finite type with no cellwise recoding.pdf](papers/n1204b6-dyn-mixing-modular-noncellwise/v1.0/A%20mixing%20modular%20lattice%20shift%20of%20finite%20type%20with%20no%20cellwise%20recoding.pdf)
+
+## Bernoulli convergence to zero is undecidable for monotone freezing cellular automata on finite posets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029155](https://doi.org/10.5281/zenodo.25029155)
+- [Bernoulli convergence to zero is undecidable for monotone freezing cellular automata on finite posets.pdf](papers/n1204b6-dyn-monotone-freezing-bernoulli/v1.0/Bernoulli%20convergence%20to%20zero%20is%20undecidable%20for%20monotone%20freezing%20cellular%20automata%20on%20finite%20posets.pdf)
+
+## Periodic collisions for exactly quadratic Boolean rules at every diameter
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029159](https://doi.org/10.5281/zenodo.25029159)
+- [Periodic collisions for exactly quadratic Boolean rules at every diameter.pdf](papers/n1204b6-dyn-no-quadratic-proper-lifting/v1.0/Periodic%20collisions%20for%20exactly%20quadratic%20Boolean%20rules%20at%20every%20diameter.pdf)
+
+## Nonsofic surjectivity sets of nonuniform cellular automata on the square lattice
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029163](https://doi.org/10.5281/zenodo.25029163)
+- [Nonsofic surjectivity sets of nonuniform cellular automata on the square lattice.pdf](papers/n1204b6-dyn-plane-nonsofic-surjectivity/v1.0/Nonsofic%20surjectivity%20sets%20of%20nonuniform%20cellular%20automata%20on%20the%20square%20lattice.pdf)
+
+## The right Welch index of reversible cellular automata is nowhere pointwise continuous on composite-size alphabets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029167](https://doi.org/10.5281/zenodo.25029167)
+- [The right Welch index of reversible cellular automata is nowhere pointwise continuous on composite-size alphabets.pdf](papers/n1204b6-dyn-pointwise-welch/v1.0/The%20right%20Welch%20index%20of%20reversible%20cellular%20automata%20is%20nowhere%20pointwise%20continuous%20on%20composite-size%20alphabets.pdf)
+
+## Exact periodic point counts on higher-dimensional projective space: persistent multiplicities and prime-period deficits
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029169](https://doi.org/10.5281/zenodo.25029169)
+- [Exact periodic point counts on higher-dimensional projective space - persistent multiplicities and prime-period deficits.pdf](papers/n1204b6-dyn-projective-period-multiplicities/v1.0/Exact%20periodic%20point%20counts%20on%20higher-dimensional%20projective%20space%20-%20persistent%20multiplicities%20and%20prime-period%20deficits.pdf)
+
+## Full-dimensional target avoidance for real matrix maps with one expanding eigenvalue
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029173](https://doi.org/10.5281/zenodo.25029173)
+- [Full-dimensional target avoidance for real matrix maps with one expanding eigenvalue.pdf](papers/n1204b6-dyn-real-matrix-bad-orbits/v1.0/Full-dimensional%20target%20avoidance%20for%20real%20matrix%20maps%20with%20one%20expanding%20eigenvalue.pdf)
+
+## Finite-chain universality for sofic relations on full shifts is recursively enumerable complete
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029175](https://doi.org/10.5281/zenodo.25029175)
+- [Finite-chain universality for sofic relations on full shifts is recursively enumerable complete.pdf](papers/n1204b6-dyn-sofic-relation-universality/v1.0/Finite-chain%20universality%20for%20sofic%20relations%20on%20full%20shifts%20is%20recursively%20enumerable%20complete.pdf)
+
+## Freezing threshold and critical pressure slope for the Thue–Morse potential
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029179](https://doi.org/10.5281/zenodo.25029179)
+- [Freezing threshold and critical pressure slope for the Thue–Morse potential.pdf](papers/n1204b6-dyn-thue-morse-freezing-slope/v1.0/Freezing%20threshold%20and%20critical%20pressure%20slope%20for%20the%20Thue%E2%80%93Morse%20potential.pdf)
+
+## Canonical Poisson commutativity of the classical bi-elliptic Koroteev–Shakirov determinants
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029181](https://doi.org/10.5281/zenodo.25029181)
+- [Canonical Poisson commutativity of the classical bi-elliptic Koroteev–Shakirov determinants.pdf](papers/n1204b6-og-bielliptic-ks-canonical-return/v1.0/Canonical%20Poisson%20commutativity%20of%20the%20classical%20bi-elliptic%20Koroteev%E2%80%93Shakirov%20determinants.pdf)
+
+## Exact time order of invariant-subspace lattices for the Cesàro–Hardy semigroup
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029183](https://doi.org/10.5281/zenodo.25029183)
+- [Exact time order of invariant-subspace lattices for the Cesàro–Hardy semigroup.pdf](papers/n1204b6-og-cesaro-time-lattice-order/v1.0/Exact%20time%20order%20of%20invariant-subspace%20lattices%20for%20the%20Ces%C3%A0ro%E2%80%93Hardy%20semigroup.pdf)
+
+## Positive leading principal minors of Runge–Kutta collocation matrices at strictly increasing positive nodes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029185](https://doi.org/10.5281/zenodo.25029185)
+- [Positive leading principal minors of Runge–Kutta collocation matrices at strictly increasing positive nodes.pdf](papers/n1204b6-og-collocation-positive-minors/v1.0/Positive%20leading%20principal%20minors%20of%20Runge%E2%80%93Kutta%20collocation%20matrices%20at%20strictly%20increasing%20positive%20nodes.pdf)
+
+## Compatible square roots for the Hua equation: holomorphic lifting at collisions and zero
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029187](https://doi.org/10.5281/zenodo.25029187)
+- [Compatible square roots for the Hua equation - holomorphic lifting at collisions and zero.pdf](papers/n1204b6-og-compatible-hua-singular-lifts/v1.0/Compatible%20square%20roots%20for%20the%20Hua%20equation%20-%20holomorphic%20lifting%20at%20collisions%20and%20zero.pdf)
+
+## What full intensity determines for Herglotz waves and geometric Wigner distributions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029189](https://doi.org/10.5281/zenodo.25029189)
+- [What full intensity determines for Herglotz waves and geometric Wigner distributions.pdf](papers/n1208-p3-intensity-tomography-and-herglotz-uniqueness/v1.0/What%20full%20intensity%20determines%20for%20Herglotz%20waves%20and%20geometric%20Wigner%20distributions.pdf)
+
+## A spherical area bound for zero-overlap equivariant regions of tangent unit cylinders
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029191](https://doi.org/10.5281/zenodo.25029191)
+- [A spherical area bound for zero-overlap equivariant regions of tangent unit cylinders.pdf](papers/n1204b6-og-cylinder-zero-overlap-enclosure/v1.0/A%20spherical%20area%20bound%20for%20zero-overlap%20equivariant%20regions%20of%20tangent%20unit%20cylinders.pdf)
+
+## Closed-form support functions for anisotropic free Bernoulli–semicircle zonoids
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029195](https://doi.org/10.5281/zenodo.25029195)
+- [Closed-form support functions for anisotropic free Bernoulli–semicircle zonoids.pdf](papers/n1204b6-og-free-support-elliptic-formulas/v1.0/Closed-form%20support%20functions%20for%20anisotropic%20free%20Bernoulli%E2%80%93semicircle%20zonoids.pdf)
+
+## No polynomial kernel for reversible critical sets parameterized by seed budget
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029198](https://doi.org/10.5281/zenodo.25029198)
+- [No polynomial kernel for reversible critical sets parameterized by seed budget.pdf](papers/n1207-s-31857-reversible-critical-kernel/v1.0/No%20polynomial%20kernel%20for%20reversible%20critical%20sets%20parameterized%20by%20seed%20budget.pdf)
+
+## An unbounded obstruction to continuous Gromov–Hausdorff product estimates
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029205](https://doi.org/10.5281/zenodo.25029205)
+- [An unbounded obstruction to continuous Gromov–Hausdorff product estimates.pdf](papers/n1207-s-31858-continuous-gh-product/v1.0/An%20unbounded%20obstruction%20to%20continuous%20Gromov%E2%80%93Hausdorff%20product%20estimates.pdf)
+
+## A nonzero same-space coset class invisible to scalar theta
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029208](https://doi.org/10.5281/zenodo.25029208)
+- [A nonzero same-space coset class invisible to scalar theta.pdf](papers/n1207-s-31868-theta-coset-kernel/v1.0/A%20nonzero%20same-space%20coset%20class%20invisible%20to%20scalar%20theta.pdf)
+
+## Simple spectra from Walsh seeds and odd cyclic lifts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029212](https://doi.org/10.5281/zenodo.25029212)
+- [Simple spectra from Walsh seeds and odd cyclic lifts.pdf](papers/n1207-s-31873-walsh-seeds-and-odd-fiber-lifts/v1.0/Simple%20spectra%20from%20Walsh%20seeds%20and%20odd%20cyclic%20lifts.pdf)
+
+## The exact minimum diameter of a nine-piece disk partition
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029216](https://doi.org/10.5281/zenodo.25029216)
+- [The exact minimum diameter of a nine-piece disk partition.pdf](papers/n1207-s-31881-nine-piece-disk-diameter/v1.0/The%20exact%20minimum%20diameter%20of%20a%20nine-piece%20disk%20partition.pdf)
+
+## Exact smooth accretive norms and critical cycles of rank-one projections
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029219](https://doi.org/10.5281/zenodo.25029219)
+- [Exact smooth accretive norms and critical cycles of rank-one projections.pdf](papers/n1207-s-31903-smooth-accretive-norms/v1.0/Exact%20smooth%20accretive%20norms%20and%20critical%20cycles%20of%20rank-one%20projections.pdf)
+
+## An exact Dirac zero mode from a compact two-valued scalar mass wall
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029223](https://doi.org/10.5281/zenodo.25029223)
+- [An exact Dirac zero mode from a compact two-valued scalar mass wall.pdf](papers/n1207-s-31923-scalar-dirac-zero-mode/v1.0/An%20exact%20Dirac%20zero%20mode%20from%20a%20compact%20two-valued%20scalar%20mass%20wall.pdf)
+
+## Twenty-seven consecutive cyclic weighings distinguish all fifty-five coins
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029227](https://doi.org/10.5281/zenodo.25029227)
+- [Twenty-seven consecutive cyclic weighings distinguish all fifty-five coins.pdf](papers/n1207-s-31938-circulant-subhalf-weighings/v1.0/Twenty-seven%20consecutive%20cyclic%20weighings%20distinguish%20all%20fifty-five%20coins.pdf)
+
+## Alternating force balance distinguishes quadrilateral and rectangular flat pyramids
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029230](https://doi.org/10.5281/zenodo.25029230)
+- [Alternating force balance distinguishes quadrilateral and rectangular flat pyramids.pdf](papers/n1207-s-31941-quadrilateral-force/v1.0/Alternating%20force%20balance%20distinguishes%20quadrilateral%20and%20rectangular%20flat%20pyramids.pdf)
+
+## Optimal-order uniform-neighbor coupon collection on every regular graph
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029235](https://doi.org/10.5281/zenodo.25029235)
+- [Optimal-order uniform-neighbor coupon collection on every regular graph.pdf](papers/n1207-s-31979-uniform-neighbor-coupon-order/v1.0/Optimal-order%20uniform-neighbor%20coupon%20collection%20on%20every%20regular%20graph.pdf)
+
+## Strict comparison of inverse precision horizons in Brownian scanning
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029240](https://doi.org/10.5281/zenodo.25029240)
+- [Strict comparison of inverse precision horizons in Brownian scanning.pdf](papers/n1207-r-33215-brownian-inverse-horizon-ratio/v1.0/Strict%20comparison%20of%20inverse%20precision%20horizons%20in%20Brownian%20scanning.pdf)
+
+## The exact tame and strongly tame Kneser graphs below the diameter-two threshold
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029242](https://doi.org/10.5281/zenodo.25029242)
+- [The exact tame and strongly tame Kneser graphs below the diameter-two threshold.pdf](papers/n1207-r-33257-kneser-tameness-classification/v1.0/The%20exact%20tame%20and%20strongly%20tame%20Kneser%20graphs%20below%20the%20diameter-two%20threshold.pdf)
+
+## A finite moment deficit characterises ellipsoids in magnitude first variation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029248](https://doi.org/10.5281/zenodo.25029248)
+- [A finite moment deficit characterises ellipsoids in magnitude first variation.pdf](papers/n1207-r-33274-magnitude-first-variation-ellipsoids/v1.0/A%20finite%20moment%20deficit%20characterises%20ellipsoids%20in%20magnitude%20first%20variation.pdf)
+
+## All stationary moments of the periodic unit-cell QSSEP from conserved data
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029250](https://doi.org/10.5281/zenodo.25029250)
+- [All stationary moments of the periodic unit-cell QSSEP from conserved data.pdf](papers/n1207-r-33285-qssep-conserved-moments/v1.0/All%20stationary%20moments%20of%20the%20periodic%20unit-cell%20QSSEP%20from%20conserved%20data.pdf)
+
+## Exact Apostol criteria on the coordinate-positive quantum torus
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029252](https://doi.org/10.5281/zenodo.25029252)
+- [Exact Apostol criteria on the coordinate-positive quantum torus.pdf](papers/n1207-r-33288-quantum-torus-apostol-criteria/v1.0/Exact%20Apostol%20criteria%20on%20the%20coordinate-positive%20quantum%20torus.pdf)
+
+## A finite prefix-membership rule produces a nonmorphic hiccup indicator
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029254](https://doi.org/10.5281/zenodo.25029254)
+- [A finite prefix-membership rule produces a nonmorphic hiccup indicator.pdf](papers/n1207-r-33290-finite-hiccup-nonmorphic/v1.0/A%20finite%20prefix-membership%20rule%20produces%20a%20nonmorphic%20hiccup%20indicator.pdf)
+
+## Two cubic factors and the coalescing-momentum rates of the two-cell QSSEP
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029256](https://doi.org/10.5281/zenodo.25029256)
+- [Two cubic factors and the coalescing-momentum rates of the two-cell QSSEP.pdf](papers/n1207-r-33293-qssep-two-slow-rates/v1.0/Two%20cubic%20factors%20and%20the%20coalescing-momentum%20rates%20of%20the%20two-cell%20QSSEP.pdf)
+
+## All graded exact derivations of the quiver box product
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029258](https://doi.org/10.5281/zenodo.25029258)
+- [All graded exact derivations of the quiver box product.pdf](papers/n1207-r-33343-nonlocal-quiver-derivations/v1.0/All%20graded%20exact%20derivations%20of%20the%20quiver%20box%20product.pdf)
+
+## Magnitude continuity under varying hypermetric norms and moving affine hulls
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029262](https://doi.org/10.5281/zenodo.25029262)
+- [Magnitude continuity under varying hypermetric norms and moving affine hulls.pdf](papers/n1207-r-33351-fixed-dimension-magnitude-continuity/v1.0/Magnitude%20continuity%20under%20varying%20hypermetric%20norms%20and%20moving%20affine%20hulls.pdf)
+
+## An explicit alternating-schedule formula for the runner-up reflected path
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029267](https://doi.org/10.5281/zenodo.25029267)
+- [An explicit alternating-schedule formula for the runner-up reflected path.pdf](papers/n1207-r-33384-explicit-runner-up-reflection/v1.0/An%20explicit%20alternating-schedule%20formula%20for%20the%20runner-up%20reflected%20path.pdf)
+
+## Discrete Kakeya triangles and parallelograms: finite integer formulas for minimum union areas
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029269](https://doi.org/10.5281/zenodo.25029269)
+- [Discrete Kakeya triangles and parallelograms - finite integer formulas for minimum union areas.pdf](papers/n1204b6-og-kakeya-finite-integer-optima/v1.0/Discrete%20Kakeya%20triangles%20and%20parallelograms%20-%20finite%20integer%20formulas%20for%20minimum%20union%20areas.pdf)
+
+## Spectral graphs for stable data subspaces of the Hausdorff moment inverse
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029272](https://doi.org/10.5281/zenodo.25029272)
+- [Spectral graphs for stable data subspaces of the Hausdorff moment inverse.pdf](papers/n1204b6-og-moment-stable-data-graphs/v1.0/Spectral%20graphs%20for%20stable%20data%20subspaces%20of%20the%20Hausdorff%20moment%20inverse.pdf)
+
+## Same-dimension oblivious subspace injection for least squares and projected randomized SVD
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029277](https://doi.org/10.5281/zenodo.25029277)
+- [Same-dimension oblivious subspace injection for least squares and projected randomized SVD.pdf](papers/n1204b6-og-osi-residual-confidence/v1.0/Same-dimension%20oblivious%20subspace%20injection%20for%20least%20squares%20and%20projected%20randomized%20SVD.pdf)
+
+## Sharp completely bounded norm constants for rank-constrained coordinate maps
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029281](https://doi.org/10.5281/zenodo.25029281)
+- [Sharp completely bounded norm constants for rank-constrained coordinate maps.pdf](papers/n1204b6-og-rank-atom-cb-constants/v1.0/Sharp%20completely%20bounded%20norm%20constants%20for%20rank-constrained%20coordinate%20maps.pdf)
+
+## A minimal counterexample to sequential shared and individual rank-one SVD fitting
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029286](https://doi.org/10.5281/zenodo.25029286)
+- [A minimal counterexample to sequential shared and individual rank-one SVD fitting.pdf](papers/n1204b6-og-sequential-svd-strict-failure/v1.0/A%20minimal%20counterexample%20to%20sequential%20shared%20and%20individual%20rank-one%20SVD%20fitting.pdf)
+
+## A strict squared-error improvement for prescribed-rank tree tensor networks with three or more vertices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029290](https://doi.org/10.5281/zenodo.25029290)
+- [A strict squared-error improvement for prescribed-rank tree tensor networks with three or more vertices.pdf](papers/n1204b6-og-tree-tensor-strict-approximation/v1.0/A%20strict%20squared-error%20improvement%20for%20prescribed-rank%20tree%20tensor%20networks%20with%20three%20or%20more%20vertices.pdf)
+
+## Tensor-slot permutation averaging can raise or lower the trace of a product of matrix exponentials
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029292](https://doi.org/10.5281/zenodo.25029292)
+- [Tensor-slot permutation averaging can raise or lower the trace of a product of matrix exponentials.pdf](papers/n1204b6-og-twirled-exponential-ratio/v1.0/Tensor-slot%20permutation%20averaging%20can%20raise%20or%20lower%20the%20trace%20of%20a%20product%20of%20matrix%20exponentials.pdf)
+
+## A weighted Newman lower bound for Cauchy fields with poles in the closed unit disk
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029294](https://doi.org/10.5281/zenodo.25029294)
+- [A weighted Newman lower bound for Cauchy fields with poles in the closed unit disk.pdf](papers/n1204b6-og-weighted-interior-cauchy-bound/v1.0/A%20weighted%20Newman%20lower%20bound%20for%20Cauchy%20fields%20with%20poles%20in%20the%20closed%20unit%20disk.pdf)
