@@ -50367,3 +50367,178 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25068008](https://doi.org/10.5281/zenodo.25068008)
 - [A certified negative value for the literal Fox–Wright series.pdf](papers/n1207-q-32252-literal-fox-wright-counterexample/v1.0/A%20certified%20negative%20value%20for%20the%20literal%20Fox%E2%80%93Wright%20series.pdf)
+
+## Exact enumeration of prescribed mesa sets in Stirling permutations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068028](https://doi.org/10.5281/zenodo.25068028)
+- [Exact enumeration of prescribed mesa sets in Stirling permutations.pdf](papers/n1208p1-b04-q35336-mesa-fibers/v1.0/Exact%20enumeration%20of%20prescribed%20mesa%20sets%20in%20Stirling%20permutations.pdf)
+
+## A strict common-centroid triangle improvement for the regular pentagon
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068033](https://doi.org/10.5281/zenodo.25068033)
+- [A strict common-centroid triangle improvement for the regular pentagon.pdf](papers/n1208p1-b05-q34652-centroid-pentagon-counterexample/v1.0/A%20strict%20common-centroid%20triangle%20improvement%20for%20the%20regular%20pentagon.pdf)
+
+## Unbounded positive-success alphabets through a fixed quantum channel
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068035](https://doi.org/10.5281/zenodo.25068035)
+- [Unbounded positive-success alphabets through a fixed quantum channel.pdf](papers/n1207-q-32914-unbounded-positive-success-alphabets/v1.0/Unbounded%20positive-success%20alphabets%20through%20a%20fixed%20quantum%20channel.pdf)
+
+## Exact time reversal of finite observable-algebra leakage
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068043](https://doi.org/10.5281/zenodo.25068043)
+- [Exact time reversal of finite observable-algebra leakage.pdf](papers/n1207-q-32989-exact-time-even-algebra-leakage/v1.0/Exact%20time%20reversal%20of%20finite%20observable-algebra%20leakage.pdf)
+
+## A regular vacuum Lovelock horizon with nonuniform surface gravity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068047](https://doi.org/10.5281/zenodo.25068047)
+- [A regular vacuum Lovelock horizon with nonuniform surface gravity.pdf](papers/n1207-q-33267-nonuniform-lovelock-killing-horizon/v1.0/A%20regular%20vacuum%20Lovelock%20horizon%20with%20nonuniform%20surface%20gravity.pdf)
+
+## A finite-window proof for the gcd of consecutive Pell-square sums
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068051](https://doi.org/10.5281/zenodo.25068051)
+- [A finite-window proof for the gcd of consecutive Pell-square sums.pdf](papers/o386-b01-pell-square/v1.0/A%20finite-window%20proof%20for%20the%20gcd%20of%20consecutive%20Pell-square%20sums.pdf)
+
+## Boundary and Palm terms in two-dimensional causal-set action fluctuations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068053](https://doi.org/10.5281/zenodo.25068053)
+- [Boundary and Palm terms in two-dimensional causal-set action fluctuations.pdf](papers/n1207e-p-33368/v1.0/Boundary%20and%20Palm%20terms%20in%20two-dimensional%20causal-set%20action%20fluctuations.pdf)
+
+## An alternative single-crossing proof for alternating Gamma-ratio moments
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068055](https://doi.org/10.5281/zenodo.25068055)
+- [An alternative single-crossing proof for alternating Gamma-ratio moments.pdf](papers/n1207-s-32042-gamma-moment-crossing/v1.0/An%20alternative%20single-crossing%20proof%20for%20alternating%20Gamma-ratio%20moments.pdf)
+
+## Noncubic graphs of maximum degree three with an adjacency gap on (-2,0)
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068057](https://doi.org/10.5281/zenodo.25068057)
+- [Noncubic graphs of maximum degree three with an adjacency gap on (-2,0).pdf](papers/n1207-s-32107-subcubic-adjacency-gap/v1.0/Noncubic%20graphs%20of%20maximum%20degree%20three%20with%20an%20adjacency%20gap%20on%20%28-2%2C0%29.pdf)
+
+## A certified failure of concavity for the triangle Dirichlet ratio
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068061](https://doi.org/10.5281/zenodo.25068061)
+- [A certified failure of concavity for the triangle Dirichlet ratio.pdf](papers/n1207-s-32015-triangle-ratio-nonconcavity/v1.0/A%20certified%20failure%20of%20concavity%20for%20the%20triangle%20Dirichlet%20ratio.pdf)
+
+## Strict concavity of the positive Robin gap on rectangular boxes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068063](https://doi.org/10.5281/zenodo.25068063)
+- [Strict concavity of the positive Robin gap on rectangular boxes.pdf](papers/n1207-s-32034-robin-gap/v1.0/Strict%20concavity%20of%20the%20positive%20Robin%20gap%20on%20rectangular%20boxes.pdf)
+
+## The sharp extreme-eigenvalue sum for triangle-free graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068067](https://doi.org/10.5281/zenodo.25068067)
+- [The sharp extreme-eigenvalue sum for triangle-free graphs.pdf](papers/n1207-s-32134-triangle-free-sharp-adjacency/v1.0/The%20sharp%20extreme-eigenvalue%20sum%20for%20triangle-free%20graphs.pdf)
+
+## The sharp planar mixed-integer centerpoint bound from four sections
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068069](https://doi.org/10.5281/zenodo.25068069)
+- [The sharp planar mixed-integer centerpoint bound from four sections.pdf](papers/n1204b6-ag-planar-oertel-all-slices/v1.0/The%20sharp%20planar%20mixed-integer%20centerpoint%20bound%20from%20four%20sections.pdf)
+
+## Quantitative discontinuity of unitary matching on a fixed infinite Stinespring environment
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068073](https://doi.org/10.5281/zenodo.25068073)
+- [Quantitative discontinuity of unitary matching on a fixed infinite Stinespring environment.pdf](papers/o386-b02-ksw-fixed-environment/v1.0/Quantitative%20discontinuity%20of%20unitary%20matching%20on%20a%20fixed%20infinite%20Stinespring%20environment.pdf)
+
+## A six-point obstruction to four-point testing of ordinal line embeddability
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068075](https://doi.org/10.5281/zenodo.25068075)
+- [A six-point obstruction to four-point testing of ordinal line embeddability.pdf](papers/o386-b02-ordinal-helly-six-point/v1.0/A%20six-point%20obstruction%20to%20four-point%20testing%20of%20ordinal%20line%20embeddability.pdf)
+
+## Contact graphs of closed graphs and the limits of ambient contact data
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068077](https://doi.org/10.5281/zenodo.25068077)
+- [Contact graphs of closed graphs and the limits of ambient contact data.pdf](papers/n1207-s-32057-closed-contact-chain-graphs/v1.0/Contact%20graphs%20of%20closed%20graphs%20and%20the%20limits%20of%20ambient%20contact%20data.pdf)
+
+## Full complex patches of exact two-unitary simulation near tilted Werner–Holevo ladders
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068079](https://doi.org/10.5281/zenodo.25068079)
+- [Full complex patches of exact two-unitary simulation near tilted Werner–Holevo ladders.pdf](papers/n1207-s-29616-ladder-patches/v1.0/Full%20complex%20patches%20of%20exact%20two-unitary%20simulation%20near%20tilted%20Werner%E2%80%93Holevo%20ladders.pdf)
+
+## A classical-table margin for the Petz self-commutator near singular conditioning
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068093](https://doi.org/10.5281/zenodo.25068093)
+- [A classical-table margin for the Petz self-commutator near singular conditioning.pdf](papers/n1207-s-30260-petz-table/v1.0/A%20classical-table%20margin%20for%20the%20Petz%20self-commutator%20near%20singular%20conditioning.pdf)
+
+## A finite dominant-weight quotient for the nilpotent cone character
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068095](https://doi.org/10.5281/zenodo.25068095)
+- [A finite dominant-weight quotient for the nilpotent cone character.pdf](papers/n1207-q-32863-dominant-nullcone-finite-quotient/v1.0/A%20finite%20dominant-weight%20quotient%20for%20the%20nilpotent%20cone%20character.pdf)
+
+## Inversion-weighted alternating permutations from primitive-necklace pair costs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068097](https://doi.org/10.5281/zenodo.25068097)
+- [Inversion-weighted alternating permutations from primitive-necklace pair costs.pdf](papers/n1207-q-32895-inversion-weighted-necklace-enumeration/v1.0/Inversion-weighted%20alternating%20permutations%20from%20primitive-necklace%20pair%20costs.pdf)
+
+## Same-state counterexamples to fermionic partial-transpose bounds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068105](https://doi.org/10.5281/zenodo.25068105)
+- [Same-state counterexamples to fermionic partial-transpose bounds.pdf](papers/n1207-q-32904-fermionic-transpose-bound-obstructions/v1.0/Same-state%20counterexamples%20to%20fermionic%20partial-transpose%20bounds.pdf)
+
+## Pure singular continuity of every integer-base critical cosine crystal
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068112](https://doi.org/10.5281/zenodo.25068112)
+- [Pure singular continuity of every integer-base critical cosine crystal.pdf](papers/n1207-q-32930-critical-cosine-spectrum/v1.0/Pure%20singular%20continuity%20of%20every%20integer-base%20critical%20cosine%20crystal.pdf)
+
+## Exact shortlex normalization of finite-state transducer descriptions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068114](https://doi.org/10.5281/zenodo.25068114)
+- [Exact shortlex normalization of finite-state transducer descriptions.pdf](papers/n1207-q-33073-exact-transducer-code-normalization/v1.0/Exact%20shortlex%20normalization%20of%20finite-state%20transducer%20descriptions.pdf)
+
+## Exact run-end support and weighted transfer on compressed words
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068116](https://doi.org/10.5281/zenodo.25068116)
+- [Exact run-end support and weighted transfer on compressed words.pdf](papers/n1207-q-33225-exact-run-end-support-transfer/v1.0/Exact%20run-end%20support%20and%20weighted%20transfer%20on%20compressed%20words.pdf)
+
+## A sharp transversal cap for flat cubic quantum Latin squares of order six
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068118](https://doi.org/10.5281/zenodo.25068118)
+- [A sharp transversal cap for flat cubic quantum Latin squares of order six.pdf](papers/n1207-s-27808-cubic-transversal/v1.0/A%20sharp%20transversal%20cap%20for%20flat%20cubic%20quantum%20Latin%20squares%20of%20order%20six.pdf)
