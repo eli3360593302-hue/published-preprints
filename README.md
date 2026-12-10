@@ -50878,3 +50878,38 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25068515](https://doi.org/10.5281/zenodo.25068515)
 - [Pochhammer admissible shifts - the exact quartic interval and sharp even-degree radii.pdf](papers/n1204b5-ser-pochhammer-even-radius/v1.0/Pochhammer%20admissible%20shifts%20-%20the%20exact%20quartic%20interval%20and%20sharp%20even-degree%20radii.pdf)
+
+## Exact cross and central strip insertion in wired sandpiles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068563](https://doi.org/10.5281/zenodo.25068563)
+- [Exact cross and central strip insertion in wired sandpiles.pdf](papers/n1208-p3-sandpile-central-strips/v1.0/Exact%20cross%20and%20central%20strip%20insertion%20in%20wired%20sandpiles.pdf)
+
+## All orthogonal equal-volume octasections of a regular tetrahedron
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068565](https://doi.org/10.5281/zenodo.25068565)
+- [All orthogonal equal-volume octasections of a regular tetrahedron.pdf](papers/n1207-q-32893-regular-tetrahedron-all-octasections/v1.0/All%20orthogonal%20equal-volume%20octasections%20of%20a%20regular%20tetrahedron.pdf)
+
+## Operational box-cover entropy and effective evaluation for independent events
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068567](https://doi.org/10.5281/zenodo.25068567)
+- [Operational box-cover entropy and effective evaluation for independent events.pdf](papers/n1205b1-ge-operational-entropy/v1.0/Operational%20box-cover%20entropy%20and%20effective%20evaluation%20for%20independent%20events.pdf)
+
+## Poisson-gap deviations of asynchronous covariance and correlation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068569](https://doi.org/10.5281/zenodo.25068569)
+- [Poisson-gap deviations of asynchronous covariance and correlation.pdf](papers/n1207-p-33325-poisson-hy/v1.0/Poisson-gap%20deviations%20of%20asynchronous%20covariance%20and%20correlation.pdf)
+
+## Double-projective thermodynamic dynamics: rank-one geometry and corrected gauge equations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068587](https://doi.org/10.5281/zenodo.25068587)
+- [Double-projective thermodynamic dynamics - rank-one geometry and corrected gauge equations.pdf](papers/n1207-p-33350-double-projective-thermodynamics/v1.0/Double-projective%20thermodynamic%20dynamics%20-%20rank-one%20geometry%20and%20corrected%20gauge%20equations.pdf)
