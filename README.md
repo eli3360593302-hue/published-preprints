@@ -48848,3 +48848,178 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25066267](https://doi.org/10.5281/zenodo.25066267)
 - [Half-turn grid polygons and an exact three-row count.pdf](papers/n1208p2-b06-halfturn-grid-polygons/v1.0/Half-turn%20grid%20polygons%20and%20an%20exact%20three-row%20count.pdf)
+
+## The largest volume hidden by all hyperplane shadows of a simplex
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066350](https://doi.org/10.5281/zenodo.25066350)
+- [The largest volume hidden by all hyperplane shadows of a simplex.pdf](papers/n1208p1-c211-q34418-simplex-shadow-volume/v1.0/The%20largest%20volume%20hidden%20by%20all%20hyperplane%20shadows%20of%20a%20simplex.pdf)
+
+## Order decrease and local-processing increase for two Petz Rényi conditional information quantities
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066352](https://doi.org/10.5281/zenodo.25066352)
+- [Order decrease and local-processing increase for two Petz Rényi conditional information quantities.pdf](papers/n1208p1-c211-q34518-petz-order-and-processing/v1.0/Order%20decrease%20and%20local-processing%20increase%20for%20two%20Petz%20R%C3%A9nyi%20conditional%20information%20quantities.pdf)
+
+## Simultaneous inner and outer polytope contact can fail in dimension six
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066361](https://doi.org/10.5281/zenodo.25066361)
+- [Simultaneous inner and outer polytope contact can fail in dimension six.pdf](papers/n1208p1-c211-q34686-simultaneous-contact/v1.0/Simultaneous%20inner%20and%20outer%20polytope%20contact%20can%20fail%20in%20dimension%20six.pdf)
+
+## Near-flat real bases with an exact constant column
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066365](https://doi.org/10.5281/zenodo.25066365)
+- [Near-flat real bases with an exact constant column.pdf](papers/n1208p1-c211-q34863-exact-perron-flatness/v1.0/Near-flat%20real%20bases%20with%20an%20exact%20constant%20column.pdf)
+
+## Why finite Fourier certificates cannot attain the hexagonal distance bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066369](https://doi.org/10.5281/zenodo.25066369)
+- [Why finite Fourier certificates cannot attain the hexagonal distance bound.pdf](papers/n1208p1-c211-q34887-finite-spectral-contact/v1.0/Why%20finite%20Fourier%20certificates%20cannot%20attain%20the%20hexagonal%20distance%20bound.pdf)
+
+## A constant expected boundary after deleting all circles touching a random cell
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066372](https://doi.org/10.5281/zenodo.25066372)
+- [A constant expected boundary after deleting all circles touching a random cell.pdf](papers/n1208p1-c211-q35041-great-circle-deletion/v1.0/A%20constant%20expected%20boundary%20after%20deleting%20all%20circles%20touching%20a%20random%20cell.pdf)
+
+## How much LOCC can increase the largest marginal entropy
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066376](https://doi.org/10.5281/zenodo.25066376)
+- [How much LOCC can increase the largest marginal entropy.pdf](papers/n1208p1-c211-q35077-maximum-marginal-inflation/v1.0/How%20much%20LOCC%20can%20increase%20the%20largest%20marginal%20entropy.pdf)
+
+## Signed coefficient integrals and opposite stability in a fixed-delay equation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066380](https://doi.org/10.5281/zenodo.25066380)
+- [Signed coefficient integrals and opposite stability in a fixed-delay equation.pdf](papers/n1208p1-c211-q35144-smooth-act-wait/v1.0/Signed%20coefficient%20integrals%20and%20opposite%20stability%20in%20a%20fixed-delay%20equation.pdf)
+
+## Height-bounded computation and Eulerian families for fixed Dyck descent polynomials
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066384](https://doi.org/10.5281/zenodo.25066384)
+- [Height-bounded computation and Eulerian families for fixed Dyck descent polynomials.pdf](papers/n1208p1-c211-q35369-fixed-dyck-descent-transfer/v1.0/Height-bounded%20computation%20and%20Eulerian%20families%20for%20fixed%20Dyck%20descent%20polynomials.pdf)
+
+## Gaussian cyclic traces: strict radial boundaries and a reliable phase
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066386](https://doi.org/10.5281/zenodo.25066386)
+- [Gaussian cyclic traces - strict radial boundaries and a reliable phase.pdf](papers/n1208p1-c211-q35500-35541-gaussian-cyclic-trace/v1.0/Gaussian%20cyclic%20traces%20-%20strict%20radial%20boundaries%20and%20a%20reliable%20phase.pdf)
+
+## Lake-area statistics on finite binary rectangles and cylinders
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066388](https://doi.org/10.5281/zenodo.25066388)
+- [Lake-area statistics on finite binary rectangles and cylinders.pdf](papers/n1208p1-q34106-lake-area-laws/v1.0/Lake-area%20statistics%20on%20finite%20binary%20rectangles%20and%20cylinders.pdf)
+
+## Exact broken-stick volume moments and the cost of choosing an assembly
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066396](https://doi.org/10.5281/zenodo.25066396)
+- [Exact broken-stick volume moments and the cost of choosing an assembly.pdf](papers/n1208p2-b06-broken-stick-volume-policies/v1.0/Exact%20broken-stick%20volume%20moments%20and%20the%20cost%20of%20choosing%20an%20assembly.pdf)
+
+## An explicit convergent inverse for the exponential of the digamma function
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066398](https://doi.org/10.5281/zenodo.25066398)
+- [An explicit convergent inverse for the exponential of the digamma function.pdf](papers/n1208p2-b06-digamma-exponential-mellin-inverse/v1.0/An%20explicit%20convergent%20inverse%20for%20the%20exponential%20of%20the%20digamma%20function.pdf)
+
+## Expected equal-sum subsequences in independent growing-alphabet words
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066400](https://doi.org/10.5281/zenodo.25066400)
+- [Expected equal-sum subsequences in independent growing-alphabet words.pdf](papers/n1208p1-b04-q34413-random-dice/v1.0/Expected%20equal-sum%20subsequences%20in%20independent%20growing-alphabet%20words.pdf)
+
+## Four length-three avoidance classes in derangement forms of 1-arrangements
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066404](https://doi.org/10.5281/zenodo.25066404)
+- [Four length-three avoidance classes in derangement forms of 1-arrangements.pdf](papers/n1208p1-b04-q35232-fhl-table1/v1.0/Four%20length-three%20avoidance%20classes%20in%20derangement%20forms%20of%201-arrangements.pdf)
+
+## All-width symmetry counts and strip growth rates for no-orphan matchstick drawings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066406](https://doi.org/10.5281/zenodo.25066406)
+- [All-width symmetry counts and strip growth rates for no-orphan matchstick drawings.pdf](papers/n1208p1-b05-q34089-matchstick-symmetries/v1.0/All-width%20symmetry%20counts%20and%20strip%20growth%20rates%20for%20no-orphan%20matchstick%20drawings.pdf)
+
+## Coverage laws and fastest routes for increasing signed jumps on a cycle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066410](https://doi.org/10.5281/zenodo.25066410)
+- [Coverage laws and fastest routes for increasing signed jumps on a cycle.pdf](papers/n1208p1-b05-q34251-increasing-frog-cover/v1.0/Coverage%20laws%20and%20fastest%20routes%20for%20increasing%20signed%20jumps%20on%20a%20cycle.pdf)
+
+## Projective geometry of uniform total domination and closed-ending spectra
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066412](https://doi.org/10.5281/zenodo.25066412)
+- [Projective geometry of uniform total domination and closed-ending spectra.pdf](papers/n1208p1-b05-q34562-uniform-domination-geometry/v1.0/Projective%20geometry%20of%20uniform%20total%20domination%20and%20closed-ending%20spectra.pdf)
+
+## Adaptive intersection queries under size and adjacency restrictions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066416](https://doi.org/10.5281/zenodo.25066416)
+- [Adaptive intersection queries under size and adjacency restrictions.pdf](papers/n1208p1-b05-q34700-adaptive-count-queries/v1.0/Adaptive%20intersection%20queries%20under%20size%20and%20adjacency%20restrictions.pdf)
+
+## Turn schedules and scoring in binary palindrome erasure
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066419](https://doi.org/10.5281/zenodo.25066419)
+- [Turn schedules and scoring in binary palindrome erasure.pdf](papers/n1208p1-b05-q34745-palindrome-schedule-scores/v1.0/Turn%20schedules%20and%20scoring%20in%20binary%20palindrome%20erasure.pdf)
+
+## Exact binary erasure counts and strategic transitions under fixed pattern rules
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066421](https://doi.org/10.5281/zenodo.25066421)
+- [Exact binary erasure counts and strategic transitions under fixed pattern rules.pdf](papers/n1208p1-b05-q34756-fixed-pattern-erasure/v1.0/Exact%20binary%20erasure%20counts%20and%20strategic%20transitions%20under%20fixed%20pattern%20rules.pdf)
+
+## Alphabet polynomials and sparse-repeat thresholds in palindrome erasure
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066424](https://doi.org/10.5281/zenodo.25066424)
+- [Alphabet polynomials and sparse-repeat thresholds in palindrome erasure.pdf](papers/n1208p1-b05-q34774-alphabet-palindrome-game/v1.0/Alphabet%20polynomials%20and%20sparse-repeat%20thresholds%20in%20palindrome%20erasure.pdf)
+
+## Every leaf depth of Huffman codes for consecutive integer weights
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066427](https://doi.org/10.5281/zenodo.25066427)
+- [Every leaf depth of Huffman codes for consecutive integer weights.pdf](papers/n1208p1-b05-q35129-huffman-depths/v1.0/Every%20leaf%20depth%20of%20Huffman%20codes%20for%20consecutive%20integer%20weights.pdf)
+
+## Five permutation statistics and an ordinary record bisymmetry from one row transfer
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066433](https://doi.org/10.5281/zenodo.25066433)
+- [Five permutation statistics and an ordinary record bisymmetry from one row transfer.pdf](papers/n1208p1-b05-q35142-five-statistic-row-transfer/v1.0/Five%20permutation%20statistics%20and%20an%20ordinary%20record%20bisymmetry%20from%20one%20row%20transfer.pdf)
+
+## Direct suffix transport for four Sokal–Zeng partition weights
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066435](https://doi.org/10.5281/zenodo.25066435)
+- [Direct suffix transport for four Sokal–Zeng partition weights.pdf](papers/n1208p1-b05-q35217-partition-suffix-transport/v1.0/Direct%20suffix%20transport%20for%20four%20Sokal%E2%80%93Zeng%20partition%20weights.pdf)
