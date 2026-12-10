@@ -48232,3 +48232,122 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25065463](https://doi.org/10.5281/zenodo.25065463)
 - [All-order channel contraction from exact and approximate unitary two-designs.pdf](papers/portfolio-19/v1.1/All-order%20channel%20contraction%20from%20exact%20and%20approximate%20unitary%20two-designs.pdf)
+
+## Exact finite ground-metric optimization for Wasserstein transport with a doubling dimension penalty
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065568](https://doi.org/10.5281/zenodo.25065568)
+- [Exact finite ground-metric optimization for Wasserstein transport with a doubling dimension penalty.pdf](papers/n1204b6-doubling-penalized-ground-metrics/v1.0/Exact%20finite%20ground-metric%20optimization%20for%20Wasserstein%20transport%20with%20a%20doubling%20dimension%20penalty.pdf)
+
+## Cross-cost bounds for equal-area transport with Euclidean and squared Euclidean distances
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065572](https://doi.org/10.5281/zenodo.25065572)
+- [Cross-cost bounds for equal-area transport with Euclidean and squared Euclidean distances.pdf](papers/n1204b6-equal-area-cross-cost/v1.0/Cross-cost%20bounds%20for%20equal-area%20transport%20with%20Euclidean%20and%20squared%20Euclidean%20distances.pdf)
+
+## Infinite Wasserstein length under geometric interpolation of smooth densities
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065574](https://doi.org/10.5281/zenodo.25065574)
+- [Infinite Wasserstein length under geometric interpolation of smooth densities.pdf](papers/n1204b6-geometric-interpolation-infinite-length/v1.0/Infinite%20Wasserstein%20length%20under%20geometric%20interpolation%20of%20smooth%20densities.pdf)
+
+## Random transpositions at fixed linear times: A fixed-point obstruction to uniformity on the largest component
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065582](https://doi.org/10.5281/zenodo.25065582)
+- [Random transpositions at fixed linear times - A fixed-point obstruction to uniformity on the largest component.pdf](papers/n1204b6-giant-shuffle-fixed-point-obstruction/v1.0/Random%20transpositions%20at%20fixed%20linear%20times%20-%20A%20fixed-point%20obstruction%20to%20uniformity%20on%20the%20largest%20component.pdf)
+
+## Fixed-instance logarithmic regret in repeated Bayesian persuasion with unknown prior and evidence discount
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065586](https://doi.org/10.5281/zenodo.25065586)
+- [Fixed-instance logarithmic regret in repeated Bayesian persuasion with unknown prior and evidence discount.pdf](papers/n1204b6-joint-belief-log-regret/v1.0/Fixed-instance%20logarithmic%20regret%20in%20repeated%20Bayesian%20persuasion%20with%20unknown%20prior%20and%20evidence%20discount.pdf)
+
+## Continuous local convex combinations force affine charts: the two-sphere obstruction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065592](https://doi.org/10.5281/zenodo.25065592)
+- [Continuous local convex combinations force affine charts - the two-sphere obstruction.pdf](papers/n1204b6-local-convex-operations-affine/v1.0/Continuous%20local%20convex%20combinations%20force%20affine%20charts%20-%20the%20two-sphere%20obstruction.pdf)
+
+## Wasserstein sensitivity to localized perturbations of invariant flows: volume and sharp diameter bounds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065596](https://doi.org/10.5281/zenodo.25065596)
+- [Wasserstein sensitivity to localized perturbations of invariant flows - volume and sharp diameter bounds.pdf](papers/n1204b6-local-flow-support-sensitivity/v1.0/Wasserstein%20sensitivity%20to%20localized%20perturbations%20of%20invariant%20flows%20-%20volume%20and%20sharp%20diameter%20bounds.pdf)
+
+## Flat stationary path-entropy cumulants in the quartic-pinned Langevin chain
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065600](https://doi.org/10.5281/zenodo.25065600)
+- [Flat stationary path-entropy cumulants in the quartic-pinned Langevin chain.pdf](papers/n1204b6-quartic-chain-stationary-flatness/v1.0/Flat%20stationary%20path-entropy%20cumulants%20in%20the%20quartic-pinned%20Langevin%20chain.pdf)
+
+## The mean bookmark strong stationary time for random-to-below shuffling: an exact lower bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065602](https://doi.org/10.5281/zenodo.25065602)
+- [The mean bookmark strong stationary time for random-to-below shuffling - an exact lower bound.pdf](papers/n1204b6-random-to-below-exact-lower/v1.0/The%20mean%20bookmark%20strong%20stationary%20time%20for%20random-to-below%20shuffling%20-%20an%20exact%20lower%20bound.pdf)
+
+## The final upper factor can miss partial-pivoting growth in nonsimple scalar butterflies
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065604](https://doi.org/10.5281/zenodo.25065604)
+- [The final upper factor can miss partial-pivoting growth in nonsimple scalar butterflies.pdf](papers/n1204b6-scalar-butterfly-gepp-growth/v1.0/The%20final%20upper%20factor%20can%20miss%20partial-pivoting%20growth%20in%20nonsimple%20scalar%20butterflies.pdf)
+
+## Relative-error bounds for the joint law of Aaronson’s original Schrödinger scaling theory
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065607](https://doi.org/10.5281/zenodo.25065607)
+- [Relative-error bounds for the joint law of Aaronson’s original Schrödinger scaling theory.pdf](papers/n1204b6-schrodinger-relative-robustness/v1.0/Relative-error%20bounds%20for%20the%20joint%20law%20of%20Aaronson%E2%80%99s%20original%20Schr%C3%B6dinger%20scaling%20theory.pdf)
+
+## Gaussian smoothing and the shifted quadratic moment of a quantile map
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065609](https://doi.org/10.5281/zenodo.25065609)
+- [Gaussian smoothing and the shifted quadratic moment of a quantile map.pdf](papers/n1204b6-shifted-smoothed-quantile-moment/v1.0/Gaussian%20smoothing%20and%20the%20shifted%20quadratic%20moment%20of%20a%20quantile%20map.pdf)
+
+## Square-root dimension growth for Gaussian-width chaining on the Euclidean simplex
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065611](https://doi.org/10.5281/zenodo.25065611)
+- [Square-root dimension growth for Gaussian-width chaining on the Euclidean simplex.pdf](papers/n1204b6-simplex-width-chain-sharp-order/v1.0/Square-root%20dimension%20growth%20for%20Gaussian-width%20chaining%20on%20the%20Euclidean%20simplex.pdf)
+
+## The cost of a narrow baseline margin in stagewise safe linear bandits
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065615](https://doi.org/10.5281/zenodo.25065615)
+- [The cost of a narrow baseline margin in stagewise safe linear bandits.pdf](papers/n1204b6-stagewise-safe-margin-rate/v1.0/The%20cost%20of%20a%20narrow%20baseline%20margin%20in%20stagewise%20safe%20linear%20bandits.pdf)
+
+## Vanishing positive pinned-phase margins on three-sheeted Ising covers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065618](https://doi.org/10.5281/zenodo.25065618)
+- [Vanishing positive pinned-phase margins on three-sheeted Ising covers.pdf](papers/n1204b6-three-cover-phase-margin/v1.0/Vanishing%20positive%20pinned-phase%20margins%20on%20three-sheeted%20Ising%20covers.pdf)
+
+## Sharp grouped affine dimension for directed and net stationary cycle fluxes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065622](https://doi.org/10.5281/zenodo.25065622)
+- [Sharp grouped affine dimension for directed and net stationary cycle fluxes.pdf](papers/n1207-p-33221-grouped-cycle-flux/v1.0/Sharp%20grouped%20affine%20dimension%20for%20directed%20and%20net%20stationary%20cycle%20fluxes.pdf)
+
+## The exact first-order modulus of differentiable weak quasiconvexity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065625](https://doi.org/10.5281/zenodo.25065625)
+- [The exact first-order modulus of differentiable weak quasiconvexity.pdf](papers/n1207-p-33226-weak-quasiconvex-modulus/v1.0/The%20exact%20first-order%20modulus%20of%20differentiable%20weak%20quasiconvexity.pdf)
