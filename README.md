@@ -35394,3 +35394,31 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25027885](https://doi.org/10.5281/zenodo.25027885)
 - [Hitting-time symmetry, walk regularity and instability under Cartesian products.pdf](papers/n1207-p-32776-regular-hitting-asymmetry/v1.0/Hitting-time%20symmetry%2C%20walk%20regularity%20and%20instability%20under%20Cartesian%20products.pdf)
+
+## Small winning families and a positive-density obstruction in the transversal game
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25027929](https://doi.org/10.5281/zenodo.25027929)
+- [Small winning families and a positive-density obstruction in the transversal game.pdf](papers/s6-r5-original-1688/v1.1/Small%20winning%20families%20and%20a%20positive-density%20obstruction%20in%20the%20transversal%20game.pdf)
+
+## Area laws and boundary dimension of planar Brownian star hulls
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25028070](https://doi.org/10.5281/zenodo.25028070)
+- [Area laws and boundary dimension of planar Brownian star hulls.pdf](papers/s6-b2-rp-27822/v1.1/Area%20laws%20and%20boundary%20dimension%20of%20planar%20Brownian%20star%20hulls.pdf)
+
+## Maximum and record-count covariance in independent and correlated dry-day sequences
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25028111](https://doi.org/10.5281/zenodo.25028111)
+- [Maximum and record-count covariance in independent and correlated dry-day sequences.pdf](papers/s6-b2-rp-27927/v1.1/Maximum%20and%20record-count%20covariance%20in%20independent%20and%20correlated%20dry-day%20sequences.pdf)
+
+## Sharp projective degree and a local obstruction for simplex-monomial models
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25028154](https://doi.org/10.5281/zenodo.25028154)
+- [Sharp projective degree and a local obstruction for simplex-monomial models.pdf](papers/s6-r2-original-12067/v1.1/Sharp%20projective%20degree%20and%20a%20local%20obstruction%20for%20simplex-monomial%20models.pdf)
