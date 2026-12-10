@@ -35779,3 +35779,353 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25029294](https://doi.org/10.5281/zenodo.25029294)
 - [A weighted Newman lower bound for Cauchy fields with poles in the closed unit disk.pdf](papers/n1204b6-og-weighted-interior-cauchy-bound/v1.0/A%20weighted%20Newman%20lower%20bound%20for%20Cauchy%20fields%20with%20poles%20in%20the%20closed%20unit%20disk.pdf)
+
+## Uniform escape of Taylor partial sums for Abel-universal functions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029442](https://doi.org/10.5281/zenodo.25029442)
+- [Uniform escape of Taylor partial sums for Abel-universal functions.pdf](papers/n1204b7-abel-uniform-taylor-escape/v1.0/Uniform%20escape%20of%20Taylor%20partial%20sums%20for%20Abel-universal%20functions.pdf)
+
+## The Fourier dimension of additive Brownian graphs is two
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029444](https://doi.org/10.5281/zenodo.25029444)
+- [The Fourier dimension of additive Brownian graphs is two.pdf](papers/n1204b7-additive-brownian-all-measure-fourier/v1.0/The%20Fourier%20dimension%20of%20additive%20Brownian%20graphs%20is%20two.pdf)
+
+## The strong Fourier restriction endpoint at every intermediate Hausdorff dimension
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029447](https://doi.org/10.5281/zenodo.25029447)
+- [The strong Fourier restriction endpoint at every intermediate Hausdorff dimension.pdf](papers/n1204b7-all-dimension-critical-restriction/v1.0/The%20strong%20Fourier%20restriction%20endpoint%20at%20every%20intermediate%20Hausdorff%20dimension.pdf)
+
+## Sharp covariance noise sensitivity for critical Poisson Boolean square crossings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029451](https://doi.org/10.5281/zenodo.25029451)
+- [Sharp covariance noise sensitivity for critical Poisson Boolean square crossings.pdf](papers/n1204b7-boolean-poisson-sharp-covariance/v1.0/Sharp%20covariance%20noise%20sensitivity%20for%20critical%20Poisson%20Boolean%20square%20crossings.pdf)
+
+## Fixed backward families at the minimum of a branching random walk: Mallein’s Conjecture 5.5
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029455](https://doi.org/10.5281/zenodo.25029455)
+- [Fixed backward families at the minimum of a branching random walk - Mallein’s Conjecture 5.5.pdf](papers/n1204b7-brw-fixed-backward-families/v1.0/Fixed%20backward%20families%20at%20the%20minimum%20of%20a%20branching%20random%20walk%20-%20Mallein%E2%80%99s%20Conjecture%205.5.pdf)
+
+## The corrected critical group of a mixed bipartite–clique join
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029457](https://doi.org/10.5281/zenodo.25029457)
+- [The corrected critical group of a mixed bipartite–clique join.pdf](papers/n1207-r-33392-mixed-join-critical-group/v1.0/The%20corrected%20critical%20group%20of%20a%20mixed%20bipartite%E2%80%93clique%20join.pdf)
+
+## A margin-free first-order learning term for hard-constrained adversarial bandits
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029459](https://doi.org/10.5281/zenodo.25029459)
+- [A margin-free first-order learning term for hard-constrained adversarial bandits.pdf](papers/n1207-s-2226-safe-bandit-learning/v1.0/A%20margin-free%20first-order%20learning%20term%20for%20hard-constrained%20adversarial%20bandits.pdf)
+
+## Independence of ideal versus ordinary sigma-uniform convergence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029461](https://doi.org/10.5281/zenodo.25029461)
+- [Independence of ideal versus ordinary sigma-uniform convergence.pdf](papers/n1207-s-30852-ideal-uniform-independence/v1.0/Independence%20of%20ideal%20versus%20ordinary%20sigma-uniform%20convergence.pdf)
+
+## A connected counterexample to the revised Pareto–Cheeger bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029463](https://doi.org/10.5281/zenodo.25029463)
+- [A connected counterexample to the revised Pareto–Cheeger bound.pdf](papers/n1207-s-31831-cheeger-pareto-counterexample/v1.0/A%20connected%20counterexample%20to%20the%20revised%20Pareto%E2%80%93Cheeger%20bound.pdf)
+
+## A decidable minimal subshift with a co-c.e.-complete set of transitive powers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029465](https://doi.org/10.5281/zenodo.25029465)
+- [A decidable minimal subshift with a co-c.e.-complete set of transitive powers.pdf](papers/n1207-s-31854-undecidable-transitive-powers/v1.0/A%20decidable%20minimal%20subshift%20with%20a%20co-c.e.-complete%20set%20of%20transitive%20powers.pdf)
+
+## Maximum face rank determines the cop number of every daisy cube
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029467](https://doi.org/10.5281/zenodo.25029467)
+- [Maximum face rank determines the cop number of every daisy cube.pdf](papers/n1207-s-31997-daisy-cube-cop-number/v1.0/Maximum%20face%20rank%20determines%20the%20cop%20number%20of%20every%20daisy%20cube.pdf)
+
+## A six-vertex obstruction to every peak-unimodal negative-energy completion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029471](https://doi.org/10.5281/zenodo.25029471)
+- [A six-vertex obstruction to every peak-unimodal negative-energy completion.pdf](papers/n1207-s-32000-energy-all-orders/v1.0/A%20six-vertex%20obstruction%20to%20every%20peak-unimodal%20negative-energy%20completion.pdf)
+
+## All minimal forbidden partial cube-minors of daisy cubes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029473](https://doi.org/10.5281/zenodo.25029473)
+- [All minimal forbidden partial cube-minors of daisy cubes.pdf](papers/n1207-s-32001-daisy-forbidden-minors/v1.0/All%20minimal%20forbidden%20partial%20cube-minors%20of%20daisy%20cubes.pdf)
+
+## A one-half leading coefficient for rectilinear ternary Hamming drawings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029477](https://doi.org/10.5281/zenodo.25029477)
+- [A one-half leading coefficient for rectilinear ternary Hamming drawings.pdf](papers/n1207-s-32013-rectilinear-half/v1.0/A%20one-half%20leading%20coefficient%20for%20rectilinear%20ternary%20Hamming%20drawings.pdf)
+
+## Quadratic logarithmic growth of the maximal integer coin-flipping degree
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029479](https://doi.org/10.5281/zenodo.25029479)
+- [Quadratic logarithmic growth of the maximal integer coin-flipping degree.pdf](papers/n1207-s-32022-integer-coin-degree/v1.0/Quadratic%20logarithmic%20growth%20of%20the%20maximal%20integer%20coin-flipping%20degree.pdf)
+
+## Strict polygonal counterexamples to the squared-side Dirichlet bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029483](https://doi.org/10.5281/zenodo.25029483)
+- [Strict polygonal counterexamples to the squared-side Dirichlet bound.pdf](papers/n1207-s-32028-polygon-side-square-counterexample/v1.0/Strict%20polygonal%20counterexamples%20to%20the%20squared-side%20Dirichlet%20bound.pdf)
+
+## Exterior-algebra kernels of Hamming simplex-sum rigidity matrices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029487](https://doi.org/10.5281/zenodo.25029487)
+- [Exterior-algebra kernels of Hamming simplex-sum rigidity matrices.pdf](papers/n1207-s-32032-hamming-exterior-flexes/v1.0/Exterior-algebra%20kernels%20of%20Hamming%20simplex-sum%20rigidity%20matrices.pdf)
+
+## Crossing-free unit Hamming drawings in the minimum spatial dimension
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029489](https://doi.org/10.5281/zenodo.25029489)
+- [Crossing-free unit Hamming drawings in the minimum spatial dimension.pdf](papers/n1207-s-32038-spatial-hamming-zero/v1.0/Crossing-free%20unit%20Hamming%20drawings%20in%20the%20minimum%20spatial%20dimension.pdf)
+
+## Corner competition for the second attractive Robin eigenvalue of quadrilaterals
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029491](https://doi.org/10.5281/zenodo.25029491)
+- [Corner competition for the second attractive Robin eigenvalue of quadrilaterals.pdf](papers/n1207-s-32041-robin-corners/v1.0/Corner%20competition%20for%20the%20second%20attractive%20Robin%20eigenvalue%20of%20quadrilaterals.pdf)
+
+## Sharp convex collapse and distinct disk and square thresholds for perimeter-scaled Robin eigenvalues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029496](https://doi.org/10.5281/zenodo.25029496)
+- [Sharp convex collapse and distinct disk and square thresholds for perimeter-scaled Robin eigenvalues.pdf](papers/n1207-s-32045-robin-collapse/v1.0/Sharp%20convex%20collapse%20and%20distinct%20disk%20and%20square%20thresholds%20for%20perimeter-scaled%20Robin%20eigenvalues.pdf)
+
+## Certified continuation of the full regularized inverse Born germ
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029498](https://doi.org/10.5281/zenodo.25029498)
+- [Certified continuation of the full regularized inverse Born germ.pdf](papers/n1207-s-32058-full-born-branch-continuation/v1.0/Certified%20continuation%20of%20the%20full%20regularized%20inverse%20Born%20germ.pdf)
+
+## Exact lattice counts for a compact convex set plus integral segments
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029500](https://doi.org/10.5281/zenodo.25029500)
+- [Exact lattice counts for a compact convex set plus integral segments.pdf](papers/n1207-s-32071-real-convex-zonotope-count/v1.0/Exact%20lattice%20counts%20for%20a%20compact%20convex%20set%20plus%20integral%20segments.pdf)
+
+## Equality in the exterior Steklov logarithmic-mean curvature bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029502](https://doi.org/10.5281/zenodo.25029502)
+- [Equality in the exterior Steklov logarithmic-mean curvature bound.pdf](papers/n1207-s-32081-exterior-log-mean-rigidity/v1.0/Equality%20in%20the%20exterior%20Steklov%20logarithmic-mean%20curvature%20bound.pdf)
+
+## Sharp degree–leaf constants for every higher tree Steklov eigenvalue
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029504](https://doi.org/10.5281/zenodo.25029504)
+- [Sharp degree–leaf constants for every higher tree Steklov eigenvalue.pdf](papers/n1207-s-32087-higher-tree-steklov-sharp/v1.0/Sharp%20degree%E2%80%93leaf%20constants%20for%20every%20higher%20tree%20Steklov%20eigenvalue.pdf)
+
+## An exact four-state envelope for the add-or-halve recurrence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029506](https://doi.org/10.5281/zenodo.25029506)
+- [An exact four-state envelope for the add-or-halve recurrence.pdf](papers/n1207-s-32101-add-or-halve-envelope/v1.0/An%20exact%20four-state%20envelope%20for%20the%20add-or-halve%20recurrence.pdf)
+
+## Ordinary recurrence and unique prefixes of Laurent constant-term words modulo prime powers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029510](https://doi.org/10.5281/zenodo.25029510)
+- [Ordinary recurrence and unique prefixes of Laurent constant-term words modulo prime powers.pdf](papers/n1204b5-ser-constant-term-recurrence/v1.0/Ordinary%20recurrence%20and%20unique%20prefixes%20of%20Laurent%20constant-term%20words%20modulo%20prime%20powers.pdf)
+
+## A (k+1)L upper bound for mixed linear-reciprocal Rado numbers at fixed k
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029514](https://doi.org/10.5281/zenodo.25029514)
+- [A (k+1)L upper bound for mixed linear-reciprocal Rado numbers at fixed k.pdf](papers/n1204b5-ser-fixed-arity-mixed-rado/v1.0/A%20%28k%2B1%29L%20upper%20bound%20for%20mixed%20linear-reciprocal%20Rado%20numbers%20at%20fixed%20k.pdf)
+
+## Maximum height does not determine adsorption order in self-avoiding walk subclasses
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029520](https://doi.org/10.5281/zenodo.25029520)
+- [Maximum height does not determine adsorption order in self-avoiding walk subclasses.pdf](papers/n1204b5-ser-height-adsorption-counterexamples/v1.0/Maximum%20height%20does%20not%20determine%20adsorption%20order%20in%20self-avoiding%20walk%20subclasses.pdf)
+
+## Expected total and distinct Lyndon factors in random words: Deduplication loss and a periodic correction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029527](https://doi.org/10.5281/zenodo.25029527)
+- [Expected total and distinct Lyndon factors in random words - Deduplication loss and a periodic correction.pdf](papers/n1204b5-ser-lyndon-expectations/v1.0/Expected%20total%20and%20distinct%20Lyndon%20factors%20in%20random%20words%20-%20Deduplication%20loss%20and%20a%20periodic%20correction.pdf)
+
+## Explicit Newton polygon limits along every star-Markov path
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029531](https://doi.org/10.5281/zenodo.25029531)
+- [Explicit Newton polygon limits along every star-Markov path.pdf](papers/n1204b5-ser-star-markov-all-path-shapes/v1.0/Explicit%20Newton%20polygon%20limits%20along%20every%20star-Markov%20path.pdf)
+
+## All integral Laurent solutions of the Cotti–Varchenko star-Markov equation lie in the initial orbit
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029536](https://doi.org/10.5281/zenodo.25029536)
+- [All integral Laurent solutions of the Cotti–Varchenko star-Markov equation lie in the initial orbit.pdf](papers/n1204b5-ser-star-markov-full-orbit/v1.0/All%20integral%20Laurent%20solutions%20of%20the%20Cotti%E2%80%93Varchenko%20star-Markov%20equation%20lie%20in%20the%20initial%20orbit.pdf)
+
+## Coefficientwise Hasse derivatives of algebraic Laurent series
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029538](https://doi.org/10.5281/zenodo.25029538)
+- [Coefficientwise Hasse derivatives of algebraic Laurent series.pdf](papers/n1204b6-ag-coefficient-hasse-algebraicity/v1.0/Coefficientwise%20Hasse%20derivatives%20of%20algebraic%20Laurent%20series.pdf)
+
+## Crossed Cauchy exponential differences over arbitrary fields
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029541](https://doi.org/10.5281/zenodo.25029541)
+- [Crossed Cauchy exponential differences over arbitrary fields.pdf](papers/n1204b6-ag-crossed-cauchy-all-fields/v1.0/Crossed%20Cauchy%20exponential%20differences%20over%20arbitrary%20fields.pdf)
+
+## Equality in the indicated domination bound for dense graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029545](https://doi.org/10.5281/zenodo.25029545)
+- [Equality in the indicated domination bound for dense graphs.pdf](papers/n1204b6-ag-dense-indicated-equality/v1.0/Equality%20in%20the%20indicated%20domination%20bound%20for%20dense%20graphs.pdf)
+
+## Odd descent-set counts at 63 and for integers with six binary ones
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029547](https://doi.org/10.5281/zenodo.25029547)
+- [Odd descent-set counts at 63 and for integers with six binary ones.pdf](papers/n1204b6-ag-descent-parity-six-bits/v1.0/Odd%20descent-set%20counts%20at%2063%20and%20for%20integers%20with%20six%20binary%20ones.pdf)
+
+## The exact asymptotic constant of a modified Entringer diagonal
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029549](https://doi.org/10.5281/zenodo.25029549)
+- [The exact asymptotic constant of a modified Entringer diagonal.pdf](papers/n1207-s-32115-entringer-diagonal-growth/v1.0/The%20exact%20asymptotic%20constant%20of%20a%20modified%20Entringer%20diagonal.pdf)
+
+## The sharp loss from centroid alignment for log-concave functions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029551](https://doi.org/10.5281/zenodo.25029551)
+- [The sharp loss from centroid alignment for log-concave functions.pdf](papers/n1207-r-33076-functional-centroid-alignment/v1.0/The%20sharp%20loss%20from%20centroid%20alignment%20for%20log-concave%20functions.pdf)
+
+## Recovering a reset-speed law from transient occupation at one point
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029553](https://doi.org/10.5281/zenodo.25029553)
+- [Recovering a reset-speed law from transient occupation at one point.pdf](papers/n1207-r-33150-transient-speed-inversion/v1.0/Recovering%20a%20reset-speed%20law%20from%20transient%20occupation%20at%20one%20point.pdf)
+
+## Exact fluctuations and typical diffusion with one shared Haar coin
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029555](https://doi.org/10.5281/zenodo.25029555)
+- [Exact fluctuations and typical diffusion with one shared Haar coin.pdf](papers/n1207-r-33240-shared-haar-history/v1.0/Exact%20fluctuations%20and%20typical%20diffusion%20with%20one%20shared%20Haar%20coin.pdf)
+
+## Exact Lin–Lu–Yau curvature at the Kneser threshold
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029557](https://doi.org/10.5281/zenodo.25029557)
+- [Exact Lin–Lu–Yau curvature at the Kneser threshold.pdf](papers/n1207-r-33275-kneser-threshold-curvature/v1.0/Exact%20Lin%E2%80%93Lu%E2%80%93Yau%20curvature%20at%20the%20Kneser%20threshold.pdf)
+
+## Exact groups of toral words with two independent polynomial rules
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029561](https://doi.org/10.5281/zenodo.25029561)
+- [Exact groups of toral words with two independent polynomial rules.pdf](papers/n1207-r-33322-toral-word-groups/v1.0/Exact%20groups%20of%20toral%20words%20with%20two%20independent%20polynomial%20rules.pdf)
+
+## Five Clifford spectral points from three-dimensional real matrices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029563](https://doi.org/10.5281/zenodo.25029563)
+- [Five Clifford spectral points from three-dimensional real matrices.pdf](papers/n1207-r-33342-five-clifford-points/v1.0/Five%20Clifford%20spectral%20points%20from%20three-dimensional%20real%20matrices.pdf)
+
+## Exact radial blocks for a real symmetric fuzzy four-sphere
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029567](https://doi.org/10.5281/zenodo.25029567)
+- [Exact radial blocks for a real symmetric fuzzy four-sphere.pdf](papers/n1207-r-33355-real-fuzzy-four-sphere/v1.0/Exact%20radial%20blocks%20for%20a%20real%20symmetric%20fuzzy%20four-sphere.pdf)
+
+## Exact criteria for strong connectivity after reversing one tree
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029571](https://doi.org/10.5281/zenodo.25029571)
+- [Exact criteria for strong connectivity after reversing one tree.pdf](papers/n1207-s-19072-two-tree-reversal/v1.0/Exact%20criteria%20for%20strong%20connectivity%20after%20reversing%20one%20tree.pdf)
+
+## A convex trapezoid with nonconcave second Robin eigenvalue
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029573](https://doi.org/10.5281/zenodo.25029573)
+- [A convex trapezoid with nonconcave second Robin eigenvalue.pdf](papers/n1207-s-32162-robin-nonconcavity/v1.0/A%20convex%20trapezoid%20with%20nonconcave%20second%20Robin%20eigenvalue.pdf)
+
+## Arbitrarily large exact quantum rates after any prescribed finite delay
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029575](https://doi.org/10.5281/zenodo.25029575)
+- [Arbitrarily large exact quantum rates after any prescribed finite delay.pdf](papers/n1207-s-32166-delayed-zero-error-capacity/v1.0/Arbitrarily%20large%20exact%20quantum%20rates%20after%20any%20prescribed%20finite%20delay.pdf)
+
+## A finite analytic count of real spatial roots in the MCV slab
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029579](https://doi.org/10.5281/zenodo.25029579)
+- [A finite analytic count of real spatial roots in the MCV slab.pdf](papers/n1207-s-32238-mcv-real-root-count/v1.0/A%20finite%20analytic%20count%20of%20real%20spatial%20roots%20in%20the%20MCV%20slab.pdf)
+
+## A convex body with cubic warm-start coordinate-walk mixing time
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029581](https://doi.org/10.5281/zenodo.25029581)
+- [A convex body with cubic warm-start coordinate-walk mixing time.pdf](papers/n1207-s-32286-coordinate-walk-warm-lower/v1.0/A%20convex%20body%20with%20cubic%20warm-start%20coordinate-walk%20mixing%20time.pdf)
+
+## A complexity dichotomy for exact-size ambient-distance partitions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029585](https://doi.org/10.5281/zenodo.25029585)
+- [A complexity dichotomy for exact-size ambient-distance partitions.pdf](papers/n1207-s-32289-distance-partition-dichotomy/v1.0/A%20complexity%20dichotomy%20for%20exact-size%20ambient-distance%20partitions.pdf)
+
+## A permutation graph requiring three partial closed-neighbourhood colours
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25029589](https://doi.org/10.5281/zenodo.25029589)
+- [A permutation graph requiring three partial closed-neighbourhood colours.pdf](papers/n1207-s-32291-closed-conflict-free-three/v1.0/A%20permutation%20graph%20requiring%20three%20partial%20closed-neighbourhood%20colours.pdf)
