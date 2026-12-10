@@ -35366,3 +35366,31 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25027854](https://doi.org/10.5281/zenodo.25027854)
 - [Integrality of anomaly-weighted divisor sums for cyclic quotients.pdf](papers/o386-b01-witten-index-quotient/v1.0/Integrality%20of%20anomaly-weighted%20divisor%20sums%20for%20cyclic%20quotients.pdf)
+
+## Every odd prime is quasi-central in some finite almost simple group
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25027857](https://doi.org/10.5281/zenodo.25027857)
+- [Every odd prime is quasi-central in some finite almost simple group.pdf](papers/n1204b5-ser-odd-quasicentral-primes/v1.0/Every%20odd%20prime%20is%20quasi-central%20in%20some%20finite%20almost%20simple%20group.pdf)
+
+## Deng&#x27;s size bound for finite augmentation-ideal quotients is not sharp
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25027859](https://doi.org/10.5281/zenodo.25027859)
+- [Deng&#x27;s size bound for finite augmentation-ideal quotients is not sharp.pdf](papers/n1204b6-ag-augmentation-norm-improvement/v1.0/Deng%27s%20size%20bound%20for%20finite%20augmentation-ideal%20quotients%20is%20not%20sharp.pdf)
+
+## Positive-entropy nonabelian group shifts without nontrivial algebraic Bernoulli factors
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25027863](https://doi.org/10.5281/zenodo.25027863)
+- [Positive-entropy nonabelian group shifts without nontrivial algebraic Bernoulli factors.pdf](papers/n1204b6-dyn-nonabelian-no-bernoulli-factor/v1.0/Positive-entropy%20nonabelian%20group%20shifts%20without%20nontrivial%20algebraic%20Bernoulli%20factors.pdf)
+
+## Hitting-time symmetry, walk regularity and instability under Cartesian products
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25027885](https://doi.org/10.5281/zenodo.25027885)
+- [Hitting-time symmetry, walk regularity and instability under Cartesian products.pdf](papers/n1207-p-32776-regular-hitting-asymmetry/v1.0/Hitting-time%20symmetry%2C%20walk%20regularity%20and%20instability%20under%20Cartesian%20products.pdf)
