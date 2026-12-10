@@ -48141,3 +48141,38 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25059380](https://doi.org/10.5281/zenodo.25059380)
 - [Stationary firing laws from a common reset-age comparison.pdf](papers/n01-m-20571/v1.1/Stationary%20firing%20laws%20from%20a%20common%20reset-age%20comparison.pdf)
+
+## Degree-bounded proper vertex pushes from the unsigned incidence matrix
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065322](https://doi.org/10.5281/zenodo.25065322)
+- [Degree-bounded proper vertex pushes from the unsigned incidence matrix.pdf](papers/o386-b01-push-incidence/v1.0/Degree-bounded%20proper%20vertex%20pushes%20from%20the%20unsigned%20incidence%20matrix.pdf)
+
+## A nontrivial counterexample to the twice-tortoise sorting bound
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065326](https://doi.org/10.5281/zenodo.25065326)
+- [A nontrivial counterexample to the twice-tortoise sorting bound.pdf](papers/n1207-q-32409-exceptional-tortoise-counterexample/v1.0/A%20nontrivial%20counterexample%20to%20the%20twice-tortoise%20sorting%20bound.pdf)
+
+## A strict counterexample to the affine four-cube maximum table
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065328](https://doi.org/10.5281/zenodo.25065328)
+- [A strict counterexample to the affine four-cube maximum table.pdf](papers/n1207-q-32770-four-cube-strict-volume-counterexample/v1.0/A%20strict%20counterexample%20to%20the%20affine%20four-cube%20maximum%20table.pdf)
+
+## Strict positivity of alternating tails of a deleted binomial kernel
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065332](https://doi.org/10.5281/zenodo.25065332)
+- [Strict positivity of alternating tails of a deleted binomial kernel.pdf](papers/n1208p1-b05-q35153-binomial-alternating-tails/v1.0/Strict%20positivity%20of%20alternating%20tails%20of%20a%20deleted%20binomial%20kernel.pdf)
+
+## Quadratic confinement gives sharp inverse-square ground-state decay
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065334](https://doi.org/10.5281/zenodo.25065334)
+- [Quadratic confinement gives sharp inverse-square ground-state decay.pdf](papers/n1208p2-b07-quadratic-confinement-endpoint-decay/v1.0/Quadratic%20confinement%20gives%20sharp%20inverse-square%20ground-state%20decay.pdf)
