@@ -50913,3 +50913,31 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25068587](https://doi.org/10.5281/zenodo.25068587)
 - [Double-projective thermodynamic dynamics - rank-one geometry and corrected gauge equations.pdf](papers/n1207-p-33350-double-projective-thermodynamics/v1.0/Double-projective%20thermodynamic%20dynamics%20-%20rank-one%20geometry%20and%20corrected%20gauge%20equations.pdf)
+
+## Witnessed up-steps: a uniform strict factor and the obstruction to limiting potentials
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068597](https://doi.org/10.5281/zenodo.25068597)
+- [Witnessed up-steps - a uniform strict factor and the obstruction to limiting potentials.pdf](papers/n1204b6-ag-witnessed-upstep-strict-factor/v1.0/Witnessed%20up-steps%20-%20a%20uniform%20strict%20factor%20and%20the%20obstruction%20to%20limiting%20potentials.pdf)
+
+## Moment obstructions to low-dimensional tree-indexed range limits
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068605](https://doi.org/10.5281/zenodo.25068605)
+- [Moment obstructions to low-dimensional tree-indexed range limits.pdf](papers/n1204b7-brw-d1-finite-variance-failure/v1.0/Moment%20obstructions%20to%20low-dimensional%20tree-indexed%20range%20limits.pdf)
+
+## Two limits of bulk-resolvent universality under unitary conjugation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068607](https://doi.org/10.5281/zenodo.25068607)
+- [Two limits of bulk-resolvent universality under unitary conjugation.pdf](papers/n1206b3-ps-diagonal-resolvent-nonstudent/v1.0/Two%20limits%20of%20bulk-resolvent%20universality%20under%20unitary%20conjugation.pdf)
+
+## Finite-spacing equivalence of noncommutative lattice oscillators and Peierls prescriptions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068612](https://doi.org/10.5281/zenodo.25068612)
+- [Finite-spacing equivalence of noncommutative lattice oscillators and Peierls prescriptions.pdf](papers/n1206b2-th-lattice-realization/v1.0/Finite-spacing%20equivalence%20of%20noncommutative%20lattice%20oscillators%20and%20Peierls%20prescriptions.pdf)
