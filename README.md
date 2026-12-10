@@ -51068,3 +51068,10 @@ He, Zixuan. Version 1.2, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 - [Zenodo version DOI: 10.5281/zenodo.25071430](https://doi.org/10.5281/zenodo.25071430)
 - [Reachability-word horizons for singular and invertible switched systems.pdf](papers/abc-p-21951/v1.2/Reachability-word%20horizons%20for%20singular%20and%20invertible%20switched%20systems.pdf)
 - [Reachability word certificates.zip](papers/abc-p-21951/v1.2/Reachability%20word%20certificates.zip)
+
+## The exact maximum discrepancy of de Bruijn cycles over a finite alphabet
+
+He, Zixuan. Version 1.2, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25059161](https://doi.org/10.5281/zenodo.25059161)
+- [The exact maximum discrepancy of de Bruijn cycles over a finite alphabet.pdf](papers/s6-b2-sharp-debruijn-discrepancy/v1.2/The%20exact%20maximum%20discrepancy%20of%20de%20Bruijn%20cycles%20over%20a%20finite%20alphabet.pdf)
