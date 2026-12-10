@@ -48547,3 +48547,192 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25065795](https://doi.org/10.5281/zenodo.25065795)
 - [Six distinct matrix words refute universal nonplanarity and extremality.pdf](papers/n1207-p-33253-six-distinct-words/v1.0/Six%20distinct%20matrix%20words%20refute%20universal%20nonplanarity%20and%20extremality.pdf)
+
+## Two pendant excursions suffice for exact genus recurrences with arbitrarily many roots
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066010](https://doi.org/10.5281/zenodo.25066010)
+- [Two pendant excursions suffice for exact genus recurrences with arbitrarily many roots.pdf](papers/n1207-p-33203-two-pendant-paths/v1.0/Two%20pendant%20excursions%20suffice%20for%20exact%20genus%20recurrences%20with%20arbitrarily%20many%20roots.pdf)
+
+## Exact identifiability of step weights from orthant-walk endpoint counts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066013](https://doi.org/10.5281/zenodo.25066013)
+- [Exact identifiability of step weights from orthant-walk endpoint counts.pdf](papers/n1207-p-33254-orthant-identifiability/v1.0/Exact%20identifiability%20of%20step%20weights%20from%20orthant-walk%20endpoint%20counts.pdf)
+
+## A real doubly stochastic spectrum outside the symmetric nonnegative class in order six
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066017](https://doi.org/10.5281/zenodo.25066017)
+- [A real doubly stochastic spectrum outside the symmetric nonnegative class in order six.pdf](papers/n1207-p-33263-sixth-order-spectral-separation/v1.0/A%20real%20doubly%20stochastic%20spectrum%20outside%20the%20symmetric%20nonnegative%20class%20in%20order%20six.pdf)
+
+## An explicit spectrum and joint margin law for the intransitive dice kernel
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066019](https://doi.org/10.5281/zenodo.25066019)
+- [An explicit spectrum and joint margin law for the intransitive dice kernel.pdf](papers/n1207-p-33283-dice-spectrum/v1.0/An%20explicit%20spectrum%20and%20joint%20margin%20law%20for%20the%20intransitive%20dice%20kernel.pdf)
+
+## Blocking and conservation do not ensure exact third-order local structure
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066025](https://doi.org/10.5281/zenodo.25066025)
+- [Blocking and conservation do not ensure exact third-order local structure.pdf](papers/n1207-p-33294-blocking-conservation-closure/v1.0/Blocking%20and%20conservation%20do%20not%20ensure%20exact%20third-order%20local%20structure.pdf)
+
+## The full integrated CIR density need not be log-concave below the Feller threshold
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066028](https://doi.org/10.5281/zenodo.25066028)
+- [The full integrated CIR density need not be log-concave below the Feller threshold.pdf](papers/n1207-p-33295-cir-area-nonlogconcavity/v1.0/The%20full%20integrated%20CIR%20density%20need%20not%20be%20log-concave%20below%20the%20Feller%20threshold.pdf)
+
+## Persistence of maximum-diversity support gaps under nonspherical perturbations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066032](https://doi.org/10.5281/zenodo.25066032)
+- [Persistence of maximum-diversity support gaps under nonspherical perturbations.pdf](papers/n1207-p-33305-support-gap/v1.0/Persistence%20of%20maximum-diversity%20support%20gaps%20under%20nonspherical%20perturbations.pdf)
+
+## Sharp binary-setting comparisons of Choi steering robustness
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066034](https://doi.org/10.5281/zenodo.25066034)
+- [Sharp binary-setting comparisons of Choi steering robustness.pdf](papers/n1208p2-b07-choi-steering-robustness-comparison/v1.0/Sharp%20binary-setting%20comparisons%20of%20Choi%20steering%20robustness.pdf)
+
+## Exact optimisation of common triangular dissection stocks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066036](https://doi.org/10.5281/zenodo.25066036)
+- [Exact optimisation of common triangular dissection stocks.pdf](papers/n1208p2-b07-common-triangular-dissections/v1.0/Exact%20optimisation%20of%20common%20triangular%20dissection%20stocks.pdf)
+
+## Sharp short-time powers of complete quantum entropy contraction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066040](https://doi.org/10.5281/zenodo.25066040)
+- [Sharp short-time powers of complete quantum entropy contraction.pdf](papers/n1208p2-b07-complete-entropy-short-time-power/v1.0/Sharp%20short-time%20powers%20of%20complete%20quantum%20entropy%20contraction.pdf)
+
+## Connected amplification of fractional zero forcing gaps
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066042](https://doi.org/10.5281/zenodo.25066042)
+- [Connected amplification of fractional zero forcing gaps.pdf](papers/n1208p2-b07-connected-zero-forcing-gaps/v1.0/Connected%20amplification%20of%20fractional%20zero%20forcing%20gaps.pdf)
+
+## A direct level-set proof of sharp coordinate-section bounds for convex corners
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066046](https://doi.org/10.5281/zenodo.25066046)
+- [A direct level-set proof of sharp coordinate-section bounds for convex corners.pdf](papers/n1208p2-b07-convex-corner-unified-section-proof/v1.0/A%20direct%20level-set%20proof%20of%20sharp%20coordinate-section%20bounds%20for%20convex%20corners.pdf)
+
+## Redundancy of the separation condition for three-dimensional vertex cutouts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066050](https://doi.org/10.5281/zenodo.25066050)
+- [Redundancy of the separation condition for three-dimensional vertex cutouts.pdf](papers/n1208p2-b07-convex-radial-vertex-cutouts/v1.0/Redundancy%20of%20the%20separation%20condition%20for%20three-dimensional%20vertex%20cutouts.pdf)
+
+## A measure criterion for signed product perturbations of arbitrary copulas
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066057](https://doi.org/10.5281/zenodo.25066057)
+- [A measure criterion for signed product perturbations of arbitrary copulas.pdf](papers/n1208p2-b07-copula-perturbation-measure-criterion/v1.0/A%20measure%20criterion%20for%20signed%20product%20perturbations%20of%20arbitrary%20copulas.pdf)
+
+## Strict cubical area laws for a gapless finite-range harmonic lattice
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066059](https://doi.org/10.5281/zenodo.25066059)
+- [Strict cubical area laws for a gapless finite-range harmonic lattice.pdf](papers/n1208p2-b07-critical-periodic-cube-area-laws/v1.0/Strict%20cubical%20area%20laws%20for%20a%20gapless%20finite-range%20harmonic%20lattice.pdf)
+
+## A sharp complementary trace inequality with a flat second spectrum and a weighted obstruction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066071](https://doi.org/10.5281/zenodo.25066071)
+- [A sharp complementary trace inequality with a flat second spectrum and a weighted obstruction.pdf](papers/n1207-s-30582-flat-spectrum-trace/v1.0/A%20sharp%20complementary%20trace%20inequality%20with%20a%20flat%20second%20spectrum%20and%20a%20weighted%20obstruction.pdf)
+
+## Nonconstant dimensions of signed infinite derivatives in von Koch functions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066074](https://doi.org/10.5281/zenodo.25066074)
+- [Nonconstant dimensions of signed infinite derivatives in von Koch functions.pdf](papers/n1208p2-b06-koch-infinite-derivative-dimensions/v1.0/Nonconstant%20dimensions%20of%20signed%20infinite%20derivatives%20in%20von%20Koch%20functions.pdf)
+
+## Every finite entropy in interior Koopman records of mixing maps
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066076](https://doi.org/10.5281/zenodo.25066076)
+- [Every finite entropy in interior Koopman records of mixing maps.pdf](papers/n1208p2-b06-mixing-koopman-entropy-fibres/v1.0/Every%20finite%20entropy%20in%20interior%20Koopman%20records%20of%20mixing%20maps.pdf)
+
+## Almost-sure search-tree height on one nested permuton sample
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066078](https://doi.org/10.5281/zenodo.25066078)
+- [Almost-sure search-tree height on one nested permuton sample.pdf](papers/n1208p2-b06-nested-permuton-bst-height/v1.0/Almost-sure%20search-tree%20height%20on%20one%20nested%20permuton%20sample.pdf)
+
+## Congruent half-tilings and the unique ten-cell species maximizer
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066080](https://doi.org/10.5281/zenodo.25066080)
+- [Congruent half-tilings and the unique ten-cell species maximizer.pdf](papers/n1208p2-b06-polyomino-half-tilings/v1.0/Congruent%20half-tilings%20and%20the%20unique%20ten-cell%20species%20maximizer.pdf)
+
+## The first failure of the last-zero-block conjecture for squarefree indicators
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066082](https://doi.org/10.5281/zenodo.25066082)
+- [The first failure of the last-zero-block conjecture for squarefree indicators.pdf](papers/n1208p2-b06-squarefree-factor-first-failure/v1.0/The%20first%20failure%20of%20the%20last-zero-block%20conjecture%20for%20squarefree%20indicators.pdf)
+
+## Lower-rank transfers for three classes of weak ascent sequences
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066086](https://doi.org/10.5281/zenodo.25066086)
+- [Lower-rank transfers for three classes of weak ascent sequences.pdf](papers/n1208p2-b06-weak-ascent-lower-rank-transfers/v1.0/Lower-rank%20transfers%20for%20three%20classes%20of%20weak%20ascent%20sequences.pdf)
+
+## Exact complexity of budgeted cycle-cover amalgamation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066088](https://doi.org/10.5281/zenodo.25066088)
+- [Exact complexity of budgeted cycle-cover amalgamation.pdf](papers/n1208p2-b07-budgeted-cycle-cover-amalgamation/v1.0/Exact%20complexity%20of%20budgeted%20cycle-cover%20amalgamation.pdf)
+
+## Upper Sobolev distance equality on planar domains, with and without attainment
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066093](https://doi.org/10.5281/zenodo.25066093)
+- [Upper Sobolev distance equality on planar domains, with and without attainment.pdf](papers/n1208-p3-sobolev-upper-equality-witnesses/v1.0/Upper%20Sobolev%20distance%20equality%20on%20planar%20domains%2C%20with%20and%20without%20attainment.pdf)
+
+## Complementary Springer statistics on reverse-complementary permutations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066098](https://doi.org/10.5281/zenodo.25066098)
+- [Complementary Springer statistics on reverse-complementary permutations.pdf](papers/n1208-p3-springer-complementary-statistics/v1.0/Complementary%20Springer%20statistics%20on%20reverse-complementary%20permutations.pdf)
+
+## Log-free Stein quantile coupling and a limit on uniform tail improvement
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066100](https://doi.org/10.5281/zenodo.25066100)
+- [Log-free Stein quantile coupling and a limit on uniform tail improvement.pdf](papers/n1208-p3-stein-quantile-rates-and-tails/v1.0/Log-free%20Stein%20quantile%20coupling%20and%20a%20limit%20on%20uniform%20tail%20improvement.pdf)
+
+## Size and full-generation laws for restricted transformation semigroups
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066105](https://doi.org/10.5281/zenodo.25066105)
+- [Size and full-generation laws for restricted transformation semigroups.pdf](papers/n1208p1-b03-q34203-restricted-semigroups/v1.0/Size%20and%20full-generation%20laws%20for%20restricted%20transformation%20semigroups.pdf)
