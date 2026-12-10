@@ -50969,3 +50969,31 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25068221](https://doi.org/10.5281/zenodo.25068221)
 - [Small-volume density of the Palm Poisson--Voronoi cell.pdf](papers/small-volume-density-of-the-palm-poisson-voronoi-cell-6c9c6ce2/v1.1/Small-volume%20density%20of%20the%20Palm%20Poisson--Voronoi%20cell.pdf)
+
+## Uniqueness and forced congruence in fair trisections of thin triangles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068790](https://doi.org/10.5281/zenodo.25068790)
+- [Uniqueness and forced congruence in fair trisections of thin triangles.pdf](papers/n1206b2-ge-thin-triangle-fairness/v1.0/Uniqueness%20and%20forced%20congruence%20in%20fair%20trisections%20of%20thin%20triangles.pdf)
+
+## A uniform lower bound for the heft of restricted disjoint covers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068794](https://doi.org/10.5281/zenodo.25068794)
+- [A uniform lower bound for the heft of restricted disjoint covers.pdf](papers/n1207-p-32176-irdcs-low-heft/v1.0/A%20uniform%20lower%20bound%20for%20the%20heft%20of%20restricted%20disjoint%20covers.pdf)
+
+## Fixed optical layouts and occupation-dependent limits of multiphoton indistinguishability certification
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068798](https://doi.org/10.5281/zenodo.25068798)
+- [Fixed optical layouts and occupation-dependent limits of multiphoton indistinguishability certification.pdf](papers/n1205b1-qm-indistinguishability-layouts/v1.0/Fixed%20optical%20layouts%20and%20occupation-dependent%20limits%20of%20multiphoton%20indistinguishability%20certification.pdf)
+
+## The minimum order of a nonbipartite Landau–Zener candidate graph
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068802](https://doi.org/10.5281/zenodo.25068802)
+- [The minimum order of a nonbipartite Landau–Zener candidate graph.pdf](papers/n1207-s-32145-minimum-nonbipartite-candidate/v1.0/The%20minimum%20order%20of%20a%20nonbipartite%20Landau%E2%80%93Zener%20candidate%20graph.pdf)
