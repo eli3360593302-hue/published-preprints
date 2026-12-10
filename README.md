@@ -51060,3 +51060,11 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25069240](https://doi.org/10.5281/zenodo.25069240)
 - [Universal thresholds and optimal targets for online permutation embedding.pdf](papers/o386-b02-online-permutation-minimizers/v1.1/Universal%20thresholds%20and%20optimal%20targets%20for%20online%20permutation%20embedding.pdf)
+
+## Reachability-word horizons for singular and invertible switched systems
+
+He, Zixuan. Version 1.2, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25071430](https://doi.org/10.5281/zenodo.25071430)
+- [Reachability-word horizons for singular and invertible switched systems.pdf](papers/abc-p-21951/v1.2/Reachability-word%20horizons%20for%20singular%20and%20invertible%20switched%20systems.pdf)
+- [Reachability word certificates.zip](papers/abc-p-21951/v1.2/Reachability%20word%20certificates.zip)
