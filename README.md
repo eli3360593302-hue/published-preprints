@@ -48442,3 +48442,108 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25065879](https://doi.org/10.5281/zenodo.25065879)
 - [Haar optical channels - finite-energy two-way capacity, thermal separation and bounded spectral remainder.pdf](papers/haar-loss-two-way-capacity/v1.1/Haar%20optical%20channels%20-%20finite-energy%20two-way%20capacity%2C%20thermal%20separation%20and%20bounded%20spectral%20remainder.pdf)
+
+## A positive periodic gap invisible to every finite level of a square-lattice local translation-invariant hierarchy
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065755](https://doi.org/10.5281/zenodo.25065755)
+- [A positive periodic gap invisible to every finite level of a square-lattice local translation-invariant hierarchy.pdf](papers/n1208p2-b07-periodic-gap-invisible-to-local-lti/v1.0/A%20positive%20periodic%20gap%20invisible%20to%20every%20finite%20level%20of%20a%20square-lattice%20local%20translation-invariant%20hierarchy.pdf)
+
+## Exact counts and random limits for polynomial thickness
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065759](https://doi.org/10.5281/zenodo.25065759)
+- [Exact counts and random limits for polynomial thickness.pdf](papers/n1208p2-b07-polynomial-thickness-laws/v1.0/Exact%20counts%20and%20random%20limits%20for%20polynomial%20thickness.pdf)
+
+## Connected tree classes with prescribed chromatic separation number
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065765](https://doi.org/10.5281/zenodo.25065765)
+- [Connected tree classes with prescribed chromatic separation number.pdf](papers/n1208p2-b07-prescribed-rainbow-separation/v1.0/Connected%20tree%20classes%20with%20prescribed%20chromatic%20separation%20number.pdf)
+
+## A sharp half-power threshold for rank collapse in a projector iteration
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065767](https://doi.org/10.5281/zenodo.25065767)
+- [A sharp half-power threshold for rank collapse in a projector iteration.pdf](papers/n1208p2-b07-projector-iteration-rank-collapse-threshold/v1.0/A%20sharp%20half-power%20threshold%20for%20rank%20collapse%20in%20a%20projector%20iteration.pdf)
+
+## Every admissible perfect-state-transfer time set has a connected regular oriented realisation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065769](https://doi.org/10.5281/zenodo.25065769)
+- [Every admissible perfect-state-transfer time set has a connected regular oriented realisation.pdf](papers/n1208p2-b07-regular-oriented-pst-time-sets/v1.0/Every%20admissible%20perfect-state-transfer%20time%20set%20has%20a%20connected%20regular%20oriented%20realisation.pdf)
+
+## Direct forest bijections for revised 123 and 132 avoidance
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065773](https://doi.org/10.5281/zenodo.25065773)
+- [Direct forest bijections for revised 123 and 132 avoidance.pdf](papers/n1208p2-b07-revised-ascent-restricted-dyck/v1.0/Direct%20forest%20bijections%20for%20revised%20123%20and%20132%20avoidance.pdf)
+
+## A common witness-frontier proof for two revised ascent bijections
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065775](https://doi.org/10.5281/zenodo.25065775)
+- [A common witness-frontier proof for two revised ascent bijections.pdf](papers/n1208p2-b07-revised-ascent-witness-frontiers/v1.0/A%20common%20witness-frontier%20proof%20for%20two%20revised%20ascent%20bijections.pdf)
+
+## Sharp amplification of block Frobenius asymmetry by charge-covariant channels
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065777](https://doi.org/10.5281/zenodo.25065777)
+- [Sharp amplification of block Frobenius asymmetry by charge-covariant channels.pdf](papers/n1208p2-b07-sharp-frobenius-charge-amplification/v1.0/Sharp%20amplification%20of%20block%20Frobenius%20asymmetry%20by%20charge-covariant%20channels.pdf)
+
+## Cross-ratio compatibility in rank-two tensor-grid automorphisms
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065780](https://doi.org/10.5281/zenodo.25065780)
+- [Cross-ratio compatibility in rank-two tensor-grid automorphisms.pdf](papers/n1208p2-b07-rank-two-tensor-grid-automorphisms/v1.0/Cross-ratio%20compatibility%20in%20rank-two%20tensor-grid%20automorphisms.pdf)
+
+## A sharp area-sensitive triangle inequality for cyclic polygons
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065782](https://doi.org/10.5281/zenodo.25065782)
+- [A sharp area-sensitive triangle inequality for cyclic polygons.pdf](papers/n1208p2-b07-sharp-cyclic-polygon-area-bound/v1.0/A%20sharp%20area-sensitive%20triangle%20inequality%20for%20cyclic%20polygons.pdf)
+
+## The complex rank-one kernel converse and its exact pointwise range
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065784](https://doi.org/10.5281/zenodo.25065784)
+- [The complex rank-one kernel converse and its exact pointwise range.pdf](papers/n1207-p-33354-complex-kernel-converse/v1.0/The%20complex%20rank-one%20kernel%20converse%20and%20its%20exact%20pointwise%20range.pdf)
+
+## An explicit quantum channel with reversibility index [1,2]
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065788](https://doi.org/10.5281/zenodo.25065788)
+- [An explicit quantum channel with reversibility index \[1,2\].pdf](papers/n1207-p-33328-reversibility-index-12/v1.0/An%20explicit%20quantum%20channel%20with%20reversibility%20index%20%5B1%2C2%5D.pdf)
+
+## An output-linear binary covering stream from suffix-dependent residual walks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065790](https://doi.org/10.5281/zenodo.25065790)
+- [An output-linear binary covering stream from suffix-dependent residual walks.pdf](papers/n1207-s-32694-suffix-euler-universal-binary-stream/v1.0/An%20output-linear%20binary%20covering%20stream%20from%20suffix-dependent%20residual%20walks.pdf)
+
+## Convergence at the Ricker–constant stability threshold and the role of delay parity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065792](https://doi.org/10.5281/zenodo.25065792)
+- [Convergence at the Ricker–constant stability threshold and the role of delay parity.pdf](papers/d01-19913-v3683/v1.0/Convergence%20at%20the%20Ricker%E2%80%93constant%20stability%20threshold%20and%20the%20role%20of%20delay%20parity.pdf)
+
+## Six distinct matrix words refute universal nonplanarity and extremality
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25065795](https://doi.org/10.5281/zenodo.25065795)
+- [Six distinct matrix words refute universal nonplanarity and extremality.pdf](papers/n1207-p-33253-six-distinct-words/v1.0/Six%20distinct%20matrix%20words%20refute%20universal%20nonplanarity%20and%20extremality.pdf)
