@@ -49282,3 +49282,227 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25066678](https://doi.org/10.5281/zenodo.25066678)
 - [A proper permutation class without a first-order limit law.pdf](papers/n1208-p3-permutation-logical-nonconvergence/v1.0/A%20proper%20permutation%20class%20without%20a%20first-order%20limit%20law.pdf)
+
+## Skew-path character formulas for Itzykson–Zuber correlators
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066726](https://doi.org/10.5281/zenodo.25066726)
+- [Skew-path character formulas for Itzykson–Zuber correlators.pdf](papers/n1207-p-iz-skew-paths/v1.0/Skew-path%20character%20formulas%20for%20Itzykson%E2%80%93Zuber%20correlators.pdf)
+
+## The dimension boundary for fixed optimal readout of complete orthogonal probe frames
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066728](https://doi.org/10.5281/zenodo.25066728)
+- [The dimension boundary for fixed optimal readout of complete orthogonal probe frames.pdf](papers/n1207-q-31908-orthogonal-frame-readout/v1.0/The%20dimension%20boundary%20for%20fixed%20optimal%20readout%20of%20complete%20orthogonal%20probe%20frames.pdf)
+
+## Two non-Gaussian mechanisms beyond thermal dissipation bounds for squeezing and displacement
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066732](https://doi.org/10.5281/zenodo.25066732)
+- [Two non-Gaussian mechanisms beyond thermal dissipation bounds for squeezing and displacement.pdf](papers/n1207-q-32262-non-gaussian-thermal-qfi-boundaries/v1.0/Two%20non-Gaussian%20mechanisms%20beyond%20thermal%20dissipation%20bounds%20for%20squeezing%20and%20displacement.pdf)
+
+## Complete product bases from nonspectral tiles: no orthonormal basis among the first-side factors
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066734](https://doi.org/10.5281/zenodo.25066734)
+- [Complete product bases from nonspectral tiles - no orthonormal basis among the first-side factors.pdf](papers/n1207-q-32534-nonspectral-tile-product-bases/v1.0/Complete%20product%20bases%20from%20nonspectral%20tiles%20-%20no%20orthonormal%20basis%20among%20the%20first-side%20factors.pdf)
+
+## A free symmetric-group action on the exact padded inversion-colouring set
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066742](https://doi.org/10.5281/zenodo.25066742)
+- [A free symmetric-group action on the exact padded inversion-colouring set.pdf](papers/n1207-q-32617-free-symmetric-padded-color-action/v1.0/A%20free%20symmetric-group%20action%20on%20the%20exact%20padded%20inversion-colouring%20set.pdf)
+
+## Finite-source squeezing: emitted-mode separation and distinct local-noise effects
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066744](https://doi.org/10.5281/zenodo.25066744)
+- [Finite-source squeezing - emitted-mode separation and distinct local-noise effects.pdf](papers/n1207-q-32644-finite-source-squeezing/v1.0/Finite-source%20squeezing%20-%20emitted-mode%20separation%20and%20distinct%20local-noise%20effects.pdf)
+
+## A facet-incidence classification of complexes with balanced induced Euler parity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066748](https://doi.org/10.5281/zenodo.25066748)
+- [A facet-incidence classification of complexes with balanced induced Euler parity.pdf](papers/n1207-q-32656-facet-incidence-euler-balance/v1.0/A%20facet-incidence%20classification%20of%20complexes%20with%20balanced%20induced%20Euler%20parity.pdf)
+
+## A near-linear exact sweep for weighted annulus crossing number
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066750](https://doi.org/10.5281/zenodo.25066750)
+- [A near-linear exact sweep for weighted annulus crossing number.pdf](papers/n1207-q-32786-weighted-annulus-near-linear/v1.0/A%20near-linear%20exact%20sweep%20for%20weighted%20annulus%20crossing%20number.pdf)
+
+## Pseudoentropy below the endpoint mean for real Gaussian kernels
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066754](https://doi.org/10.5281/zenodo.25066754)
+- [Pseudoentropy below the endpoint mean for real Gaussian kernels.pdf](papers/n1207-p-33389-gaussian-pseudoentropy-mean/v1.0/Pseudoentropy%20below%20the%20endpoint%20mean%20for%20real%20Gaussian%20kernels.pdf)
+
+## Exact constants and controlled remainders in fixed-beta Tracy–Widom tails
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066758](https://doi.org/10.5281/zenodo.25066758)
+- [Exact constants and controlled remainders in fixed-beta Tracy–Widom tails.pdf](papers/n1207-p-4804-tracy-widom-tails/v1.0/Exact%20constants%20and%20controlled%20remainders%20in%20fixed-beta%20Tracy%E2%80%93Widom%20tails.pdf)
+
+## Exact formal-series returns for finite in-place triangular sweeps
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066760](https://doi.org/10.5281/zenodo.25066760)
+- [Exact formal-series returns for finite in-place triangular sweeps.pdf](papers/n1207-p-exact-inplace-sweeps/v1.0/Exact%20formal-series%20returns%20for%20finite%20in-place%20triangular%20sweeps.pdf)
+
+## Exact support thresholds for balanced majority hierarchies
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066764](https://doi.org/10.5281/zenodo.25066764)
+- [Exact support thresholds for balanced majority hierarchies.pdf](papers/n1208-p3-balanced-majority-hierarchies/v1.0/Exact%20support%20thresholds%20for%20balanced%20majority%20hierarchies.pdf)
+
+## Optimal policies for neighbour coin flips: moves, physical flips and a bias threshold
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066766](https://doi.org/10.5281/zenodo.25066766)
+- [Optimal policies for neighbour coin flips - moves, physical flips and a bias threshold.pdf](papers/n1208-p3-biased-coin-flip-policies/v1.0/Optimal%20policies%20for%20neighbour%20coin%20flips%20-%20moves%2C%20physical%20flips%20and%20a%20bias%20threshold.pdf)
+
+## The exact box-constrained Lyapunov semidefinite optimum
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066770](https://doi.org/10.5281/zenodo.25066770)
+- [The exact box-constrained Lyapunov semidefinite optimum.pdf](papers/n1208-p3-boxed-lyapunov-optimum/v1.0/The%20exact%20box-constrained%20Lyapunov%20semidefinite%20optimum.pdf)
+
+## Composite-power Graham products by a single lattice-order test
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066773](https://doi.org/10.5281/zenodo.25066773)
+- [Composite-power Graham products by a single lattice-order test.pdf](papers/n1208-p3-composite-power-graham-products/v1.0/Composite-power%20Graham%20products%20by%20a%20single%20lattice-order%20test.pdf)
+
+## Parity and geometry of greedy edge-cover overhead
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066778](https://doi.org/10.5281/zenodo.25066778)
+- [Parity and geometry of greedy edge-cover overhead.pdf](papers/n1208-p3-greedy-edge-cover-parity-geometry/v1.0/Parity%20and%20geometry%20of%20greedy%20edge-cover%20overhead.pdf)
+
+## Counting polynomial Bézier traces and extremising bounded controls
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066782](https://doi.org/10.5281/zenodo.25066782)
+- [Counting polynomial Bézier traces and extremising bounded controls.pdf](papers/n1208-p3-grid-bezier-counting-and-extrema/v1.0/Counting%20polynomial%20B%C3%A9zier%20traces%20and%20extremising%20bounded%20controls.pdf)
+
+## Self-intersection probabilities for uniformly sampled grid Bézier curves
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066784](https://doi.org/10.5281/zenodo.25066784)
+- [Self-intersection probabilities for uniformly sampled grid Bézier curves.pdf](papers/n1208-p3-grid-bezier-self-intersection/v1.0/Self-intersection%20probabilities%20for%20uniformly%20sampled%20grid%20B%C3%A9zier%20curves.pdf)
+
+## Strong grid representatives with exact continuous products
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066786](https://doi.org/10.5281/zenodo.25066786)
+- [Strong grid representatives with exact continuous products.pdf](papers/n1208-p3-grid-section-product-compatibility/v1.0/Strong%20grid%20representatives%20with%20exact%20continuous%20products.pdf)
+
+## An exact tail-defect criterion for grid Heaviside products
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066790](https://doi.org/10.5281/zenodo.25066790)
+- [An exact tail-defect criterion for grid Heaviside products.pdf](papers/n1208-p3-heaviside-grid-tail-defect/v1.0/An%20exact%20tail-defect%20criterion%20for%20grid%20Heaviside%20products.pdf)
+
+## Mixed Jacobi recurrences at resonance and beyond the pairwise domain
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066792](https://doi.org/10.5281/zenodo.25066792)
+- [Mixed Jacobi recurrences at resonance and beyond the pairwise domain.pdf](papers/n1208-p3-mixed-jacobi-recurrences/v1.0/Mixed%20Jacobi%20recurrences%20at%20resonance%20and%20beyond%20the%20pairwise%20domain.pdf)
+
+## Navier free-boundary flux: failed core tests and an input-only necessary criterion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066802](https://doi.org/10.5281/zenodo.25066802)
+- [Navier free-boundary flux - failed core tests and an input-only necessary criterion.pdf](papers/n1208-p3-navier-flux-input-criteria/v1.0/Navier%20free-boundary%20flux%20-%20failed%20core%20tests%20and%20an%20input-only%20necessary%20criterion.pdf)
+
+## First-order limit laws for ordered block sequences and labelled compositions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066804](https://doi.org/10.5281/zenodo.25066804)
+- [First-order limit laws for ordered block sequences and labelled compositions.pdf](papers/n1208-p3-ordered-sum-logical-limits/v1.0/First-order%20limit%20laws%20for%20ordered%20block%20sequences%20and%20labelled%20compositions.pdf)
+
+## Boundary profiles for Timber with overlapping word triggers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066806](https://doi.org/10.5281/zenodo.25066806)
+- [Boundary profiles for Timber with overlapping word triggers.pdf](papers/n1208-p3-overlapping-timber-boundary-profiles/v1.0/Boundary%20profiles%20for%20Timber%20with%20overlapping%20word%20triggers.pdf)
+
+## Peak spread and terminal ignorance under Poisson awareness thresholds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066812](https://doi.org/10.5281/zenodo.25066812)
+- [Peak spread and terminal ignorance under Poisson awareness thresholds.pdf](papers/n1208-p3-poisson-awareness-peak-and-terminal/v1.0/Peak%20spread%20and%20terminal%20ignorance%20under%20Poisson%20awareness%20thresholds.pdf)
+
+## Equality and strictness of the informational-power bound under an effect-purity cap
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066814](https://doi.org/10.5281/zenodo.25066814)
+- [Equality and strictness of the informational-power bound under an effect-purity cap.pdf](papers/n1208-p3-purity-capped-measurement-capacity/v1.0/Equality%20and%20strictness%20of%20the%20informational-power%20bound%20under%20an%20effect-purity%20cap.pdf)
+
+## Physical perimeter defects for two nonsquare staircase families
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066818](https://doi.org/10.5281/zenodo.25066818)
+- [Physical perimeter defects for two nonsquare staircase families.pdf](papers/n1208p1-c211-q35506-nonsquare-staircase-perimeter/v1.0/Physical%20perimeter%20defects%20for%20two%20nonsquare%20staircase%20families.pdf)
+
+## Cubic expected stabilization for the cycle pile process on its particle clock
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066820](https://doi.org/10.5281/zenodo.25066820)
+- [Cubic expected stabilization for the cycle pile process on its particle clock.pdf](papers/n1207-p-33202-cycle-pile-cubic/v1.0/Cubic%20expected%20stabilization%20for%20the%20cycle%20pile%20process%20on%20its%20particle%20clock.pdf)
+
+## Integral graph algebras at positive genus are affine and Noetherian
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066822](https://doi.org/10.5281/zenodo.25066822)
+- [Integral graph algebras at positive genus are affine and Noetherian.pdf](papers/n03-23109/v1.0/Integral%20graph%20algebras%20at%20positive%20genus%20are%20affine%20and%20Noetherian.pdf)
+
+## Exact sensitivity of arbitrary quartic cyclic Boolean functions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066825](https://doi.org/10.5281/zenodo.25066825)
+- [Exact sensitivity of arbitrary quartic cyclic Boolean functions.pdf](papers/n1207-p-32670-quartic-sensitivity-transfer/v1.0/Exact%20sensitivity%20of%20arbitrary%20quartic%20cyclic%20Boolean%20functions.pdf)
+
+## Endpoint and occupation laws for the increment–halving walk
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066827](https://doi.org/10.5281/zenodo.25066827)
+- [Endpoint and occupation laws for the increment–halving walk.pdf](papers/n1207-p-32771-halving-endpoint-occupation/v1.0/Endpoint%20and%20occupation%20laws%20for%20the%20increment%E2%80%93halving%20walk.pdf)
+
+## A superquadratic edge cost for combinatorial-Laplacian peak state transfer
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066829](https://doi.org/10.5281/zenodo.25066829)
+- [A superquadratic edge cost for combinatorial-Laplacian peak state transfer.pdf](papers/n1207-p-33179-peak-transfer-edge-cost/v1.0/A%20superquadratic%20edge%20cost%20for%20combinatorial-Laplacian%20peak%20state%20transfer.pdf)
