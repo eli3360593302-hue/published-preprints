@@ -50283,3 +50283,87 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25067843](https://doi.org/10.5281/zenodo.25067843)
 - [Adjacent side-length control of polygonal area deficit - sharp even coefficients and odd local–global separation.pdf](papers/n1208p2-b06-polygon-adjacent-deficit/v1.0/Adjacent%20side-length%20control%20of%20polygonal%20area%20deficit%20-%20sharp%20even%20coefficients%20and%20odd%20local%E2%80%93global%20separation.pdf)
+
+## The complete affine census of binary spectral tiles without a subspace complement
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25067971](https://doi.org/10.5281/zenodo.25067971)
+- [The complete affine census of binary spectral tiles without a subspace complement.pdf](papers/n1207-s-32830-binary-spectral-tile-census/v1.0/The%20complete%20affine%20census%20of%20binary%20spectral%20tiles%20without%20a%20subspace%20complement.pdf)
+
+## Regular dimensions and exact coranks of normal scalar-compression fibers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25067975](https://doi.org/10.5281/zenodo.25067975)
+- [Regular dimensions and exact coranks of normal scalar-compression fibers.pdf](papers/n1207-s-33224-normal-compression-fiber-dimensions/v1.0/Regular%20dimensions%20and%20exact%20coranks%20of%20normal%20scalar-compression%20fibers.pdf)
+
+## Half of the higher-rank numerical ranges determine an even-dimensional Hermitian pencil
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25067977](https://doi.org/10.5281/zenodo.25067977)
+- [Half of the higher-rank numerical ranges determine an even-dimensional Hermitian pencil.pdf](papers/n1207-s-33231-even-half-numerical-range-reconstruction/v1.0/Half%20of%20the%20higher-rank%20numerical%20ranges%20determine%20an%20even-dimensional%20Hermitian%20pencil.pdf)
+
+## An all-POVM incompatibility-breaking region for depolarized amplitude damping
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25067979](https://doi.org/10.5281/zenodo.25067979)
+- [An all-POVM incompatibility-breaking region for depolarized amplitude damping.pdf](papers/o386-b01-nonunital-all-povm/v1.0/An%20all-POVM%20incompatibility-breaking%20region%20for%20depolarized%20amplitude%20damping.pdf)
+
+## Sharp square-root coefficient in a two-gap spectral count
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25067987](https://doi.org/10.5281/zenodo.25067987)
+- [Sharp square-root coefficient in a two-gap spectral count.pdf](papers/o386-b02-biorthogonal-count-sharp/v1.0/Sharp%20square-root%20coefficient%20in%20a%20two-gap%20spectral%20count.pdf)
+
+## Sharp thresholds for failures of intermediate edge-ideal regularity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25067989](https://doi.org/10.5281/zenodo.25067989)
+- [Sharp thresholds for failures of intermediate edge-ideal regularity.pdf](papers/n1206b3-ad-fourth-symbolic-regularity-failure/v1.0/Sharp%20thresholds%20for%20failures%20of%20intermediate%20edge-ideal%20regularity.pdf)
+
+## Independence and spatial correlations in the long-time laws of the XOR automaton
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25067991](https://doi.org/10.5281/zenodo.25067991)
+- [Independence and spatial correlations in the long-time laws of the XOR automaton.pdf](papers/n1204b6-dyn-xor-bernoulli-cluster-set/v1.0/Independence%20and%20spatial%20correlations%20in%20the%20long-time%20laws%20of%20the%20XOR%20automaton.pdf)
+
+## Unequal physical exit-time fluctuations at symmetric entropy thresholds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25067996](https://doi.org/10.5281/zenodo.25067996)
+- [Unequal physical exit-time fluctuations at symmetric entropy thresholds.pdf](papers/o386-b03-entropy-physical-time/v1.0/Unequal%20physical%20exit-time%20fluctuations%20at%20symmetric%20entropy%20thresholds.pdf)
+
+## A signed ordinary-discriminant identity for two-seed polynomial Wronskians
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068000](https://doi.org/10.5281/zenodo.25068000)
+- [A signed ordinary-discriminant identity for two-seed polynomial Wronskians.pdf](papers/o386-b03-wronskian-discriminants/v1.0/A%20signed%20ordinary-discriminant%20identity%20for%20two-seed%20polynomial%20Wronskians.pdf)
+
+## The smallest cube with a nontrivial tiling by incomparable integer cuboids
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068004](https://doi.org/10.5281/zenodo.25068004)
+- [The smallest cube with a nontrivial tiling by incomparable integer cuboids.pdf](papers/n1208p2-b07-smallest-incomparable-integer-cube/v1.0/The%20smallest%20cube%20with%20a%20nontrivial%20tiling%20by%20incomparable%20integer%20cuboids.pdf)
+
+## A distance-uniform risk bound for locally postselected surface-code memory
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068006](https://doi.org/10.5281/zenodo.25068006)
+- [A distance-uniform risk bound for locally postselected surface-code memory.pdf](papers/n1208p2-b07-surface-accepted-risk-uniform-distance/v1.0/A%20distance-uniform%20risk%20bound%20for%20locally%20postselected%20surface-code%20memory.pdf)
+
+## A certified negative value for the literal Fox–Wright series
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068008](https://doi.org/10.5281/zenodo.25068008)
+- [A certified negative value for the literal Fox–Wright series.pdf](papers/n1207-q-32252-literal-fox-wright-counterexample/v1.0/A%20certified%20negative%20value%20for%20the%20literal%20Fox%E2%80%93Wright%20series.pdf)
