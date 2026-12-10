@@ -50997,3 +50997,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25068802](https://doi.org/10.5281/zenodo.25068802)
 - [The minimum order of a nonbipartite Landau–Zener candidate graph.pdf](papers/n1207-s-32145-minimum-nonbipartite-candidate/v1.0/The%20minimum%20order%20of%20a%20nonbipartite%20Landau%E2%80%93Zener%20candidate%20graph.pdf)
+
+## Duality and high-dimensional inequivalence of twisted linearized Reed–Solomon codes over arbitrary norm sets
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068869](https://doi.org/10.5281/zenodo.25068869)
+- [Duality and high-dimensional inequivalence of twisted linearized Reed–Solomon codes over arbitrary norm sets.pdf](papers/abc-p-29695/v1.1/Duality%20and%20high-dimensional%20inequivalence%20of%20twisted%20linearized%20Reed%E2%80%93Solomon%20codes%20over%20arbitrary%20norm%20sets.pdf)
