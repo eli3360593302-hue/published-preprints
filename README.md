@@ -49611,3 +49611,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25066898](https://doi.org/10.5281/zenodo.25066898)
 - [Resolved singular fibres and exact periods of finite-field q-Painlevé I.pdf](papers/o386-b03-qpi-spectral-fibres/v1.0/Resolved%20singular%20fibres%20and%20exact%20periods%20of%20finite-field%20q-Painlev%C3%A9%20I.pdf)
+
+## Neumann spectral surplus and sharp asymptotic constants for annuli and shells
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25067121](https://doi.org/10.5281/zenodo.25067121)
+- [Neumann spectral surplus and sharp asymptotic constants for annuli and shells.pdf](papers/abc-p-29540/v1.1/Neumann%20spectral%20surplus%20and%20sharp%20asymptotic%20constants%20for%20annuli%20and%20shells.pdf)
