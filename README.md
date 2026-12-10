@@ -49506,3 +49506,108 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25066829](https://doi.org/10.5281/zenodo.25066829)
 - [A superquadratic edge cost for combinatorial-Laplacian peak state transfer.pdf](papers/n1207-p-33179-peak-transfer-edge-cost/v1.0/A%20superquadratic%20edge%20cost%20for%20combinatorial-Laplacian%20peak%20state%20transfer.pdf)
+
+## Four record statistics in alternating permutations and flat-pattern avoiders
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066846](https://doi.org/10.5281/zenodo.25066846)
+- [Four record statistics in alternating permutations and flat-pattern avoiders.pdf](papers/n1208-p3-alternating-four-records/v1.0/Four%20record%20statistics%20in%20alternating%20permutations%20and%20flat-pattern%20avoiders.pdf)
+
+## Literal palindrome pairs in Thue–Morse, Sturmian and Tribonacci words
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066848](https://doi.org/10.5281/zenodo.25066848)
+- [Literal palindrome pairs in Thue–Morse, Sturmian and Tribonacci words.pdf](papers/n1208-p3-infinite-palindrome-pairs/v1.0/Literal%20palindrome%20pairs%20in%20Thue%E2%80%93Morse%2C%20Sturmian%20and%20Tribonacci%20words.pdf)
+
+## Quantitative strictness of subentropy information bounds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066852](https://doi.org/10.5281/zenodo.25066852)
+- [Quantitative strictness of subentropy information bounds.pdf](papers/n1208-p3-jrw-strictness-and-finite-signals/v1.0/Quantitative%20strictness%20of%20subentropy%20information%20bounds.pdf)
+
+## The leading count of lattice triangles in a unit perimeter shell
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066854](https://doi.org/10.5281/zenodo.25066854)
+- [The leading count of lattice triangles in a unit perimeter shell.pdf](papers/n1208-p3-lattice-triangle-perimeter-shell/v1.0/The%20leading%20count%20of%20lattice%20triangles%20in%20a%20unit%20perimeter%20shell.pdf)
+
+## Eventual stability of rank-one perturbations: finite tests and marginal spectral limits
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066858](https://doi.org/10.5281/zenodo.25066858)
+- [Eventual stability of rank-one perturbations - finite tests and marginal spectral limits.pdf](papers/n1208-p3-rank-one-eventual-stability/v1.0/Eventual%20stability%20of%20rank-one%20perturbations%20-%20finite%20tests%20and%20marginal%20spectral%20limits.pdf)
+
+## Counting rectangular boards covered by maximal rook slides
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066865](https://doi.org/10.5281/zenodo.25066865)
+- [Counting rectangular boards covered by maximal rook slides.pdf](papers/n1208p1-b05-q34654-rook-coverage-boards/v1.0/Counting%20rectangular%20boards%20covered%20by%20maximal%20rook%20slides.pdf)
+
+## Sharp geodesic Riesz transitions and logarithmic positivity in eight projective spaces
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066867](https://doi.org/10.5281/zenodo.25066867)
+- [Sharp geodesic Riesz transitions and logarithmic positivity in eight projective spaces.pdf](papers/n1208p1-b05-q34960-projective-riesz-transitions/v1.0/Sharp%20geodesic%20Riesz%20transitions%20and%20logarithmic%20positivity%20in%20eight%20projective%20spaces.pdf)
+
+## Two independent analytic exchanges of Jin’s normalized Eulerian ratio
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066871](https://doi.org/10.5281/zenodo.25066871)
+- [Two independent analytic exchanges of Jin’s normalized Eulerian ratio.pdf](papers/n1208p1-b05-q35160-heine-ratio-exchanges/v1.0/Two%20independent%20analytic%20exchanges%20of%20Jin%E2%80%99s%20normalized%20Eulerian%20ratio.pdf)
+
+## A parity-rank bijection for the Sokal–Zeng eight-variable identity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066874](https://doi.org/10.5281/zenodo.25066874)
+- [A parity-rank bijection for the Sokal–Zeng eight-variable identity.pdf](papers/n1208p1-b05-q35192-matching-parity-rank/v1.0/A%20parity-rank%20bijection%20for%20the%20Sokal%E2%80%93Zeng%20eight-variable%20identity.pdf)
+
+## Exactly three nondegenerate positive solutions for a fixed cubic Dirichlet problem
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066877](https://doi.org/10.5281/zenodo.25066877)
+- [Exactly three nondegenerate positive solutions for a fixed cubic Dirichlet problem.pdf](papers/o386-b01-cubic-dirichlet-three/v1.0/Exactly%20three%20nondegenerate%20positive%20solutions%20for%20a%20fixed%20cubic%20Dirichlet%20problem.pdf)
+
+## Forest weights and exact shuffles for the q-Schläfli–Gessel–Seo product
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066880](https://doi.org/10.5281/zenodo.25066880)
+- [Forest weights and exact shuffles for the q-Schläfli–Gessel–Seo product.pdf](papers/o386-b01-sokal-q-product/v1.0/Forest%20weights%20and%20exact%20shuffles%20for%20the%20q-Schl%C3%A4fli%E2%80%93Gessel%E2%80%93Seo%20product.pdf)
+
+## Diffusive stability and three Gaussian packets at a short-wave boundary
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066884](https://doi.org/10.5281/zenodo.25066884)
+- [Diffusive stability and three Gaussian packets at a short-wave boundary.pdf](papers/n1207e-p-33999/v1.0/Diffusive%20stability%20and%20three%20Gaussian%20packets%20at%20a%20short-wave%20boundary.pdf)
+
+## Exact stationary Gaussian noise dilation and the choice of field representation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066888](https://doi.org/10.5281/zenodo.25066888)
+- [Exact stationary Gaussian noise dilation and the choice of field representation.pdf](papers/o386-b01-gaussian-spectral-dilation/v1.0/Exact%20stationary%20Gaussian%20noise%20dilation%20and%20the%20choice%20of%20field%20representation.pdf)
+
+## Polynomial unweighted perfect transfer at every even distance
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066890](https://doi.org/10.5281/zenodo.25066890)
+- [Polynomial unweighted perfect transfer at every even distance.pdf](papers/o386-b01-pst-even/v1.0/Polynomial%20unweighted%20perfect%20transfer%20at%20every%20even%20distance.pdf)
+
+## Resolved singular fibres and exact periods of finite-field q-Painlevé I
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066898](https://doi.org/10.5281/zenodo.25066898)
+- [Resolved singular fibres and exact periods of finite-field q-Painlevé I.pdf](papers/o386-b03-qpi-spectral-fibres/v1.0/Resolved%20singular%20fibres%20and%20exact%20periods%20of%20finite-field%20q-Painlev%C3%A9%20I.pdf)
