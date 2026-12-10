@@ -51004,3 +51004,59 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25068869](https://doi.org/10.5281/zenodo.25068869)
 - [Duality and high-dimensional inequivalence of twisted linearized Reed–Solomon codes over arbitrary norm sets.pdf](papers/abc-p-29695/v1.1/Duality%20and%20high-dimensional%20inequivalence%20of%20twisted%20linearized%20Reed%E2%80%93Solomon%20codes%20over%20arbitrary%20norm%20sets.pdf)
+
+## Expected and worst-case alphabet sizes in exact one-way quantum prepare-and-measure simulation
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068754](https://doi.org/10.5281/zenodo.25068754)
+- [Expected and worst-case alphabet sizes in exact one-way quantum prepare-and-measure simulation.pdf](papers/abc-p-29407/v1.1/Expected%20and%20worst-case%20alphabet%20sizes%20in%20exact%20one-way%20quantum%20prepare-and-measure%20simulation.pdf)
+
+## Support and corridor budgets for total domination in trees
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068803](https://doi.org/10.5281/zenodo.25068803)
+- [Support and corridor budgets for total domination in trees.pdf](papers/g2-602/v1.1/Support%20and%20corridor%20budgets%20for%20total%20domination%20in%20trees.pdf)
+
+## Onset jumps and star-level converse bounds for planted hypermatching recovery
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068866](https://doi.org/10.5281/zenodo.25068866)
+- [Onset jumps and star-level converse bounds for planted hypermatching recovery.pdf](papers/n1206n3-p-hypermatching-first-onset-jump/v1.1/Onset%20jumps%20and%20star-level%20converse%20bounds%20for%20planted%20hypermatching%20recovery.pdf)
+
+## Marked acceptance windows for the Mosseri–Sadoc substitution: arbitrary markings and exact star images
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068938](https://doi.org/10.5281/zenodo.25068938)
+- [Marked acceptance windows for the Mosseri–Sadoc substitution - arbitrary markings and exact star images.pdf](papers/marked-acceptance-windows-for-the-mosserisadoc-substitution-49dfa76f/v1.1/Marked%20acceptance%20windows%20for%20the%20Mosseri%E2%80%93Sadoc%20substitution%20-%20arbitrary%20markings%20and%20exact%20star%20images.pdf)
+
+## Purely dissipative entanglement-rate violations with a separable limit
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25069012](https://doi.org/10.5281/zenodo.25069012)
+- [Purely dissipative entanglement-rate violations with a separable limit.pdf](papers/n1206n2-r-undriven-entanglement-rate/v1.1/Purely%20dissipative%20entanglement-rate%20violations%20with%20a%20separable%20limit.pdf)
+
+## Statistics and minimum cubical embeddings of Horadam cubes
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25069072](https://doi.org/10.5281/zenodo.25069072)
+- [Statistics and minimum cubical embeddings of Horadam cubes.pdf](papers/n1206n3-r-horadam-cyclic-statistics/v1.1/Statistics%20and%20minimum%20cubical%20embeddings%20of%20Horadam%20cubes.pdf)
+
+## Optimal collective Brownian search: a strict hierarchy of controls and a corrected boundary layer
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25069148](https://doi.org/10.5281/zenodo.25069148)
+- [Optimal collective Brownian search - a strict hierarchy of controls and a corrected boundary layer.pdf](papers/p3-8965/v1.1/Optimal%20collective%20Brownian%20search%20-%20a%20strict%20hierarchy%20of%20controls%20and%20a%20corrected%20boundary%20layer.pdf)
+
+## Universal thresholds and optimal targets for online permutation embedding
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25069240](https://doi.org/10.5281/zenodo.25069240)
+- [Universal thresholds and optimal targets for online permutation embedding.pdf](papers/o386-b02-online-permutation-minimizers/v1.1/Universal%20thresholds%20and%20optimal%20targets%20for%20online%20permutation%20embedding.pdf)
