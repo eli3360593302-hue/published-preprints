@@ -48736,3 +48736,115 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25066105](https://doi.org/10.5281/zenodo.25066105)
 - [Size and full-generation laws for restricted transformation semigroups.pdf](papers/n1208p1-b03-q34203-restricted-semigroups/v1.0/Size%20and%20full-generation%20laws%20for%20restricted%20transformation%20semigroups.pdf)
+
+## Exact Barnes reduction of a renormalized trigamma difference
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066208](https://doi.org/10.5281/zenodo.25066208)
+- [Exact Barnes reduction of a renormalized trigamma difference.pdf](papers/n1208-p3-renormalized-trigamma-barnes-reduction/v1.0/Exact%20Barnes%20reduction%20of%20a%20renormalized%20trigamma%20difference.pdf)
+
+## Reflected cuts and opposite-diagonal splices of triangular norms
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066210](https://doi.org/10.5281/zenodo.25066210)
+- [Reflected cuts and opposite-diagonal splices of triangular norms.pdf](papers/n1208-p3-tnorm-reflected-cuts-and-splices/v1.0/Reflected%20cuts%20and%20opposite-diagonal%20splices%20of%20triangular%20norms.pdf)
+
+## Short-cycle evaluation and fixed-cap growth of labelled Venn profiles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066214](https://doi.org/10.5281/zenodo.25066214)
+- [Short-cycle evaluation and fixed-cap growth of labelled Venn profiles.pdf](papers/n1208-p3-venn-profile-short-cycles/v1.0/Short-cycle%20evaluation%20and%20fixed-cap%20growth%20of%20labelled%20Venn%20profiles.pdf)
+
+## Infinite bitangents under smooth immersion assumptions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066216](https://doi.org/10.5281/zenodo.25066216)
+- [Infinite bitangents under smooth immersion assumptions.pdf](papers/n1208p2-b06-smooth-bitangent-limits/v1.0/Infinite%20bitangents%20under%20smooth%20immersion%20assumptions.pdf)
+
+## Zero-exponent accepted blind spots in the three-round BB144 memory
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066220](https://doi.org/10.5281/zenodo.25066220)
+- [Zero-exponent accepted blind spots in the three-round BB144 memory.pdf](papers/n1208p2-b07-bb144-zero-exponent-blind-spots/v1.0/Zero-exponent%20accepted%20blind%20spots%20in%20the%20three-round%20BB144%20memory.pdf)
+
+## Sign, equality and sharp order comparisons for bosonic Gaussian conditional information
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066224](https://doi.org/10.5281/zenodo.25066224)
+- [Sign, equality and sharp order comparisons for bosonic Gaussian conditional information.pdf](papers/n1208p2-b07-bosonic-gaussian-conditional-information/v1.0/Sign%2C%20equality%20and%20sharp%20order%20comparisons%20for%20bosonic%20Gaussian%20conditional%20information.pdf)
+
+## Bounded static stochastic feedback and a heavy-tail obstruction at a neutral Jordan block
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066230](https://doi.org/10.5281/zenodo.25066230)
+- [Bounded static stochastic feedback and a heavy-tail obstruction at a neutral Jordan block.pdf](papers/n1208p2-b07-bounded-control-and-jordan-obstruction/v1.0/Bounded%20static%20stochastic%20feedback%20and%20a%20heavy-tail%20obstruction%20at%20a%20neutral%20Jordan%20block.pdf)
+
+## Intrinsic boundary diameters of regular cross-polytopes and simplices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066232](https://doi.org/10.5281/zenodo.25066232)
+- [Intrinsic boundary diameters of regular cross-polytopes and simplices.pdf](papers/n1208p1-b04-q35386-polytope-diameters/v1.0/Intrinsic%20boundary%20diameters%20of%20regular%20cross-polytopes%20and%20simplices.pdf)
+
+## Exact onset times and fastest configurations in Euler wells
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066234](https://doi.org/10.5281/zenodo.25066234)
+- [Exact onset times and fastest configurations in Euler wells.pdf](papers/n1208p1-b05-q34592-euler-well-onsets/v1.0/Exact%20onset%20times%20and%20fastest%20configurations%20in%20Euler%20wells.pdf)
+
+## A compact convex L1 set with finite magnitude and infinite Holmes–Thompson width
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066237](https://doi.org/10.5281/zenodo.25066237)
+- [A compact convex L1 set with finite magnitude and infinite Holmes–Thompson width.pdf](papers/n1207-p-33309-infinite-width/v1.0/A%20compact%20convex%20L1%20set%20with%20finite%20magnitude%20and%20infinite%20Holmes%E2%80%93Thompson%20width.pdf)
+
+## A realizable hyperelliptic Weierstrass Delaunay triangulation without a perfect matching
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066239](https://doi.org/10.5281/zenodo.25066239)
+- [A realizable hyperelliptic Weierstrass Delaunay triangulation without a perfect matching.pdf](papers/n1207-p-33310-realizable-matching-obstruction/v1.0/A%20realizable%20hyperelliptic%20Weierstrass%20Delaunay%20triangulation%20without%20a%20perfect%20matching.pdf)
+
+## Predictable stochastic volatility preserves the intrinsic Euler exit clock
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066244](https://doi.org/10.5281/zenodo.25066244)
+- [Predictable stochastic volatility preserves the intrinsic Euler exit clock.pdf](papers/n1207-p-33332-adapted-intrinsic-exit/v1.0/Predictable%20stochastic%20volatility%20preserves%20the%20intrinsic%20Euler%20exit%20clock.pdf)
+
+## Uniform small-step exit asymptotics for the unstable Rademacher autoregression
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066254](https://doi.org/10.5281/zenodo.25066254)
+- [Uniform small-step exit asymptotics for the unstable Rademacher autoregression.pdf](papers/n1207-p-33334-quantitative-rademacher-exit/v1.0/Uniform%20small-step%20exit%20asymptotics%20for%20the%20unstable%20Rademacher%20autoregression.pdf)
+
+## The curse of dimensionality for canonical quadratic Sobolev integration
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066256](https://doi.org/10.5281/zenodo.25066256)
+- [The curse of dimensionality for canonical quadratic Sobolev integration.pdf](papers/n1207-p-33380-quadratic-curse/v1.0/The%20curse%20of%20dimensionality%20for%20canonical%20quadratic%20Sobolev%20integration.pdf)
+
+## Diagonal-preserving sections of a cube: the fixed-dimension growth rate
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066260](https://doi.org/10.5281/zenodo.25066260)
+- [Diagonal-preserving sections of a cube - the fixed-dimension growth rate.pdf](papers/n1208p2-b06-diagonal-cube-sections/v1.0/Diagonal-preserving%20sections%20of%20a%20cube%20-%20the%20fixed-dimension%20growth%20rate.pdf)
+
+## Half-turn grid polygons and an exact three-row count
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25066267](https://doi.org/10.5281/zenodo.25066267)
+- [Half-turn grid polygons and an exact three-row count.pdf](papers/n1208p2-b06-halfturn-grid-polygons/v1.0/Half-turn%20grid%20polygons%20and%20an%20exact%20three-row%20count.pdf)
