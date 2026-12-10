@@ -52132,3 +52132,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25038183](https://doi.org/10.5281/zenodo.25038183)
 - [Linear-height barrycades with Fibonacci and prime widths.pdf](papers/n1207e-p-33542/v1.0/Linear-height%20barrycades%20with%20Fibonacci%20and%20prime%20widths.pdf)
+
+## Residual repeats and return slots after a frozen maximum
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25074548](https://doi.org/10.5281/zenodo.25074548)
+- [Residual repeats and return slots after a frozen maximum.pdf](papers/c2-1008/v1.1/Residual%20repeats%20and%20return%20slots%20after%20a%20frozen%20maximum.pdf)
