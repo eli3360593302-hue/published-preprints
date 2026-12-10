@@ -50941,3 +50941,31 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25068612](https://doi.org/10.5281/zenodo.25068612)
 - [Finite-spacing equivalence of noncommutative lattice oscillators and Peierls prescriptions.pdf](papers/n1206b2-th-lattice-realization/v1.0/Finite-spacing%20equivalence%20of%20noncommutative%20lattice%20oscillators%20and%20Peierls%20prescriptions.pdf)
+
+## Open-loop block companion reduction and state-feedback assignment with multiple inputs
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068214](https://doi.org/10.5281/zenodo.25068214)
+- [Open-loop block companion reduction and state-feedback assignment with multiple inputs.pdf](papers/o386-b02-amca-block-converse/v1.1/Open-loop%20block%20companion%20reduction%20and%20state-feedback%20assignment%20with%20multiple%20inputs.pdf)
+
+## Maximal central sections of the three-dimensional elliptope
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068217](https://doi.org/10.5281/zenodo.25068217)
+- [Maximal central sections of the three-dimensional elliptope.pdf](papers/o386-b02-elliptope-central-section/v1.1/Maximal%20central%20sections%20of%20the%20three-dimensional%20elliptope.pdf)
+
+## Zeros of the fractional Schrödinger terminal determinant
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068219](https://doi.org/10.5281/zenodo.25068219)
+- [Zeros of the fractional Schrödinger terminal determinant.pdf](papers/o386-b02-mittag-leffler-zero-asymptotics/v1.1/Zeros%20of%20the%20fractional%20Schr%C3%B6dinger%20terminal%20determinant.pdf)
+
+## Small-volume density of the Palm Poisson--Voronoi cell
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25068221](https://doi.org/10.5281/zenodo.25068221)
+- [Small-volume density of the Palm Poisson--Voronoi cell.pdf](papers/small-volume-density-of-the-palm-poisson-voronoi-cell-6c9c6ce2/v1.1/Small-volume%20density%20of%20the%20Palm%20Poisson--Voronoi%20cell.pdf)
