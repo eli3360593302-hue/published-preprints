@@ -52139,3 +52139,17 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25074548](https://doi.org/10.5281/zenodo.25074548)
 - [Residual repeats and return slots after a frozen maximum.pdf](papers/c2-1008/v1.1/Residual%20repeats%20and%20return%20slots%20after%20a%20frozen%20maximum.pdf)
+
+## Persistent conditional mutual information despite strict joint-output contraction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25063812](https://doi.org/10.5281/zenodo.25063812)
+- [Persistent conditional mutual information despite strict joint-output contraction.pdf](papers/repeated-channel-cmi/v1.0/Persistent%20conditional%20mutual%20information%20despite%20strict%20joint-output%20contraction.pdf)
+
+## Two mixed-overlap cluster series with non-D-finite reciprocal avoidance functions
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25064190](https://doi.org/10.5281/zenodo.25064190)
+- [Two mixed-overlap cluster series with non-D-finite reciprocal avoidance functions.pdf](papers/n1208-p3-mixed-cluster-non-d-finiteness/v1.1/Two%20mixed-overlap%20cluster%20series%20with%20non-D-finite%20reciprocal%20avoidance%20functions.pdf)
