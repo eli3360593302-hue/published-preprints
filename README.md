@@ -52153,3 +52153,10 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-10. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25064190](https://doi.org/10.5281/zenodo.25064190)
 - [Two mixed-overlap cluster series with non-D-finite reciprocal avoidance functions.pdf](papers/n1208-p3-mixed-cluster-non-d-finiteness/v1.1/Two%20mixed-overlap%20cluster%20series%20with%20non-D-finite%20reciprocal%20avoidance%20functions.pdf)
+
+## Protocol advantages and weak-link limits in single-copy entanglement networks
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-12. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25136394](https://doi.org/10.5281/zenodo.25136394)
+- [Protocol advantages and weak-link limits in single-copy entanglement networks.pdf](papers/n1208-p3-pure-link-network-limits-and-protocols/v1.1/Protocol%20advantages%20and%20weak-link%20limits%20in%20single-copy%20entanglement%20networks.pdf)
