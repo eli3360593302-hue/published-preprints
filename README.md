@@ -52189,3 +52189,160 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-14. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25175150](https://doi.org/10.5281/zenodo.25175150)
 - [The sharp cost of deterministic upgrades in a continuous-variable diamond.pdf](papers/n1207e-p-33949/v1.1/The%20sharp%20cost%20of%20deterministic%20upgrades%20in%20a%20continuous-variable%20diamond.pdf)
+
+## An explicit stationary formula for a two-sign random Fibonacci recurrence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25178735](https://doi.org/10.5281/zenodo.25178735)
+- [An explicit stationary formula for a two-sign random Fibonacci recurrence.pdf](papers/d14-g1-a01-03/v1.0/An%20explicit%20stationary%20formula%20for%20a%20two-sign%20random%20Fibonacci%20recurrence.pdf)
+
+## A periodic prefactor at the sign-flip threshold of a random Fibonacci recurrence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25178737](https://doi.org/10.5281/zenodo.25178737)
+- [A periodic prefactor at the sign-flip threshold of a random Fibonacci recurrence.pdf](papers/d14-g1-a01-05/v1.0/A%20periodic%20prefactor%20at%20the%20sign-flip%20threshold%20of%20a%20random%20Fibonacci%20recurrence.pdf)
+
+## A convergent explicit series for growth in a Gaussian random recurrence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25178745](https://doi.org/10.5281/zenodo.25178745)
+- [A convergent explicit series for growth in a Gaussian random recurrence.pdf](papers/d14-g1-a01-06/v1.0/A%20convergent%20explicit%20series%20for%20growth%20in%20a%20Gaussian%20random%20recurrence.pdf)
+- [embree-normal-cert-supplement.zip](papers/d14-g1-a01-06/v1.0/embree-normal-cert-supplement.zip)
+
+## A common Fredholm denominator for higher Entringer, Euler and Springer series
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25178750](https://doi.org/10.5281/zenodo.25178750)
+- [A common Fredholm denominator for higher Entringer, Euler and Springer series.pdf](papers/d14-g02-a03/v1.0/A%20common%20Fredholm%20denominator%20for%20higher%20Entringer%2C%20Euler%20and%20Springer%20series.pdf)
+
+## Quotients, doubling obstructions and recognition of framing lattices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25178757](https://doi.org/10.5281/zenodo.25178757)
+- [Quotients, doubling obstructions and recognition of framing lattices.pdf](papers/d14-g02-a04/v1.0/Quotients%2C%20doubling%20obstructions%20and%20recognition%20of%20framing%20lattices.pdf)
+
+## Pointwise swap and descent statistics for all zigzag framings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25178765](https://doi.org/10.5281/zenodo.25178765)
+- [Pointwise swap and descent statistics for all zigzag framings.pdf](papers/d14-g02-a05/v1.0/Pointwise%20swap%20and%20descent%20statistics%20for%20all%20zigzag%20framings.pdf)
+
+## Width and unavoidable loss for running quantum detectors
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25178781](https://doi.org/10.5281/zenodo.25178781)
+- [Width and unavoidable loss for running quantum detectors.pdf](papers/d14-g02-a08/v1.0/Width%20and%20unavoidable%20loss%20for%20running%20quantum%20detectors.pdf)
+
+## Coefficientwise Hankel total positivity of factorial-normalised tree inversions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25178795](https://doi.org/10.5281/zenodo.25178795)
+- [Coefficientwise Hankel total positivity of factorial-normalised tree inversions.pdf](papers/d14-g02-a11/v1.0/Coefficientwise%20Hankel%20total%20positivity%20of%20factorial-normalised%20tree%20inversions.pdf)
+
+## Global reset benefit, reset costs and finite-speed return in a Brownian wedge
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25179285](https://doi.org/10.5281/zenodo.25179285)
+- [Global reset benefit, reset costs and finite-speed return in a Brownian wedge.pdf](papers/d14-g1-a01-01/v1.0/Global%20reset%20benefit%2C%20reset%20costs%20and%20finite-speed%20return%20in%20a%20Brownian%20wedge.pdf)
+- [wedge-cv-cert-supplement.zip](papers/d14-g1-a01-01/v1.0/wedge-cv-cert-supplement.zip)
+
+## Continuous onset of optimal resetting for one-dimensional confining diffusions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25179005](https://doi.org/10.5281/zenodo.25179005)
+- [Continuous onset of optimal resetting for one-dimensional confining diffusions.pdf](papers/d14-g1-a01-02/v1.0/Continuous%20onset%20of%20optimal%20resetting%20for%20one-dimensional%20confining%20diffusions.pdf)
+
+## Sharp fixed-rank total-variation convergence for random-walk extremes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25179009](https://doi.org/10.5281/zenodo.25179009)
+- [Sharp fixed-rank total-variation convergence for random-walk extremes.pdf](papers/d14-g1-a01-08/v1.0/Sharp%20fixed-rank%20total-variation%20convergence%20for%20random-walk%20extremes.pdf)
+
+## A Fredholm formula for the Brownian valley discretisation error
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25179312](https://doi.org/10.5281/zenodo.25179312)
+- [A Fredholm formula for the Brownian valley discretisation error.pdf](papers/d14-g1-a01-09/v1.0/A%20Fredholm%20formula%20for%20the%20Brownian%20valley%20discretisation%20error.pdf)
+
+## Bulk gaps of random walks across the recurrence threshold
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25179029](https://doi.org/10.5281/zenodo.25179029)
+- [Bulk gaps of random walks across the recurrence threshold.pdf](papers/d14-g1-a01-10/v1.0/Bulk%20gaps%20of%20random%20walks%20across%20the%20recurrence%20threshold.pdf)
+
+## High-rank gaps and attaining-time separations in random walks and renewal flights
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25179041](https://doi.org/10.5281/zenodo.25179041)
+- [High-rank gaps and attaining-time separations in random walks and renewal flights.pdf](papers/d14-g1-a01-11/v1.0/High-rank%20gaps%20and%20attaining-time%20separations%20in%20random%20walks%20and%20renewal%20flights.pdf)
+
+## Random-walk bridge ranks: finite laws and growing-edge comparison
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25179046](https://doi.org/10.5281/zenodo.25179046)
+- [Random-walk bridge ranks - finite laws and growing-edge comparison.pdf](papers/d14-g1-a01-12/v1.0/Random-walk%20bridge%20ranks%20-%20finite%20laws%20and%20growing-edge%20comparison.pdf)
+
+## Level-matrix ordering of random-walk ordinal patterns: a counterexample and a sufficient monotonicity condition
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25179050](https://doi.org/10.5281/zenodo.25179050)
+- [Level-matrix ordering of random-walk ordinal patterns - a counterexample and a sufficient monotonicity condition.pdf](papers/d14-g1-a01-14/v1.0/Level-matrix%20ordering%20of%20random-walk%20ordinal%20patterns%20-%20a%20counterexample%20and%20a%20sufficient%20monotonicity%20condition.pdf)
+
+## Certified noise thresholds for competing quantum restart minima
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25179065](https://doi.org/10.5281/zenodo.25179065)
+- [Certified noise thresholds for competing quantum restart minima.pdf](papers/d14-g02-a07/v1.0/Certified%20noise%20thresholds%20for%20competing%20quantum%20restart%20minima.pdf)
+- [noise-thresholds-supplement.zip](papers/d14-g02-a07/v1.0/noise-thresholds-supplement.zip)
+
+## Coherent gap optimisation need not recruit dissipative modes monotonically
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25179095](https://doi.org/10.5281/zenodo.25179095)
+- [Coherent gap optimisation need not recruit dissipative modes monotonically.pdf](papers/d14-g02-a10/v1.0/Coherent%20gap%20optimisation%20need%20not%20recruit%20dissipative%20modes%20monotonically.pdf)
+
+## Conditional antipodal inequalities and binomial ultra-log-concavity in repulsive quantum chains
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25179106](https://doi.org/10.5281/zenodo.25179106)
+- [Conditional antipodal inequalities and binomial ultra-log-concavity in repulsive quantum chains.pdf](papers/d14-g02-a12/v1.0/Conditional%20antipodal%20inequalities%20and%20binomial%20ultra-log-concavity%20in%20repulsive%20quantum%20chains.pdf)
+
+## Exact spatial ranks and gap crossover laws for persistent random walks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25179155](https://doi.org/10.5281/zenodo.25179155)
+- [Exact spatial ranks and gap crossover laws for persistent random walks.pdf](papers/d14-g1-a01-07/v1.0/Exact%20spatial%20ranks%20and%20gap%20crossover%20laws%20for%20persistent%20random%20walks.pdf)
+
+## The extremal-time lag of a projected active Brownian particle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25179177](https://doi.org/10.5281/zenodo.25179177)
+- [The extremal-time lag of a projected active Brownian particle.pdf](papers/d14-g1-a01-13/v1.0/The%20extremal-time%20lag%20of%20a%20projected%20active%20Brownian%20particle.pdf)
+
+## Cyclic descent bounds and final-summary obstructions for spinal flow polytopes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25179190](https://doi.org/10.5281/zenodo.25179190)
+- [Cyclic descent bounds and final-summary obstructions for spinal flow polytopes.pdf](papers/d14-g02-a02/v1.0/Cyclic%20descent%20bounds%20and%20final-summary%20obstructions%20for%20spinal%20flow%20polytopes.pdf)
