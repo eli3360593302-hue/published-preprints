@@ -55597,3 +55597,292 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25212282](https://doi.org/10.5281/zenodo.25212282)
 - [Uniform-cycle splitting converges to the critical beta tree.pdf](papers/d15-g05-p-39946/v1.0/Uniform-cycle%20splitting%20converges%20to%20the%20critical%20beta%20tree.pdf)
+
+## Circular partition identities for subgroup Haar laws and wrapped Gaussians
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215072](https://doi.org/10.5281/zenodo.25215072)
+- [Circular partition identities for subgroup Haar laws and wrapped Gaussians.pdf](papers/d15-d14-094357-g01-b02-17/v1.0/Circular%20partition%20identities%20for%20subgroup%20Haar%20laws%20and%20wrapped%20Gaussians.pdf)
+
+## Several delayed choices: local limits and spectral obstructions in preferential attachment
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215078](https://doi.org/10.5281/zenodo.25215078)
+- [Several delayed choices - local limits and spectral obstructions in preferential attachment.pdf](papers/d15-d14-094357-g01-growth-14/v1.0/Several%20delayed%20choices%20-%20local%20limits%20and%20spectral%20obstructions%20in%20preferential%20attachment.pdf)
+
+## Optimal guessing without feedback after a biased riffle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215081](https://doi.org/10.5281/zenodo.25215081)
+- [Optimal guessing without feedback after a biased riffle.pdf](papers/d15-g03-a-riffle-no-feedback/v1.0/Optimal%20guessing%20without%20feedback%20after%20a%20biased%20riffle.pdf)
+
+## Restriction recursions for stable-tree mixing and the common Aldous total-variation profile
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215083](https://doi.org/10.5281/zenodo.25215083)
+- [Restriction recursions for stable-tree mixing and the common Aldous total-variation profile.pdf](papers/d15-g03-a-tree-mixing-profiles/v1.0/Restriction%20recursions%20for%20stable-tree%20mixing%20and%20the%20common%20Aldous%20total-variation%20profile.pdf)
+
+## Insensitive sampling with separate periodic service clocks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215087](https://doi.org/10.5281/zenodo.25215087)
+- [Insensitive sampling with separate periodic service clocks.pdf](papers/d15-g04-b19/v1.0/Insensitive%20sampling%20with%20separate%20periodic%20service%20clocks.pdf)
+
+## Support obstructions to generation and multiplication in tropical orthogonality
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215089](https://doi.org/10.5281/zenodo.25215089)
+- [Support obstructions to generation and multiplication in tropical orthogonality.pdf](papers/d15-g04-l22/v1.0/Support%20obstructions%20to%20generation%20and%20multiplication%20in%20tropical%20orthogonality.pdf)
+
+## Three-coset circulants for Paley support rigidity and tournament realisation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215094](https://doi.org/10.5281/zenodo.25215094)
+- [Three-coset circulants for Paley support rigidity and tournament realisation.pdf](papers/d15-g04-l23/v1.0/Three-coset%20circulants%20for%20Paley%20support%20rigidity%20and%20tournament%20realisation.pdf)
+
+## Existential-real complexity of exact unitary and orthogonal support
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215096](https://doi.org/10.5281/zenodo.25215096)
+- [Existential-real complexity of exact unitary and orthogonal support.pdf](papers/d15-g04-l24/v1.0/Existential-real%20complexity%20of%20exact%20unitary%20and%20orthogonal%20support.pdf)
+
+## Regularity and depth limits for descendant characteristics in general branching processes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215099](https://doi.org/10.5281/zenodo.25215099)
+- [Regularity and depth limits for descendant characteristics in general branching processes.pdf](papers/d15-g04-p06/v1.0/Regularity%20and%20depth%20limits%20for%20descendant%20characteristics%20in%20general%20branching%20processes.pdf)
+
+## Synchronisation and recoverable visit counts in flashcard games
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215101](https://doi.org/10.5281/zenodo.25215101)
+- [Synchronisation and recoverable visit counts in flashcard games.pdf](papers/d15-g05-p-39963/v1.0/Synchronisation%20and%20recoverable%20visit%20counts%20in%20flashcard%20games.pdf)
+
+## A range of power scales for the oldest maximum-degree label
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215103](https://doi.org/10.5281/zenodo.25215103)
+- [A range of power scales for the oldest maximum-degree label.pdf](papers/d15-g05-p-39964/v1.0/A%20range%20of%20power%20scales%20for%20the%20oldest%20maximum-degree%20label.pdf)
+
+## The variance criterion for persistence and the limits of lifetime exponents
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215106](https://doi.org/10.5281/zenodo.25215106)
+- [The variance criterion for persistence and the limits of lifetime exponents.pdf](papers/d15-g05-p-39968/v1.0/The%20variance%20criterion%20for%20persistence%20and%20the%20limits%20of%20lifetime%20exponents.pdf)
+
+## The quadratic flashcard clock and its stability under random insertion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215110](https://doi.org/10.5281/zenodo.25215110)
+- [The quadratic flashcard clock and its stability under random insertion.pdf](papers/d15-g05-p-39974/v1.0/The%20quadratic%20flashcard%20clock%20and%20its%20stability%20under%20random%20insertion.pdf)
+- [flashcard-clock.zip](papers/d15-g05-p-39974/v1.0/flashcard-clock.zip)
+
+## Recurrence constraints for cut and in-shuffle flashcard games
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215115](https://doi.org/10.5281/zenodo.25215115)
+- [Recurrence constraints for cut and in-shuffle flashcard games.pdf](papers/d15-g05-p-39978/v1.0/Recurrence%20constraints%20for%20cut%20and%20in-shuffle%20flashcard%20games.pdf)
+
+## Connectivity after deleting ghost links in preferential growth
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215123](https://doi.org/10.5281/zenodo.25215123)
+- [Connectivity after deleting ghost links in preferential growth.pdf](papers/d15-g05-p-39981/v1.0/Connectivity%20after%20deleting%20ghost%20links%20in%20preferential%20growth.pdf)
+
+## An open region of physical null recurrence in two-station polling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215126](https://doi.org/10.5281/zenodo.25215126)
+- [An open region of physical null recurrence in two-station polling.pdf](papers/d15-g05-p-39987/v1.0/An%20open%20region%20of%20physical%20null%20recurrence%20in%20two-station%20polling.pdf)
+
+## Finite particle density does not control dressed velocities in generalised hydrodynamics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215128](https://doi.org/10.5281/zenodo.25215128)
+- [Finite particle density does not control dressed velocities in generalised hydrodynamics.pdf](papers/d15-g05-p-39991/v1.0/Finite%20particle%20density%20does%20not%20control%20dressed%20velocities%20in%20generalised%20hydrodynamics.pdf)
+
+## Strong traces and almost uniqueness for partial weak generalised hydrodynamics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215133](https://doi.org/10.5281/zenodo.25215133)
+- [Strong traces and almost uniqueness for partial weak generalised hydrodynamics.pdf](papers/d15-g05-p-39994/v1.0/Strong%20traces%20and%20almost%20uniqueness%20for%20partial%20weak%20generalised%20hydrodynamics.pdf)
+
+## Common clocks and moment boundaries in sibling coupon collection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215137](https://doi.org/10.5281/zenodo.25215137)
+- [Common clocks and moment boundaries in sibling coupon collection.pdf](papers/d15-g05-p-40009/v1.0/Common%20clocks%20and%20moment%20boundaries%20in%20sibling%20coupon%20collection.pdf)
+
+## Sharp rates and delayed geometric limits for sibling coupon collection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215139](https://doi.org/10.5281/zenodo.25215139)
+- [Sharp rates and delayed geometric limits for sibling coupon collection.pdf](papers/d15-g05-p-40013/v1.0/Sharp%20rates%20and%20delayed%20geometric%20limits%20for%20sibling%20coupon%20collection.pdf)
+
+## From finite KdV soliton positions to kinetic evolution at finite density
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215141](https://doi.org/10.5281/zenodo.25215141)
+- [From finite KdV soliton positions to kinetic evolution at finite density.pdf](papers/d15-g05-p-40014/v1.0/From%20finite%20KdV%20soliton%20positions%20to%20kinetic%20evolution%20at%20finite%20density.pdf)
+
+## A persistence transition with several distinct living parents
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215143](https://doi.org/10.5281/zenodo.25215143)
+- [A persistence transition with several distinct living parents.pdf](papers/d15-g05-p-40021/v1.0/A%20persistence%20transition%20with%20several%20distinct%20living%20parents.pdf)
+
+## KdV Gibbs pressure depends on how the gas is confined
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215148](https://doi.org/10.5281/zenodo.25215148)
+- [KdV Gibbs pressure depends on how the gas is confined.pdf](papers/d15-g05-p-40023/v1.0/KdV%20Gibbs%20pressure%20depends%20on%20how%20the%20gas%20is%20confined.pdf)
+
+## Hard query budgets for reliable secretary selection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215152](https://doi.org/10.5281/zenodo.25215152)
+- [Hard query budgets for reliable secretary selection.pdf](papers/d15-g05-p-40088/v1.0/Hard%20query%20budgets%20for%20reliable%20secretary%20selection.pdf)
+
+## Excursion criteria and almost-sure type limits in countable-type branching processes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215154](https://doi.org/10.5281/zenodo.25215154)
+- [Excursion criteria and almost-sure type limits in countable-type branching processes.pdf](papers/d15-g05-p-40146/v1.0/Excursion%20criteria%20and%20almost-sure%20type%20limits%20in%20countable-type%20branching%20processes.pdf)
+
+## A one-bit disclosure rule with discontinuous Maker–Breaker transitions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215159](https://doi.org/10.5281/zenodo.25215159)
+- [A one-bit disclosure rule with discontinuous Maker–Breaker transitions.pdf](papers/d15-g05-p-40153/v1.0/A%20one-bit%20disclosure%20rule%20with%20discontinuous%20Maker%E2%80%93Breaker%20transitions.pdf)
+
+## From the octahedron recurrence to all vertical toric discrete Toda matrix equations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215161](https://doi.org/10.5281/zenodo.25215161)
+- [From the octahedron recurrence to all vertical toric discrete Toda matrix equations.pdf](papers/d15-g05-p-40159/v1.0/From%20the%20octahedron%20recurrence%20to%20all%20vertical%20toric%20discrete%20Toda%20matrix%20equations.pdf)
+
+## Joint tails of queues driven by common arrivals
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215163](https://doi.org/10.5281/zenodo.25215163)
+- [Joint tails of queues driven by common arrivals.pdf](papers/d15-g05-p-40192/v1.0/Joint%20tails%20of%20queues%20driven%20by%20common%20arrivals.pdf)
+
+## Exact cut stability for skill-based queues with arbitrary finite thresholds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215165](https://doi.org/10.5281/zenodo.25215165)
+- [Exact cut stability for skill-based queues with arbitrary finite thresholds.pdf](papers/d15-g05-p-40283/v1.0/Exact%20cut%20stability%20for%20skill-based%20queues%20with%20arbitrary%20finite%20thresholds.pdf)
+
+## Yule-tree null probabilities for three-taxon admixture diagnostics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215167](https://doi.org/10.5281/zenodo.25215167)
+- [Yule-tree null probabilities for three-taxon admixture diagnostics.pdf](papers/d15-g05-p-40284/v1.0/Yule-tree%20null%20probabilities%20for%20three-taxon%20admixture%20diagnostics.pdf)
+- [three-taxon-table.zip](papers/d15-g05-p-40284/v1.0/three-taxon-table.zip)
+
+## Predictable screening for inference from reflected workloads
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215171](https://doi.org/10.5281/zenodo.25215171)
+- [Predictable screening for inference from reflected workloads.pdf](papers/d15-g05-p-40300/v1.0/Predictable%20screening%20for%20inference%20from%20reflected%20workloads.pdf)
+
+## Joint estimation of an inverse Laplace exponent and its curve from Poisson workload samples
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215173](https://doi.org/10.5281/zenodo.25215173)
+- [Joint estimation of an inverse Laplace exponent and its curve from Poisson workload samples.pdf](papers/d15-g05-p-40310/v1.0/Joint%20estimation%20of%20an%20inverse%20Laplace%20exponent%20and%20its%20curve%20from%20Poisson%20workload%20samples.pdf)
+
+## A rounding-robust central limit theorem for Lévy workload inference
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215177](https://doi.org/10.5281/zenodo.25215177)
+- [A rounding-robust central limit theorem for Lévy workload inference.pdf](papers/d15-g05-p-40313/v1.0/A%20rounding-robust%20central%20limit%20theorem%20for%20L%C3%A9vy%20workload%20inference.pdf)
+
+## Atomic arrival ties can change a queueing fluid limit
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215180](https://doi.org/10.5281/zenodo.25215180)
+- [Atomic arrival ties can change a queueing fluid limit.pdf](papers/d15-g05-p-40318/v1.0/Atomic%20arrival%20ties%20can%20change%20a%20queueing%20fluid%20limit.pdf)
+
+## Harris recurrence and mean convergence for heterogeneous modified multiserver queues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215183](https://doi.org/10.5281/zenodo.25215183)
+- [Harris recurrence and mean convergence for heterogeneous modified multiserver queues.pdf](papers/d15-g05-p-40323/v1.0/Harris%20recurrence%20and%20mean%20convergence%20for%20heterogeneous%20modified%20multiserver%20queues.pdf)
+
+## Full-law stability criteria for adaptive limited-service polling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215189](https://doi.org/10.5281/zenodo.25215189)
+- [Full-law stability criteria for adaptive limited-service polling.pdf](papers/d15-g05-p-7461/v1.0/Full-law%20stability%20criteria%20for%20adaptive%20limited-service%20polling.pdf)
+
+## Optimal response-time tails at a fixed deadline in M/G/1
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215195](https://doi.org/10.5281/zenodo.25215195)
+- [Optimal response-time tails at a fixed deadline in M-G-1.pdf](papers/d15-g05-p-7464/v1.0/Optimal%20response-time%20tails%20at%20a%20fixed%20deadline%20in%20M-G-1.pdf)
+
+## The joint stationary heavy-traffic law of a symmetric-variance MaxWeight switch
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215201](https://doi.org/10.5281/zenodo.25215201)
+- [The joint stationary heavy-traffic law of a symmetric-variance MaxWeight switch.pdf](papers/d15-g05-p-7473/v1.0/The%20joint%20stationary%20heavy-traffic%20law%20of%20a%20symmetric-variance%20MaxWeight%20switch.pdf)
+
+## Two-site localisation of an exponentially reinforced branching walk on the integer line
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215209](https://doi.org/10.5281/zenodo.25215209)
+- [Two-site localisation of an exponentially reinforced branching walk on the integer line.pdf](papers/d15-n261214-g02-a39902/v1.0/Two-site%20localisation%20of%20an%20exponentially%20reinforced%20branching%20walk%20on%20the%20integer%20line.pdf)
+
+## Local and global vacancy laws for moving-threshold parking
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215211](https://doi.org/10.5281/zenodo.25215211)
+- [Local and global vacancy laws for moving-threshold parking.pdf](papers/d15-n261214-g02-a40092/v1.0/Local%20and%20global%20vacancy%20laws%20for%20moving-threshold%20parking.pdf)
+
+## Two-cut drift localisation in the Stigler–Luckock order book: the missing compatibility condition
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215215](https://doi.org/10.5281/zenodo.25215215)
+- [Two-cut drift localisation in the Stigler–Luckock order book - the missing compatibility condition.pdf](papers/d15-n261214-g02-a40124/v1.0/Two-cut%20drift%20localisation%20in%20the%20Stigler%E2%80%93Luckock%20order%20book%20-%20the%20missing%20compatibility%20condition.pdf)
