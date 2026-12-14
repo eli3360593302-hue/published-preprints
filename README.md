@@ -53226,3 +53226,374 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25183539](https://doi.org/10.5281/zenodo.25183539)
 - [Coherence recognition has no semidecision in either direction.pdf](papers/d14-g02-t24/v1.0/Coherence%20recognition%20has%20no%20semidecision%20in%20either%20direction.pdf)
+
+## Record persistence in stable random walks: mean barriers and ordered maxima
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191886](https://doi.org/10.5281/zenodo.25191886)
+- [Record persistence in stable random walks - mean barriers and ordered maxima.pdf](papers/d14-g1-a01-22/v1.0/Record%20persistence%20in%20stable%20random%20walks%20-%20mean%20barriers%20and%20ordered%20maxima.pdf)
+
+## Analytic persistence and exact coefficients for finite-order ARMA processes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191890](https://doi.org/10.5281/zenodo.25191890)
+- [Analytic persistence and exact coefficients for finite-order ARMA processes.pdf](papers/d14-g1-a01-36/v1.0/Analytic%20persistence%20and%20exact%20coefficients%20for%20finite-order%20ARMA%20processes.pdf)
+
+## Growing fringe counts under a fixed degree inventory
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191896](https://doi.org/10.5281/zenodo.25191896)
+- [Growing fringe counts under a fixed degree inventory.pdf](papers/d14-g1-a02-02/v1.0/Growing%20fringe%20counts%20under%20a%20fixed%20degree%20inventory.pdf)
+
+## Nondegeneracy, Poisson deficits and tail tolls in inventory-conditioned trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191900](https://doi.org/10.5281/zenodo.25191900)
+- [Nondegeneracy, Poisson deficits and tail tolls in inventory-conditioned trees.pdf](papers/d14-g1-a02-03/v1.0/Nondegeneracy%2C%20Poisson%20deficits%20and%20tail%20tolls%20in%20inventory-conditioned%20trees.pdf)
+
+## Condensation and extreme-value tests under irregular allocation weights
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191904](https://doi.org/10.5281/zenodo.25191904)
+- [Condensation and extreme-value tests under irregular allocation weights.pdf](papers/d14-g1-a02-06/v1.0/Condensation%20and%20extreme-value%20tests%20under%20irregular%20allocation%20weights.pdf)
+
+## Sparse and joint extreme-value approximation for conditioned allocations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191911](https://doi.org/10.5281/zenodo.25191911)
+- [Sparse and joint extreme-value approximation for conditioned allocations.pdf](papers/d14-g1-a02-07/v1.0/Sparse%20and%20joint%20extreme-value%20approximation%20for%20conditioned%20allocations.pdf)
+
+## Universal height–width bounds and offspring-law scale tests
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191915](https://doi.org/10.5281/zenodo.25191915)
+- [Universal height–width bounds and offspring-law scale tests.pdf](papers/d14-g1-a02-10/v1.0/Universal%20height%E2%80%93width%20bounds%20and%20offspring-law%20scale%20tests.pdf)
+
+## Marked and multiclass condensation limits for conditioned Galton–Watson trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191917](https://doi.org/10.5281/zenodo.25191917)
+- [Marked and multiclass condensation limits for conditioned Galton–Watson trees.pdf](papers/d14-g1-a02-11/v1.0/Marked%20and%20multiclass%20condensation%20limits%20for%20conditioned%20Galton%E2%80%93Watson%20trees.pdf)
+
+## Local trees under exact terminal-population conditioning
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191922](https://doi.org/10.5281/zenodo.25191922)
+- [Local trees under exact terminal-population conditioning.pdf](papers/d14-g1-a02-12/v1.0/Local%20trees%20under%20exact%20terminal-population%20conditioning.pdf)
+
+## Growth rates and exponential tails of common random subtrees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191928](https://doi.org/10.5281/zenodo.25191928)
+- [Growth rates and exponential tails of common random subtrees.pdf](papers/d14-g1-a02-20/v1.0/Growth%20rates%20and%20exponential%20tails%20of%20common%20random%20subtrees.pdf)
+
+## Exact fringe variance in compressed binary search trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191930](https://doi.org/10.5281/zenodo.25191930)
+- [Exact fringe variance in compressed binary search trees.pdf](papers/d14-g1-a02-25/v1.0/Exact%20fringe%20variance%20in%20compressed%20binary%20search%20trees.pdf)
+
+## Secondary poles and Gaussian centring in Patricia trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191933](https://doi.org/10.5281/zenodo.25191933)
+- [Secondary poles and Gaussian centring in Patricia trees.pdf](papers/d14-g1-a02-26/v1.0/Secondary%20poles%20and%20Gaussian%20centring%20in%20Patricia%20trees.pdf)
+
+## Finite distance semantics for the Cantor set and p-adic fields
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191935](https://doi.org/10.5281/zenodo.25191935)
+- [Finite distance semantics for the Cantor set and p-adic fields.pdf](papers/d14-g1-a02-28/v1.0/Finite%20distance%20semantics%20for%20the%20Cantor%20set%20and%20p-adic%20fields.pdf)
+
+## Search-tree limits from long spines and regenerative blocks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191941](https://doi.org/10.5281/zenodo.25191941)
+- [Search-tree limits from long spines and regenerative blocks.pdf](papers/d14-g1-a02-29/v1.0/Search-tree%20limits%20from%20long%20spines%20and%20regenerative%20blocks.pdf)
+
+## Sharp persistent occupation on centred branching rays
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191946](https://doi.org/10.5281/zenodo.25191946)
+- [Sharp persistent occupation on centred branching rays.pdf](papers/d14-g1-a02-30/v1.0/Sharp%20persistent%20occupation%20on%20centred%20branching%20rays.pdf)
+
+## Positive-drift branching rays: occupation and slow envelopes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191951](https://doi.org/10.5281/zenodo.25191951)
+- [Positive-drift branching rays - occupation and slow envelopes.pdf](papers/d14-g1-a02-31/v1.0/Positive-drift%20branching%20rays%20-%20occupation%20and%20slow%20envelopes.pdf)
+
+## Pathwise one-big-jump laws and their integrability boundary for branching random walks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191956](https://doi.org/10.5281/zenodo.25191956)
+- [Pathwise one-big-jump laws and their integrability boundary for branching random walks.pdf](papers/d14-g1-a02-32/v1.0/Pathwise%20one-big-jump%20laws%20and%20their%20integrability%20boundary%20for%20branching%20random%20walks.pdf)
+
+## Continuous-time heavy-tail killing and entrance at the barrier
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191960](https://doi.org/10.5281/zenodo.25191960)
+- [Continuous-time heavy-tail killing and entrance at the barrier.pdf](papers/d14-g1-a02-35/v1.0/Continuous-time%20heavy-tail%20killing%20and%20entrance%20at%20the%20barrier.pdf)
+
+## Explosion criteria for regular and irregular pure-birth reproduction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191964](https://doi.org/10.5281/zenodo.25191964)
+- [Explosion criteria for regular and irregular pure-birth reproduction.pdf](papers/d14-g1-a02-36/v1.0/Explosion%20criteria%20for%20regular%20and%20irregular%20pure-birth%20reproduction.pdf)
+
+## A nonexplosive birth process without a Malthusian parameter
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191967](https://doi.org/10.5281/zenodo.25191967)
+- [A nonexplosive birth process without a Malthusian parameter.pdf](papers/d14-g1-a02-37/v1.0/A%20nonexplosive%20birth%20process%20without%20a%20Malthusian%20parameter.pdf)
+
+## Strong laws, fluctuations and sampled genealogies in rectangle fragmentation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191971](https://doi.org/10.5281/zenodo.25191971)
+- [Strong laws, fluctuations and sampled genealogies in rectangle fragmentation.pdf](papers/d14-g1-a02-38/v1.0/Strong%20laws%2C%20fluctuations%20and%20sampled%20genealogies%20in%20rectangle%20fragmentation.pdf)
+
+## Moderate branching extremes and their conditional decoration
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191973](https://doi.org/10.5281/zenodo.25191973)
+- [Moderate branching extremes and their conditional decoration.pdf](papers/d14-g1-a02-39/v1.0/Moderate%20branching%20extremes%20and%20their%20conditional%20decoration.pdf)
+
+## Conditional decorations and branching-convolution equilibria
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191977](https://doi.org/10.5281/zenodo.25191977)
+- [Conditional decorations and branching-convolution equilibria.pdf](papers/d14-g1-a02-40/v1.0/Conditional%20decorations%20and%20branching-convolution%20equilibria.pdf)
+
+## Local limits, polygons and shifted infinite bridges for high-dimensional self-avoiding walk
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191979](https://doi.org/10.5281/zenodo.25191979)
+- [Local limits, polygons and shifted infinite bridges for high-dimensional self-avoiding walk.pdf](papers/d14-g1-m01-03/v1.0/Local%20limits%2C%20polygons%20and%20shifted%20infinite%20bridges%20for%20high-dimensional%20self-avoiding%20walk.pdf)
+
+## Three fugacity regimes for self-avoiding walks on random regular graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191982](https://doi.org/10.5281/zenodo.25191982)
+- [Three fugacity regimes for self-avoiding walks on random regular graphs.pdf](papers/d14-g1-m01-07/v1.0/Three%20fugacity%20regimes%20for%20self-avoiding%20walks%20on%20random%20regular%20graphs.pdf)
+
+## Balanced planting, circuit moments and typical entropy in irregular random graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191987](https://doi.org/10.5281/zenodo.25191987)
+- [Balanced planting, circuit moments and typical entropy in irregular random graphs.pdf](papers/d14-g1-m01-08/v1.0/Balanced%20planting%2C%20circuit%20moments%20and%20typical%20entropy%20in%20irregular%20random%20graphs.pdf)
+
+## Prescribed and bipartite Kotzig hitting times
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25191994](https://doi.org/10.5281/zenodo.25191994)
+- [Prescribed and bipartite Kotzig hitting times.pdf](papers/d14-g1-m01-14/v1.0/Prescribed%20and%20bipartite%20Kotzig%20hitting%20times.pdf)
+
+## Time-type operators and phase transitions in capacity-constrained random hypergraphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192000](https://doi.org/10.5281/zenodo.25192000)
+- [Time-type operators and phase transitions in capacity-constrained random hypergraphs.pdf](papers/d14-g1-m01-16/v1.0/Time-type%20operators%20and%20phase%20transitions%20in%20capacity-constrained%20random%20hypergraphs.pdf)
+
+## Terminal component laws with no early giant in capacity processes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192004](https://doi.org/10.5281/zenodo.25192004)
+- [Terminal component laws with no early giant in capacity processes.pdf](papers/d14-g1-m01-17/v1.0/Terminal%20component%20laws%20with%20no%20early%20giant%20in%20capacity%20processes.pdf)
+
+## Random degree and star processes: contiguity in degree two and star separation at large fixed degree
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192008](https://doi.org/10.5281/zenodo.25192008)
+- [Random degree and star processes - contiguity in degree two and star separation at large fixed degree.pdf](papers/d14-g1-m01-18/v1.0/Random%20degree%20and%20star%20processes%20-%20contiguity%20in%20degree%20two%20and%20star%20separation%20at%20large%20fixed%20degree.pdf)
+
+## A covariance identity for nonuniform degree-constrained graph generation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192010](https://doi.org/10.5281/zenodo.25192010)
+- [A covariance identity for nonuniform degree-constrained graph generation.pdf](papers/d14-g1-m01-20/v1.0/A%20covariance%20identity%20for%20nonuniform%20degree-constrained%20graph%20generation.pdf)
+
+## Optimizing Markov-chain curvature under a reverse support constraint
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192014](https://doi.org/10.5281/zenodo.25192014)
+- [Optimizing Markov-chain curvature under a reverse support constraint.pdf](papers/d14-g1-m01-23/v1.0/Optimizing%20Markov-chain%20curvature%20under%20a%20reverse%20support%20constraint.pdf)
+
+## Recognising integral equivalence of flow polytopes from graph data
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192023](https://doi.org/10.5281/zenodo.25192023)
+- [Recognising integral equivalence of flow polytopes from graph data.pdf](papers/d14-g02-a01/v1.0/Recognising%20integral%20equivalence%20of%20flow%20polytopes%20from%20graph%20data.pdf)
+
+## Dyck triples and arbitrary genus in checkerboard Hitomezashi surfaces
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192027](https://doi.org/10.5281/zenodo.25192027)
+- [Dyck triples and arbitrary genus in checkerboard Hitomezashi surfaces.pdf](papers/d14-g02-g08/v1.0/Dyck%20triples%20and%20arbitrary%20genus%20in%20checkerboard%20Hitomezashi%20surfaces.pdf)
+
+## Point and link deletion encode richer removal languages
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192033](https://doi.org/10.5281/zenodo.25192033)
+- [Point and link deletion encode richer removal languages.pdf](papers/d14-g02-l16/v1.0/Point%20and%20link%20deletion%20encode%20richer%20removal%20languages.pdf)
+
+## NP-completeness for distributed game logics with local transition functions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192039](https://doi.org/10.5281/zenodo.25192039)
+- [NP-completeness for distributed game logics with local transition functions.pdf](papers/d14-g02-l17/v1.0/NP-completeness%20for%20distributed%20game%20logics%20with%20local%20transition%20functions.pdf)
+
+## A strongly complete labelled calculus for first-order evidence knowledge
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192045](https://doi.org/10.5281/zenodo.25192045)
+- [A strongly complete labelled calculus for first-order evidence knowledge.pdf](papers/d14-g02-l18/v1.0/A%20strongly%20complete%20labelled%20calculus%20for%20first-order%20evidence%20knowledge.pdf)
+
+## Complexity and finite models for modal fixed points over Euclidean and symmetric agents
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192049](https://doi.org/10.5281/zenodo.25192049)
+- [Complexity and finite models for modal fixed points over Euclidean and symmetric agents.pdf](papers/d14-g02-l19/v1.0/Complexity%20and%20finite%20models%20for%20modal%20fixed%20points%20over%20Euclidean%20and%20symmetric%20agents.pdf)
+
+## Scope failures and repairs in translations of modal fixed-point logics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192051](https://doi.org/10.5281/zenodo.25192051)
+- [Scope failures and repairs in translations of modal fixed-point logics.pdf](papers/d14-g02-l20/v1.0/Scope%20failures%20and%20repairs%20in%20translations%20of%20modal%20fixed-point%20logics.pdf)
+
+## Polynomial elimination of fixed points for transitive satisfiability
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192056](https://doi.org/10.5281/zenodo.25192056)
+- [Polynomial elimination of fixed points for transitive satisfiability.pdf](papers/d14-g02-l21/v1.0/Polynomial%20elimination%20of%20fixed%20points%20for%20transitive%20satisfiability.pdf)
+
+## Elementary defining classes for stable modal logics: the reflexive boundary
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192062](https://doi.org/10.5281/zenodo.25192062)
+- [Elementary defining classes for stable modal logics - the reflexive boundary.pdf](papers/d14-g02-l22/v1.0/Elementary%20defining%20classes%20for%20stable%20modal%20logics%20-%20the%20reflexive%20boundary.pdf)
+
+## Universal-target quotient updates exceed static dynamic logic
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192066](https://doi.org/10.5281/zenodo.25192066)
+- [Universal-target quotient updates exceed static dynamic logic.pdf](papers/d14-g02-l24/v1.0/Universal-target%20quotient%20updates%20exceed%20static%20dynamic%20logic.pdf)
+
+## Ordinary and cofinal stability in intermediate logics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192068](https://doi.org/10.5281/zenodo.25192068)
+- [Ordinary and cofinal stability in intermediate logics.pdf](papers/d14-g02-l25/v1.0/Ordinary%20and%20cofinal%20stability%20in%20intermediate%20logics.pdf)
+
+## Relative maximal witnesses may be cyclic in canonical pretransitive GL frames
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192072](https://doi.org/10.5281/zenodo.25192072)
+- [Relative maximal witnesses may be cyclic in canonical pretransitive GL frames.pdf](papers/d14-g02-l29/v1.0/Relative%20maximal%20witnesses%20may%20be%20cyclic%20in%20canonical%20pretransitive%20GL%20frames.pdf)
+
+## Pretabularity and corrected axioms for the six match logics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192078](https://doi.org/10.5281/zenodo.25192078)
+- [Pretabularity and corrected axioms for the six match logics.pdf](papers/d14-g02-l30/v1.0/Pretabularity%20and%20corrected%20axioms%20for%20the%20six%20match%20logics.pdf)
+
+## Relative finite height from two-variable finiteness without Kripke completeness
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192082](https://doi.org/10.5281/zenodo.25192082)
+- [Relative finite height from two-variable finiteness without Kripke completeness.pdf](papers/d14-g02-l31/v1.0/Relative%20finite%20height%20from%20two-variable%20finiteness%20without%20Kripke%20completeness.pdf)
+
+## Composition targets in de Branges–Rovnyak spaces: exact inclusion and failure of minimality
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192090](https://doi.org/10.5281/zenodo.25192090)
+- [Composition targets in de Branges–Rovnyak spaces - exact inclusion and failure of minimality.pdf](papers/d14-g02-l90/v1.0/Composition%20targets%20in%20de%20Branges%E2%80%93Rovnyak%20spaces%20-%20exact%20inclusion%20and%20failure%20of%20minimality.pdf)
+
+## Inverse-threshold regeneration for sharp autoregressive persistence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192412](https://doi.org/10.5281/zenodo.25192412)
+- [Inverse-threshold regeneration for sharp autoregressive persistence.pdf](papers/d14-g1-a01-34/v1.0/Inverse-threshold%20regeneration%20for%20sharp%20autoregressive%20persistence.pdf)
+
+## Joint limits of weighted constrained permutation translates
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192418](https://doi.org/10.5281/zenodo.25192418)
+- [Joint limits of weighted constrained permutation translates.pdf](papers/d14-g1-b02-10/v1.0/Joint%20limits%20of%20weighted%20constrained%20permutation%20translates.pdf)
+
+## Entropy and separation without cutoff on transitive graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192429](https://doi.org/10.5281/zenodo.25192429)
+- [Entropy and separation without cutoff on transitive graphs.pdf](papers/d14-g1-m01-01/v1.0/Entropy%20and%20separation%20without%20cutoff%20on%20transitive%20graphs.pdf)
+
+## A strict exponential gap for the most frequent subsequence at fixed retention density
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192439](https://doi.org/10.5281/zenodo.25192439)
+- [A strict exponential gap for the most frequent subsequence at fixed retention density.pdf](papers/d14-g02-e02/v1.0/A%20strict%20exponential%20gap%20for%20the%20most%20frequent%20subsequence%20at%20fixed%20retention%20density.pdf)
+
+## Least relational closure and locally tabular clusters do not guarantee filtration
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192443](https://doi.org/10.5281/zenodo.25192443)
+- [Least relational closure and locally tabular clusters do not guarantee filtration.pdf](papers/d14-g02-l27/v1.0/Least%20relational%20closure%20and%20locally%20tabular%20clusters%20do%20not%20guarantee%20filtration.pdf)
+
+## A hereditary bounded-reachability class without the finite model property
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25192447](https://doi.org/10.5281/zenodo.25192447)
+- [A hereditary bounded-reachability class without the finite model property.pdf](papers/d14-g02-l28/v1.0/A%20hereditary%20bounded-reachability%20class%20without%20the%20finite%20model%20property.pdf)
