@@ -55993,3 +55993,309 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25212354](https://doi.org/10.5281/zenodo.25212354)
 - [Product balance and independent outputs for ultra-discrete KdV.pdf](papers/d15-g05-p-39962/v1.0/Product%20balance%20and%20independent%20outputs%20for%20ultra-discrete%20KdV.pdf)
+
+## Metric limits of alpha-gamma tree chains and self-similar Marchal motions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215399](https://doi.org/10.5281/zenodo.25215399)
+- [Metric limits of alpha-gamma tree chains and self-similar Marchal motions.pdf](papers/d15-g03-a-tree-alpha-gamma-marchal/v1.0/Metric%20limits%20of%20alpha-gamma%20tree%20chains%20and%20self-similar%20Marchal%20motions.pdf)
+
+## Frame correspondence and strong consequence for inquisitive neighbourhood conditions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215404](https://doi.org/10.5281/zenodo.25215404)
+- [Frame correspondence and strong consequence for inquisitive neighbourhood conditions.pdf](papers/d15-g04-l07/v1.0/Frame%20correspondence%20and%20strong%20consequence%20for%20inquisitive%20neighbourhood%20conditions.pdf)
+
+## A goal-depth hierarchy for verifying private gossip protocols
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215406](https://doi.org/10.5281/zenodo.25215406)
+- [A goal-depth hierarchy for verifying private gossip protocols.pdf](papers/d15-g04-l11/v1.0/A%20goal-depth%20hierarchy%20for%20verifying%20private%20gossip%20protocols.pdf)
+
+## Everyone may know that gossip has succeeded without common knowledge
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215411](https://doi.org/10.5281/zenodo.25215411)
+- [Everyone may know that gossip has succeeded without common knowledge.pdf](papers/d15-g04-l13/v1.0/Everyone%20may%20know%20that%20gossip%20has%20succeeded%20without%20common%20knowledge.pdf)
+- [gossip-distances.zip](papers/d15-g04-l13/v1.0/gossip-distances.zip)
+
+## Absolutely continuous and atomic independence laws for the two-minimum involution
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215415](https://doi.org/10.5281/zenodo.25215415)
+- [Absolutely continuous and atomic independence laws for the two-minimum involution.pdf](papers/d15-g05-p-39966/v1.0/Absolutely%20continuous%20and%20atomic%20independence%20laws%20for%20the%20two-minimum%20involution.pdf)
+
+## Gaussian fluctuations and full large deviations of the FIFO box-ball particle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215419](https://doi.org/10.5281/zenodo.25215419)
+- [Gaussian fluctuations and full large deviations of the FIFO box-ball particle.pdf](papers/d15-g05-p-40048/v1.0/Gaussian%20fluctuations%20and%20full%20large%20deviations%20of%20the%20FIFO%20box-ball%20particle.pdf)
+
+## Equilibrium existence with paired market makers below the Walras rate
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215424](https://doi.org/10.5281/zenodo.25215424)
+- [Equilibrium existence with paired market makers below the Walras rate.pdf](papers/d15-n261214-g02-a40158/v1.0/Equilibrium%20existence%20with%20paired%20market%20makers%20below%20the%20Walras%20rate.pdf)
+
+## Supermodular speed ordering beyond stochastic monotonicity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215427](https://doi.org/10.5281/zenodo.25215427)
+- [Supermodular speed ordering beyond stochastic monotonicity.pdf](papers/d15-n261214-g02-a40180/v1.0/Supermodular%20speed%20ordering%20beyond%20stochastic%20monotonicity.pdf)
+
+## Speed comparisons for Cox queues: Boolean counterexamples and an input criterion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215431](https://doi.org/10.5281/zenodo.25215431)
+- [Speed comparisons for Cox queues - Boolean counterexamples and an input criterion.pdf](papers/d15-n261214-g02-a40187/v1.0/Speed%20comparisons%20for%20Cox%20queues%20-%20Boolean%20counterexamples%20and%20an%20input%20criterion.pdf)
+
+## Sharp cycle-tail constants and nonlinear workload costs in periodic queues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215436](https://doi.org/10.5281/zenodo.25215436)
+- [Sharp cycle-tail constants and nonlinear workload costs in periodic queues.pdf](papers/d15-n261214-g02-a40219/v1.0/Sharp%20cycle-tail%20constants%20and%20nonlinear%20workload%20costs%20in%20periodic%20queues.pdf)
+
+## Fixed LP targets do not determine child-first routing rates
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215440](https://doi.org/10.5281/zenodo.25215440)
+- [Fixed LP targets do not determine child-first routing rates.pdf](papers/d15-n261214-g02-b39973/v1.0/Fixed%20LP%20targets%20do%20not%20determine%20child-first%20routing%20rates.pdf)
+
+## Short-horizon and stationary overflow in Weibull-service queues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215444](https://doi.org/10.5281/zenodo.25215444)
+- [Short-horizon and stationary overflow in Weibull-service queues.pdf](papers/d15-n261214-g02-b40004/v1.0/Short-horizon%20and%20stationary%20overflow%20in%20Weibull-service%20queues.pdf)
+
+## Sparse delay histories and Weibull transitions in a two-server queue
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215446](https://doi.org/10.5281/zenodo.25215446)
+- [Sparse delay histories and Weibull transitions in a two-server queue.pdf](papers/d15-n261214-g02-b40019/v1.0/Sparse%20delay%20histories%20and%20Weibull%20transitions%20in%20a%20two-server%20queue.pdf)
+
+## Initial phases and service-law sensitivity in a three-station workload cycle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215448](https://doi.org/10.5281/zenodo.25215448)
+- [Initial phases and service-law sensitivity in a three-station workload cycle.pdf](papers/d15-n261214-g02-b40040/v1.0/Initial%20phases%20and%20service-law%20sensitivity%20in%20a%20three-station%20workload%20cycle.pdf)
+- [three-station-cycle.zip](papers/d15-n261214-g02-b40040/v1.0/three-station-cycle.zip)
+
+## Certified limiting throughput for buffet lines with finite station capacity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215450](https://doi.org/10.5281/zenodo.25215450)
+- [Certified limiting throughput for buffet lines with finite station capacity.pdf](papers/d15-n261214-g02-b40086/v1.0/Certified%20limiting%20throughput%20for%20buffet%20lines%20with%20finite%20station%20capacity.pdf)
+
+## Largest remaining size minimizes total workload: exact reflection and deterministic-service laws
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215452](https://doi.org/10.5281/zenodo.25215452)
+- [Largest remaining size minimizes total workload - exact reflection and deterministic-service laws.pdf](papers/d15-n261214-g02-b40096/v1.0/Largest%20remaining%20size%20minimizes%20total%20workload%20-%20exact%20reflection%20and%20deterministic-service%20laws.pdf)
+
+## Insertion balance for product-form closed queues and its open-queue counterpart
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215465](https://doi.org/10.5281/zenodo.25215465)
+- [Insertion balance for product-form closed queues and its open-queue counterpart.pdf](papers/d15-n261214-g02-b40104/v1.0/Insertion%20balance%20for%20product-form%20closed%20queues%20and%20its%20open-queue%20counterpart.pdf)
+
+## The first nontrivial light-traffic orders of preemptive multiserver scheduling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215469](https://doi.org/10.5281/zenodo.25215469)
+- [The first nontrivial light-traffic orders of preemptive multiserver scheduling.pdf](papers/d15-n261214-g02-b40107/v1.0/The%20first%20nontrivial%20light-traffic%20orders%20of%20preemptive%20multiserver%20scheduling.pdf)
+
+## A Poisson-envelope representation for continuously accumulating priorities
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215471](https://doi.org/10.5281/zenodo.25215471)
+- [A Poisson-envelope representation for continuously accumulating priorities.pdf](papers/d15-n261214-g02-b40111/v1.0/A%20Poisson-envelope%20representation%20for%20continuously%20accumulating%20priorities.pdf)
+- [paired-busy-periods.zip](papers/d15-n261214-g02-b40111/v1.0/paired-busy-periods.zip)
+
+## Laplace-transform dominance can reverse deadline and percentile decisions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215475](https://doi.org/10.5281/zenodo.25215475)
+- [Laplace-transform dominance can reverse deadline and percentile decisions.pdf](papers/d15-n261214-g02-b40118/v1.0/Laplace-transform%20dominance%20can%20reverse%20deadline%20and%20percentile%20decisions.pdf)
+
+## Exactly when the LookAhead index restriction has a positive cost
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215477](https://doi.org/10.5281/zenodo.25215477)
+- [Exactly when the LookAhead index restriction has a positive cost.pdf](papers/d15-n261214-g02-b40121/v1.0/Exactly%20when%20the%20LookAhead%20index%20restriction%20has%20a%20positive%20cost.pdf)
+
+## Symmetry and the stability boundary of greedy continuous-resource packing
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215481](https://doi.org/10.5281/zenodo.25215481)
+- [Symmetry and the stability boundary of greedy continuous-resource packing.pdf](papers/d15-n261214-g02-b40136/v1.0/Symmetry%20and%20the%20stability%20boundary%20of%20greedy%20continuous-resource%20packing.pdf)
+
+## Initial convexification in exponential-small-job convoy frontiers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215488](https://doi.org/10.5281/zenodo.25215488)
+- [Initial convexification in exponential-small-job convoy frontiers.pdf](papers/d15-n261214-g02-b40154/v1.0/Initial%20convexification%20in%20exponential-small-job%20convoy%20frontiers.pdf)
+
+## A complete six-class scaling cycle whose optimum misses a boundary
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215492](https://doi.org/10.5281/zenodo.25215492)
+- [A complete six-class scaling cycle whose optimum misses a boundary.pdf](papers/d15-n261214-g02-b40162/v1.0/A%20complete%20six-class%20scaling%20cycle%20whose%20optimum%20misses%20a%20boundary.pdf)
+
+## Observable service age breaks the convoy hull beyond exponential durations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215494](https://doi.org/10.5281/zenodo.25215494)
+- [Observable service age breaks the convoy hull beyond exponential durations.pdf](papers/d15-n261214-g02-b40173/v1.0/Observable%20service%20age%20breaks%20the%20convoy%20hull%20beyond%20exponential%20durations.pdf)
+
+## A finite-load tail correction for CARD from short-server idle time
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215496](https://doi.org/10.5281/zenodo.25215496)
+- [A finite-load tail correction for CARD from short-server idle time.pdf](papers/d15-n261214-g02-b40184/v1.0/A%20finite-load%20tail%20correction%20for%20CARD%20from%20short-server%20idle%20time.pdf)
+
+## When fluid dispatch predicts stochastic waiting costs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215498](https://doi.org/10.5281/zenodo.25215498)
+- [When fluid dispatch predicts stochastic waiting costs.pdf](papers/d15-n261214-g02-b40193/v1.0/When%20fluid%20dispatch%20predicts%20stochastic%20waiting%20costs.pdf)
+
+## The attainable mean–tail region for parallel FCFS queues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215500](https://doi.org/10.5281/zenodo.25215500)
+- [The attainable mean–tail region for parallel FCFS queues.pdf](papers/d15-n261214-g02-b40200/v1.0/The%20attainable%20mean%E2%80%93tail%20region%20for%20parallel%20FCFS%20queues.pdf)
+
+## Optimal values, certified computation and boundary equations for heterogeneous fluid dispatch
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215502](https://doi.org/10.5281/zenodo.25215502)
+- [Optimal values, certified computation and boundary equations for heterogeneous fluid dispatch.pdf](papers/d15-n261214-g02-b40207/v1.0/Optimal%20values%2C%20certified%20computation%20and%20boundary%20equations%20for%20heterogeneous%20fluid%20dispatch.pdf)
+
+## Which expectation objectives recover expected-shortfall optimizers?
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215507](https://doi.org/10.5281/zenodo.25215507)
+- [Which expectation objectives recover expected-shortfall optimizers.pdf](papers/d15-n261214-g02-b40228/v1.0/Which%20expectation%20objectives%20recover%20expected-shortfall%20optimizers.pdf)
+
+## Two obstructions to universal tail improvements from multiserver Nudge
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215511](https://doi.org/10.5281/zenodo.25215511)
+- [Two obstructions to universal tail improvements from multiserver Nudge.pdf](papers/d15-n261214-g02-b40233/v1.0/Two%20obstructions%20to%20universal%20tail%20improvements%20from%20multiserver%20Nudge.pdf)
+
+## Rare prediction errors and fixed-input consistency in M/G/1 scheduling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215513](https://doi.org/10.5281/zenodo.25215513)
+- [Rare prediction errors and fixed-input consistency in M-G-1 scheduling.pdf](papers/d15-n261214-g02-b40236/v1.0/Rare%20prediction%20errors%20and%20fixed-input%20consistency%20in%20M-G-1%20scheduling.pdf)
+
+## Sharp size-priority guarantees and the cost of ties
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215519](https://doi.org/10.5281/zenodo.25215519)
+- [Sharp size-priority guarantees and the cost of ties.pdf](papers/d15-n261214-g02-b40244/v1.0/Sharp%20size-priority%20guarantees%20and%20the%20cost%20of%20ties.pdf)
+
+## Tracking drifting job-size laws with empirical Gittins
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215523](https://doi.org/10.5281/zenodo.25215523)
+- [Tracking drifting job-size laws with empirical Gittins.pdf](papers/d15-n261214-g02-b40282/v1.0/Tracking%20drifting%20job-size%20laws%20with%20empirical%20Gittins.pdf)
+
+## When smoothing improves empirical Gittins scheduling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215526](https://doi.org/10.5281/zenodo.25215526)
+- [When smoothing improves empirical Gittins scheduling.pdf](papers/d15-n261214-g02-b40286/v1.0/When%20smoothing%20improves%20empirical%20Gittins%20scheduling.pdf)
+
+## Exact consistency prevents error-oblivious robustness in stochastic batch scheduling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215528](https://doi.org/10.5281/zenodo.25215528)
+- [Exact consistency prevents error-oblivious robustness in stochastic batch scheduling.pdf](papers/d15-n261214-g02-b40294/v1.0/Exact%20consistency%20prevents%20error-oblivious%20robustness%20in%20stochastic%20batch%20scheduling.pdf)
+
+## A sharp heavy-traffic lower bound for squared response time
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215531](https://doi.org/10.5281/zenodo.25215531)
+- [A sharp heavy-traffic lower bound for squared response time.pdf](papers/d15-n261214-g02-b40317/v1.0/A%20sharp%20heavy-traffic%20lower%20bound%20for%20squared%20response%20time.pdf)
+
+## Utilization and tail risk in a closed three-client multiserver system
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215537](https://doi.org/10.5281/zenodo.25215537)
+- [Utilization and tail risk in a closed three-client multiserver system.pdf](papers/d15-n261214-g02-b40320/v1.0/Utilization%20and%20tail%20risk%20in%20a%20closed%20three-client%20multiserver%20system.pdf)
+- [closed-system.zip](papers/d15-n261214-g02-b40320/v1.0/closed-system.zip)
+
+## Relative completions: fast evaluation and exact scheduling frontiers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215547](https://doi.org/10.5281/zenodo.25215547)
+- [Relative completions - fast evaluation and exact scheduling frontiers.pdf](papers/d15-n261214-g02-b40324/v1.0/Relative%20completions%20-%20fast%20evaluation%20and%20exact%20scheduling%20frontiers.pdf)
+- [relative-completions.zip](papers/d15-n261214-g02-b40324/v1.0/relative-completions.zip)
+
+## One-seed elimination in directed graphs and queueing reward equations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215554](https://doi.org/10.5281/zenodo.25215554)
+- [One-seed elimination in directed graphs and queueing reward equations.pdf](papers/d15-n261214-g02-b40332/v1.0/One-seed%20elimination%20in%20directed%20graphs%20and%20queueing%20reward%20equations.pdf)
+
+## A certified load threshold for M/G/k shortest-remaining-time queues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215556](https://doi.org/10.5281/zenodo.25215556)
+- [A certified load threshold for M-G-k shortest-remaining-time queues.pdf](papers/d15-n261214-g02-b40335/v1.0/A%20certified%20load%20threshold%20for%20M-G-k%20shortest-remaining-time%20queues.pdf)
+
+## A strict light-traffic gain from age-aware dispatch to Gittins queues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215561](https://doi.org/10.5281/zenodo.25215561)
+- [A strict light-traffic gain from age-aware dispatch to Gittins queues.pdf](papers/d15-n261214-g02-b40341/v1.0/A%20strict%20light-traffic%20gain%20from%20age-aware%20dispatch%20to%20Gittins%20queues.pdf)
+
+## Domain-dependent coherence as a finite-model capacity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215566](https://doi.org/10.5281/zenodo.25215566)
+- [Domain-dependent coherence as a finite-model capacity.pdf](papers/d15-g04-l02/v1.0/Domain-dependent%20coherence%20as%20a%20finite-model%20capacity.pdf)
