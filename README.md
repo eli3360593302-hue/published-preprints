@@ -52346,3 +52346,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25179190](https://doi.org/10.5281/zenodo.25179190)
 - [Cyclic descent bounds and final-summary obstructions for spinal flow polytopes.pdf](papers/d14-g02-a02/v1.0/Cyclic%20descent%20bounds%20and%20final-summary%20obstructions%20for%20spinal%20flow%20polytopes.pdf)
+
+## Ordinary equations and finite-level obstructions in the first Grigorchuk group
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25181505](https://doi.org/10.5281/zenodo.25181505)
+- [Ordinary equations and finite-level obstructions in the first Grigorchuk group.pdf](papers/d14-g02-m04/v1.0/Ordinary%20equations%20and%20finite-level%20obstructions%20in%20the%20first%20Grigorchuk%20group.pdf)
