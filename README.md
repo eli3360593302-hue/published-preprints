@@ -55387,3 +55387,213 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25211167](https://doi.org/10.5281/zenodo.25211167)
 - [A finite-change symmetry for the two critical-tree bud extensions.pdf](papers/d15-g05-p-39938/v1.0/A%20finite-change%20symmetry%20for%20the%20two%20critical-tree%20bud%20extensions.pdf)
+
+## Minimal spectral witnesses for signed interchange with restricted flip sizes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211504](https://doi.org/10.5281/zenodo.25211504)
+- [Minimal spectral witnesses for signed interchange with restricted flip sizes.pdf](papers/d15-d14-094357-g01-b02-03/v1.0/Minimal%20spectral%20witnesses%20for%20signed%20interchange%20with%20restricted%20flip%20sizes.pdf)
+
+## Gaussian characterisation by independence of the mean and monotone rank contrasts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211506](https://doi.org/10.5281/zenodo.25211506)
+- [Gaussian characterisation by independence of the mean and monotone rank contrasts.pdf](papers/d15-d14-094357-g01-b02-04/v1.0/Gaussian%20characterisation%20by%20independence%20of%20the%20mean%20and%20monotone%20rank%20contrasts.pdf)
+
+## Terminal sampling changes genealogical limits under noisy selection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211508](https://doi.org/10.5281/zenodo.25211508)
+- [Terminal sampling changes genealogical limits under noisy selection.pdf](papers/d15-d14-094357-g01-b02-05/v1.0/Terminal%20sampling%20changes%20genealogical%20limits%20under%20noisy%20selection.pdf)
+
+## A sampled old cohort obstructs dimension-free concentration in geometric attachment
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211523](https://doi.org/10.5281/zenodo.25211523)
+- [A sampled old cohort obstructs dimension-free concentration in geometric attachment.pdf](papers/d15-d14-094357-g01-growth-21/v1.0/A%20sampled%20old%20cohort%20obstructs%20dimension-free%20concentration%20in%20geometric%20attachment.pdf)
+
+## Strict log-concavity of the bump stopping law
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211527](https://doi.org/10.5281/zenodo.25211527)
+- [Strict log-concavity of the bump stopping law.pdf](papers/d15-g03-a-band-bump/v1.0/Strict%20log-concavity%20of%20the%20bump%20stopping%20law.pdf)
+
+## A triangulation-native Burnside chain from vertex signs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211529](https://doi.org/10.5281/zenodo.25211529)
+- [A triangulation-native Burnside chain from vertex signs.pdf](papers/d15-g03-a-burnside-triangulations/v1.0/A%20triangulation-native%20Burnside%20chain%20from%20vertex%20signs.pdf)
+
+## Residual capacities and occupied sets in circular golf
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211557](https://doi.org/10.5281/zenodo.25211557)
+- [Residual capacities and occupied sets in circular golf.pdf](papers/d15-g03-a-circular-golf/v1.0/Residual%20capacities%20and%20occupied%20sets%20in%20circular%20golf.pdf)
+
+## Labelled random-walk parking across four boundary models
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211561](https://doi.org/10.5281/zenodo.25211561)
+- [Labelled random-walk parking across four boundary models.pdf](papers/d15-g03-a-labelled-parking/v1.0/Labelled%20random-walk%20parking%20across%20four%20boundary%20models.pdf)
+
+## A ranked-frequency criterion for divergence of occupancy variance
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211564](https://doi.org/10.5281/zenodo.25211564)
+- [A ranked-frequency criterion for divergence of occupancy variance.pdf](papers/d15-g03-a-occupancy-divergence/v1.0/A%20ranked-frequency%20criterion%20for%20divergence%20of%20occupancy%20variance.pdf)
+
+## Boundary and bulk laws for moving preference multiplicities
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211583](https://doi.org/10.5281/zenodo.25211583)
+- [Boundary and bulk laws for moving preference multiplicities.pdf](papers/d15-g03-a-parking-multiplicity/v1.0/Boundary%20and%20bulk%20laws%20for%20moving%20preference%20multiplicities.pdf)
+
+## Uniform separation of Mallows-generated parking functions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211607](https://doi.org/10.5281/zenodo.25211607)
+- [Uniform separation of Mallows-generated parking functions.pdf](papers/d15-g03-a-parking-separation/v1.0/Uniform%20separation%20of%20Mallows-generated%20parking%20functions.pdf)
+
+## A prefix criterion for forced wins in Peer Pressure
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211609](https://doi.org/10.5281/zenodo.25211609)
+- [A prefix criterion for forced wins in Peer Pressure.pdf](papers/d15-g03-a-peer-pressure/v1.0/A%20prefix%20criterion%20for%20forced%20wins%20in%20Peer%20Pressure.pdf)
+
+## Sampling energies and metric diffusion limits for binary fragmentation trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211657](https://doi.org/10.5281/zenodo.25211657)
+- [Sampling energies and metric diffusion limits for binary fragmentation trees.pdf](papers/d15-g03-a-tree-binary-fragmentation/v1.0/Sampling%20energies%20and%20metric%20diffusion%20limits%20for%20binary%20fragmentation%20trees.pdf)
+
+## Cylinder path identities and cluster chambers for birational permutation formulas
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211695](https://doi.org/10.5281/zenodo.25211695)
+- [Cylinder path identities and cluster chambers for birational permutation formulas.pdf](papers/d15-g03-b-birational-paths-clusters/v1.0/Cylinder%20path%20identities%20and%20cluster%20chambers%20for%20birational%20permutation%20formulas.pdf)
+
+## Order, fibres and topology of infinite positive factorisation images
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211732](https://doi.org/10.5281/zenodo.25211732)
+- [Order, fibres and topology of infinite positive factorisation images.pdf](papers/d15-g03-b-infinite-parameter-geometry/v1.0/Order%2C%20fibres%20and%20topology%20of%20infinite%20positive%20factorisation%20images.pdf)
+
+## Marginal recurrence tests for the infinite-server maximum dater
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211740](https://doi.org/10.5281/zenodo.25211740)
+- [Marginal recurrence tests for the infinite-server maximum dater.pdf](papers/d15-g03-b-infinite-server-marginal-tests/v1.0/Marginal%20recurrence%20tests%20for%20the%20infinite-server%20maximum%20dater.pdf)
+
+## Euler hydrodynamics from the Gibbs law of semiclassical Bethe particles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211789](https://doi.org/10.5281/zenodo.25211789)
+- [Euler hydrodynamics from the Gibbs law of semiclassical Bethe particles.pdf](papers/d15-g04-b23/v1.0/Euler%20hydrodynamics%20from%20the%20Gibbs%20law%20of%20semiclassical%20Bethe%20particles.pdf)
+
+## A deformed box-ball thermodynamics from Gaussian binomial weights
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211822](https://doi.org/10.5281/zenodo.25211822)
+- [A deformed box-ball thermodynamics from Gaussian binomial weights.pdf](papers/d15-g04-b25/v1.0/A%20deformed%20box-ball%20thermodynamics%20from%20Gaussian%20binomial%20weights.pdf)
+
+## A two-sided rank-dependent shape for random box-ball diagrams
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211852](https://doi.org/10.5281/zenodo.25211852)
+- [A two-sided rank-dependent shape for random box-ball diagrams.pdf](papers/d15-g04-b28/v1.0/A%20two-sided%20rank-dependent%20shape%20for%20random%20box-ball%20diagrams.pdf)
+
+## An exact double-exponential succinctness gap for instantial neighbourhood logic
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211921](https://doi.org/10.5281/zenodo.25211921)
+- [An exact double-exponential succinctness gap for instantial neighbourhood logic.pdf](papers/d15-g04-l08/v1.0/An%20exact%20double-exponential%20succinctness%20gap%20for%20instantial%20neighbourhood%20logic.pdf)
+
+## The exact cost of engaged gossip with missed calls
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211946](https://doi.org/10.5281/zenodo.25211946)
+- [The exact cost of engaged gossip with missed calls.pdf](papers/d15-g04-l15/v1.0/The%20exact%20cost%20of%20engaged%20gossip%20with%20missed%20calls.pdf)
+
+## Delay-sensitive ends of asynchronous directed graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211964](https://doi.org/10.5281/zenodo.25211964)
+- [Delay-sensitive ends of asynchronous directed graphs.pdf](papers/d15-g04-p13/v1.0/Delay-sensitive%20ends%20of%20asynchronous%20directed%20graphs.pdf)
+
+## A sharp multiplayer scale for the first elimination time in fair exchange games
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211982](https://doi.org/10.5281/zenodo.25211982)
+- [A sharp multiplayer scale for the first elimination time in fair exchange games.pdf](papers/d15-g04-p15/v1.0/A%20sharp%20multiplayer%20scale%20for%20the%20first%20elimination%20time%20in%20fair%20exchange%20games.pdf)
+
+## Joint defect laws and singleton exceptions in configuration hypergraphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25212052](https://doi.org/10.5281/zenodo.25212052)
+- [Joint defect laws and singleton exceptions in configuration hypergraphs.pdf](papers/d15-g05-p-39705/v1.0/Joint%20defect%20laws%20and%20singleton%20exceptions%20in%20configuration%20hypergraphs.pdf)
+
+## Height growth and mixed degree fluctuations in root-doubling trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25212073](https://doi.org/10.5281/zenodo.25212073)
+- [Height growth and mixed degree fluctuations in root-doubling trees.pdf](papers/d15-g05-p-39814/v1.0/Height%20growth%20and%20mixed%20degree%20fluctuations%20in%20root-doubling%20trees.pdf)
+
+## Spectra and coupled eigenvector lifts for equal-colour transpositions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25212099](https://doi.org/10.5281/zenodo.25212099)
+- [Spectra and coupled eigenvector lifts for equal-colour transpositions.pdf](papers/d15-g05-p-39819/v1.0/Spectra%20and%20coupled%20eigenvector%20lifts%20for%20equal-colour%20transpositions.pdf)
+
+## Predictive martingales for critical beta-splitting insertion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25212181](https://doi.org/10.5281/zenodo.25212181)
+- [Predictive martingales for critical beta-splitting insertion.pdf](papers/d15-g05-p-39940/v1.0/Predictive%20martingales%20for%20critical%20beta-splitting%20insertion.pdf)
+
+## The index-one occupancy law of the iterated logarithm without rapid decay
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25212214](https://doi.org/10.5281/zenodo.25212214)
+- [The index-one occupancy law of the iterated logarithm without rapid decay.pdf](papers/d15-g05-p-39943/v1.0/The%20index-one%20occupancy%20law%20of%20the%20iterated%20logarithm%20without%20rapid%20decay.pdf)
+
+## What temporal currents determine about spatial box-ball laws
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25212242](https://doi.org/10.5281/zenodo.25212242)
+- [What temporal currents determine about spatial box-ball laws.pdf](papers/d15-g05-p-39944/v1.0/What%20temporal%20currents%20determine%20about%20spatial%20box-ball%20laws.pdf)
+
+## Uniform-cycle splitting converges to the critical beta tree
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25212282](https://doi.org/10.5281/zenodo.25212282)
+- [Uniform-cycle splitting converges to the critical beta tree.pdf](papers/d15-g05-p-39946/v1.0/Uniform-cycle%20splitting%20converges%20to%20the%20critical%20beta%20tree.pdf)
