@@ -54718,3 +54718,341 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25210000](https://doi.org/10.5281/zenodo.25210000)
 - [Analytic comparison regions for Gaussian Csiszár indices.pdf](papers/d15-n261214-g02-b39876/v1.0/Analytic%20comparison%20regions%20for%20Gaussian%20Csisz%C3%A1r%20indices.pdf)
+
+## Exact helper elimination and the limits of combining winning hat budgets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210483](https://doi.org/10.5281/zenodo.25210483)
+- [Exact helper elimination and the limits of combining winning hat budgets.pdf](papers/d15-d14-094357-g01-hat-15/v1.0/Exact%20helper%20elimination%20and%20the%20limits%20of%20combining%20winning%20hat%20budgets.pdf)
+
+## Grassmann–Plücker connectivity of maximal circular-pair families
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210485](https://doi.org/10.5281/zenodo.25210485)
+- [Grassmann–Plücker connectivity of maximal circular-pair families.pdf](papers/d15-g03-b-circular-exchanges/v1.0/Grassmann%E2%80%93Pl%C3%BCcker%20connectivity%20of%20maximal%20circular-pair%20families.pdf)
+
+## Integral Schur-like and minimal positive bases of loop symmetric functions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210488](https://doi.org/10.5281/zenodo.25210488)
+- [Integral Schur-like and minimal positive bases of loop symmetric functions.pdf](papers/d15-g03-b-loop-symmetric-bases/v1.0/Integral%20Schur-like%20and%20minimal%20positive%20bases%20of%20loop%20symmetric%20functions.pdf)
+
+## A total-product minor for mixed rectangular coenergy
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210493](https://doi.org/10.5281/zenodo.25210493)
+- [A total-product minor for mixed rectangular coenergy.pdf](papers/d15-g03-b-mixed-rectangle-coenergy-minor/v1.0/A%20total-product%20minor%20for%20mixed%20rectangular%20coenergy.pdf)
+
+## Moving minor ratios as path survival probabilities and collision costs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210497](https://doi.org/10.5281/zenodo.25210497)
+- [Moving minor ratios as path survival probabilities and collision costs.pdf](papers/d15-g03-b-moving-minor-ratios/v1.0/Moving%20minor%20ratios%20as%20path%20survival%20probabilities%20and%20collision%20costs.pdf)
+
+## A nonlinear median regression shared by inequivalent parent laws
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210505](https://doi.org/10.5281/zenodo.25210505)
+- [A nonlinear median regression shared by inequivalent parent laws.pdf](papers/d15-g03-b-nonaffine-median-ambiguity/v1.0/A%20nonlinear%20median%20regression%20shared%20by%20inequivalent%20parent%20laws.pdf)
+
+## Periodic obstructions to cactus relations in ordinal sums
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210509](https://doi.org/10.5281/zenodo.25210509)
+- [Periodic obstructions to cactus relations in ordinal sums.pdf](papers/d15-g03-b-ordinal-cactus-obstructions/v1.0/Periodic%20obstructions%20to%20cactus%20relations%20in%20ordinal%20sums.pdf)
+
+## Positive travelling words beyond the proposed carrier alphabet
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210511](https://doi.org/10.5281/zenodo.25210511)
+- [Positive travelling words beyond the proposed carrier alphabet.pdf](papers/d15-g03-b-positive-soliton-boundaries/v1.0/Positive%20travelling%20words%20beyond%20the%20proposed%20carrier%20alphabet.pdf)
+
+## Counting essential closed sets as projected counting
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210516](https://doi.org/10.5281/zenodo.25210516)
+- [Counting essential closed sets as projected counting.pdf](papers/d15-g03-b-projected-essential-closures/v1.0/Counting%20essential%20closed%20sets%20as%20projected%20counting.pdf)
+
+## Pseudo-intent complexity under lattice and representation budgets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210521](https://doi.org/10.5281/zenodo.25210521)
+- [Pseudo-intent complexity under lattice and representation budgets.pdf](papers/d15-g03-b-pseudo-intent-size-and-rigidity/v1.0/Pseudo-intent%20complexity%20under%20lattice%20and%20representation%20budgets.pdf)
+
+## A terminating criterion for total nonnegativity of rectangular polynomial unfoldings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210523](https://doi.org/10.5281/zenodo.25210523)
+- [A terminating criterion for total nonnegativity of rectangular polynomial unfoldings.pdf](papers/d15-g03-b-rectangular-tn-test/v1.0/A%20terminating%20criterion%20for%20total%20nonnegativity%20of%20rectangular%20polynomial%20unfoldings.pdf)
+
+## Highway homology supports and rational boundary measurements on surfaces
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210527](https://doi.org/10.5281/zenodo.25210527)
+- [Highway homology supports and rational boundary measurements on surfaces.pdf](papers/d15-g03-b-surface-homology/v1.0/Highway%20homology%20supports%20and%20rational%20boundary%20measurements%20on%20surfaces.pdf)
+
+## Positionwise majority bias in binary keys with bounded runs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210532](https://doi.org/10.5281/zenodo.25210532)
+- [Positionwise majority bias in binary keys with bounded runs.pdf](papers/d15-g03-b-uniform-majority-keys/v1.0/Positionwise%20majority%20bias%20in%20binary%20keys%20with%20bounded%20runs.pdf)
+- [majority-kernel.zip](papers/d15-g03-b-uniform-majority-keys/v1.0/majority-kernel.zip)
+
+## Whole-line comparison for exponential order-statistic shifts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210536](https://doi.org/10.5281/zenodo.25210536)
+- [Whole-line comparison for exponential order-statistic shifts.pdf](papers/d15-g03-b-whole-line-exponential-shifts/v1.0/Whole-line%20comparison%20for%20exponential%20order-statistic%20shifts.pdf)
+
+## Which small hypergraphs determine regular orbit moments?
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210542](https://doi.org/10.5281/zenodo.25210542)
+- [Which small hypergraphs determine regular orbit moments.pdf](papers/d15-g04-b02/v1.0/Which%20small%20hypergraphs%20determine%20regular%20orbit%20moments.pdf)
+
+## The exact order of mixing acceleration under contingency-table lumping
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210544](https://doi.org/10.5281/zenodo.25210544)
+- [The exact order of mixing acceleration under contingency-table lumping.pdf](papers/d15-g04-b05/v1.0/The%20exact%20order%20of%20mixing%20acceleration%20under%20contingency-table%20lumping.pdf)
+
+## An exact finite test for prescribed permanental minors
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210548](https://doi.org/10.5281/zenodo.25210548)
+- [An exact finite test for prescribed permanental minors.pdf](papers/d15-g04-b09/v1.0/An%20exact%20finite%20test%20for%20prescribed%20permanental%20minors.pdf)
+
+## Exact failures of unit-factor interchange comparisons
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210552](https://doi.org/10.5281/zenodo.25210552)
+- [Exact failures of unit-factor interchange comparisons.pdf](papers/d15-g04-b11/v1.0/Exact%20failures%20of%20unit-factor%20interchange%20comparisons.pdf)
+
+## The exact region of Chatterjee dependence and copula correlation ratio
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210557](https://doi.org/10.5281/zenodo.25210557)
+- [The exact region of Chatterjee dependence and copula correlation ratio.pdf](papers/d15-g04-b13/v1.0/The%20exact%20region%20of%20Chatterjee%20dependence%20and%20copula%20correlation%20ratio.pdf)
+
+## A joint local limit and rare separation for two interacting elephants
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210559](https://doi.org/10.5281/zenodo.25210559)
+- [A joint local limit and rare separation for two interacting elephants.pdf](papers/d15-g04-b15/v1.0/A%20joint%20local%20limit%20and%20rare%20separation%20for%20two%20interacting%20elephants.pdf)
+
+## Immediate mixing on the macroscopic clock from a stationary matching
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210563](https://doi.org/10.5281/zenodo.25210563)
+- [Immediate mixing on the macroscopic clock from a stationary matching.pdf](papers/d15-g04-b16/v1.0/Immediate%20mixing%20on%20the%20macroscopic%20clock%20from%20a%20stationary%20matching.pdf)
+
+## Spectrally addressed boxes with q-character carrier laws
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210565](https://doi.org/10.5281/zenodo.25210565)
+- [Spectrally addressed boxes with q-character carrier laws.pdf](papers/d15-g04-b26/v1.0/Spectrally%20addressed%20boxes%20with%20q-character%20carrier%20laws.pdf)
+
+## A gamma Bernoulli coding of the exponential Brownian Pitman map
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210567](https://doi.org/10.5281/zenodo.25210567)
+- [A gamma Bernoulli coding of the exponential Brownian Pitman map.pdf](papers/d15-g04-b29/v1.0/A%20gamma%20Bernoulli%20coding%20of%20the%20exponential%20Brownian%20Pitman%20map.pdf)
+
+## Macroscopic and residual columns of higher box-ball diagrams
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210571](https://doi.org/10.5281/zenodo.25210571)
+- [Macroscopic and residual columns of higher box-ball diagrams.pdf](papers/d15-g04-b30/v1.0/Macroscopic%20and%20residual%20columns%20of%20higher%20box-ball%20diagrams.pdf)
+
+## Rational symmetric orthogonal matrices with prescribed diagonal zeros
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210579](https://doi.org/10.5281/zenodo.25210579)
+- [Rational symmetric orthogonal matrices with prescribed diagonal zeros.pdf](papers/d15-g04-l25/v1.0/Rational%20symmetric%20orthogonal%20matrices%20with%20prescribed%20diagonal%20zeros.pdf)
+
+## True common certainty without certainty reflection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210585](https://doi.org/10.5281/zenodo.25210585)
+- [True common certainty without certainty reflection.pdf](papers/d15-g04-l26/v1.0/True%20common%20certainty%20without%20certainty%20reflection.pdf)
+
+## First-return kernels for level visits and regeneration in geometric branching processes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210588](https://doi.org/10.5281/zenodo.25210588)
+- [First-return kernels for level visits and regeneration in geometric branching processes.pdf](papers/d15-g04-p01/v1.0/First-return%20kernels%20for%20level%20visits%20and%20regeneration%20in%20geometric%20branching%20processes.pdf)
+
+## Degree-biased freezing: majorisation, maximum degrees and fixation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210592](https://doi.org/10.5281/zenodo.25210592)
+- [Degree-biased freezing - majorisation, maximum degrees and fixation.pdf](papers/d15-g04-p04/v1.0/Degree-biased%20freezing%20-%20majorisation%2C%20maximum%20degrees%20and%20fixation.pdf)
+
+## Preferential attachment under a prescribed freezing schedule
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210596](https://doi.org/10.5281/zenodo.25210596)
+- [Preferential attachment under a prescribed freezing schedule.pdf](papers/d15-g04-p05/v1.0/Preferential%20attachment%20under%20a%20prescribed%20freezing%20schedule.pdf)
+
+## A first-derivative window criterion for coupon-collection Laplace sums
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210598](https://doi.org/10.5281/zenodo.25210598)
+- [A first-derivative window criterion for coupon-collection Laplace sums.pdf](papers/d15-g04-p08/v1.0/A%20first-derivative%20window%20criterion%20for%20coupon-collection%20Laplace%20sums.pdf)
+
+## Joint discovery order and the failure of reciprocal products in coupon sampling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210604](https://doi.org/10.5281/zenodo.25210604)
+- [Joint discovery order and the failure of reciprocal products in coupon sampling.pdf](papers/d15-g04-p09/v1.0/Joint%20discovery%20order%20and%20the%20failure%20of%20reciprocal%20products%20in%20coupon%20sampling.pdf)
+
+## Radial variance growth in active coupon clocks without Gamma scale mixtures
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210608](https://doi.org/10.5281/zenodo.25210608)
+- [Radial variance growth in active coupon clocks without Gamma scale mixtures.pdf](papers/d15-g04-p10/v1.0/Radial%20variance%20growth%20in%20active%20coupon%20clocks%20without%20Gamma%20scale%20mixtures.pdf)
+
+## The most likely coupon-collection time under Zipf sampling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210616](https://doi.org/10.5281/zenodo.25210616)
+- [The most likely coupon-collection time under Zipf sampling.pdf](papers/d15-g04-p11/v1.0/The%20most%20likely%20coupon-collection%20time%20under%20Zipf%20sampling.pdf)
+
+## Leaf growth and Gaussian fluctuations with stale uniform attachment
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210622](https://doi.org/10.5281/zenodo.25210622)
+- [Leaf growth and Gaussian fluctuations with stale uniform attachment.pdf](papers/d15-g04-p12/v1.0/Leaf%20growth%20and%20Gaussian%20fluctuations%20with%20stale%20uniform%20attachment.pdf)
+
+## Regenerative speed and functional limits for weighted lag recursions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210624](https://doi.org/10.5281/zenodo.25210624)
+- [Regenerative speed and functional limits for weighted lag recursions.pdf](papers/d15-g04-p16/v1.0/Regenerative%20speed%20and%20functional%20limits%20for%20weighted%20lag%20recursions.pdf)
+
+## Information limits for sparse observations of a geometric-lag height process
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210628](https://doi.org/10.5281/zenodo.25210628)
+- [Information limits for sparse observations of a geometric-lag height process.pdf](papers/d15-g04-p18/v1.0/Information%20limits%20for%20sparse%20observations%20of%20a%20geometric-lag%20height%20process.pdf)
+
+## What an initial hand predicts in War with repeated ranks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210631](https://doi.org/10.5281/zenodo.25210631)
+- [What an initial hand predicts in War with repeated ranks.pdf](papers/d15-g04-p19/v1.0/What%20an%20initial%20hand%20predicts%20in%20War%20with%20repeated%20ranks.pdf)
+- [war-win-bound.zip](papers/d15-g04-p19/v1.0/war-win-bound.zip)
+
+## Degree laws with expanding colours and expiring reinforcement
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210639](https://doi.org/10.5281/zenodo.25210639)
+- [Degree laws with expanding colours and expiring reinforcement.pdf](papers/d15-g04-p20/v1.0/Degree%20laws%20with%20expanding%20colours%20and%20expiring%20reinforcement.pdf)
+
+## A uniform improvement over one over e in the ordinal offline secretary model
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210641](https://doi.org/10.5281/zenodo.25210641)
+- [A uniform improvement over one over e in the ordinal offline secretary model.pdf](papers/d15-g04-p22/v1.0/A%20uniform%20improvement%20over%20one%20over%20e%20in%20the%20ordinal%20offline%20secretary%20model.pdf)
+
+## Stability and approximation error in finite-memory network urn dynamics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210645](https://doi.org/10.5281/zenodo.25210645)
+- [Stability and approximation error in finite-memory network urn dynamics.pdf](papers/d15-g04-p23/v1.0/Stability%20and%20approximation%20error%20in%20finite-memory%20network%20urn%20dynamics.pdf)
+
+## Prescribed dilation ratios for reciprocal tails in explosive branching
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210649](https://doi.org/10.5281/zenodo.25210649)
+- [Prescribed dilation ratios for reciprocal tails in explosive branching.pdf](papers/d15-g04-p25/v1.0/Prescribed%20dilation%20ratios%20for%20reciprocal%20tails%20in%20explosive%20branching.pdf)
+
+## All finite-time poles of a coupled deterministic complex system
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210655](https://doi.org/10.5281/zenodo.25210655)
+- [All finite-time poles of a coupled deterministic complex system.pdf](papers/d15-g04-p27/v1.0/All%20finite-time%20poles%20of%20a%20coupled%20deterministic%20complex%20system.pdf)
+
+## Positive phase-type projections without a finite bivariate Markov reward representation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210657](https://doi.org/10.5281/zenodo.25210657)
+- [Positive phase-type projections without a finite bivariate Markov reward representation.pdf](papers/d15-g04-p28/v1.0/Positive%20phase-type%20projections%20without%20a%20finite%20bivariate%20Markov%20reward%20representation.pdf)
+
+## Exponential and double-exponential tails of the double-update travelling wave
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210666](https://doi.org/10.5281/zenodo.25210666)
+- [Exponential and double-exponential tails of the double-update travelling wave.pdf](papers/d15-g04-p29/v1.0/Exponential%20and%20double-exponential%20tails%20of%20the%20double-update%20travelling%20wave.pdf)
+
+## A two-dimensional scaling limit for recursive trees with critical memory
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210670](https://doi.org/10.5281/zenodo.25210670)
+- [A two-dimensional scaling limit for recursive trees with critical memory.pdf](papers/d15-g05-p-39667/v1.0/A%20two-dimensional%20scaling%20limit%20for%20recursive%20trees%20with%20critical%20memory.pdf)
+
+## Cycles, quantitative limits and statistic mixing for random-to-top shuffles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210672](https://doi.org/10.5281/zenodo.25210672)
+- [Cycles, quantitative limits and statistic mixing for random-to-top shuffles.pdf](papers/d15-g05-p-39691/v1.0/Cycles%2C%20quantitative%20limits%20and%20statistic%20mixing%20for%20random-to-top%20shuffles.pdf)
+
+## Different clocks for partial and full mixing in a transposition shuffle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210676](https://doi.org/10.5281/zenodo.25210676)
+- [Different clocks for partial and full mixing in a transposition shuffle.pdf](papers/d15-g05-p-39701/v1.0/Different%20clocks%20for%20partial%20and%20full%20mixing%20in%20a%20transposition%20shuffle.pdf)
+
+## Clock-dependent cutoff profiles for repeated-card shuffles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210681](https://doi.org/10.5281/zenodo.25210681)
+- [Clock-dependent cutoff profiles for repeated-card shuffles.pdf](papers/d15-g05-p-39731/v1.0/Clock-dependent%20cutoff%20profiles%20for%20repeated-card%20shuffles.pdf)
