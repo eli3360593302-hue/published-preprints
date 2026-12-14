@@ -52160,3 +52160,32 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-12. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25136394](https://doi.org/10.5281/zenodo.25136394)
 - [Protocol advantages and weak-link limits in single-copy entanglement networks.pdf](papers/n1208-p3-pure-link-network-limits-and-protocols/v1.1/Protocol%20advantages%20and%20weak-link%20limits%20in%20single-copy%20entanglement%20networks.pdf)
+
+## Stationary-measure certificates for random Fibonacci growth: slopes, curvature and discrete multiplier order
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25175149](https://doi.org/10.5281/zenodo.25175149)
+- [Stationary-measure certificates for random Fibonacci growth - slopes, curvature and discrete multiplier order.pdf](papers/d13-p04-p-39146/v1.1/Stationary-measure%20certificates%20for%20random%20Fibonacci%20growth%20-%20slopes%2C%20curvature%20and%20discrete%20multiplier%20order.pdf)
+- [janvresse_fair_hecke_certificate.py](papers/d13-p04-p-39146/v1.1/janvresse_fair_hecke_certificate.py)
+
+## Sharp affinity regimes for entropy first-passage fluctuations in Markov rings
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25175196](https://doi.org/10.5281/zenodo.25175196)
+- [Sharp affinity regimes for entropy first-passage fluctuations in Markov rings.pdf](papers/n1206n2-p-ring-first-passage-envelopes/v1.1/Sharp%20affinity%20regimes%20for%20entropy%20first-passage%20fluctuations%20in%20Markov%20rings.pdf)
+
+## Critical self-avoiding walks on high-dimensional tori: counts, plateau, paths and dense phases
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25175228](https://doi.org/10.5281/zenodo.25175228)
+- [Critical self-avoiding walks on high-dimensional tori - counts, plateau, paths and dense phases.pdf](papers/d13-p03-m-39019/v1.1/Critical%20self-avoiding%20walks%20on%20high-dimensional%20tori%20-%20counts%2C%20plateau%2C%20paths%20and%20dense%20phases.pdf)
+
+## The sharp cost of deterministic upgrades in a continuous-variable diamond
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25175150](https://doi.org/10.5281/zenodo.25175150)
+- [The sharp cost of deterministic upgrades in a continuous-variable diamond.pdf](papers/n1207e-p-33949/v1.1/The%20sharp%20cost%20of%20deterministic%20upgrades%20in%20a%20continuous-variable%20diamond.pdf)
