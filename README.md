@@ -54451,3 +54451,270 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25209648](https://doi.org/10.5281/zenodo.25209648)
 - [Singular endpoint classification for Luckock’s boundary-value problem.pdf](papers/d15-n261214-g02-a40120/v1.0/Singular%20endpoint%20classification%20for%20Luckock%E2%80%99s%20boundary-value%20problem.pdf)
+
+## Realised clique cores and summability thresholds in preferential attachment
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209808](https://doi.org/10.5281/zenodo.25209808)
+- [Realised clique cores and summability thresholds in preferential attachment.pdf](papers/d15-d14-094357-g01-growth-06/v1.0/Realised%20clique%20cores%20and%20summability%20thresholds%20in%20preferential%20attachment.pdf)
+
+## Exponentially persistent retry congestion below nominal capacity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209816](https://doi.org/10.5281/zenodo.25209816)
+- [Exponentially persistent retry congestion below nominal capacity.pdf](papers/d15-d14-094357-g01-r18/v1.0/Exponentially%20persistent%20retry%20congestion%20below%20nominal%20capacity.pdf)
+
+## Exact proper hat numbers of books and non-box obstructions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209818](https://doi.org/10.5281/zenodo.25209818)
+- [Exact proper hat numbers of books and non-box obstructions.pdf](papers/d15-g03-a-proper-books/v1.0/Exact%20proper%20hat%20numbers%20of%20books%20and%20non-box%20obstructions.pdf)
+- [proper-books.zip](papers/d15-g03-a-proper-books/v1.0/proper-books.zip)
+
+## Proper hat games with individual palettes and multiple guesses
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209822](https://doi.org/10.5281/zenodo.25209822)
+- [Proper hat games with individual palettes and multiple guesses.pdf](papers/d15-g03-a-proper-palettes/v1.0/Proper%20hat%20games%20with%20individual%20palettes%20and%20multiple%20guesses.pdf)
+
+## Exact guesses and repeated-shuffle decay for an asymmetric single shelf
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209824](https://doi.org/10.5281/zenodo.25209824)
+- [Exact guesses and repeated-shuffle decay for an asymmetric single shelf.pdf](papers/d15-g03-a-shelf-no-feedback/v1.0/Exact%20guesses%20and%20repeated-shuffle%20decay%20for%20an%20asymmetric%20single%20shelf.pdf)
+
+## A universal moment bound for the masses cut out by sampled leaves
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209830](https://doi.org/10.5281/zenodo.25209830)
+- [A universal moment bound for the masses cut out by sampled leaves.pdf](papers/d15-g03-a-tree-block-moments/v1.0/A%20universal%20moment%20bound%20for%20the%20masses%20cut%20out%20by%20sampled%20leaves.pdf)
+
+## Suffix-alphabet enumeration of increasing forests with scheduled immigration
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209833](https://doi.org/10.5281/zenodo.25209833)
+- [Suffix-alphabet enumeration of increasing forests with scheduled immigration.pdf](papers/d15-g03-a-tree-calendar-forests/v1.0/Suffix-alphabet%20enumeration%20of%20increasing%20forests%20with%20scheduled%20immigration.pdf)
+
+## Aldous tree excursions and independent graft dynamics along a Brownian skeleton
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209840](https://doi.org/10.5281/zenodo.25209840)
+- [Aldous tree excursions and independent graft dynamics along a Brownian skeleton.pdf](papers/d15-g03-a-tree-excursions-grafting/v1.0/Aldous%20tree%20excursions%20and%20independent%20graft%20dynamics%20along%20a%20Brownian%20skeleton.pdf)
+
+## Weighted parking counts on fixed trees and mappings by vertex deletions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209842](https://doi.org/10.5281/zenodo.25209842)
+- [Weighted parking counts on fixed trees and mappings by vertex deletions.pdf](papers/d15-g03-a-tree-fixed-parking/v1.0/Weighted%20parking%20counts%20on%20fixed%20trees%20and%20mappings%20by%20vertex%20deletions.pdf)
+
+## Calendar criteria and limit-law identifiability for urns with deterministic immigration
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209844](https://doi.org/10.5281/zenodo.25209844)
+- [Calendar criteria and limit-law identifiability for urns with deterministic immigration.pdf](papers/d15-g03-a-tree-immigration-thresholds/v1.0/Calendar%20criteria%20and%20limit-law%20identifiability%20for%20urns%20with%20deterministic%20immigration.pdf)
+
+## Dust entrance and fixed-size limits for ordered restaurant chains
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209848](https://doi.org/10.5281/zenodo.25209848)
+- [Dust entrance and fixed-size limits for ordered restaurant chains.pdf](papers/d15-g03-a-tree-restaurant-diffusions/v1.0/Dust%20entrance%20and%20fixed-size%20limits%20for%20ordered%20restaurant%20chains.pdf)
+
+## A finite formula for the internal nodes seen from a sampled recursive-tree leaf
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209856](https://doi.org/10.5281/zenodo.25209856)
+- [A finite formula for the internal nodes seen from a sampled recursive-tree leaf.pdf](papers/d15-g03-a-tree-sampled-leaf/v1.0/A%20finite%20formula%20for%20the%20internal%20nodes%20seen%20from%20a%20sampled%20recursive-tree%20leaf.pdf)
+
+## Height and typical depth at characteristic stopping times in branching trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209866](https://doi.org/10.5281/zenodo.25209866)
+- [Height and typical depth at characteristic stopping times in branching trees.pdf](papers/d15-g03-a-tree-stopped-cmj/v1.0/Height%20and%20typical%20depth%20at%20characteristic%20stopping%20times%20in%20branching%20trees.pdf)
+
+## Reachability and typical nontermination in winner-first War
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209874](https://doi.org/10.5281/zenodo.25209874)
+- [Reachability and typical nontermination in winner-first War.pdf](papers/d15-g03-a-war-basins/v1.0/Reachability%20and%20typical%20nontermination%20in%20winner-first%20War.pdf)
+
+## The one-direction affine geometric R fixed field
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209881](https://doi.org/10.5281/zenodo.25209881)
+- [The one-direction affine geometric R fixed field.pdf](papers/d15-g03-b-affine-r-fixed-field/v1.0/The%20one-direction%20affine%20geometric%20R%20fixed%20field.pdf)
+
+## What maximal ASW extraction detects in infinite positive products
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209894](https://doi.org/10.5281/zenodo.25209894)
+- [What maximal ASW extraction detects in infinite positive products.pdf](papers/d15-g03-b-asw-information/v1.0/What%20maximal%20ASW%20extraction%20detects%20in%20infinite%20positive%20products.pdf)
+
+## Spectral recovery and exact commutation criteria for infinite loop factors
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209902](https://doi.org/10.5281/zenodo.25209902)
+- [Spectral recovery and exact commutation criteria for infinite loop factors.pdf](papers/d15-g03-b-canonical-operations/v1.0/Spectral%20recovery%20and%20exact%20commutation%20criteria%20for%20infinite%20loop%20factors.pdf)
+
+## Circular minor equations can undercount electrical cell codimension
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209908](https://doi.org/10.5281/zenodo.25209908)
+- [Circular minor equations can undercount electrical cell codimension.pdf](papers/d15-g03-b-circular-codimension/v1.0/Circular%20minor%20equations%20can%20undercount%20electrical%20cell%20codimension.pdf)
+
+## Corner-compatible representatives of invariant loop skew Schur functions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209914](https://doi.org/10.5281/zenodo.25209914)
+- [Corner-compatible representatives of invariant loop skew Schur functions.pdf](papers/d15-g03-b-corner-compatible-representatives/v1.0/Corner-compatible%20representatives%20of%20invariant%20loop%20skew%20Schur%20functions.pdf)
+
+## All rigged-configuration shapes from cylindric loop Schur functions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209924](https://doi.org/10.5281/zenodo.25209924)
+- [All rigged-configuration shapes from cylindric loop Schur functions.pdf](papers/d15-g03-b-cylindric-schur-shapes/v1.0/All%20rigged-configuration%20shapes%20from%20cylindric%20loop%20Schur%20functions.pdf)
+
+## Regularity recovered from independence of relative spread
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209934](https://doi.org/10.5281/zenodo.25209934)
+- [Regularity recovered from independence of relative spread.pdf](papers/d15-g03-b-gamma-independence-regularization/v1.0/Regularity%20recovered%20from%20independence%20of%20relative%20spread.pdf)
+
+## Greedy factorisation and principal ideals for infinite positive Chevalley products
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209943](https://doi.org/10.5281/zenodo.25209943)
+- [Greedy factorisation and principal ideals for infinite positive Chevalley products.pdf](papers/d15-g03-b-infinite-greedy-principal/v1.0/Greedy%20factorisation%20and%20principal%20ideals%20for%20infinite%20positive%20Chevalley%20products.pdf)
+
+## Joint priority laws and dependence in preemptive many-server queues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209946](https://doi.org/10.5281/zenodo.25209946)
+- [Joint priority laws and dependence in preemptive many-server queues.pdf](papers/d15-n261214-g02-a40105/v1.0/Joint%20priority%20laws%20and%20dependence%20in%20preemptive%20many-server%20queues.pdf)
+
+## A noncollapsed diffusion field at a shrinking priority edge
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209948](https://doi.org/10.5281/zenodo.25209948)
+- [A noncollapsed diffusion field at a shrinking priority edge.pdf](papers/d15-n261214-g02-a40128/v1.0/A%20noncollapsed%20diffusion%20field%20at%20a%20shrinking%20priority%20edge.pdf)
+
+## Stationary tails and moment domains of heterogeneous shortest-queue networks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209952](https://doi.org/10.5281/zenodo.25209952)
+- [Stationary tails and moment domains of heterogeneous shortest-queue networks.pdf](papers/d15-n261214-g02-a40170/v1.0/Stationary%20tails%20and%20moment%20domains%20of%20heterogeneous%20shortest-queue%20networks.pdf)
+
+## A four-leaf energy test separates two Brownian-tree evolutions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209956](https://doi.org/10.5281/zenodo.25209956)
+- [A four-leaf energy test separates two Brownian-tree evolutions.pdf](papers/d15-n261214-g02-a40230/v1.0/A%20four-leaf%20energy%20test%20separates%20two%20Brownian-tree%20evolutions.pdf)
+
+## Automatic stationary densities and escaping mass in state-dependent queue limits
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209962](https://doi.org/10.5281/zenodo.25209962)
+- [Automatic stationary densities and escaping mass in state-dependent queue limits.pdf](papers/d15-n261214-g02-a40246/v1.0/Automatic%20stationary%20densities%20and%20escaping%20mass%20in%20state-dependent%20queue%20limits.pdf)
+
+## Stationary circulation in a hysteretic renewal queue
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209964](https://doi.org/10.5281/zenodo.25209964)
+- [Stationary circulation in a hysteretic renewal queue.pdf](papers/d15-n261214-g02-a40255/v1.0/Stationary%20circulation%20in%20a%20hysteretic%20renewal%20queue.pdf)
+
+## Uniform large-state contraction for multilevel renewal queues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209966](https://doi.org/10.5281/zenodo.25209966)
+- [Uniform large-state contraction for multilevel renewal queues.pdf](papers/d15-n261214-g02-a40272/v1.0/Uniform%20large-state%20contraction%20for%20multilevel%20renewal%20queues.pdf)
+
+## Mean heavy traffic for modulated shortest-queue systems beyond statewise load conditions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209968](https://doi.org/10.5281/zenodo.25209968)
+- [Mean heavy traffic for modulated shortest-queue systems beyond statewise load conditions.pdf](papers/d15-n261214-g02-a40277/v1.0/Mean%20heavy%20traffic%20for%20modulated%20shortest-queue%20systems%20beyond%20statewise%20load%20conditions.pdf)
+
+## Record rates across generations of a branching random walk
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209970](https://doi.org/10.5281/zenodo.25209970)
+- [Record rates across generations of a branching random walk.pdf](papers/d15-n261214-g02-a40293/v1.0/Record%20rates%20across%20generations%20of%20a%20branching%20random%20walk.pdf)
+
+## Pointwise absolute-record rates from a two-sided moving gate
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209976](https://doi.org/10.5281/zenodo.25209976)
+- [Pointwise absolute-record rates from a two-sided moving gate.pdf](papers/d15-n261214-g02-a40295/v1.0/Pointwise%20absolute-record%20rates%20from%20a%20two-sided%20moving%20gate.pdf)
+
+## Stationary priority reversals in nested redundancy systems
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209984](https://doi.org/10.5281/zenodo.25209984)
+- [Stationary priority reversals in nested redundancy systems.pdf](papers/d15-n261214-g02-a40334/v1.0/Stationary%20priority%20reversals%20in%20nested%20redundancy%20systems.pdf)
+
+## A nonpreemptive FCFS reversal with continuous NWU replicas
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209988](https://doi.org/10.5281/zenodo.25209988)
+- [A nonpreemptive FCFS reversal with continuous NWU replicas.pdf](papers/d15-n261214-g02-a40337/v1.0/A%20nonpreemptive%20FCFS%20reversal%20with%20continuous%20NWU%20replicas.pdf)
+
+## Alphabet-sensitive indispensable-seed bounds in Hamming graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209991](https://doi.org/10.5281/zenodo.25209991)
+- [Alphabet-sensitive indispensable-seed bounds in Hamming graphs.pdf](papers/d15-n261214-g02-b39745/v1.0/Alphabet-sensitive%20indispensable-seed%20bounds%20in%20Hamming%20graphs.pdf)
+
+## A sharp indispensable-seed bound for cubic graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209994](https://doi.org/10.5281/zenodo.25209994)
+- [A sharp indispensable-seed bound for cubic graphs.pdf](papers/d15-n261214-g02-b39756/v1.0/A%20sharp%20indispensable-seed%20bound%20for%20cubic%20graphs.pdf)
+
+## Limit laws and neutral-point fluctuations for nonlinear elephant walks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209996](https://doi.org/10.5281/zenodo.25209996)
+- [Limit laws and neutral-point fluctuations for nonlinear elephant walks.pdf](papers/d15-n261214-g02-b39850/v1.0/Limit%20laws%20and%20neutral-point%20fluctuations%20for%20nonlinear%20elephant%20walks.pdf)
+
+## Analytic comparison regions for Gaussian Csiszár indices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210000](https://doi.org/10.5281/zenodo.25210000)
+- [Analytic comparison regions for Gaussian Csiszár indices.pdf](papers/d15-n261214-g02-b39876/v1.0/Analytic%20comparison%20regions%20for%20Gaussian%20Csisz%C3%A1r%20indices.pdf)
