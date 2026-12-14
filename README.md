@@ -54071,3 +54071,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25193706](https://doi.org/10.5281/zenodo.25193706)
 - [Analytical complexity and translation limits of dynamic fixed-point sabotage logic.pdf](papers/d14-g02-l14/v1.0/Analytical%20complexity%20and%20translation%20limits%20of%20dynamic%20fixed-point%20sabotage%20logic.pdf)
+
+## Coloured locality, cycle differences and Fourier thresholds for split classes
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25206456](https://doi.org/10.5281/zenodo.25206456)
+- [Coloured locality, cycle differences and Fourier thresholds for split classes.pdf](papers/d14-g1-b02-22/v1.1/Coloured%20locality%2C%20cycle%20differences%20and%20Fourier%20thresholds%20for%20split%20classes.pdf)
