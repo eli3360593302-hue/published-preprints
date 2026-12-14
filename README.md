@@ -55886,3 +55886,110 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25215215](https://doi.org/10.5281/zenodo.25215215)
 - [Two-cut drift localisation in the Stigler–Luckock order book - the missing compatibility condition.pdf](papers/d15-n261214-g02-a40124/v1.0/Two-cut%20drift%20localisation%20in%20the%20Stigler%E2%80%93Luckock%20order%20book%20-%20the%20missing%20compatibility%20condition.pdf)
+
+## Proper hat guessing on a complete graph with one missing edge
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25214581](https://doi.org/10.5281/zenodo.25214581)
+- [Proper hat guessing on a complete graph with one missing edge.pdf](papers/d15-g03-a-proper-near-clique/v1.0/Proper%20hat%20guessing%20on%20a%20complete%20graph%20with%20one%20missing%20edge.pdf)
+
+## A reinforcement-uniform mixing rate on finite groups
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25214728](https://doi.org/10.5281/zenodo.25214728)
+- [A reinforcement-uniform mixing rate on finite groups.pdf](papers/d15-g03-a-reinforced-group-mixing/v1.0/A%20reinforcement-uniform%20mixing%20rate%20on%20finite%20groups.pdf)
+
+## Uniform Aldous-chain limits and the exclusion of simultaneous branch collisions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211666](https://doi.org/10.5281/zenodo.25211666)
+- [Uniform Aldous-chain limits and the exclusion of simultaneous branch collisions.pdf](papers/d15-g03-a-tree-uniform-limit/v1.0/Uniform%20Aldous-chain%20limits%20and%20the%20exclusion%20of%20simultaneous%20branch%20collisions.pdf)
+
+## Alternating kernels and parity in Bender–Knuth actions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25214823](https://doi.org/10.5281/zenodo.25214823)
+- [Alternating kernels and parity in Bender–Knuth actions.pdf](papers/d15-g03-b-bender-knuth-full-images/v1.0/Alternating%20kernels%20and%20parity%20in%20Bender%E2%80%93Knuth%20actions.pdf)
+- [fence-action.zip](papers/d15-g03-b-bender-knuth-full-images/v1.0/fence-action.zip)
+
+## Cycle spectra and boundary obstructions from flux in cylinder networks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211709](https://doi.org/10.5281/zenodo.25211709)
+- [Cycle spectra and boundary obstructions from flux in cylinder networks.pdf](papers/d15-g03-b-cylinder-flux/v1.0/Cycle%20spectra%20and%20boundary%20obstructions%20from%20flux%20in%20cylinder%20networks.pdf)
+
+## Finite parameter permutations obstruct interpolation and instantial definability
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25214870](https://doi.org/10.5281/zenodo.25214870)
+- [Finite parameter permutations obstruct interpolation and instantial definability.pdf](papers/d15-g04-l04/v1.0/Finite%20parameter%20permutations%20obstruct%20interpolation%20and%20instantial%20definability.pdf)
+
+## Two dynamic updates that fail to generate instantial neighbourhood logic
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25214933](https://doi.org/10.5281/zenodo.25214933)
+- [Two dynamic updates that fail to generate instantial neighbourhood logic.pdf](papers/d15-g04-l09/v1.0/Two%20dynamic%20updates%20that%20fail%20to%20generate%20instantial%20neighbourhood%20logic.pdf)
+
+## The cost of comparing gossip execution trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211939](https://doi.org/10.5281/zenodo.25211939)
+- [The cost of comparing gossip execution trees.pdf](papers/d15-g04-l12/v1.0/The%20cost%20of%20comparing%20gossip%20execution%20trees.pdf)
+
+## Finite shape thresholds and the bias boundary of the elephant walk
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25212022](https://doi.org/10.5281/zenodo.25212022)
+- [Finite shape thresholds and the bias boundary of the elephant walk.pdf](papers/d15-g05-p-37452/v1.0/Finite%20shape%20thresholds%20and%20the%20bias%20boundary%20of%20the%20elephant%20walk.pdf)
+- [elephant-walk.zip](papers/d15-g05-p-37452/v1.0/elephant-walk.zip)
+
+## The random coefficient and centred fluctuations of a two-channel elephant walk
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25212113](https://doi.org/10.5281/zenodo.25212113)
+- [The random coefficient and centred fluctuations of a two-channel elephant walk.pdf](papers/d15-g05-p-39837/v1.0/The%20random%20coefficient%20and%20centred%20fluctuations%20of%20a%20two-channel%20elephant%20walk.pdf)
+
+## OU tip-mean limits on conditioned birth–death trees with daughter jumps
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25212139](https://doi.org/10.5281/zenodo.25212139)
+- [OU tip-mean limits on conditioned birth–death trees with daughter jumps.pdf](papers/d15-g05-p-39928/v1.0/OU%20tip-mean%20limits%20on%20conditioned%20birth%E2%80%93death%20trees%20with%20daughter%20jumps.pdf)
+
+## A causal factor from critical beta splitting to the beta(2,1) coalescent
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25214991](https://doi.org/10.5281/zenodo.25214991)
+- [A causal factor from critical beta splitting to the beta(2,1) coalescent.pdf](papers/d15-g05-p-39934/v1.0/A%20causal%20factor%20from%20critical%20beta%20splitting%20to%20the%20beta%282%2C1%29%20coalescent.pdf)
+
+## A Gaussian limit for the complete critical-tree clade histogram
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25212331](https://doi.org/10.5281/zenodo.25212331)
+- [A Gaussian limit for the complete critical-tree clade histogram.pdf](papers/d15-g05-p-39950/v1.0/A%20Gaussian%20limit%20for%20the%20complete%20critical-tree%20clade%20histogram.pdf)
+
+## Unrestricted bilateral dynamics and Bernoulli coding for modified discrete KdV
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215035](https://doi.org/10.5281/zenodo.25215035)
+- [Unrestricted bilateral dynamics and Bernoulli coding for modified discrete KdV.pdf](papers/d15-g05-p-39955/v1.0/Unrestricted%20bilateral%20dynamics%20and%20Bernoulli%20coding%20for%20modified%20discrete%20KdV.pdf)
+
+## Product balance and independent outputs for ultra-discrete KdV
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25212354](https://doi.org/10.5281/zenodo.25212354)
+- [Product balance and independent outputs for ultra-discrete KdV.pdf](papers/d15-g05-p-39962/v1.0/Product%20balance%20and%20independent%20outputs%20for%20ultra-discrete%20KdV.pdf)
