@@ -56849,3 +56849,271 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25216144](https://doi.org/10.5281/zenodo.25216144)
 - [Efficient parametric inference from periodic workload observations.pdf](papers/d15-g05-p-40304/v1.0/Efficient%20parametric%20inference%20from%20periodic%20workload%20observations.pdf)
+
+## Service-clock uniqueness for processor-sharing fluid models with impatience
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216284](https://doi.org/10.5281/zenodo.25216284)
+- [Service-clock uniqueness for processor-sharing fluid models with impatience.pdf](papers/d15-g05-p-40327/v1.0/Service-clock%20uniqueness%20for%20processor-sharing%20fluid%20models%20with%20impatience.pdf)
+
+## Convex order can reverse completion probabilities under proportional patience
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216290](https://doi.org/10.5281/zenodo.25216290)
+- [Convex order can reverse completion probabilities under proportional patience.pdf](papers/d15-g05-p-40329/v1.0/Convex%20order%20can%20reverse%20completion%20probabilities%20under%20proportional%20patience.pdf)
+
+## Explosion with dependent critical immediate offspring under a local fractional moment
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216292](https://doi.org/10.5281/zenodo.25216292)
+- [Explosion with dependent critical immediate offspring under a local fractional moment.pdf](papers/d15-g05-p-40343/v1.0/Explosion%20with%20dependent%20critical%20immediate%20offspring%20under%20a%20local%20fractional%20moment.pdf)
+
+## Stationary regimes and convergence for shortest-count queues with ergodic input
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216296](https://doi.org/10.5281/zenodo.25216296)
+- [Stationary regimes and convergence for shortest-count queues with ergodic input.pdf](papers/d15-g05-p-7467/v1.0/Stationary%20regimes%20and%20convergence%20for%20shortest-count%20queues%20with%20ergodic%20input.pdf)
+- [queue-phases.zip](papers/d15-g05-p-7467/v1.0/queue-phases.zip)
+
+## Certified stationary probabilities for finite-support FCFS M/G/k queues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216298](https://doi.org/10.5281/zenodo.25216298)
+- [Certified stationary probabilities for finite-support FCFS M-G-k queues.pdf](papers/d15-g05-p-7471/v1.0/Certified%20stationary%20probabilities%20for%20finite-support%20FCFS%20M-G-k%20queues.pdf)
+
+## Learning and consistency limits in skill-based queue routing
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216304](https://doi.org/10.5281/zenodo.25216304)
+- [Learning and consistency limits in skill-based queue routing.pdf](papers/d15-g05-p-7482/v1.0/Learning%20and%20consistency%20limits%20in%20skill-based%20queue%20routing.pdf)
+
+## Quenched functional limits and clock corrections for Lévy–Lorentz gases
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216308](https://doi.org/10.5281/zenodo.25216308)
+- [Quenched functional limits and clock corrections for Lévy–Lorentz gases.pdf](papers/d15-n261214-g02-a39916/v1.0/Quenched%20functional%20limits%20and%20clock%20corrections%20for%20L%C3%A9vy%E2%80%93Lorentz%20gases.pdf)
+
+## Survival boundaries and strict growth-rate gaps in reinforced Galton–Watson trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216310](https://doi.org/10.5281/zenodo.25216310)
+- [Survival boundaries and strict growth-rate gaps in reinforced Galton–Watson trees.pdf](papers/d15-n261214-g02-a39919/v1.0/Survival%20boundaries%20and%20strict%20growth-rate%20gaps%20in%20reinforced%20Galton%E2%80%93Watson%20trees.pdf)
+
+## Execution margins and extreme quote volumes in general order books
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216314](https://doi.org/10.5281/zenodo.25216314)
+- [Execution margins and extreme quote volumes in general order books.pdf](papers/d15-n261214-g02-a40135/v1.0/Execution%20margins%20and%20extreme%20quote%20volumes%20in%20general%20order%20books.pdf)
+
+## Correlated boundary profiles, recurrence and execution tails in critical order books
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216318](https://doi.org/10.5281/zenodo.25216318)
+- [Correlated boundary profiles, recurrence and execution tails in critical order books.pdf](papers/d15-n261214-g02-a40147/v1.0/Correlated%20boundary%20profiles%2C%20recurrence%20and%20execution%20tails%20in%20critical%20order%20books.pdf)
+
+## Heavy-traffic limits of symmetric queues: universality, fixed-rule failure, and processor sharing
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216320](https://doi.org/10.5281/zenodo.25216320)
+- [Heavy-traffic limits of symmetric queues - universality, fixed-rule failure, and processor sharing.pdf](papers/d15-n261214-g02-a40202/v1.0/Heavy-traffic%20limits%20of%20symmetric%20queues%20-%20universality%2C%20fixed-rule%20failure%2C%20and%20processor%20sharing.pdf)
+
+## The scope of input domination for queueing excursions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216322](https://doi.org/10.5281/zenodo.25216322)
+- [The scope of input domination for queueing excursions.pdf](papers/d15-n261214-g02-a40206/v1.0/The%20scope%20of%20input%20domination%20for%20queueing%20excursions.pdf)
+
+## Normalised occupation bounds for periodic queues with impatience
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216327](https://doi.org/10.5281/zenodo.25216327)
+- [Normalised occupation bounds for periodic queues with impatience.pdf](papers/d15-n261214-g02-a40211/v1.0/Normalised%20occupation%20bounds%20for%20periodic%20queues%20with%20impatience.pdf)
+
+## Stable path limits without tight occupation densities
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216329](https://doi.org/10.5281/zenodo.25216329)
+- [Stable path limits without tight occupation densities.pdf](papers/d15-n261214-g02-a40218/v1.0/Stable%20path%20limits%20without%20tight%20occupation%20densities.pdf)
+
+## Regeneration moments for queues controlled by observed length
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216331](https://doi.org/10.5281/zenodo.25216331)
+- [Regeneration moments for queues controlled by observed length.pdf](papers/d15-n261214-g02-a40237/v1.0/Regeneration%20moments%20for%20queues%20controlled%20by%20observed%20length.pdf)
+
+## Retained arrival gaps and the limits of two-level diffusion approximations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216333](https://doi.org/10.5281/zenodo.25216333)
+- [Retained arrival gaps and the limits of two-level diffusion approximations.pdf](papers/d15-n261214-g02-a40260/v1.0/Retained%20arrival%20gaps%20and%20the%20limits%20of%20two-level%20diffusion%20approximations.pdf)
+
+## Extreme-value classes do not determine small-drift record sensitivity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216335](https://doi.org/10.5281/zenodo.25216335)
+- [Extreme-value classes do not determine small-drift record sensitivity.pdf](papers/d15-n261214-g02-a40289/v1.0/Extreme-value%20classes%20do%20not%20determine%20small-drift%20record%20sensitivity.pdf)
+
+## A service-frontier fluid limit with dependent service and patience
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216337](https://doi.org/10.5281/zenodo.25216337)
+- [A service-frontier fluid limit with dependent service and patience.pdf](papers/d15-n261214-g02-a40315/v1.0/A%20service-frontier%20fluid%20limit%20with%20dependent%20service%20and%20patience.pdf)
+
+## A Brownian path realisation of Kummer–gamma independence on trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216339](https://doi.org/10.5281/zenodo.25216339)
+- [A Brownian path realisation of Kummer–gamma independence on trees.pdf](papers/d15-n261214-g02-b39933/v1.0/A%20Brownian%20path%20realisation%20of%20Kummer%E2%80%93gamma%20independence%20on%20trees.pdf)
+
+## Heavy-tailed FCFS delays at integer offered load
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216347](https://doi.org/10.5281/zenodo.25216347)
+- [Heavy-tailed FCFS delays at integer offered load.pdf](papers/d15-n261214-g02-b39989/v1.0/Heavy-tailed%20FCFS%20delays%20at%20integer%20offered%20load.pdf)
+
+## Pareto-optimal response-time laws: a non-SRPT construction and forced pairwise precedence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216349](https://doi.org/10.5281/zenodo.25216349)
+- [Pareto-optimal response-time laws - a non-SRPT construction and forced pairwise precedence.pdf](papers/d15-n261214-g02-b40091/v1.0/Pareto-optimal%20response-time%20laws%20-%20a%20non-SRPT%20construction%20and%20forced%20pairwise%20precedence.pdf)
+
+## A two-job discounted index fails under future Poisson arrivals
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216351](https://doi.org/10.5281/zenodo.25216351)
+- [A two-job discounted index fails under future Poisson arrivals.pdf](papers/d15-n261214-g02-b40115/v1.0/A%20two-job%20discounted%20index%20fails%20under%20future%20Poisson%20arrivals.pdf)
+- [discounted-index.zip](papers/d15-n261214-g02-b40115/v1.0/discounted-index.zip)
+
+## Adaptive MaxWeight representations for continuous-resource queues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216353](https://doi.org/10.5281/zenodo.25216353)
+- [Adaptive MaxWeight representations for continuous-resource queues.pdf](papers/d15-n261214-g02-b40129/v1.0/Adaptive%20MaxWeight%20representations%20for%20continuous-resource%20queues.pdf)
+
+## Startup corrections can lower the recycling jump in increasing-speed queues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216357](https://doi.org/10.5281/zenodo.25216357)
+- [Startup corrections can lower the recycling jump in increasing-speed queues.pdf](papers/d15-n261214-g02-b40175/v1.0/Startup%20corrections%20can%20lower%20the%20recycling%20jump%20in%20increasing-speed%20queues.pdf)
+
+## Dice has a uniform positive heavy-traffic loss over all threshold tunings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216361](https://doi.org/10.5281/zenodo.25216361)
+- [Dice has a uniform positive heavy-traffic loss over all threshold tunings.pdf](papers/d15-n261214-g02-b40179/v1.0/Dice%20has%20a%20uniform%20positive%20heavy-traffic%20loss%20over%20all%20threshold%20tunings.pdf)
+
+## Learning CARD online with only a finite second moment
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216365](https://doi.org/10.5281/zenodo.25216365)
+- [Learning CARD online with only a finite second moment.pdf](papers/d15-n261214-g02-b40188/v1.0/Learning%20CARD%20online%20with%20only%20a%20finite%20second%20moment.pdf)
+
+## Sharp Wasserstein stability for optimal dispatch to two fluid queues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216367](https://doi.org/10.5281/zenodo.25216367)
+- [Sharp Wasserstein stability for optimal dispatch to two fluid queues.pdf](papers/d15-n261214-g02-b40204/v1.0/Sharp%20Wasserstein%20stability%20for%20optimal%20dispatch%20to%20two%20fluid%20queues.pdf)
+
+## Exponential front control and starvation protection for ServerFilling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216370](https://doi.org/10.5281/zenodo.25216370)
+- [Exponential front control and starvation protection for ServerFilling.pdf](papers/d15-n261214-g02-b40217/v1.0/Exponential%20front%20control%20and%20starvation%20protection%20for%20ServerFilling.pdf)
+
+## The total response-time cost of one incorrect SRPT-Bounce report
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216376](https://doi.org/10.5281/zenodo.25216376)
+- [The total response-time cost of one incorrect SRPT-Bounce report.pdf](papers/d15-n261214-g02-b40240/v1.0/The%20total%20response-time%20cost%20of%20one%20incorrect%20SRPT-Bounce%20report.pdf)
+
+## Designing the rebound after a predicted job size is exceeded
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216380](https://doi.org/10.5281/zenodo.25216380)
+- [Designing the rebound after a predicted job size is exceeded.pdf](papers/d15-n261214-g02-b40248/v1.0/Designing%20the%20rebound%20after%20a%20predicted%20job%20size%20is%20exceeded.pdf)
+
+## SRPT-Bounce with atomic estimates: formulas, consistency and tie effects
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216382](https://doi.org/10.5281/zenodo.25216382)
+- [SRPT-Bounce with atomic estimates - formulas, consistency and tie effects.pdf](papers/d15-n261214-g02-b40257/v1.0/SRPT-Bounce%20with%20atomic%20estimates%20-%20formulas%2C%20consistency%20and%20tie%20effects.pdf)
+
+## Learning a universally robust scheduling policy from completed jobs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216386](https://doi.org/10.5281/zenodo.25216386)
+- [Learning a universally robust scheduling policy from completed jobs.pdf](papers/d15-n261214-g02-b40261/v1.0/Learning%20a%20universally%20robust%20scheduling%20policy%20from%20completed%20jobs.pdf)
+
+## Statistical rates and confidence barriers for empirical Gittins scheduling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216390](https://doi.org/10.5281/zenodo.25216390)
+- [Statistical rates and confidence barriers for empirical Gittins scheduling.pdf](papers/d15-n261214-g02-b40268/v1.0/Statistical%20rates%20and%20confidence%20barriers%20for%20empirical%20Gittins%20scheduling.pdf)
+
+## Learning the optimal tail constant in gamma-Gittins scheduling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216392](https://doi.org/10.5281/zenodo.25216392)
+- [Learning the optimal tail constant in gamma-Gittins scheduling.pdf](papers/d15-n261214-g02-b40279/v1.0/Learning%20the%20optimal%20tail%20constant%20in%20gamma-Gittins%20scheduling.pdf)
+
+## A load-independent perturbation certificate for empirical Klimov scheduling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216394](https://doi.org/10.5281/zenodo.25216394)
+- [A load-independent perturbation certificate for empirical Klimov scheduling.pdf](papers/d15-n261214-g02-b40290/v1.0/A%20load-independent%20perturbation%20certificate%20for%20empirical%20Klimov%20scheduling.pdf)
+
+## Calibrated robust Gittins scheduling with Poisson arrivals
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216396](https://doi.org/10.5281/zenodo.25216396)
+- [Calibrated robust Gittins scheduling with Poisson arrivals.pdf](papers/d15-n261214-g02-b40298/v1.0/Calibrated%20robust%20Gittins%20scheduling%20with%20Poisson%20arrivals.pdf)
+
+## A nonidling setup queue with bounded population and no stationary law
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216398](https://doi.org/10.5281/zenodo.25216398)
+- [A nonidling setup queue with bounded population and no stationary law.pdf](papers/d15-n261214-g02-b40309/v1.0/A%20nonidling%20setup%20queue%20with%20bounded%20population%20and%20no%20stationary%20law.pdf)
+
+## Which service constraints admit finite-front ServerFilling?
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216400](https://doi.org/10.5281/zenodo.25216400)
+- [Which service constraints admit finite-front ServerFilling.pdf](papers/d15-n261214-g02-b40312/v1.0/Which%20service%20constraints%20admit%20finite-front%20ServerFilling.pdf)
