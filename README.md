@@ -54248,3 +54248,206 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25209089](https://doi.org/10.5281/zenodo.25209089)
 - [A polynomial reduction from list guessing to single guessing on digraphs.pdf](papers/d15-d14-094357-g01-hat-03/v1.0/A%20polynomial%20reduction%20from%20list%20guessing%20to%20single%20guessing%20on%20digraphs.pdf)
+
+## Triangle fluctuations in instantaneous preferential attachment across the bias transition
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209526](https://doi.org/10.5281/zenodo.25209526)
+- [Triangle fluctuations in instantaneous preferential attachment across the bias transition.pdf](papers/d15-d14-094357-g01-growth-05/v1.0/Triangle%20fluctuations%20in%20instantaneous%20preferential%20attachment%20across%20the%20bias%20transition.pdf)
+
+## Directed cycle laws separate polynomial criteria, goodness, and local winning
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209528](https://doi.org/10.5281/zenodo.25209528)
+- [Directed cycle laws separate polynomial criteria, goodness, and local winning.pdf](papers/d15-d14-094357-g01-hat-08/v1.0/Directed%20cycle%20laws%20separate%20polynomial%20criteria%2C%20goodness%2C%20and%20local%20winning.pdf)
+
+## Rectangular capacities and arithmetic obstructions in hat-game gluing
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209534](https://doi.org/10.5281/zenodo.25209534)
+- [Rectangular capacities and arithmetic obstructions in hat-game gluing.pdf](papers/d15-d14-094357-g01-hat-09/v1.0/Rectangular%20capacities%20and%20arithmetic%20obstructions%20in%20hat-game%20gluing.pdf)
+
+## Prescribed hat-number jumps with connectivity under deletion and Y–Δ moves
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209539](https://doi.org/10.5281/zenodo.25209539)
+- [Prescribed hat-number jumps with connectivity under deletion and Y–Δ moves.pdf](papers/d15-d14-094357-g01-hat-10/v1.0/Prescribed%20hat-number%20jumps%20with%20connectivity%20under%20deletion%20and%20Y%E2%80%93%CE%94%20moves.pdf)
+
+## Exact and asymptotic minor-parent envelopes for hat numbers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209542](https://doi.org/10.5281/zenodo.25209542)
+- [Exact and asymptotic minor-parent envelopes for hat numbers.pdf](papers/d15-d14-094357-g01-hat-11/v1.0/Exact%20and%20asymptotic%20minor-parent%20envelopes%20for%20hat%20numbers.pdf)
+
+## When local improvements force strict fractional growth in hat games
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209548](https://doi.org/10.5281/zenodo.25209548)
+- [When local improvements force strict fractional growth in hat games.pdf](papers/d15-d14-094357-g01-hat-12/v1.0/When%20local%20improvements%20force%20strict%20fractional%20growth%20in%20hat%20games.pdf)
+
+## Critical hat graphs of every palette above two and unbounded diameter
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209552](https://doi.org/10.5281/zenodo.25209552)
+- [Critical hat graphs of every palette above two and unbounded diameter.pdf](papers/d15-d14-094357-g01-hat-13/v1.0/Critical%20hat%20graphs%20of%20every%20palette%20above%20two%20and%20unbounded%20diameter.pdf)
+
+## Hat numbers through two line-graph steps and their spectral witnesses
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209556](https://doi.org/10.5281/zenodo.25209556)
+- [Hat numbers through two line-graph steps and their spectral witnesses.pdf](papers/d15-d14-094357-g01-hat-14/v1.0/Hat%20numbers%20through%20two%20line-graph%20steps%20and%20their%20spectral%20witnesses.pdf)
+
+## Moving palettes and a universal criterion for asymptotically certain success
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209562](https://doi.org/10.5281/zenodo.25209562)
+- [Moving palettes and a universal criterion for asymptotically certain success.pdf](papers/d15-d14-094357-g01-hat-19/v1.0/Moving%20palettes%20and%20a%20universal%20criterion%20for%20asymptotically%20certain%20success.pdf)
+
+## Regenerative maxima of critical branching with immigration
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209566](https://doi.org/10.5281/zenodo.25209566)
+- [Regenerative maxima of critical branching with immigration.pdf](papers/d15-d14-094357-g01-r01/v1.0/Regenerative%20maxima%20of%20critical%20branching%20with%20immigration.pdf)
+
+## The first optimal-policy sign reversal in the all-heads coin game
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209571](https://doi.org/10.5281/zenodo.25209571)
+- [The first optimal-policy sign reversal in the all-heads coin game.pdf](papers/d15-d14-094357-g01-r02/v1.0/The%20first%20optimal-policy%20sign%20reversal%20in%20the%20all-heads%20coin%20game.pdf)
+
+## Policy reversals and persistent kinks in the expected-heads coin game
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209575](https://doi.org/10.5281/zenodo.25209575)
+- [Policy reversals and persistent kinks in the expected-heads coin game.pdf](papers/d15-d14-094357-g01-r03/v1.0/Policy%20reversals%20and%20persistent%20kinks%20in%20the%20expected-heads%20coin%20game.pdf)
+
+## Empirical large deviations on the two-ended line: currents and bounded observables
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209577](https://doi.org/10.5281/zenodo.25209577)
+- [Empirical large deviations on the two-ended line - currents and bounded observables.pdf](papers/d15-d14-094357-g01-r04/v1.0/Empirical%20large%20deviations%20on%20the%20two-ended%20line%20-%20currents%20and%20bounded%20observables.pdf)
+
+## Variance clocks and Gaussian limits for critical step reinforcement
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209582](https://doi.org/10.5281/zenodo.25209582)
+- [Variance clocks and Gaussian limits for critical step reinforcement.pdf](papers/d15-d14-094357-g01-r05/v1.0/Variance%20clocks%20and%20Gaussian%20limits%20for%20critical%20step%20reinforcement.pdf)
+
+## Exact laws and compact evaluation for greedy coupon collection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209586](https://doi.org/10.5281/zenodo.25209586)
+- [Exact laws and compact evaluation for greedy coupon collection.pdf](papers/d15-d14-094357-g01-r06/v1.0/Exact%20laws%20and%20compact%20evaluation%20for%20greedy%20coupon%20collection.pdf)
+
+## Local information and exact-size optimal matchings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209590](https://doi.org/10.5281/zenodo.25209590)
+- [Local information and exact-size optimal matchings.pdf](papers/d15-d14-094357-g01-r10/v1.0/Local%20information%20and%20exact-size%20optimal%20matchings.pdf)
+
+## Thinned jump counts on reversible networks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209592](https://doi.org/10.5281/zenodo.25209592)
+- [Thinned jump counts on reversible networks.pdf](papers/d15-d14-094357-g01-r12/v1.0/Thinned%20jump%20counts%20on%20reversible%20networks.pdf)
+
+## Transfer, fluctuations and variance expansions for the beta(2,b) collision recursion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209594](https://doi.org/10.5281/zenodo.25209594)
+- [Transfer, fluctuations and variance expansions for the beta(2,b) collision recursion.pdf](papers/d15-d14-094357-g01-r13/v1.0/Transfer%2C%20fluctuations%20and%20variance%20expansions%20for%20the%20beta%282%2Cb%29%20collision%20recursion.pdf)
+
+## Exact laws and diffusive termination for randomized Beggar-My-Neighbour
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209598](https://doi.org/10.5281/zenodo.25209598)
+- [Exact laws and diffusive termination for randomized Beggar-My-Neighbour.pdf](papers/d15-d14-094357-g01-r14/v1.0/Exact%20laws%20and%20diffusive%20termination%20for%20randomized%20Beggar-My-Neighbour.pdf)
+
+## Speed and translated limits of the longest completed branching lifetime
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209603](https://doi.org/10.5281/zenodo.25209603)
+- [Speed and translated limits of the longest completed branching lifetime.pdf](papers/d15-d14-094357-g01-r15/v1.0/Speed%20and%20translated%20limits%20of%20the%20longest%20completed%20branching%20lifetime.pdf)
+
+## Gamma seed-bank absorption is governed by a single extreme-waiting scale
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209607](https://doi.org/10.5281/zenodo.25209607)
+- [Gamma seed-bank absorption is governed by a single extreme-waiting scale.pdf](papers/d15-d14-094357-g01-r17/v1.0/Gamma%20seed-bank%20absorption%20is%20governed%20by%20a%20single%20extreme-waiting%20scale.pdf)
+
+## Domination without monopoly in a time-dependent Pólya urn
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209611](https://doi.org/10.5281/zenodo.25209611)
+- [Domination without monopoly in a time-dependent Pólya urn.pdf](papers/d15-n261214-g02-a39866/v1.0/Domination%20without%20monopoly%20in%20a%20time-dependent%20P%C3%B3lya%20urn.pdf)
+
+## Finite Rubin time without almost sure fixation in batched reinforced urns
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209618](https://doi.org/10.5281/zenodo.25209618)
+- [Finite Rubin time without almost sure fixation in batched reinforced urns.pdf](papers/d15-n261214-g02-a39899/v1.0/Finite%20Rubin%20time%20without%20almost%20sure%20fixation%20in%20batched%20reinforced%20urns.pdf)
+
+## Survival beyond the maximal family and fixed defect layers in reinforced branching trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209623](https://doi.org/10.5281/zenodo.25209623)
+- [Survival beyond the maximal family and fixed defect layers in reinforced branching trees.pdf](papers/d15-n261214-g02-a39932/v1.0/Survival%20beyond%20the%20maximal%20family%20and%20fixed%20defect%20layers%20in%20reinforced%20branching%20trees.pdf)
+
+## An observed-band parking rule that outperforms the half threshold
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209628](https://doi.org/10.5281/zenodo.25209628)
+- [An observed-band parking rule that outperforms the half threshold.pdf](papers/d15-n261214-g02-a40089/v1.0/An%20observed-band%20parking%20rule%20that%20outperforms%20the%20half%20threshold.pdf)
+
+## A dynamic Brownian-envelope limit for priority mailboxes and stationary canyons
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209632](https://doi.org/10.5281/zenodo.25209632)
+- [A dynamic Brownian-envelope limit for priority mailboxes and stationary canyons.pdf](papers/d15-n261214-g02-a40110/v1.0/A%20dynamic%20Brownian-envelope%20limit%20for%20priority%20mailboxes%20and%20stationary%20canyons.pdf)
+
+## An exact return transform and critical crossover for a canyon point process
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209634](https://doi.org/10.5281/zenodo.25209634)
+- [An exact return transform and critical crossover for a canyon point process.pdf](papers/d15-n261214-g02-a40113/v1.0/An%20exact%20return%20transform%20and%20critical%20crossover%20for%20a%20canyon%20point%20process.pdf)
+
+## Invariant laws and local attraction of Stigler–Luckock order books
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209638](https://doi.org/10.5281/zenodo.25209638)
+- [Invariant laws and local attraction of Stigler–Luckock order books.pdf](papers/d15-n261214-g02-a40119/v1.0/Invariant%20laws%20and%20local%20attraction%20of%20Stigler%E2%80%93Luckock%20order%20books.pdf)
+
+## Singular endpoint classification for Luckock’s boundary-value problem
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209648](https://doi.org/10.5281/zenodo.25209648)
+- [Singular endpoint classification for Luckock’s boundary-value problem.pdf](papers/d15-n261214-g02-a40120/v1.0/Singular%20endpoint%20classification%20for%20Luckock%E2%80%99s%20boundary-value%20problem.pdf)
