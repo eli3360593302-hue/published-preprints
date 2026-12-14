@@ -54078,3 +54078,11 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-14. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25206456](https://doi.org/10.5281/zenodo.25206456)
 - [Coloured locality, cycle differences and Fourier thresholds for split classes.pdf](papers/d14-g1-b02-22/v1.1/Coloured%20locality%2C%20cycle%20differences%20and%20Fourier%20thresholds%20for%20split%20classes.pdf)
+
+## All-load bounds and factor-two obstructions for SERPT and M-SERPT
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25207064](https://doi.org/10.5281/zenodo.25207064)
+- [All-load bounds and factor-two obstructions for SERPT and M-SERPT.pdf](papers/abc-b123-1741/v1.0/All-load%20bounds%20and%20factor-two%20obstructions%20for%20SERPT%20and%20M-SERPT.pdf)
+- [serpt-bounds.zip](papers/abc-b123-1741/v1.0/serpt-bounds.zip)
