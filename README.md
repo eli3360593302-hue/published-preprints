@@ -56581,3 +56581,271 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25215887](https://doi.org/10.5281/zenodo.25215887)
 - [Nested-knowledge model checking with uncertain gossip topology.pdf](papers/d15-g04-l17/v1.0/Nested-knowledge%20model%20checking%20with%20uncertain%20gossip%20topology.pdf)
+
+## Growth and fluctuations of hubs under mesoscopic delay
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216010](https://doi.org/10.5281/zenodo.25216010)
+- [Growth and fluctuations of hubs under mesoscopic delay.pdf](papers/d15-d14-094357-g01-growth-15/v1.0/Growth%20and%20fluctuations%20of%20hubs%20under%20mesoscopic%20delay.pdf)
+
+## A complete palette criterion for a cycle with one double guess
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216013](https://doi.org/10.5281/zenodo.25216013)
+- [A complete palette criterion for a cycle with one double guess.pdf](papers/d15-d14-094357-g01-hat-06/v1.0/A%20complete%20palette%20criterion%20for%20a%20cycle%20with%20one%20double%20guess.pdf)
+- [cycle-palettes.zip](papers/d15-d14-094357-g01-hat-06/v1.0/cycle-palettes.zip)
+
+## Ford tree motions from consistent systems of surviving chronological forks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216018](https://doi.org/10.5281/zenodo.25216018)
+- [Ford tree motions from consistent systems of surviving chronological forks.pdf](papers/d15-g03-a-tree-ford-forks/v1.0/Ford%20tree%20motions%20from%20consistent%20systems%20of%20surviving%20chronological%20forks.pdf)
+
+## Rooted sampling, metric kernels and a strong Markov completion for the Aldous diffusion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216020](https://doi.org/10.5281/zenodo.25216020)
+- [Rooted sampling, metric kernels and a strong Markov completion for the Aldous diffusion.pdf](papers/d15-g03-a-tree-markov-states/v1.0/Rooted%20sampling%2C%20metric%20kernels%20and%20a%20strong%20Markov%20completion%20for%20the%20Aldous%20diffusion.pdf)
+
+## A continuous excursion-valued Markov lift of the stationary Aldous diffusion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216022](https://doi.org/10.5281/zenodo.25216022)
+- [A continuous excursion-valued Markov lift of the stationary Aldous diffusion.pdf](papers/d15-g03-a-tree-plane-excursions/v1.0/A%20continuous%20excursion-valued%20Markov%20lift%20of%20the%20stationary%20Aldous%20diffusion.pdf)
+
+## Polynomial boundaries in geometric crystal invariant theory
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216026](https://doi.org/10.5281/zenodo.25216026)
+- [Polynomial boundaries in geometric crystal invariant theory.pdf](papers/d15-g03-b-crystal-invariant-boundaries/v1.0/Polynomial%20boundaries%20in%20geometric%20crystal%20invariant%20theory.pdf)
+
+## The unavoidable attribute cost of representing dual bonds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216028](https://doi.org/10.5281/zenodo.25216028)
+- [The unavoidable attribute cost of representing dual bonds.pdf](papers/d15-g03-b-dual-bond-attribute-cost/v1.0/The%20unavoidable%20attribute%20cost%20of%20representing%20dual%20bonds.pdf)
+
+## Positive commuting glides: uniqueness, existence and power boundaries
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216033](https://doi.org/10.5281/zenodo.25216033)
+- [Positive commuting glides - uniqueness, existence and power boundaries.pdf](papers/d15-g03-b-positive-glide-carriers/v1.0/Positive%20commuting%20glides%20-%20uniqueness%2C%20existence%20and%20power%20boundaries.pdf)
+
+## Tropical riggings: persistent collisions and invariant recovery
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216035](https://doi.org/10.5281/zenodo.25216035)
+- [Tropical riggings - persistent collisions and invariant recovery.pdf](papers/d15-g03-b-rigging-obstruction-and-recovery/v1.0/Tropical%20riggings%20-%20persistent%20collisions%20and%20invariant%20recovery.pdf)
+
+## Microscopic information and cutoff in ordered urns
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216038](https://doi.org/10.5281/zenodo.25216038)
+- [Microscopic information and cutoff in ordered urns.pdf](papers/d15-g04-b06/v1.0/Microscopic%20information%20and%20cutoff%20in%20ordered%20urns.pdf)
+
+## Synchronous witnesses separating epistemic gossip guards
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216040](https://doi.org/10.5281/zenodo.25216040)
+- [Synchronous witnesses separating epistemic gossip guards.pdf](papers/d15-g04-l18/v1.0/Synchronous%20witnesses%20separating%20epistemic%20gossip%20guards.pdf)
+
+## Exact graph tests and cost selection for dynamic gossip protocols
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216042](https://doi.org/10.5281/zenodo.25216042)
+- [Exact graph tests and cost selection for dynamic gossip protocols.pdf](papers/d15-g04-l19/v1.0/Exact%20graph%20tests%20and%20cost%20selection%20for%20dynamic%20gossip%20protocols.pdf)
+
+## Composition and limit behaviour of gossip protocol strengthening
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216044](https://doi.org/10.5281/zenodo.25216044)
+- [Composition and limit behaviour of gossip protocol strengthening.pdf](papers/d15-g04-l20/v1.0/Composition%20and%20limit%20behaviour%20of%20gossip%20protocol%20strengthening.pdf)
+
+## Temporal structure of optimal greedy gossip schedules
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216046](https://doi.org/10.5281/zenodo.25216046)
+- [Temporal structure of optimal greedy gossip schedules.pdf](papers/d15-g04-l21/v1.0/Temporal%20structure%20of%20optimal%20greedy%20gossip%20schedules.pdf)
+
+## Spectral regimes for the critical spine of reinforced Galton–Watson trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216057](https://doi.org/10.5281/zenodo.25216057)
+- [Spectral regimes for the critical spine of reinforced Galton–Watson trees.pdf](papers/d15-g04-p02/v1.0/Spectral%20regimes%20for%20the%20critical%20spine%20of%20reinforced%20Galton%E2%80%93Watson%20trees.pdf)
+
+## Exact root posteriors and optimal confidence sets for recursive trees with freezing
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216060](https://doi.org/10.5281/zenodo.25216060)
+- [Exact root posteriors and optimal confidence sets for recursive trees with freezing.pdf](papers/d15-g04-p03/v1.0/Exact%20root%20posteriors%20and%20optimal%20confidence%20sets%20for%20recursive%20trees%20with%20freezing.pdf)
+
+## Sharp variance gaps and local completion laws in coupon collection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216062](https://doi.org/10.5281/zenodo.25216062)
+- [Sharp variance gaps and local completion laws in coupon collection.pdf](papers/d15-g04-p07/v1.0/Sharp%20variance%20gaps%20and%20local%20completion%20laws%20in%20coupon%20collection.pdf)
+
+## Robust directed ends and confirmation laws in delayed attachment graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216065](https://doi.org/10.5281/zenodo.25216065)
+- [Robust directed ends and confirmation laws in delayed attachment graphs.pdf](papers/d15-g04-p14/v1.0/Robust%20directed%20ends%20and%20confirmation%20laws%20in%20delayed%20attachment%20graphs.pdf)
+
+## Return order and strength scales in probabilistic War
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216067](https://doi.org/10.5281/zenodo.25216067)
+- [Return order and strength scales in probabilistic War.pdf](papers/d15-g04-p17/v1.0/Return%20order%20and%20strength%20scales%20in%20probabilistic%20War.pdf)
+
+## Exact stationary windows and convergence under switching in network urns
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216070](https://doi.org/10.5281/zenodo.25216070)
+- [Exact stationary windows and convergence under switching in network urns.pdf](papers/d15-g04-p21/v1.0/Exact%20stationary%20windows%20and%20convergence%20under%20switching%20in%20network%20urns.pdf)
+
+## When Lévy synchronisation waves have a positive exponential tail constant
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216072](https://doi.org/10.5281/zenodo.25216072)
+- [When Lévy synchronisation waves have a positive exponential tail constant.pdf](papers/d15-g04-p30/v1.0/When%20L%C3%A9vy%20synchronisation%20waves%20have%20a%20positive%20exponential%20tail%20constant.pdf)
+
+## The negative-jump tail of power-of-two travelling waves
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216074](https://doi.org/10.5281/zenodo.25216074)
+- [The negative-jump tail of power-of-two travelling waves.pdf](papers/d15-g04-p31/v1.0/The%20negative-jump%20tail%20of%20power-of-two%20travelling%20waves.pdf)
+
+## Uniform completion and separation for transposition shuffles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216076](https://doi.org/10.5281/zenodo.25216076)
+- [Uniform completion and separation for transposition shuffles.pdf](papers/d15-g05-p-30102/v1.0/Uniform%20completion%20and%20separation%20for%20transposition%20shuffles.pdf)
+
+## Flag depth controls mixing of random transvections
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216078](https://doi.org/10.5281/zenodo.25216078)
+- [Flag depth controls mixing of random transvections.pdf](papers/d15-g05-p-39693/v1.0/Flag%20depth%20controls%20mixing%20of%20random%20transvections.pdf)
+
+## Geometric Bernoulli modes of a random convex chain
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216082](https://doi.org/10.5281/zenodo.25216082)
+- [Geometric Bernoulli modes of a random convex chain.pdf](papers/d15-g05-p-39805/v1.0/Geometric%20Bernoulli%20modes%20of%20a%20random%20convex%20chain.pdf)
+
+## Ranks and extreme clusters in site-percolated recursive trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216086](https://doi.org/10.5281/zenodo.25216086)
+- [Ranks and extreme clusters in site-percolated recursive trees.pdf](papers/d15-g05-p-39832/v1.0/Ranks%20and%20extreme%20clusters%20in%20site-percolated%20recursive%20trees.pdf)
+
+## Variance bounds and de-Poissonisation in infinite occupancy
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216089](https://doi.org/10.5281/zenodo.25216089)
+- [Variance bounds and de-Poissonisation in infinite occupancy.pdf](papers/d15-g05-p-39935/v1.0/Variance%20bounds%20and%20de-Poissonisation%20in%20infinite%20occupancy.pdf)
+
+## Waiting times and exact equality in flashcard insertion schedules
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216091](https://doi.org/10.5281/zenodo.25216091)
+- [Waiting times and exact equality in flashcard insertion schedules.pdf](papers/d15-g05-p-39957/v1.0/Waiting%20times%20and%20exact%20equality%20in%20flashcard%20insertion%20schedules.pdf)
+
+## A stationary process between the oldest and richest surviving vertices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216093](https://doi.org/10.5281/zenodo.25216093)
+- [A stationary process between the oldest and richest surviving vertices.pdf](papers/d15-g05-p-39975/v1.0/A%20stationary%20process%20between%20the%20oldest%20and%20richest%20surviving%20vertices.pdf)
+
+## Degree tails and label persistence under live-child feedback in preferential growth with vertex death
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216099](https://doi.org/10.5281/zenodo.25216099)
+- [Degree tails and label persistence under live-child feedback in preferential growth with vertex death.pdf](papers/d15-g05-p-39979/v1.0/Degree%20tails%20and%20label%20persistence%20under%20live-child%20feedback%20in%20preferential%20growth%20with%20vertex%20death.pdf)
+
+## Box-ball hydrodynamics: finite species on the full line and infinite species on a half-line
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216105](https://doi.org/10.5281/zenodo.25216105)
+- [Box-ball hydrodynamics - finite species on the full line and infinite species on a half-line.pdf](papers/d15-g05-p-39983/v1.0/Box-ball%20hydrodynamics%20-%20finite%20species%20on%20the%20full%20line%20and%20infinite%20species%20on%20a%20half-line.pdf)
+
+## Joint soliton fluctuations and the failure of a single translation for raw box-ball density
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216109](https://doi.org/10.5281/zenodo.25216109)
+- [Joint soliton fluctuations and the failure of a single translation for raw box-ball density.pdf](papers/d15-g05-p-39999/v1.0/Joint%20soliton%20fluctuations%20and%20the%20failure%20of%20a%20single%20translation%20for%20raw%20box-ball%20density.pdf)
+
+## Global weak evolution and absence of breaking in the continuum KdV soliton gas
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216114](https://doi.org/10.5281/zenodo.25216114)
+- [Global weak evolution and absence of breaking in the continuum KdV soliton gas.pdf](papers/d15-g05-p-40006/v1.0/Global%20weak%20evolution%20and%20absence%20of%20breaking%20in%20the%20continuum%20KdV%20soliton%20gas.pdf)
+
+## Stability and information limits in success-only random access
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216118](https://doi.org/10.5281/zenodo.25216118)
+- [Stability and information limits in success-only random access.pdf](papers/d15-g05-p-40031/v1.0/Stability%20and%20information%20limits%20in%20success-only%20random%20access.pdf)
+
+## Invariant and saturated limits of periodic box-ball Gibbs measures
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216120](https://doi.org/10.5281/zenodo.25216120)
+- [Invariant and saturated limits of periodic box-ball Gibbs measures.pdf](papers/d15-g05-p-40061/v1.0/Invariant%20and%20saturated%20limits%20of%20periodic%20box-ball%20Gibbs%20measures.pdf)
+
+## How memory architecture changes relaxation, fluctuations and feedback in binary opinion dynamics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216126](https://doi.org/10.5281/zenodo.25216126)
+- [How memory architecture changes relaxation, fluctuations and feedback in binary opinion dynamics.pdf](papers/d15-g05-p-40127/v1.0/How%20memory%20architecture%20changes%20relaxation%2C%20fluctuations%20and%20feedback%20in%20binary%20opinion%20dynamics.pdf)
+
+## Optimal flexibility allocation in sparse two-sided matching markets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216134](https://doi.org/10.5281/zenodo.25216134)
+- [Optimal flexibility allocation in sparse two-sided matching markets.pdf](papers/d15-g05-p-40299/v1.0/Optimal%20flexibility%20allocation%20in%20sparse%20two-sided%20matching%20markets.pdf)
+- [allocation-curvature.zip](papers/d15-g05-p-40299/v1.0/allocation-curvature.zip)
+
+## Efficient parametric inference from periodic workload observations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25216144](https://doi.org/10.5281/zenodo.25216144)
+- [Efficient parametric inference from periodic workload observations.pdf](papers/d15-g05-p-40304/v1.0/Efficient%20parametric%20inference%20from%20periodic%20workload%20observations.pdf)
