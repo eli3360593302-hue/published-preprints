@@ -55056,3 +55056,334 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25210681](https://doi.org/10.5281/zenodo.25210681)
 - [Clock-dependent cutoff profiles for repeated-card shuffles.pdf](papers/d15-g05-p-39731/v1.0/Clock-dependent%20cutoff%20profiles%20for%20repeated-card%20shuffles.pdf)
+
+## Stochastic speed and global shape convergence for noisy Gibbs branching walks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210988](https://doi.org/10.5281/zenodo.25210988)
+- [Stochastic speed and global shape convergence for noisy Gibbs branching walks.pdf](papers/d15-d14-094357-g01-b02-06/v1.0/Stochastic%20speed%20and%20global%20shape%20convergence%20for%20noisy%20Gibbs%20branching%20walks.pdf)
+
+## Exclusion mixes on the independent-particle timescale
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210991](https://doi.org/10.5281/zenodo.25210991)
+- [Exclusion mixes on the independent-particle timescale.pdf](papers/d15-d14-094357-g01-b02-12/v1.0/Exclusion%20mixes%20on%20the%20independent-particle%20timescale.pdf)
+
+## The planar elephant range at and above criticality
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210994](https://doi.org/10.5281/zenodo.25210994)
+- [The planar elephant range at and above criticality.pdf](papers/d15-d14-094357-g01-b02-14/v1.0/The%20planar%20elephant%20range%20at%20and%20above%20criticality.pdf)
+
+## Sharp temporal switching bounds for exact-time exit odds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25210999](https://doi.org/10.5281/zenodo.25210999)
+- [Sharp temporal switching bounds for exact-time exit odds.pdf](papers/d15-d14-094357-g01-b02-15/v1.0/Sharp%20temporal%20switching%20bounds%20for%20exact-time%20exit%20odds.pdf)
+
+## Stable laws from set-partition identities with finite initial matching
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211003](https://doi.org/10.5281/zenodo.25211003)
+- [Stable laws from set-partition identities with finite initial matching.pdf](papers/d15-d14-094357-g01-b02-16/v1.0/Stable%20laws%20from%20set-partition%20identities%20with%20finite%20initial%20matching.pdf)
+
+## A local set-partition characterization of the Wiener process
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211005](https://doi.org/10.5281/zenodo.25211005)
+- [A local set-partition characterization of the Wiener process.pdf](papers/d15-d14-094357-g01-b02-19/v1.0/A%20local%20set-partition%20characterization%20of%20the%20Wiener%20process.pdf)
+
+## The Bessel scale of the first exterior Jacobi Turán reversal
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211013](https://doi.org/10.5281/zenodo.25211013)
+- [The Bessel scale of the first exterior Jacobi Turán reversal.pdf](papers/d15-d14-094357-g01-b02-25/v1.0/The%20Bessel%20scale%20of%20the%20first%20exterior%20Jacobi%20Tur%C3%A1n%20reversal.pdf)
+
+## Height, degree and failed monotonicity in graph-constrained Kingman coalescence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211017](https://doi.org/10.5281/zenodo.25211017)
+- [Height, degree and failed monotonicity in graph-constrained Kingman coalescence.pdf](papers/d15-d14-094357-g01-growth-03/v1.0/Height%2C%20degree%20and%20failed%20monotonicity%20in%20graph-constrained%20Kingman%20coalescence.pdf)
+
+## Fixed vertices and empirical tails in self-reinforced attachment
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211019](https://doi.org/10.5281/zenodo.25211019)
+- [Fixed vertices and empirical tails in self-reinforced attachment.pdf](papers/d15-d14-094357-g01-growth-09/v1.0/Fixed%20vertices%20and%20empirical%20tails%20in%20self-reinforced%20attachment.pdf)
+
+## Mass condensation and eventual monopoly in preferential trees with macroscopic delay
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211021](https://doi.org/10.5281/zenodo.25211021)
+- [Mass condensation and eventual monopoly in preferential trees with macroscopic delay.pdf](papers/d15-d14-094357-g01-growth-13/v1.0/Mass%20condensation%20and%20eventual%20monopoly%20in%20preferential%20trees%20with%20macroscopic%20delay.pdf)
+
+## Symmetry constraints and group realization in hat games
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211027](https://doi.org/10.5281/zenodo.25211027)
+- [Symmetry constraints and group realization in hat games.pdf](papers/d15-d14-094357-g01-hat-01/v1.0/Symmetry%20constraints%20and%20group%20realization%20in%20hat%20games.pdf)
+
+## Finite interfaces for hat games with bounded cycle complexity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211031](https://doi.org/10.5281/zenodo.25211031)
+- [Finite interfaces for hat games with bounded cycle complexity.pdf](papers/d15-d14-094357-g01-hat-05/v1.0/Finite%20interfaces%20for%20hat%20games%20with%20bounded%20cycle%20complexity.pdf)
+
+## Compactness and signed boundaries in continuous hat games
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211035](https://doi.org/10.5281/zenodo.25211035)
+- [Compactness and signed boundaries in continuous hat games.pdf](papers/d15-d14-094357-g01-hat-07/v1.0/Compactness%20and%20signed%20boundaries%20in%20continuous%20hat%20games.pdf)
+
+## Extra-symbol transmission and exact recursion on trees of hat-game blocks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211037](https://doi.org/10.5281/zenodo.25211037)
+- [Extra-symbol transmission and exact recursion on trees of hat-game blocks.pdf](papers/d15-d14-094357-g01-hat-16/v1.0/Extra-symbol%20transmission%20and%20exact%20recursion%20on%20trees%20of%20hat-game%20blocks.pdf)
+
+## An exact star-multiplier law for lexicographic hat games
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211039](https://doi.org/10.5281/zenodo.25211039)
+- [An exact star-multiplier law for lexicographic hat games.pdf](papers/d15-d14-094357-g01-hat-18/v1.0/An%20exact%20star-multiplier%20law%20for%20lexicographic%20hat%20games.pdf)
+
+## A polynomial OPT-plus-one warm-up for the Transposition rule
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211041](https://doi.org/10.5281/zenodo.25211041)
+- [A polynomial OPT-plus-one warm-up for the Transposition rule.pdf](papers/d15-d14-094357-g01-r08/v1.0/A%20polynomial%20OPT-plus-one%20warm-up%20for%20the%20Transposition%20rule.pdf)
+
+## Static optimality using only the shape of a binary search tree
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211043](https://doi.org/10.5281/zenodo.25211043)
+- [Static optimality using only the shape of a binary search tree.pdf](papers/d15-d14-094357-g01-r09/v1.0/Static%20optimality%20using%20only%20the%20shape%20of%20a%20binary%20search%20tree.pdf)
+
+## The threshold e for mandatory and blocked edges in sparse random graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211049](https://doi.org/10.5281/zenodo.25211049)
+- [The threshold e for mandatory and blocked edges in sparse random graphs.pdf](papers/d15-d14-094357-g01-r11/v1.0/The%20threshold%20e%20for%20mandatory%20and%20blocked%20edges%20in%20sparse%20random%20graphs.pdf)
+
+## Activation-rate comparisons for the continuum seed-bank coalescent
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211051](https://doi.org/10.5281/zenodo.25211051)
+- [Activation-rate comparisons for the continuum seed-bank coalescent.pdf](papers/d15-d14-094357-g01-r16/v1.0/Activation-rate%20comparisons%20for%20the%20continuum%20seed-bank%20coalescent.pdf)
+
+## Limiting optimal scores for multiset guessing with partial feedback
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211053](https://doi.org/10.5281/zenodo.25211053)
+- [Limiting optimal scores for multiset guessing with partial feedback.pdf](papers/d15-g03-a-partial-feedback-limit/v1.0/Limiting%20optimal%20scores%20for%20multiset%20guessing%20with%20partial%20feedback.pdf)
+- [guessing-limit.zip](papers/d15-g03-a-partial-feedback-limit/v1.0/guessing-limit.zip)
+
+## Posterior decisions and score limits after an asymmetric riffle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211055](https://doi.org/10.5281/zenodo.25211055)
+- [Posterior decisions and score limits after an asymmetric riffle.pdf](papers/d15-g03-a-riffle-feedback/v1.0/Posterior%20decisions%20and%20score%20limits%20after%20an%20asymmetric%20riffle.pdf)
+- [riffle-threshold.zip](papers/d15-g03-a-riffle-feedback/v1.0/riffle-threshold.zip)
+
+## Optimal prediction across shelf counts under complete feedback
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211057](https://doi.org/10.5281/zenodo.25211057)
+- [Optimal prediction across shelf counts under complete feedback.pdf](papers/d15-g03-a-shelf-complete-feedback/v1.0/Optimal%20prediction%20across%20shelf%20counts%20under%20complete%20feedback.pdf)
+
+## The exact logarithmic decay rate of protection in m-ary search trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211064](https://doi.org/10.5281/zenodo.25211064)
+- [The exact logarithmic decay rate of protection in m-ary search trees.pdf](papers/d15-g03-a-tree-protection-rate/v1.0/The%20exact%20logarithmic%20decay%20rate%20of%20protection%20in%20m-ary%20search%20trees.pdf)
+
+## Positive polynomial mixtures for Bernoulli–Laplace cutoff profiles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211067](https://doi.org/10.5281/zenodo.25211067)
+- [Positive polynomial mixtures for Bernoulli–Laplace cutoff profiles.pdf](papers/d15-g03-b-algebraic-bernoulli-laplace-profiles/v1.0/Positive%20polynomial%20mixtures%20for%20Bernoulli%E2%80%93Laplace%20cutoff%20profiles.pdf)
+
+## A finite separator for ordinary cylindrical network measurements
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211073](https://doi.org/10.5281/zenodo.25211073)
+- [A finite separator for ordinary cylindrical network measurements.pdf](papers/d15-g03-b-infinite-network-separator/v1.0/A%20finite%20separator%20for%20ordinary%20cylindrical%20network%20measurements.pdf)
+
+## Spectral flags for rational whirl and curl factorisation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211077](https://doi.org/10.5281/zenodo.25211077)
+- [Spectral flags for rational whirl and curl factorisation.pdf](papers/d15-g03-b-spectral-flags/v1.0/Spectral%20flags%20for%20rational%20whirl%20and%20curl%20factorisation.pdf)
+
+## Minimal predictive states and identifiability for urn networks with unequal memories
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211081](https://doi.org/10.5281/zenodo.25211081)
+- [Minimal predictive states and identifiability for urn networks with unequal memories.pdf](papers/d15-g04-p24/v1.0/Minimal%20predictive%20states%20and%20identifiability%20for%20urn%20networks%20with%20unequal%20memories.pdf)
+
+## Busy-period proxies fail for Weibull queue areas
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211085](https://doi.org/10.5281/zenodo.25211085)
+- [Busy-period proxies fail for Weibull queue areas.pdf](papers/d15-g04-p26/v1.0/Busy-period%20proxies%20fail%20for%20Weibull%20queue%20areas.pdf)
+
+## A sharp directed-chain criterion for greedy RLGL energy descent
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211090](https://doi.org/10.5281/zenodo.25211090)
+- [A sharp directed-chain criterion for greedy RLGL energy descent.pdf](papers/d15-g04-p32/v1.0/A%20sharp%20directed-chain%20criterion%20for%20greedy%20RLGL%20energy%20descent.pdf)
+
+## Rough weights, smooth powers and functional limits in Karlin occupancy
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211096](https://doi.org/10.5281/zenodo.25211096)
+- [Rough weights, smooth powers and functional limits in Karlin occupancy.pdf](papers/d15-g05-p-39739/v1.0/Rough%20weights%2C%20smooth%20powers%20and%20functional%20limits%20in%20Karlin%20occupancy.pdf)
+
+## Weighted Ewens–Pitman fluctuations conditioned on discovery order
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211098](https://doi.org/10.5281/zenodo.25211098)
+- [Weighted Ewens–Pitman fluctuations conditioned on discovery order.pdf](papers/d15-g05-p-39742/v1.0/Weighted%20Ewens%E2%80%93Pitman%20fluctuations%20conditioned%20on%20discovery%20order.pdf)
+
+## The full subcritical Ornstein–Uhlenbeck window for moving partition sizes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211102](https://doi.org/10.5281/zenodo.25211102)
+- [The full subcritical Ornstein–Uhlenbeck window for moving partition sizes.pdf](papers/d15-g05-p-39746/v1.0/The%20full%20subcritical%20Ornstein%E2%80%93Uhlenbeck%20window%20for%20moving%20partition%20sizes.pdf)
+
+## A Gaussian-chaos profile for the random-to-random shuffle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211119](https://doi.org/10.5281/zenodo.25211119)
+- [A Gaussian-chaos profile for the random-to-random shuffle.pdf](papers/d15-g05-p-39779/v1.0/A%20Gaussian-chaos%20profile%20for%20the%20random-to-random%20shuffle.pdf)
+
+## Affine rigidity of cutoff profiles under a common total-variation and L2 window
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211127](https://doi.org/10.5281/zenodo.25211127)
+- [Affine rigidity of cutoff profiles under a common total-variation and L2 window.pdf](papers/d15-g05-p-39792/v1.0/Affine%20rigidity%20of%20cutoff%20profiles%20under%20a%20common%20total-variation%20and%20L2%20window.pdf)
+
+## The background-dependent profile of the k-star transposition shuffle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211131](https://doi.org/10.5281/zenodo.25211131)
+- [The background-dependent profile of the k-star transposition shuffle.pdf](papers/d15-g05-p-39795/v1.0/The%20background-dependent%20profile%20of%20the%20k-star%20transposition%20shuffle.pdf)
+
+## Lambert-W clocks for one-sided k-product shuffles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211133](https://doi.org/10.5281/zenodo.25211133)
+- [Lambert-W clocks for one-sided k-product shuffles.pdf](papers/d15-g05-p-39799/v1.0/Lambert-W%20clocks%20for%20one-sided%20k-product%20shuffles.pdf)
+
+## The window profile of equal-colour random transpositions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211135](https://doi.org/10.5281/zenodo.25211135)
+- [The window profile of equal-colour random transpositions.pdf](papers/d15-g05-p-39807/v1.0/The%20window%20profile%20of%20equal-colour%20random%20transpositions.pdf)
+
+## Explicit root-lead probabilities for site and bond percolation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211139](https://doi.org/10.5281/zenodo.25211139)
+- [Explicit root-lead probabilities for site and bond percolation.pdf](papers/d15-g05-p-39836/v1.0/Explicit%20root-lead%20probabilities%20for%20site%20and%20bond%20percolation.pdf)
+
+## The heavy-tailed critical offset of a two-channel elephant walk
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211143](https://doi.org/10.5281/zenodo.25211143)
+- [The heavy-tailed critical offset of a two-channel elephant walk.pdf](papers/d15-g05-p-39842/v1.0/The%20heavy-tailed%20critical%20offset%20of%20a%20two-channel%20elephant%20walk.pdf)
+
+## Degree-dependent site percolation and mass escape on recursive trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211147](https://doi.org/10.5281/zenodo.25211147)
+- [Degree-dependent site percolation and mass escape on recursive trees.pdf](papers/d15-g05-p-39846/v1.0/Degree-dependent%20site%20percolation%20and%20mass%20escape%20on%20recursive%20trees.pdf)
+
+## Recursive trees conditioned on unusually large height
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211149](https://doi.org/10.5281/zenodo.25211149)
+- [Recursive trees conditioned on unusually large height.pdf](papers/d15-g05-p-39852/v1.0/Recursive%20trees%20conditioned%20on%20unusually%20large%20height.pdf)
+
+## Rank identification in neutral genealogies without fixation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211153](https://doi.org/10.5281/zenodo.25211153)
+- [Rank identification in neutral genealogies without fixation.pdf](papers/d15-g05-p-39858/v1.0/Rank%20identification%20in%20neutral%20genealogies%20without%20fixation.pdf)
+
+## An extinction criterion for fixation in neutral genealogies
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211157](https://doi.org/10.5281/zenodo.25211157)
+- [An extinction criterion for fixation in neutral genealogies.pdf](papers/d15-g05-p-39868/v1.0/An%20extinction%20criterion%20for%20fixation%20in%20neutral%20genealogies.pdf)
+
+## Actual root-cut counts under degree-targeted deletion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211161](https://doi.org/10.5281/zenodo.25211161)
+- [Actual root-cut counts under degree-targeted deletion.pdf](papers/d15-g05-p-39871/v1.0/Actual%20root-cut%20counts%20under%20degree-targeted%20deletion.pdf)
+
+## Shapes and thresholds in the forest induced by high-degree vertices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211163](https://doi.org/10.5281/zenodo.25211163)
+- [Shapes and thresholds in the forest induced by high-degree vertices.pdf](papers/d15-g05-p-39875/v1.0/Shapes%20and%20thresholds%20in%20the%20forest%20induced%20by%20high-degree%20vertices.pdf)
+
+## Regularity and non-homogeneous limits of occupancy records
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211165](https://doi.org/10.5281/zenodo.25211165)
+- [Regularity and non-homogeneous limits of occupancy records.pdf](papers/d15-g05-p-39937/v1.0/Regularity%20and%20non-homogeneous%20limits%20of%20occupancy%20records.pdf)
+
+## A finite-change symmetry for the two critical-tree bud extensions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25211167](https://doi.org/10.5281/zenodo.25211167)
+- [A finite-change symmetry for the two critical-tree bud extensions.pdf](papers/d15-g05-p-39938/v1.0/A%20finite-change%20symmetry%20for%20the%20two%20critical-tree%20bud%20extensions.pdf)
