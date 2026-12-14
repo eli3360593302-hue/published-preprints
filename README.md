@@ -56299,3 +56299,285 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25215566](https://doi.org/10.5281/zenodo.25215566)
 - [Domain-dependent coherence as a finite-model capacity.pdf](papers/d15-g04-l02/v1.0/Domain-dependent%20coherence%20as%20a%20finite-model%20capacity.pdf)
+
+## Semisimplicity of two-parabolic convolution algebras in the symmetric group
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215759](https://doi.org/10.5281/zenodo.25215759)
+- [Semisimplicity of two-parabolic convolution algebras in the symmetric group.pdf](papers/d15-d14-094357-g01-b02-07/v1.0/Semisimplicity%20of%20two-parabolic%20convolution%20algebras%20in%20the%20symmetric%20group.pdf)
+
+## Explicit onset and sharp rounding loss for maximal-clique localisation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215763](https://doi.org/10.5281/zenodo.25215763)
+- [Explicit onset and sharp rounding loss for maximal-clique localisation.pdf](papers/d15-d14-094357-g01-b02-08/v1.0/Explicit%20onset%20and%20sharp%20rounding%20loss%20for%20maximal-clique%20localisation.pdf)
+
+## Cycle limits and the oldest-vertex triangle profile in sequential preferential attachment
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215765](https://doi.org/10.5281/zenodo.25215765)
+- [Cycle limits and the oldest-vertex triangle profile in sequential preferential attachment.pdf](papers/d15-d14-094357-g01-growth-04/v1.0/Cycle%20limits%20and%20the%20oldest-vertex%20triangle%20profile%20in%20sequential%20preferential%20attachment.pdf)
+
+## Moving-bias preferential attachment: triangle fluctuations and motif means
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215769](https://doi.org/10.5281/zenodo.25215769)
+- [Moving-bias preferential attachment - triangle fluctuations and motif means.pdf](papers/d15-d14-094357-g01-growth-07/v1.0/Moving-bias%20preferential%20attachment%20-%20triangle%20fluctuations%20and%20motif%20means.pdf)
+
+## Verification complexity and representation size of hat strategies
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215773](https://doi.org/10.5281/zenodo.25215773)
+- [Verification complexity and representation size of hat strategies.pdf](papers/d15-d14-094357-g01-hat-02/v1.0/Verification%20complexity%20and%20representation%20size%20of%20hat%20strategies.pdf)
+
+## Exact average-case decision for a sparse distribution of directed hat games
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215775](https://doi.org/10.5281/zenodo.25215775)
+- [Exact average-case decision for a sparse distribution of directed hat games.pdf](papers/d15-d14-094357-g01-hat-04/v1.0/Exact%20average-case%20decision%20for%20a%20sparse%20distribution%20of%20directed%20hat%20games.pdf)
+
+## Local decoding and directed list-game constructors with exact budget costs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215777](https://doi.org/10.5281/zenodo.25215777)
+- [Local decoding and directed list-game constructors with exact budget costs.pdf](papers/d15-d14-094357-g01-hat-17/v1.0/Local%20decoding%20and%20directed%20list-game%20constructors%20with%20exact%20budget%20costs.pdf)
+
+## Temporal correlation, stack distance and cache misses
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215783](https://doi.org/10.5281/zenodo.25215783)
+- [Temporal correlation, stack distance and cache misses.pdf](papers/d15-d14-094357-g01-r07/v1.0/Temporal%20correlation%2C%20stack%20distance%20and%20cache%20misses.pdf)
+
+## Bias and the loss of directional sufficiency in shelf prediction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215785](https://doi.org/10.5281/zenodo.25215785)
+- [Bias and the loss of directional sufficiency in shelf prediction.pdf](papers/d15-g03-a-biased-shelf-sufficiency/v1.0/Bias%20and%20the%20loss%20of%20directional%20sufficiency%20in%20shelf%20prediction.pdf)
+
+## Uniform square-root bounds for multiset guessing with binary feedback
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215789](https://doi.org/10.5281/zenodo.25215789)
+- [Uniform square-root bounds for multiset guessing with binary feedback.pdf](papers/d15-g03-a-partial-feedback-uniform/v1.0/Uniform%20square-root%20bounds%20for%20multiset%20guessing%20with%20binary%20feedback.pdf)
+
+## Tail coordinates for record correlations under linear drift
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215792](https://doi.org/10.5281/zenodo.25215792)
+- [Tail coordinates for record correlations under linear drift.pdf](papers/d15-g03-a-record-correlations/v1.0/Tail%20coordinates%20for%20record%20correlations%20under%20linear%20drift.pdf)
+
+## Effective maximal-clade proportions in m-ary search trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215794](https://doi.org/10.5281/zenodo.25215794)
+- [Effective maximal-clade proportions in m-ary search trees.pdf](papers/d15-g03-a-tree-maximal-clades/v1.0/Effective%20maximal-clade%20proportions%20in%20m-ary%20search%20trees.pdf)
+- [maximal-clades.zip](papers/d15-g03-a-tree-maximal-clades/v1.0/maximal-clades.zip)
+
+## Periodic comparison graphs, exact periods and cycle counts in winner-first War
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215796](https://doi.org/10.5281/zenodo.25215796)
+- [Periodic comparison graphs, exact periods and cycle counts in winner-first War.pdf](papers/d15-g03-a-war-cycle-calculus/v1.0/Periodic%20comparison%20graphs%2C%20exact%20periods%20and%20cycle%20counts%20in%20winner-first%20War.pdf)
+- [war-cycle-counts.zip](papers/d15-g03-a-war-cycle-calculus/v1.0/war-cycle-counts.zip)
+
+## Critical closed boxes: real saddles and exact lattice selection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215804](https://doi.org/10.5281/zenodo.25215804)
+- [Critical closed boxes - real saddles and exact lattice selection.pdf](papers/d15-g03-b-critical-closed-boxes/v1.0/Critical%20closed%20boxes%20-%20real%20saddles%20and%20exact%20lattice%20selection.pdf)
+
+## Finite tropical invariants from delayed path measurements
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215808](https://doi.org/10.5281/zenodo.25215808)
+- [Finite tropical invariants from delayed path measurements.pdf](papers/d15-g03-b-finite-tropical-pseudoenergies/v1.0/Finite%20tropical%20invariants%20from%20delayed%20path%20measurements.pdf)
+
+## Entry divisors and exterior-pole obstructions in totally nonnegative loops
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215813](https://doi.org/10.5281/zenodo.25215813)
+- [Entry divisors and exterior-pole obstructions in totally nonnegative loops.pdf](papers/d15-g03-b-loop-divisors/v1.0/Entry%20divisors%20and%20exterior-pole%20obstructions%20in%20totally%20nonnegative%20loops.pdf)
+
+## The average canonical basis of a random formal context
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215815](https://doi.org/10.5281/zenodo.25215815)
+- [The average canonical basis of a random formal context.pdf](papers/d15-g03-b-random-pseudo-intents/v1.0/The%20average%20canonical%20basis%20of%20a%20random%20formal%20context.pdf)
+
+## Informative record regressions and the exponential law
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215817](https://doi.org/10.5281/zenodo.25215817)
+- [Informative record regressions and the exponential law.pdf](papers/d15-g03-b-record-regression-boundaries/v1.0/Informative%20record%20regressions%20and%20the%20exponential%20law.pdf)
+
+## An even-order obstruction to circular generalized Temperley seeds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215821](https://doi.org/10.5281/zenodo.25215821)
+- [An even-order obstruction to circular generalized Temperley seeds.pdf](papers/d15-g03-b-temperley-obstruction/v1.0/An%20even-order%20obstruction%20to%20circular%20generalized%20Temperley%20seeds.pdf)
+
+## Corrected insertion identities for word Hecke shuffling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215824](https://doi.org/10.5281/zenodo.25215824)
+- [Corrected insertion identities for word Hecke shuffling.pdf](papers/d15-g03-b-word-hecke-corrections/v1.0/Corrected%20insertion%20identities%20for%20word%20Hecke%20shuffling.pdf)
+
+## Local fluctuation laws beyond conjugation-invariant permutations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215828](https://doi.org/10.5281/zenodo.25215828)
+- [Local fluctuation laws beyond conjugation-invariant permutations.pdf](papers/d15-g04-b03/v1.0/Local%20fluctuation%20laws%20beyond%20conjugation-invariant%20permutations.pdf)
+
+## Zeros, extremes and RSK shapes of Fisher–Yates tables
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215833](https://doi.org/10.5281/zenodo.25215833)
+- [Zeros, extremes and RSK shapes of Fisher–Yates tables.pdf](papers/d15-g04-b04/v1.0/Zeros%2C%20extremes%20and%20RSK%20shapes%20of%20Fisher%E2%80%93Yates%20tables.pdf)
+
+## Cutoff for random-to-random shuffling across stacks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215841](https://doi.org/10.5281/zenodo.25215841)
+- [Cutoff for random-to-random shuffling across stacks.pdf](papers/d15-g04-b07/v1.0/Cutoff%20for%20random-to-random%20shuffling%20across%20stacks.pdf)
+
+## Sampling regimes and phase-dependent mixing profiles of balanced urns
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215843](https://doi.org/10.5281/zenodo.25215843)
+- [Sampling regimes and phase-dependent mixing profiles of balanced urns.pdf](papers/d15-g04-b08/v1.0/Sampling%20regimes%20and%20phase-dependent%20mixing%20profiles%20of%20balanced%20urns.pdf)
+
+## The full sparse-label profile of random transpositions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215845](https://doi.org/10.5281/zenodo.25215845)
+- [The full sparse-label profile of random transpositions.pdf](papers/d15-g04-b10/v1.0/The%20full%20sparse-label%20profile%20of%20random%20transpositions.pdf)
+
+## Leading cutoff times for batch Hecke shuffles and failure of quadratic-scale total variation windows
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215847](https://doi.org/10.5281/zenodo.25215847)
+- [Leading cutoff times for batch Hecke shuffles and failure of quadratic-scale total variation windows.pdf](papers/d15-g04-b12/v1.0/Leading%20cutoff%20times%20for%20batch%20Hecke%20shuffles%20and%20failure%20of%20quadratic-scale%20total%20variation%20windows.pdf)
+
+## Rare survival and the second mean term for elephant escape
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215851](https://doi.org/10.5281/zenodo.25215851)
+- [Rare survival and the second mean term for elephant escape.pdf](papers/d15-g04-b14/v1.0/Rare%20survival%20and%20the%20second%20mean%20term%20for%20elephant%20escape.pdf)
+
+## The scope and topology of single-drop mixing in dynamic permutations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215853](https://doi.org/10.5281/zenodo.25215853)
+- [The scope and topology of single-drop mixing in dynamic permutations.pdf](papers/d15-g04-b17/v1.0/The%20scope%20and%20topology%20of%20single-drop%20mixing%20in%20dynamic%20permutations.pdf)
+
+## A scalar Bernoulli coding of the two-sided Brownian queue
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215855](https://doi.org/10.5281/zenodo.25215855)
+- [A scalar Bernoulli coding of the two-sided Brownian queue.pdf](papers/d15-g04-b18/v1.0/A%20scalar%20Bernoulli%20coding%20of%20the%20two-sided%20Brownian%20queue.pdf)
+
+## Exact efficiency reversals and clock gains in temporal samplers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215860](https://doi.org/10.5281/zenodo.25215860)
+- [Exact efficiency reversals and clock gains in temporal samplers.pdf](papers/d15-g04-b20/v1.0/Exact%20efficiency%20reversals%20and%20clock%20gains%20in%20temporal%20samplers.pdf)
+
+## A quenched Kingman limit for partially selfing Wright–Fisher pedigrees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215862](https://doi.org/10.5281/zenodo.25215862)
+- [A quenched Kingman limit for partially selfing Wright–Fisher pedigrees.pdf](papers/d15-g04-b21/v1.0/A%20quenched%20Kingman%20limit%20for%20partially%20selfing%20Wright%E2%80%93Fisher%20pedigrees.pdf)
+
+## Rectangular carrier positivity and inhomogeneous box-ball shapes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215866](https://doi.org/10.5281/zenodo.25215866)
+- [Rectangular carrier positivity and inhomogeneous box-ball shapes.pdf](papers/d15-g04-b24/v1.0/Rectangular%20carrier%20positivity%20and%20inhomogeneous%20box-ball%20shapes.pdf)
+
+## Spectral local energies and large-carrier boundaries in simply-laced systems
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215870](https://doi.org/10.5281/zenodo.25215870)
+- [Spectral local energies and large-carrier boundaries in simply-laced systems.pdf](papers/d15-g04-b27/v1.0/Spectral%20local%20energies%20and%20large-carrier%20boundaries%20in%20simply-laced%20systems.pdf)
+
+## Finite coherence, restricted existentials and an indispensable inference rule
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215873](https://doi.org/10.5281/zenodo.25215873)
+- [Finite coherence, restricted existentials and an indispensable inference rule.pdf](papers/d15-g04-l01/v1.0/Finite%20coherence%2C%20restricted%20existentials%20and%20an%20indispensable%20inference%20rule.pdf)
+
+## A sharp world-boundary for Craig interpolation in inquisitive predicate logic
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215875](https://doi.org/10.5281/zenodo.25215875)
+- [A sharp world-boundary for Craig interpolation in inquisitive predicate logic.pdf](papers/d15-g04-l03/v1.0/A%20sharp%20world-boundary%20for%20Craig%20interpolation%20in%20inquisitive%20predicate%20logic.pdf)
+
+## Finite-witness calculi for quantified inquisitive modalities
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215877](https://doi.org/10.5281/zenodo.25215877)
+- [Finite-witness calculi for quantified inquisitive modalities.pdf](papers/d15-g04-l05/v1.0/Finite-witness%20calculi%20for%20quantified%20inquisitive%20modalities.pdf)
+
+## Polynomial-space reasoning with nested and common knowledge in private gossip
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215879](https://doi.org/10.5281/zenodo.25215879)
+- [Polynomial-space reasoning with nested and common knowledge in private gossip.pdf](papers/d15-g04-l10/v1.0/Polynomial-space%20reasoning%20with%20nested%20and%20common%20knowledge%20in%20private%20gossip.pdf)
+
+## Known-protocol reasoning and engagement in potentially informative gossip
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215881](https://doi.org/10.5281/zenodo.25215881)
+- [Known-protocol reasoning and engagement in potentially informative gossip.pdf](papers/d15-g04-l14/v1.0/Known-protocol%20reasoning%20and%20engagement%20in%20potentially%20informative%20gossip.pdf)
+
+## Clock information separates local checking from tree validity in gossip
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215883](https://doi.org/10.5281/zenodo.25215883)
+- [Clock information separates local checking from tree validity in gossip.pdf](papers/d15-g04-l16/v1.0/Clock%20information%20separates%20local%20checking%20from%20tree%20validity%20in%20gossip.pdf)
+
+## Nested-knowledge model checking with uncertain gossip topology
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25215887](https://doi.org/10.5281/zenodo.25215887)
+- [Nested-knowledge model checking with uncertain gossip topology.pdf](papers/d15-g04-l17/v1.0/Nested-knowledge%20model%20checking%20with%20uncertain%20gossip%20topology.pdf)
