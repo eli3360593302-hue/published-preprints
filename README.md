@@ -54086,3 +54086,165 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
 - [Zenodo version DOI: 10.5281/zenodo.25207064](https://doi.org/10.5281/zenodo.25207064)
 - [All-load bounds and factor-two obstructions for SERPT and M-SERPT.pdf](papers/abc-b123-1741/v1.0/All-load%20bounds%20and%20factor-two%20obstructions%20for%20SERPT%20and%20M-SERPT.pdf)
 - [serpt-bounds.zip](papers/abc-b123-1741/v1.0/serpt-bounds.zip)
+
+## Arbitrary continuous cutoff profiles on simple Cayley graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209006](https://doi.org/10.5281/zenodo.25209006)
+- [Arbitrary continuous cutoff profiles on simple Cayley graphs.pdf](papers/d15-d14-094357-g01-b02-02/v1.0/Arbitrary%20continuous%20cutoff%20profiles%20on%20simple%20Cayley%20graphs.pdf)
+
+## Diameter-two graphs with hull number two and unbounded Carathéodory number
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209010](https://doi.org/10.5281/zenodo.25209010)
+- [Diameter-two graphs with hull number two and unbounded Carathéodory number.pdf](papers/d15-d14-094357-g01-b02-09/v1.0/Diameter-two%20graphs%20with%20hull%20number%20two%20and%20unbounded%20Carath%C3%A9odory%20number.pdf)
+
+## Order-sharp Carathéodory bounds for two-jump circulants
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209012](https://doi.org/10.5281/zenodo.25209012)
+- [Order-sharp Carathéodory bounds for two-jump circulants.pdf](papers/d15-d14-094357-g01-b02-10/v1.0/Order-sharp%20Carath%C3%A9odory%20bounds%20for%20two-jump%20circulants.pdf)
+
+## Gaussian cutoff profiles for unequal Bernoulli–Laplace urns with sublinear swaps
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209017](https://doi.org/10.5281/zenodo.25209017)
+- [Gaussian cutoff profiles for unequal Bernoulli–Laplace urns with sublinear swaps.pdf](papers/d15-d14-094357-g01-b02-11/v1.0/Gaussian%20cutoff%20profiles%20for%20unequal%20Bernoulli%E2%80%93Laplace%20urns%20with%20sublinear%20swaps.pdf)
+
+## Brownian cutoff profiles on the ten classical compact symmetric families
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209019](https://doi.org/10.5281/zenodo.25209019)
+- [Brownian cutoff profiles on the ten classical compact symmetric families.pdf](papers/d15-d14-094357-g01-b02-13/v1.0/Brownian%20cutoff%20profiles%20on%20the%20ten%20classical%20compact%20symmetric%20families.pdf)
+
+## Quantitative stability of four set-partition distributional characterizations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209021](https://doi.org/10.5281/zenodo.25209021)
+- [Quantitative stability of four set-partition distributional characterizations.pdf](papers/d15-d14-094357-g01-b02-18/v1.0/Quantitative%20stability%20of%20four%20set-partition%20distributional%20characterizations.pdf)
+
+## Likelihood-ratio weighting does not generally correct expected nearest-neighbour radii
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209023](https://doi.org/10.5281/zenodo.25209023)
+- [Likelihood-ratio weighting does not generally correct expected nearest-neighbour radii.pdf](papers/d15-d14-094357-g01-b02-20/v1.0/Likelihood-ratio%20weighting%20does%20not%20generally%20correct%20expected%20nearest-neighbour%20radii.pdf)
+
+## Local-kernel criteria for Bernoulli reversible random-function systems
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209029](https://doi.org/10.5281/zenodo.25209029)
+- [Local-kernel criteria for Bernoulli reversible random-function systems.pdf](papers/d15-d14-094357-g01-b02-21/v1.0/Local-kernel%20criteria%20for%20Bernoulli%20reversible%20random-function%20systems.pdf)
+
+## Exact nonreal zero counts for positive noninteger beta-splitting parameters with odd floor
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209033](https://doi.org/10.5281/zenodo.25209033)
+- [Exact nonreal zero counts for positive noninteger beta-splitting parameters with odd floor.pdf](papers/d15-d14-094357-g01-b02-22/v1.0/Exact%20nonreal%20zero%20counts%20for%20positive%20noninteger%20beta-splitting%20parameters%20with%20odd%20floor.pdf)
+
+## Spatial mixing and Palm slot-row mixing in the box–ball system are inequivalent
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209035](https://doi.org/10.5281/zenodo.25209035)
+- [Spatial mixing and Palm slot-row mixing in the box–ball system are inequivalent.pdf](papers/d15-d14-094357-g01-b02-23/v1.0/Spatial%20mixing%20and%20Palm%20slot-row%20mixing%20in%20the%20box%E2%80%93ball%20system%20are%20inequivalent.pdf)
+
+## Boundary-edge expansion for joint-ancestor-free graph cuts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209041](https://doi.org/10.5281/zenodo.25209041)
+- [Boundary-edge expansion for joint-ancestor-free graph cuts.pdf](papers/d15-d14-094357-g01-b02-24/v1.0/Boundary-edge%20expansion%20for%20joint-ancestor-free%20graph%20cuts.pdf)
+
+## A deterministic clock and Gaussian fluctuations for inverse de-preferential attachment
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209045](https://doi.org/10.5281/zenodo.25209045)
+- [A deterministic clock and Gaussian fluctuations for inverse de-preferential attachment.pdf](papers/d15-d14-094357-g01-growth-01/v1.0/A%20deterministic%20clock%20and%20Gaussian%20fluctuations%20for%20inverse%20de-preferential%20attachment.pdf)
+
+## Uniform degree laws and iterated logarithm fluctuations under linear de-preference
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209051](https://doi.org/10.5281/zenodo.25209051)
+- [Uniform degree laws and iterated logarithm fluctuations under linear de-preference.pdf](papers/d15-d14-094357-g01-growth-02/v1.0/Uniform%20degree%20laws%20and%20iterated%20logarithm%20fluctuations%20under%20linear%20de-preference.pdf)
+
+## Degree exponents and sharp normalisations under macroscopic delay
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209055](https://doi.org/10.5281/zenodo.25209055)
+- [Degree exponents and sharp normalisations under macroscopic delay.pdf](papers/d15-d14-094357-g01-growth-08/v1.0/Degree%20exponents%20and%20sharp%20normalisations%20under%20macroscopic%20delay.pdf)
+
+## What freezing schedules preserve: local structure and split degree laws
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209057](https://doi.org/10.5281/zenodo.25209057)
+- [What freezing schedules preserve - local structure and split degree laws.pdf](papers/d15-d14-094357-g01-growth-10/v1.0/What%20freezing%20schedules%20preserve%20-%20local%20structure%20and%20split%20degree%20laws.pdf)
+
+## Forest-size and degree evolution under uniform freezing
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209060](https://doi.org/10.5281/zenodo.25209060)
+- [Forest-size and degree evolution under uniform freezing.pdf](papers/d15-d14-094357-g01-growth-11/v1.0/Forest-size%20and%20degree%20evolution%20under%20uniform%20freezing.pdf)
+
+## Empirical delay schedules determine local structure but not exceptional hubs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209066](https://doi.org/10.5281/zenodo.25209066)
+- [Empirical delay schedules determine local structure but not exceptional hubs.pdf](papers/d15-d14-094357-g01-growth-12/v1.0/Empirical%20delay%20schedules%20determine%20local%20structure%20but%20not%20exceptional%20hubs.pdf)
+
+## Joint degree-count fluctuations and sharp centering under mesoscopic delay
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209070](https://doi.org/10.5281/zenodo.25209070)
+- [Joint degree-count fluctuations and sharp centering under mesoscopic delay.pdf](papers/d15-d14-094357-g01-growth-16/v1.0/Joint%20degree-count%20fluctuations%20and%20sharp%20centering%20under%20mesoscopic%20delay.pdf)
+
+## Irregular attachment separates local universality from mesoscopic delay sensitivity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209072](https://doi.org/10.5281/zenodo.25209072)
+- [Irregular attachment separates local universality from mesoscopic delay sensitivity.pdf](papers/d15-d14-094357-g01-growth-17/v1.0/Irregular%20attachment%20separates%20local%20universality%20from%20mesoscopic%20delay%20sensitivity.pdf)
+
+## Three thresholds for independent nonstationary delays in preferential trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209079](https://doi.org/10.5281/zenodo.25209079)
+- [Three thresholds for independent nonstationary delays in preferential trees.pdf](papers/d15-d14-094357-g01-growth-18/v1.0/Three%20thresholds%20for%20independent%20nonstationary%20delays%20in%20preferential%20trees.pdf)
+
+## Exact clustering contrast asymptotics in dense Erdős–Rényi graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209083](https://doi.org/10.5281/zenodo.25209083)
+- [Exact clustering contrast asymptotics in dense Erdős–Rényi graphs.pdf](papers/d15-d14-094357-g01-growth-19/v1.0/Exact%20clustering%20contrast%20asymptotics%20in%20dense%20Erd%C5%91s%E2%80%93R%C3%A9nyi%20graphs.pdf)
+
+## Degree and clustering separation in dense star-seeded preferential graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209087](https://doi.org/10.5281/zenodo.25209087)
+- [Degree and clustering separation in dense star-seeded preferential graphs.pdf](papers/d15-d14-094357-g01-growth-20/v1.0/Degree%20and%20clustering%20separation%20in%20dense%20star-seeded%20preferential%20graphs.pdf)
+- [star-seed-bounds.zip](papers/d15-d14-094357-g01-growth-20/v1.0/star-seed-bounds.zip)
+
+## A polynomial reduction from list guessing to single guessing on digraphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25209089](https://doi.org/10.5281/zenodo.25209089)
+- [A polynomial reduction from list guessing to single guessing on digraphs.pdf](papers/d15-d14-094357-g01-hat-03/v1.0/A%20polynomial%20reduction%20from%20list%20guessing%20to%20single%20guessing%20on%20digraphs.pdf)
