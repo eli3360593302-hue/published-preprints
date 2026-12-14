@@ -53597,3 +53597,477 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25192447](https://doi.org/10.5281/zenodo.25192447)
 - [A hereditary bounded-reachability class without the finite model property.pdf](papers/d14-g02-l28/v1.0/A%20hereditary%20bounded-reachability%20class%20without%20the%20finite%20model%20property.pdf)
+
+## Negative friendship correlation does not prevent percolation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193103](https://doi.org/10.5281/zenodo.25193103)
+- [Negative friendship correlation does not prevent percolation.pdf](papers/d14-g1-a02-16/v1.0/Negative%20friendship%20correlation%20does%20not%20prevent%20percolation.pdf)
+
+## Height deviations in preferential attachment and binary search trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193109](https://doi.org/10.5281/zenodo.25193109)
+- [Height deviations in preferential attachment and binary search trees.pdf](papers/d14-g1-a02-18/v1.0/Height%20deviations%20in%20preferential%20attachment%20and%20binary%20search%20trees.pdf)
+
+## Rare short recursive trees: probability and early profile
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193112](https://doi.org/10.5281/zenodo.25193112)
+- [Rare short recursive trees - probability and early profile.pdf](papers/d14-g1-a02-19/v1.0/Rare%20short%20recursive%20trees%20-%20probability%20and%20early%20profile.pdf)
+
+## Rooted common subtrees at finite offspring variance
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193114](https://doi.org/10.5281/zenodo.25193114)
+- [Rooted common subtrees at finite offspring variance.pdf](papers/d14-g1-a02-21/v1.0/Rooted%20common%20subtrees%20at%20finite%20offspring%20variance.pdf)
+
+## Exact height domination costs for frozen recursive trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193118](https://doi.org/10.5281/zenodo.25193118)
+- [Exact height domination costs for frozen recursive trees.pdf](papers/d14-g1-a02-22/v1.0/Exact%20height%20domination%20costs%20for%20frozen%20recursive%20trees.pdf)
+
+## Drift and local tails of critical branching maxima
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193126](https://doi.org/10.5281/zenodo.25193126)
+- [Drift and local tails of critical branching maxima.pdf](papers/d14-g1-a02-24/v1.0/Drift%20and%20local%20tails%20of%20critical%20branching%20maxima.pdf)
+
+## Hamilton cycles and factors without linear unboundedness
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193132](https://doi.org/10.5281/zenodo.25193132)
+- [Hamilton cycles and factors without linear unboundedness.pdf](papers/d14-g1-m01-10/v1.0/Hamilton%20cycles%20and%20factors%20without%20linear%20unboundedness.pdf)
+
+## The sharp regularization scale for modified log-Sobolev comparison
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193134](https://doi.org/10.5281/zenodo.25193134)
+- [The sharp regularization scale for modified log-Sobolev comparison.pdf](papers/d14-g1-m01-22/v1.0/The%20sharp%20regularization%20scale%20for%20modified%20log-Sobolev%20comparison.pdf)
+
+## Mixing-time slowdown from bounded additions to Cayley generating sets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193140](https://doi.org/10.5281/zenodo.25193140)
+- [Mixing-time slowdown from bounded additions to Cayley generating sets.pdf](papers/d14-g1-m01-25/v1.0/Mixing-time%20slowdown%20from%20bounded%20additions%20to%20Cayley%20generating%20sets.pdf)
+
+## Ballistic first-detection laws and time-optimal restart on an infinite chain
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193142](https://doi.org/10.5281/zenodo.25193142)
+- [Ballistic first-detection laws and time-optimal restart on an infinite chain.pdf](papers/d14-g02-b90/v1.0/Ballistic%20first-detection%20laws%20and%20time-optimal%20restart%20on%20an%20infinite%20chain.pdf)
+- [elapsed-time-supplement.zip](papers/d14-g02-b90/v1.0/elapsed-time-supplement.zip)
+
+## Indent slicing and the topology of finite and infinite Hitomezashi strands
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193150](https://doi.org/10.5281/zenodo.25193150)
+- [Indent slicing and the topology of finite and infinite Hitomezashi strands.pdf](papers/d14-g02-g03/v1.0/Indent%20slicing%20and%20the%20topology%20of%20finite%20and%20infinite%20Hitomezashi%20strands.pdf)
+
+## Covariance transfer and convolution limits for log-concave lattice extensions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193154](https://doi.org/10.5281/zenodo.25193154)
+- [Covariance transfer and convolution limits for log-concave lattice extensions.pdf](papers/d14-g02-g09/v1.0/Covariance%20transfer%20and%20convolution%20limits%20for%20log-concave%20lattice%20extensions.pdf)
+
+## Nonuniqueness with a common compact normal set in the weighted cone Minkowski problem
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193160](https://doi.org/10.5281/zenodo.25193160)
+- [Nonuniqueness with a common compact normal set in the weighted cone Minkowski problem.pdf](papers/d14-g02-g12/v1.0/Nonuniqueness%20with%20a%20common%20compact%20normal%20set%20in%20the%20weighted%20cone%20Minkowski%20problem.pdf)
+
+## Transport, contact sets and the limits of uniqueness in the Gauss image problem
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193162](https://doi.org/10.5281/zenodo.25193162)
+- [Transport, contact sets and the limits of uniqueness in the Gauss image problem.pdf](papers/d14-g02-g14/v1.0/Transport%2C%20contact%20sets%20and%20the%20limits%20of%20uniqueness%20in%20the%20Gauss%20image%20problem.pdf)
+
+## An effective rational-series value for the sharp visibility-kernel perimeter constant
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193166](https://doi.org/10.5281/zenodo.25193166)
+- [An effective rational-series value for the sharp visibility-kernel perimeter constant.pdf](papers/d14-g02-g17/v1.0/An%20effective%20rational-series%20value%20for%20the%20sharp%20visibility-kernel%20perimeter%20constant.pdf)
+
+## Large visible simplex skeletons from higher Beer indices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193170](https://doi.org/10.5281/zenodo.25193170)
+- [Large visible simplex skeletons from higher Beer indices.pdf](papers/d14-g02-g18/v1.0/Large%20visible%20simplex%20skeletons%20from%20higher%20Beer%20indices.pdf)
+
+## A 56-approximation for intrinsic geodesic-diameter covers of simple polygons
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193172](https://doi.org/10.5281/zenodo.25193172)
+- [A 56-approximation for intrinsic geodesic-diameter covers of simple polygons.pdf](papers/d14-g02-g22/v1.0/A%2056-approximation%20for%20intrinsic%20geodesic-diameter%20covers%20of%20simple%20polygons.pdf)
+
+## Counts and sparse defects in locally biased Boolean-cube sceneries
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193178](https://doi.org/10.5281/zenodo.25193178)
+- [Counts and sparse defects in locally biased Boolean-cube sceneries.pdf](papers/d14-g02-g24/v1.0/Counts%20and%20sparse%20defects%20in%20locally%20biased%20Boolean-cube%20sceneries.pdf)
+
+## A short-seed classification of locally biased and stable signs on the integers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193187](https://doi.org/10.5281/zenodo.25193187)
+- [A short-seed classification of locally biased and stable signs on the integers.pdf](papers/d14-g02-g25/v1.0/A%20short-seed%20classification%20of%20locally%20biased%20and%20stable%20signs%20on%20the%20integers.pdf)
+- [cyclotomic-check.zip](papers/d14-g02-g25/v1.0/cyclotomic-check.zip)
+
+## Sharp leading thresholds for rotating and ordered random jigsaw decks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193196](https://doi.org/10.5281/zenodo.25193196)
+- [Sharp leading thresholds for rotating and ordered random jigsaw decks.pdf](papers/d14-g02-g27/v1.0/Sharp%20leading%20thresholds%20for%20rotating%20and%20ordered%20random%20jigsaw%20decks.pdf)
+
+## Sharp formula-size bounds for sabotage-to-first-order translation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193198](https://doi.org/10.5281/zenodo.25193198)
+- [Sharp formula-size bounds for sabotage-to-first-order translation.pdf](papers/d14-g02-l15/v1.0/Sharp%20formula-size%20bounds%20for%20sabotage-to-first-order%20translation.pdf)
+
+## Literal inclusion couplings for finite and infinite ordered trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193357](https://doi.org/10.5281/zenodo.25193357)
+- [Literal inclusion couplings for finite and infinite ordered trees.pdf](papers/d14-g1-a02-17/v1.0/Literal%20inclusion%20couplings%20for%20finite%20and%20infinite%20ordered%20trees.pdf)
+
+## A zero-temperature identity for hard and evanescent cavity fields
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193360](https://doi.org/10.5281/zenodo.25193360)
+- [A zero-temperature identity for hard and evanescent cavity fields.pdf](papers/d14-g1-m01-09/v1.0/A%20zero-temperature%20identity%20for%20hard%20and%20evanescent%20cavity%20fields.pdf)
+
+## Exact matching extensions and perfect factorizations of random regular graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193364](https://doi.org/10.5281/zenodo.25193364)
+- [Exact matching extensions and perfect factorizations of random regular graphs.pdf](papers/d14-g1-m01-11/v1.0/Exact%20matching%20extensions%20and%20perfect%20factorizations%20of%20random%20regular%20graphs.pdf)
+
+## A logarithmic additive gap between entropy mixing and hitting times
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193366](https://doi.org/10.5281/zenodo.25193366)
+- [A logarithmic additive gap between entropy mixing and hitting times.pdf](papers/d14-g1-m01-24/v1.0/A%20logarithmic%20additive%20gap%20between%20entropy%20mixing%20and%20hitting%20times.pdf)
+
+## Identical energy distributions with arbitrarily different quantum first-detection tails
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193376](https://doi.org/10.5281/zenodo.25193376)
+- [Identical energy distributions with arbitrarily different quantum first-detection tails.pdf](papers/d14-g02-b91/v1.0/Identical%20energy%20distributions%20with%20arbitrarily%20different%20quantum%20first-detection%20tails.pdf)
+
+## Shannon entropy sum-product bounds over the reals and prime fields
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193379](https://doi.org/10.5281/zenodo.25193379)
+- [Shannon entropy sum-product bounds over the reals and prime fields.pdf](papers/d14-g02-e03/v1.0/Shannon%20entropy%20sum-product%20bounds%20over%20the%20reals%20and%20prime%20fields.pdf)
+
+## Sharp entropy-loss factors for coarsening a fibre with a positive probability floor
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193383](https://doi.org/10.5281/zenodo.25193383)
+- [Sharp entropy-loss factors for coarsening a fibre with a positive probability floor.pdf](papers/d14-g02-e04/v1.0/Sharp%20entropy-loss%20factors%20for%20coarsening%20a%20fibre%20with%20a%20positive%20probability%20floor.pdf)
+
+## Low-order Rényi maxima and a strict order-four boundary optimum for the binary adder
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193387](https://doi.org/10.5281/zenodo.25193387)
+- [Low-order Rényi maxima and a strict order-four boundary optimum for the binary adder.pdf](papers/d14-g02-e07/v1.0/Low-order%20R%C3%A9nyi%20maxima%20and%20a%20strict%20order-four%20boundary%20optimum%20for%20the%20binary%20adder.pdf)
+- [adder-hessian-supplement.zip](papers/d14-g02-e07/v1.0/adder-hessian-supplement.zip)
+
+## Excursion profiles and exact loop counts in toroidal and finite Hitomezashi patterns
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193396](https://doi.org/10.5281/zenodo.25193396)
+- [Excursion profiles and exact loop counts in toroidal and finite Hitomezashi patterns.pdf](papers/d14-g02-g01/v1.0/Excursion%20profiles%20and%20exact%20loop%20counts%20in%20toroidal%20and%20finite%20Hitomezashi%20patterns.pdf)
+
+## Reconstructing every dual Hitomezashi loop inside a prescribed loop
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193398](https://doi.org/10.5281/zenodo.25193398)
+- [Reconstructing every dual Hitomezashi loop inside a prescribed loop.pdf](papers/d14-g02-g02/v1.0/Reconstructing%20every%20dual%20Hitomezashi%20loop%20inside%20a%20prescribed%20loop.pdf)
+
+## A weighted matching identity for divisibility in triangular Hitomezashi patterns
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193406](https://doi.org/10.5281/zenodo.25193406)
+- [A weighted matching identity for divisibility in triangular Hitomezashi patterns.pdf](papers/d14-g02-g04/v1.0/A%20weighted%20matching%20identity%20for%20divisibility%20in%20triangular%20Hitomezashi%20patterns.pdf)
+
+## The sharp perimeter of Hitomezashi loops in the missing congruence class
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193410](https://doi.org/10.5281/zenodo.25193410)
+- [The sharp perimeter of Hitomezashi loops in the missing congruence class.pdf](papers/d14-g02-g05/v1.0/The%20sharp%20perimeter%20of%20Hitomezashi%20loops%20in%20the%20missing%20congruence%20class.pdf)
+
+## Exact transfer enumeration of Hitomezashi loops by perimeter and area
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193420](https://doi.org/10.5281/zenodo.25193420)
+- [Exact transfer enumeration of Hitomezashi loops by perimeter and area.pdf](papers/d14-g02-g06/v1.0/Exact%20transfer%20enumeration%20of%20Hitomezashi%20loops%20by%20perimeter%20and%20area.pdf)
+- [loop-counts.zip](papers/d14-g02-g06/v1.0/loop-counts.zip)
+
+## Allocation-cost criteria for area and cone-volume data on convex cones
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193424](https://doi.org/10.5281/zenodo.25193424)
+- [Allocation-cost criteria for area and cone-volume data on convex cones.pdf](papers/d14-g02-g10/v1.0/Allocation-cost%20criteria%20for%20area%20and%20cone-volume%20data%20on%20convex%20cones.pdf)
+
+## Planar visibility: the sharp cubic density exponent, exact line-cut constants, and a hollow-triangle area obstruction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193429](https://doi.org/10.5281/zenodo.25193429)
+- [Planar visibility - the sharp cubic density exponent, exact line-cut constants, and a hollow-triangle area obstruction.pdf](papers/d14-g02-g19/v1.0/Planar%20visibility%20-%20the%20sharp%20cubic%20density%20exponent%2C%20exact%20line-cut%20constants%2C%20and%20a%20hollow-triangle%20area%20obstruction.pdf)
+
+## Limits of elementary computation for polygonal visibility and mean distance
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193431](https://doi.org/10.5281/zenodo.25193431)
+- [Limits of elementary computation for polygonal visibility and mean distance.pdf](papers/d14-g02-g21/v1.0/Limits%20of%20elementary%20computation%20for%20polygonal%20visibility%20and%20mean%20distance.pdf)
+
+## Constant-factor partitions fitted to any fixed simple polygon
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193434](https://doi.org/10.5281/zenodo.25193434)
+- [Constant-factor partitions fitted to any fixed simple polygon.pdf](papers/d14-g02-g23/v1.0/Constant-factor%20partitions%20fitted%20to%20any%20fixed%20simple%20polygon.pdf)
+
+## A six-colour obstruction to the odd-distance circulant classification
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193439](https://doi.org/10.5281/zenodo.25193439)
+- [A six-colour obstruction to the odd-distance circulant classification.pdf](papers/d14-g02-g26/v1.0/A%20six-colour%20obstruction%20to%20the%20odd-distance%20circulant%20classification.pdf)
+
+## A sharp leading threshold for reassembling isometric colour classes of the hypercube
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193445](https://doi.org/10.5281/zenodo.25193445)
+- [A sharp leading threshold for reassembling isometric colour classes of the hypercube.pdf](papers/d14-g02-g28/v1.0/A%20sharp%20leading%20threshold%20for%20reassembling%20isometric%20colour%20classes%20of%20the%20hypercube.pdf)
+
+## Internal fixed points, least extensions and completion failure in Boolean algebras with operators
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193455](https://doi.org/10.5281/zenodo.25193455)
+- [Internal fixed points, least extensions and completion failure in Boolean algebras with operators.pdf](papers/d14-g02-l01/v1.0/Internal%20fixed%20points%2C%20least%20extensions%20and%20completion%20failure%20in%20Boolean%20algebras%20with%20operators.pdf)
+
+## Conjugacy controls upper completion and recursive Sahlqvist syntax
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193457](https://doi.org/10.5281/zenodo.25193457)
+- [Conjugacy controls upper completion and recursive Sahlqvist syntax.pdf](papers/d14-g02-l02/v1.0/Conjugacy%20controls%20upper%20completion%20and%20recursive%20Sahlqvist%20syntax.pdf)
+
+## An exact tree-and-path fragment for Sahlqvist fixed-point correspondence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193461](https://doi.org/10.5281/zenodo.25193461)
+- [An exact tree-and-path fragment for Sahlqvist fixed-point correspondence.pdf](papers/d14-g02-l03/v1.0/An%20exact%20tree-and-path%20fragment%20for%20Sahlqvist%20fixed-point%20correspondence.pdf)
+
+## Canonical validity and uniform finite unfolding for modal fixed-point logics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193465](https://doi.org/10.5281/zenodo.25193465)
+- [Canonical validity and uniform finite unfolding for modal fixed-point logics.pdf](papers/d14-g02-l06/v1.0/Canonical%20validity%20and%20uniform%20finite%20unfolding%20for%20modal%20fixed-point%20logics.pdf)
+
+## A finitary labelled calculus for strict validity on general fixed-point frames
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193471](https://doi.org/10.5281/zenodo.25193471)
+- [A finitary labelled calculus for strict validity on general fixed-point frames.pdf](papers/d14-g02-l08/v1.0/A%20finitary%20labelled%20calculus%20for%20strict%20validity%20on%20general%20fixed-point%20frames.pdf)
+
+## Strict gaps between clopen bisimulation, topological fixed-point equivalence and Vietoris bisimulation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193475](https://doi.org/10.5281/zenodo.25193475)
+- [Strict gaps between clopen bisimulation, topological fixed-point equivalence and Vietoris bisimulation.pdf](papers/d14-g02-l09/v1.0/Strict%20gaps%20between%20clopen%20bisimulation%2C%20topological%20fixed-point%20equivalence%20and%20Vietoris%20bisimulation.pdf)
+
+## The exact counting fragment of stepwise removal over equivalence frames
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193482](https://doi.org/10.5281/zenodo.25193482)
+- [The exact counting fragment of stepwise removal over equivalence frames.pdf](papers/d14-g02-l10/v1.0/The%20exact%20counting%20fragment%20of%20stepwise%20removal%20over%20equivalence%20frames.pdf)
+
+## Pure axioms and genuine simultaneous extensions of stepwise removal
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193484](https://doi.org/10.5281/zenodo.25193484)
+- [Pure axioms and genuine simultaneous extensions of stepwise removal.pdf](papers/d14-g02-l11/v1.0/Pure%20axioms%20and%20genuine%20simultaneous%20extensions%20of%20stepwise%20removal.pdf)
+
+## Large martingale conditioning and local limits of Galton–Watson trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193623](https://doi.org/10.5281/zenodo.25193623)
+- [Large martingale conditioning and local limits of Galton–Watson trees.pdf](papers/d14-g1-a02-13/v1.0/Large%20martingale%20conditioning%20and%20local%20limits%20of%20Galton%E2%80%93Watson%20trees.pdf)
+
+## Euclidean dimension antichains for distance modal logics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193628](https://doi.org/10.5281/zenodo.25193628)
+- [Euclidean dimension antichains for distance modal logics.pdf](papers/d14-g1-a02-27/v1.0/Euclidean%20dimension%20antichains%20for%20distance%20modal%20logics.pdf)
+
+## Hamilton decompositions and contiguity for directed regular graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193635](https://doi.org/10.5281/zenodo.25193635)
+- [Hamilton decompositions and contiguity for directed regular graphs.pdf](papers/d14-g1-m01-12/v1.0/Hamilton%20decompositions%20and%20contiguity%20for%20directed%20regular%20graphs.pdf)
+
+## Even-cycle factors in the arithmetic of random regular graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193637](https://doi.org/10.5281/zenodo.25193637)
+- [Even-cycle factors in the arithmetic of random regular graphs.pdf](papers/d14-g1-m01-13/v1.0/Even-cycle%20factors%20in%20the%20arithmetic%20of%20random%20regular%20graphs.pdf)
+
+## Terminal rare events in the random degree process
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193641](https://doi.org/10.5281/zenodo.25193641)
+- [Terminal rare events in the random degree process.pdf](papers/d14-g1-m01-15/v1.0/Terminal%20rare%20events%20in%20the%20random%20degree%20process.pdf)
+
+## Contiguity for regular graphs recursively generated by pegging
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193645](https://doi.org/10.5281/zenodo.25193645)
+- [Contiguity for regular graphs recursively generated by pegging.pdf](papers/d14-g1-m01-19/v1.0/Contiguity%20for%20regular%20graphs%20recursively%20generated%20by%20pegging.pdf)
+
+## Quadratic degree ranges for rapidly mixing graph switch chains
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193649](https://doi.org/10.5281/zenodo.25193649)
+- [Quadratic degree ranges for rapidly mixing graph switch chains.pdf](papers/d14-g1-m01-21/v1.0/Quadratic%20degree%20ranges%20for%20rapidly%20mixing%20graph%20switch%20chains.pdf)
+
+## Three errors in binary channels: a deletion counterexample and the unique insertion entropy maximisers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193654](https://doi.org/10.5281/zenodo.25193654)
+- [Three errors in binary channels - a deletion counterexample and the unique insertion entropy maximisers.pdf](papers/d14-g02-e01/v1.0/Three%20errors%20in%20binary%20channels%20-%20a%20deletion%20counterexample%20and%20the%20unique%20insertion%20entropy%20maximisers.pdf)
+- [insertion-deletion-checks.zip](papers/d14-g02-e01/v1.0/insertion-deletion-checks.zip)
+
+## Common endpoints and exact counts for asymmetric triangular long stitches
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193662](https://doi.org/10.5281/zenodo.25193662)
+- [Common endpoints and exact counts for asymmetric triangular long stitches.pdf](papers/d14-g02-g07/v1.0/Common%20endpoints%20and%20exact%20counts%20for%20asymmetric%20triangular%20long%20stitches.pdf)
+
+## Finite-table characterisations for all real exponents in the cone Lp Minkowski problem
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193668](https://doi.org/10.5281/zenodo.25193668)
+- [Finite-table characterisations for all real exponents in the cone Lp Minkowski problem.pdf](papers/d14-g02-g11/v1.0/Finite-table%20characterisations%20for%20all%20real%20exponents%20in%20the%20cone%20Lp%20Minkowski%20problem.pdf)
+
+## Finite Hall tests for even dual curvature measures above the dimension
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193673](https://doi.org/10.5281/zenodo.25193673)
+- [Finite Hall tests for even dual curvature measures above the dimension.pdf](papers/d14-g02-g13/v1.0/Finite%20Hall%20tests%20for%20even%20dual%20curvature%20measures%20above%20the%20dimension.pdf)
+
+## Rigidity, stability and dimension limits for unions of convex caps
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193675](https://doi.org/10.5281/zenodo.25193675)
+- [Rigidity, stability and dimension limits for unions of convex caps.pdf](papers/d14-g02-g16/v1.0/Rigidity%2C%20stability%20and%20dimension%20limits%20for%20unions%20of%20convex%20caps.pdf)
+
+## Full-information component stopping on arbitrary plane triangulations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193679](https://doi.org/10.5281/zenodo.25193679)
+- [Full-information component stopping on arbitrary plane triangulations.pdf](papers/d14-g02-g20/v1.0/Full-information%20component%20stopping%20on%20arbitrary%20plane%20triangulations.pdf)
+
+## Frame validity separates modal fixed points from dynamic logic
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193683](https://doi.org/10.5281/zenodo.25193683)
+- [Frame validity separates modal fixed points from dynamic logic.pdf](papers/d14-g02-l04/v1.0/Frame%20validity%20separates%20modal%20fixed%20points%20from%20dynamic%20logic.pdf)
+
+## Stone-space tests for definability by modal fixed-point theories and single sentences
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193689](https://doi.org/10.5281/zenodo.25193689)
+- [Stone-space tests for definability by modal fixed-point theories and single sentences.pdf](papers/d14-g02-l05/v1.0/Stone-space%20tests%20for%20definability%20by%20modal%20fixed-point%20theories%20and%20single%20sentences.pdf)
+
+## Three fixed-point semantics and evaluation games on descriptive Stone frames
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193693](https://doi.org/10.5281/zenodo.25193693)
+- [Three fixed-point semantics and evaluation games on descriptive Stone frames.pdf](papers/d14-g02-l07/v1.0/Three%20fixed-point%20semantics%20and%20evaluation%20games%20on%20descriptive%20Stone%20frames.pdf)
+
+## Encoding finite observations by edge cuts: protocol reductions and sabotage substitution cores
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193699](https://doi.org/10.5281/zenodo.25193699)
+- [Encoding finite observations by edge cuts - protocol reductions and sabotage substitution cores.pdf](papers/d14-g02-l12/v1.0/Encoding%20finite%20observations%20by%20edge%20cuts%20-%20protocol%20reductions%20and%20sabotage%20substitution%20cores.pdf)
+
+## What one global edge deletion can detect: interpolation failure and a closed undecidable fragment
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193703](https://doi.org/10.5281/zenodo.25193703)
+- [What one global edge deletion can detect - interpolation failure and a closed undecidable fragment.pdf](papers/d14-g02-l13/v1.0/What%20one%20global%20edge%20deletion%20can%20detect%20-%20interpolation%20failure%20and%20a%20closed%20undecidable%20fragment.pdf)
+
+## Analytical complexity and translation limits of dynamic fixed-point sabotage logic
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25193706](https://doi.org/10.5281/zenodo.25193706)
+- [Analytical complexity and translation limits of dynamic fixed-point sabotage logic.pdf](papers/d14-g02-l14/v1.0/Analytical%20complexity%20and%20translation%20limits%20of%20dynamic%20fixed-point%20sabotage%20logic.pdf)
