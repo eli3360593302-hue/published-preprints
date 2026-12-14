@@ -52353,3 +52353,123 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25181505](https://doi.org/10.5281/zenodo.25181505)
 - [Ordinary equations and finite-level obstructions in the first Grigorchuk group.pdf](papers/d14-g02-m04/v1.0/Ordinary%20equations%20and%20finite-level%20obstructions%20in%20the%20first%20Grigorchuk%20group.pdf)
+
+## Sharp current-cumulant inequalities in Markov rings and finite-size one-way optimisation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25181224](https://doi.org/10.5281/zenodo.25181224)
+- [Sharp current-cumulant inequalities in Markov rings and finite-size one-way optimisation.pdf](papers/d14-g1-a01-24/v1.0/Sharp%20current-cumulant%20inequalities%20in%20Markov%20rings%20and%20finite-size%20one-way%20optimisation.pdf)
+- [winding-boxes-supplement.zip](papers/d14-g1-a01-24/v1.0/winding-boxes-supplement.zip)
+
+## Pinned integrated-walk kernels and the full subcritical wetting tail
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25181240](https://doi.org/10.5281/zenodo.25181240)
+- [Pinned integrated-walk kernels and the full subcritical wetting tail.pdf](papers/d14-g1-a01-28/v1.0/Pinned%20integrated-walk%20kernels%20and%20the%20full%20subcritical%20wetting%20tail.pdf)
+
+## Negative autoregressive feedback: divisible persistence tails and nonmonotone finite-time survival
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25181246](https://doi.org/10.5281/zenodo.25181246)
+- [Negative autoregressive feedback - divisible persistence tails and nonmonotone finite-time survival.pdf](papers/d14-g1-a01-30/v1.0/Negative%20autoregressive%20feedback%20-%20divisible%20persistence%20tails%20and%20nonmonotone%20finite-time%20survival.pdf)
+
+## Three asymptotic regimes of random pure-state coherence conversion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25181271](https://doi.org/10.5281/zenodo.25181271)
+- [Three asymptotic regimes of random pure-state coherence conversion.pdf](papers/d14-g1-a01-39/v1.0/Three%20asymptotic%20regimes%20of%20random%20pure-state%20coherence%20conversion.pdf)
+
+## Exact-height corner contours: moments and alternating bias
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25181280](https://doi.org/10.5281/zenodo.25181280)
+- [Exact-height corner contours - moments and alternating bias.pdf](papers/d14-g1-b02-02/v1.0/Exact-height%20corner%20contours%20-%20moments%20and%20alternating%20bias.pdf)
+
+## Pattern means and arithmetic variance in random tree permutations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25181285](https://doi.org/10.5281/zenodo.25181285)
+- [Pattern means and arithmetic variance in random tree permutations.pdf](papers/d14-g1-b02-05/v1.0/Pattern%20means%20and%20arithmetic%20variance%20in%20random%20tree%20permutations.pdf)
+
+## An improved uniform bound on nonreal roots of increasing-pattern character polynomials
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25181293](https://doi.org/10.5281/zenodo.25181293)
+- [An improved uniform bound on nonreal roots of increasing-pattern character polynomials.pdf](papers/d14-g1-b02-14/v1.0/An%20improved%20uniform%20bound%20on%20nonreal%20roots%20of%20increasing-pattern%20character%20polynomials.pdf)
+
+## Coloured locality, cycle differences and the type-D obstruction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25181297](https://doi.org/10.5281/zenodo.25181297)
+- [Coloured locality, cycle differences and the type-D obstruction.pdf](papers/d14-g1-b02-22/v1.0/Coloured%20locality%2C%20cycle%20differences%20and%20the%20type-D%20obstruction.pdf)
+
+## Boundary amplitudes and domain excursions for high-dimensional self-avoiding walk
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25181303](https://doi.org/10.5281/zenodo.25181303)
+- [Boundary amplitudes and domain excursions for high-dimensional self-avoiding walk.pdf](papers/d14-g1-m01-04/v1.0/Boundary%20amplitudes%20and%20domain%20excursions%20for%20high-dimensional%20self-avoiding%20walk.pdf)
+
+## Nonmonotone self-avoiding-walk intersection probabilities on regular graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25181345](https://doi.org/10.5281/zenodo.25181345)
+- [Nonmonotone self-avoiding-walk intersection probabilities on regular graphs.pdf](papers/d14-g1-m01-05/v1.0/Nonmonotone%20self-avoiding-walk%20intersection%20probabilities%20on%20regular%20graphs.pdf)
+
+## A sharp gap for weighted minimal vertex covers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25181389](https://doi.org/10.5281/zenodo.25181389)
+- [A sharp gap for weighted minimal vertex covers.pdf](papers/d14-g02-a21/v1.0/A%20sharp%20gap%20for%20weighted%20minimal%20vertex%20covers.pdf)
+
+## Exponential stabilization delay under a single edge subdivision
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25181408](https://doi.org/10.5281/zenodo.25181408)
+- [Exponential stabilization delay under a single edge subdivision.pdf](papers/d14-g02-a22/v1.0/Exponential%20stabilization%20delay%20under%20a%20single%20edge%20subdivision.pdf)
+
+## Exact path and total-mass thresholds in a branching model with rational negative drift
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25181425](https://doi.org/10.5281/zenodo.25181425)
+- [Exact path and total-mass thresholds in a branching model with rational negative drift.pdf](papers/d14-g02-a26/v1.0/Exact%20path%20and%20total-mass%20thresholds%20in%20a%20branching%20model%20with%20rational%20negative%20drift.pdf)
+
+## Persistent occupation profiles for branching walks with general upward skip-free steps
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25181434](https://doi.org/10.5281/zenodo.25181434)
+- [Persistent occupation profiles for branching walks with general upward skip-free steps.pdf](papers/d14-g02-a27/v1.0/Persistent%20occupation%20profiles%20for%20branching%20walks%20with%20general%20upward%20skip-free%20steps.pdf)
+
+## Capacity limits for adaptive coherent-state receivers under two architectures
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25181449](https://doi.org/10.5281/zenodo.25181449)
+- [Capacity limits for adaptive coherent-state receivers under two architectures.pdf](papers/d14-g02-b51/v1.0/Capacity%20limits%20for%20adaptive%20coherent-state%20receivers%20under%20two%20architectures.pdf)
+
+## Sharp power comparisons on the real zero-sum hyperplane
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25181472](https://doi.org/10.5281/zenodo.25181472)
+- [Sharp power comparisons on the real zero-sum hyperplane.pdf](papers/d14-g02-b52/v1.0/Sharp%20power%20comparisons%20on%20the%20real%20zero-sum%20hyperplane.pdf)
+
+## Paired limits and the first separation of informational-power bounds for quantum designs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-14. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25181489](https://doi.org/10.5281/zenodo.25181489)
+- [Paired limits and the first separation of informational-power bounds for quantum designs.pdf](papers/d14-g02-b53/v1.0/Paired%20limits%20and%20the%20first%20separation%20of%20informational-power%20bounds%20for%20quantum%20designs.pdf)
