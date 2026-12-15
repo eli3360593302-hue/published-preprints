@@ -57961,3 +57961,178 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25252805](https://doi.org/10.5281/zenodo.25252805)
 - [Tail constants with observable labels and weighted service classes.pdf](papers/n1512-40423/v1.0/Tail%20constants%20with%20observable%20labels%20and%20weighted%20service%20classes.pdf)
+
+## Threshold routing and heterogeneous resource pooling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252838](https://doi.org/10.5281/zenodo.25252838)
+- [Threshold routing and heterogeneous resource pooling.pdf](papers/n1512-40484/v1.0/Threshold%20routing%20and%20heterogeneous%20resource%20pooling.pdf)
+
+## Second moments of planar holes at prescribed radii
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252861](https://doi.org/10.5281/zenodo.25252861)
+- [Second moments of planar holes at prescribed radii.pdf](papers/n1512-40494/v1.0/Second%20moments%20of%20planar%20holes%20at%20prescribed%20radii.pdf)
+
+## Counting holes of a drifted planar Wiener sausage at fixed radius
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252890](https://doi.org/10.5281/zenodo.25252890)
+- [Counting holes of a drifted planar Wiener sausage at fixed radius.pdf](papers/n1512-40498/v1.0/Counting%20holes%20of%20a%20drifted%20planar%20Wiener%20sausage%20at%20fixed%20radius.pdf)
+
+## Which size errors can control shortest-job performance?
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252930](https://doi.org/10.5281/zenodo.25252930)
+- [Which size errors can control shortest-job performance.pdf](papers/n1512-40507/v1.0/Which%20size%20errors%20can%20control%20shortest-job%20performance.pdf)
+
+## Integrated Betti curves: a deterministic dimension threshold and limits for drifted Brownian paths
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252964](https://doi.org/10.5281/zenodo.25252964)
+- [Integrated Betti curves - a deterministic dimension threshold and limits for drifted Brownian paths.pdf](papers/n1512-40509/v1.0/Integrated%20Betti%20curves%20-%20a%20deterministic%20dimension%20threshold%20and%20limits%20for%20drifted%20Brownian%20paths.pdf)
+
+## Optimal priority information from a finite bit budget
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252994](https://doi.org/10.5281/zenodo.25252994)
+- [Optimal priority information from a finite bit budget.pdf](papers/n1512-40518/v1.0/Optimal%20priority%20information%20from%20a%20finite%20bit%20budget.pdf)
+
+## When should a queue pay for predictions?
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253025](https://doi.org/10.5281/zenodo.25253025)
+- [When should a queue pay for predictions.pdf](papers/n1512-40520/v1.0/When%20should%20a%20queue%20pay%20for%20predictions.pdf)
+
+## Bottleneck work determines speculative decoding throughput in a finite-budget tandem queue
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253029](https://doi.org/10.5281/zenodo.25253029)
+- [Bottleneck work determines speculative decoding throughput in a finite-budget tandem queue.pdf](papers/n1512-40524/v1.0/Bottleneck%20work%20determines%20speculative%20decoding%20throughput%20in%20a%20finite-budget%20tandem%20queue.pdf)
+
+## Signed images and escape across polynomial boundaries
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253034](https://doi.org/10.5281/zenodo.25253034)
+- [Signed images and escape across polynomial boundaries.pdf](papers/n1512-40553/v1.0/Signed%20images%20and%20escape%20across%20polynomial%20boundaries.pdf)
+
+## Fourier rays and fractional branching of fourth-order moving boundaries
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253045](https://doi.org/10.5281/zenodo.25253045)
+- [Fourier rays and fractional branching of fourth-order moving boundaries.pdf](papers/n1512-40555/v1.0/Fourier%20rays%20and%20fractional%20branching%20of%20fourth-order%20moving%20boundaries.pdf)
+
+## Boundary determinants through rank loss and recovery
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253062](https://doi.org/10.5281/zenodo.25253062)
+- [Boundary determinants through rank loss and recovery.pdf](papers/n1512-40558/v1.0/Boundary%20determinants%20through%20rank%20loss%20and%20recovery.pdf)
+
+## Dense wedges on the support of a contracting random recursion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253092](https://doi.org/10.5281/zenodo.25253092)
+- [Dense wedges on the support of a contracting random recursion.pdf](papers/n1512-40560/v1.0/Dense%20wedges%20on%20the%20support%20of%20a%20contracting%20random%20recursion.pdf)
+
+## Spectral gaps, Jordan blocks and persistence of noisy linear attractors
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253120](https://doi.org/10.5281/zenodo.25253120)
+- [Spectral gaps, Jordan blocks and persistence of noisy linear attractors.pdf](papers/n1512-40570/v1.0/Spectral%20gaps%2C%20Jordan%20blocks%20and%20persistence%20of%20noisy%20linear%20attractors.pdf)
+
+## First simultaneous binding and the limits of a large-population approximation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253148](https://doi.org/10.5281/zenodo.25253148)
+- [First simultaneous binding and the limits of a large-population approximation.pdf](papers/n1512-40573/v1.0/First%20simultaneous%20binding%20and%20the%20limits%20of%20a%20large-population%20approximation.pdf)
+
+## Discrimination frequency and resource-allocation variance under SRPT and PSJF
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253168](https://doi.org/10.5281/zenodo.25253168)
+- [Discrimination frequency and resource-allocation variance under SRPT and PSJF.pdf](papers/n1512-40408/v1.0/Discrimination%20frequency%20and%20resource-allocation%20variance%20under%20SRPT%20and%20PSJF.pdf)
+
+## Recovering the size-conditional sojourn-time law of the Fair Sojourn Protocol
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253182](https://doi.org/10.5281/zenodo.25253182)
+- [Recovering the size-conditional sojourn-time law of the Fair Sojourn Protocol.pdf](papers/n1512-40410/v1.0/Recovering%20the%20size-conditional%20sojourn-time%20law%20of%20the%20Fair%20Sojourn%20Protocol.pdf)
+
+## Local rotations preserving product form in open order-independent queues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253189](https://doi.org/10.5281/zenodo.25253189)
+- [Local rotations preserving product form in open order-independent queues.pdf](papers/n1512-40411/v1.0/Local%20rotations%20preserving%20product%20form%20in%20open%20order-independent%20queues.pdf)
+
+## Immortal frog coverage and the role of amenability
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253203](https://doi.org/10.5281/zenodo.25253203)
+- [Immortal frog coverage and the role of amenability.pdf](papers/n1512-40412/v1.0/Immortal%20frog%20coverage%20and%20the%20role%20of%20amenability.pdf)
+
+## Balanced and overheight classes on odd exchange cycles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257002](https://doi.org/10.5281/zenodo.25257002)
+- [Balanced and overheight classes on odd exchange cycles.pdf](papers/n1512-40415/v1.0/Balanced%20and%20overheight%20classes%20on%20odd%20exchange%20cycles.pdf)
+
+## Preserving an optimal tail constant after a shortest-job prefix
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257013](https://doi.org/10.5281/zenodo.25257013)
+- [Preserving an optimal tail constant after a shortest-job prefix.pdf](papers/n1512-40428/v1.0/Preserving%20an%20optimal%20tail%20constant%20after%20a%20shortest-job%20prefix.pdf)
+
+## Renewal input and the limits of a Poisson tail comparison for Gamma-Boost
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257018](https://doi.org/10.5281/zenodo.25257018)
+- [Renewal input and the limits of a Poisson tail comparison for Gamma-Boost.pdf](papers/n1512-40434/v1.0/Renewal%20input%20and%20the%20limits%20of%20a%20Poisson%20tail%20comparison%20for%20Gamma-Boost.pdf)
+
+## Computing deadline losses and testing the DTLH guarantee
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253277](https://doi.org/10.5281/zenodo.25253277)
+- [Computing deadline losses and testing the DTLH guarantee.pdf](papers/n1512-40442/v1.0/Computing%20deadline%20losses%20and%20testing%20the%20DTLH%20guarantee.pdf)
+
+## Optimal deadline service and the least attainable response quantile
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253296](https://doi.org/10.5281/zenodo.25253296)
+- [Optimal deadline service and the least attainable response quantile.pdf](papers/n1512-40444/v1.0/Optimal%20deadline%20service%20and%20the%20least%20attainable%20response%20quantile.pdf)
+
+## Feasible service guarantees and the server count they require: 99th-percentile deadlines in Poisson queues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253355](https://doi.org/10.5281/zenodo.25253355)
+- [Feasible service guarantees and the server count they require - 99th-percentile deadlines in Poisson queues.pdf](papers/n1512-40446/v1.0/Feasible%20service%20guarantees%20and%20the%20server%20count%20they%20require%20-%2099th-percentile%20deadlines%20in%20Poisson%20queues.pdf)
+
+## Continuity of Brownian percolation at zero radius
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253361](https://doi.org/10.5281/zenodo.25253361)
+- [Continuity of Brownian percolation at zero radius.pdf](papers/n1512-40451/v1.0/Continuity%20of%20Brownian%20percolation%20at%20zero%20radius.pdf)
