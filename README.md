@@ -58241,3 +58241,94 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25257344](https://doi.org/10.5281/zenodo.25257344)
 - [Cluster frequencies and the role of insertion tolerance.pdf](papers/n1512-40396/v1.0/Cluster%20frequencies%20and%20the%20role%20of%20insertion%20tolerance.pdf)
+
+## Heat evolution with prescribed flux on power boundaries
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253631](https://doi.org/10.5281/zenodo.25253631)
+- [Heat evolution with prescribed flux on power boundaries.pdf](papers/n1512-40552/v1.0/Heat%20evolution%20with%20prescribed%20flux%20on%20power%20boundaries.pdf)
+
+## Curvature weights for short-time crossing of boundary local time outside a planar obstacle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253663](https://doi.org/10.5281/zenodo.25253663)
+- [Curvature weights for short-time crossing of boundary local time outside a planar obstacle.pdf](papers/n1512-40620/v1.0/Curvature%20weights%20for%20short-time%20crossing%20of%20boundary%20local%20time%20outside%20a%20planar%20obstacle.pdf)
+
+## Effective reaction rates for small protrusions on reflecting walls
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253688](https://doi.org/10.5281/zenodo.25253688)
+- [Effective reaction rates for small protrusions on reflecting walls.pdf](papers/n1512-40626/v1.0/Effective%20reaction%20rates%20for%20small%20protrusions%20on%20reflecting%20walls.pdf)
+
+## A sharp sign interval for the even Robin Green trace on a reactive segment
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253709](https://doi.org/10.5281/zenodo.25253709)
+- [A sharp sign interval for the even Robin Green trace on a reactive segment.pdf](papers/n1512-40627/v1.0/A%20sharp%20sign%20interval%20for%20the%20even%20Robin%20Green%20trace%20on%20a%20reactive%20segment.pdf)
+
+## A first positive mode can change sign on a short reactive arc
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253731](https://doi.org/10.5281/zenodo.25253731)
+- [A first positive mode can change sign on a short reactive arc.pdf](papers/n1512-40629/v1.0/A%20first%20positive%20mode%20can%20change%20sign%20on%20a%20short%20reactive%20arc.pdf)
+
+## Declared hop counts and effective-message cost in geographic One-Way Averaging
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257231](https://doi.org/10.5281/zenodo.25257231)
+- [Declared hop counts and effective-message cost in geographic One-Way Averaging.pdf](papers/n1512-40630/v1.0/Declared%20hop%20counts%20and%20effective-message%20cost%20in%20geographic%20One-Way%20Averaging.pdf)
+
+## First ties in an opposite-colour urn
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253798](https://doi.org/10.5281/zenodo.25253798)
+- [First ties in an opposite-colour urn.pdf](papers/n1512-40631/v1.0/First%20ties%20in%20an%20opposite-colour%20urn.pdf)
+
+## Comparing the two spectral ends of a stochastic matrix on a tree
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253802](https://doi.org/10.5281/zenodo.25253802)
+- [Comparing the two spectral ends of a stochastic matrix on a tree.pdf](papers/n1512-40633/v1.0/Comparing%20the%20two%20spectral%20ends%20of%20a%20stochastic%20matrix%20on%20a%20tree.pdf)
+
+## Loss of unimodality for Brownian passage with parabolic drift
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253818](https://doi.org/10.5281/zenodo.25253818)
+- [Loss of unimodality for Brownian passage with parabolic drift.pdf](papers/n1512-40634/v1.0/Loss%20of%20unimodality%20for%20Brownian%20passage%20with%20parabolic%20drift.pdf)
+
+## Exact path averaging with weight-dependent clocks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253826](https://doi.org/10.5281/zenodo.25253826)
+- [Exact path averaging with weight-dependent clocks.pdf](papers/n1512-40635/v1.0/Exact%20path%20averaging%20with%20weight-dependent%20clocks.pdf)
+
+## Convergence time of a binary voter with 2k states
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253858](https://doi.org/10.5281/zenodo.25253858)
+- [Convergence time of a binary voter with 2k states.pdf](papers/n1512-40638/v1.0/Convergence%20time%20of%20a%20binary%20voter%20with%202k%20states.pdf)
+
+## Workload tails at a clock time and at an arrival rank
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253872](https://doi.org/10.5281/zenodo.25253872)
+- [Workload tails at a clock time and at an arrival rank.pdf](papers/n1512-40640/v1.0/Workload%20tails%20at%20a%20clock%20time%20and%20at%20an%20arrival%20rank.pdf)
+
+## Minimal variable capacity for pointwise workload constraints
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253881](https://doi.org/10.5281/zenodo.25253881)
+- [Minimal variable capacity for pointwise workload constraints.pdf](papers/n1512-40641/v1.0/Minimal%20variable%20capacity%20for%20pointwise%20workload%20constraints.pdf)
