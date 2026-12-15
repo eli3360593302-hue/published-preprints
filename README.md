@@ -57877,3 +57877,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25257285](https://doi.org/10.5281/zenodo.25257285)
 - [Rare small holes and the spectrum of the Brownian complement.pdf](papers/n1512-40476/v1.0/Rare%20small%20holes%20and%20the%20spectrum%20of%20the%20Brownian%20complement.pdf)
+
+## Reduced-load constants and pointwise comparisons of heavy delay tails
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257315](https://doi.org/10.5281/zenodo.25257315)
+- [Reduced-load constants and pointwise comparisons of heavy delay tails.pdf](papers/n1512-40436/v1.0/Reduced-load%20constants%20and%20pointwise%20comparisons%20of%20heavy%20delay%20tails.pdf)
