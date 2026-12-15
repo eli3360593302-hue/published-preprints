@@ -57117,3 +57117,19 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25216400](https://doi.org/10.5281/zenodo.25216400)
 - [Which service constraints admit finite-front ServerFilling.pdf](papers/d15-n261214-g02-b40312/v1.0/Which%20service%20constraints%20admit%20finite-front%20ServerFilling.pdf)
+
+## The exact exponent region for a weighted Walker inequality
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-12. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25121214](https://doi.org/10.5281/zenodo.25121214)
+- [The exact exponent region for a weighted Walker inequality.pdf](papers/n1212-p02-36210-weighted-walker-regions/v1.0/The%20exact%20exponent%20region%20for%20a%20weighted%20Walker%20inequality.pdf)
+- [Weighted Walker polynomial certificate.zip](papers/n1212-p02-36210-weighted-walker-regions/v1.0/Weighted%20Walker%20polynomial%20certificate.zip)
+
+## The facet-centroid chaos game on regular convex polytopes: attractors and Hausdorff dimensions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-12. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25121229](https://doi.org/10.5281/zenodo.25121229)
+- [The facet-centroid chaos game on regular convex polytopes - attractors and Hausdorff dimensions.pdf](papers/n1212-p02-36314-facet-centroid-fractals/v1.0/The%20facet-centroid%20chaos%20game%20on%20regular%20convex%20polytopes%20-%20attractors%20and%20Hausdorff%20dimensions.pdf)
+- [Facet-centroid digit certificate.zip](papers/n1212-p02-36314-facet-centroid-fractals/v1.0/Facet-centroid%20digit%20certificate.zip)
