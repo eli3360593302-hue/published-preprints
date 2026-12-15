@@ -57884,3 +57884,80 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25257315](https://doi.org/10.5281/zenodo.25257315)
 - [Reduced-load constants and pointwise comparisons of heavy delay tails.pdf](papers/n1512-40436/v1.0/Reduced-load%20constants%20and%20pointwise%20comparisons%20of%20heavy%20delay%20tails.pdf)
+
+## Weak survival from one awakened particle on a regular tree
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252613](https://doi.org/10.5281/zenodo.25252613)
+- [Weak survival from one awakened particle on a regular tree.pdf](papers/n1512-40365/v1.0/Weak%20survival%20from%20one%20awakened%20particle%20on%20a%20regular%20tree.pdf)
+
+## Stationary reflected limits without equal arrival variances
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252615](https://doi.org/10.5281/zenodo.25252615)
+- [Stationary reflected limits without equal arrival variances.pdf](papers/n1512-40366/v1.0/Stationary%20reflected%20limits%20without%20equal%20arrival%20variances.pdf)
+
+## Size-based service under workload and queue-length feedback
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252643](https://doi.org/10.5281/zenodo.25252643)
+- [Size-based service under workload and queue-length feedback.pdf](papers/n1512-40375/v1.0/Size-based%20service%20under%20workload%20and%20queue-length%20feedback.pdf)
+
+## When partial sharing can benefit both service providers: Pareto optima in server pooling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252662](https://doi.org/10.5281/zenodo.25252662)
+- [When partial sharing can benefit both service providers - Pareto optima in server pooling.pdf](papers/n1512-40378/v1.0/When%20partial%20sharing%20can%20benefit%20both%20service%20providers%20-%20Pareto%20optima%20in%20server%20pooling.pdf)
+
+## Analytic intervals and a derivative jump in neighbour percolation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252674](https://doi.org/10.5281/zenodo.25252674)
+- [Analytic intervals and a derivative jump in neighbour percolation.pdf](papers/n1512-40387/v1.0/Analytic%20intervals%20and%20a%20derivative%20jump%20in%20neighbour%20percolation.pdf)
+
+## Busy-period maxima and the limits of service-time ordering
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252706](https://doi.org/10.5281/zenodo.25252706)
+- [Busy-period maxima and the limits of service-time ordering.pdf](papers/n1512-40389/v1.0/Busy-period%20maxima%20and%20the%20limits%20of%20service-time%20ordering.pdf)
+
+## Queue length under foreground-background service from fixed load to heavy traffic
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252740](https://doi.org/10.5281/zenodo.25252740)
+- [Queue length under foreground-background service from fixed load to heavy traffic.pdf](papers/n1512-40401/v1.0/Queue%20length%20under%20foreground-background%20service%20from%20fixed%20load%20to%20heavy%20traffic.pdf)
+
+## Finite separators obstruct Poisson representations of random sets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252767](https://doi.org/10.5281/zenodo.25252767)
+- [Finite separators obstruct Poisson representations of random sets.pdf](papers/n1512-40403/v1.0/Finite%20separators%20obstruct%20Poisson%20representations%20of%20random%20sets.pdf)
+
+## What a scheduler knows changes the tail ranking of boost policies
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252772](https://doi.org/10.5281/zenodo.25252772)
+- [What a scheduler knows changes the tail ranking of boost policies.pdf](papers/n1512-40420/v1.0/What%20a%20scheduler%20knows%20changes%20the%20tail%20ranking%20of%20boost%20policies.pdf)
+
+## What an animal-size moment can tell us about percolation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252784](https://doi.org/10.5281/zenodo.25252784)
+- [What an animal-size moment can tell us about percolation.pdf](papers/n1512-40421/v1.0/What%20an%20animal-size%20moment%20can%20tell%20us%20about%20percolation.pdf)
+
+## Tail constants with observable labels and weighted service classes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252805](https://doi.org/10.5281/zenodo.25252805)
+- [Tail constants with observable labels and weighted service classes.pdf](papers/n1512-40423/v1.0/Tail%20constants%20with%20observable%20labels%20and%20weighted%20service%20classes.pdf)
