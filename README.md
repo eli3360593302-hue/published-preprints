@@ -57367,3 +57367,31 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 - [Zenodo version DOI: 10.5281/zenodo.25225390](https://doi.org/10.5281/zenodo.25225390)
 - [Rooks on random crossword grids - Existence probabilities and mean counts.pdf](papers/hist-crossword-rooks/v1.0/Rooks%20on%20random%20crossword%20grids%20-%20Existence%20probabilities%20and%20mean%20counts.pdf)
 - [Crossword rook transfers and strip bound.zip](papers/hist-crossword-rooks/v1.0/Crossword%20rook%20transfers%20and%20strip%20bound.zip)
+
+## Full outcome support at optimal signals for qubit designs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25225702](https://doi.org/10.5281/zenodo.25225702)
+- [Full outcome support at optimal signals for qubit designs.pdf](papers/late-39269/v1.0/Full%20outcome%20support%20at%20optimal%20signals%20for%20qubit%20designs.pdf)
+
+## Schematic consequence in convex inquisitive logic and propositional dependence logic
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25225704](https://doi.org/10.5281/zenodo.25225704)
+- [Schematic consequence in convex inquisitive logic and propositional dependence logic.pdf](papers/late-39552/v1.0/Schematic%20consequence%20in%20convex%20inquisitive%20logic%20and%20propositional%20dependence%20logic.pdf)
+
+## One-sided and two-sided extensions of Brauer states on the symmetric face
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25225706](https://doi.org/10.5281/zenodo.25225706)
+- [One-sided and two-sided extensions of Brauer states on the symmetric face.pdf](papers/legacy-8254/v1.0/One-sided%20and%20two-sided%20extensions%20of%20Brauer%20states%20on%20the%20symmetric%20face.pdf)
+
+## Parallel Bell distribution at fixed error under a hard photon cutoff
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25225709](https://doi.org/10.5281/zenodo.25225709)
+- [Parallel Bell distribution at fixed error under a hard photon cutoff.pdf](papers/late-39162/v1.0/Parallel%20Bell%20distribution%20at%20fixed%20error%20under%20a%20hard%20photon%20cutoff.pdf)
