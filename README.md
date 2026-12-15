@@ -57566,3 +57566,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 - [Zenodo version DOI: 10.5281/zenodo.25227991](https://doi.org/10.5281/zenodo.25227991)
 - [Five excluded orders for products of two class transpositions.pdf](papers/p01-l-101/v1.0/Five%20excluded%20orders%20for%20products%20of%20two%20class%20transpositions.pdf)
 - [Cycle and order checks.zip](papers/p01-l-101/v1.0/Cycle%20and%20order%20checks.zip)
+
+## Height laws for block binary search trees
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25227568](https://doi.org/10.5281/zenodo.25227568)
+- [Height laws for block binary search trees.pdf](papers/height-laws-for-block-binary-search-trees-70310fc3/v1.1/Height%20laws%20for%20block%20binary%20search%20trees.pdf)
