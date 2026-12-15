@@ -57238,3 +57238,66 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 - [Zenodo version DOI: 10.5281/zenodo.25223627](https://doi.org/10.5281/zenodo.25223627)
 - [Incomparable box tilings of cubes and the minimum volume in four dimensions.pdf](papers/h15-34771-c5/v1.0/Incomparable%20box%20tilings%20of%20cubes%20and%20the%20minimum%20volume%20in%20four%20dimensions.pdf)
 - [box-tilings.zip](papers/h15-34771-c5/v1.0/box-tilings.zip)
+
+## Two-way communication under simultaneous loss and dephasing at low energy
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25224448](https://doi.org/10.5281/zenodo.25224448)
+- [Two-way communication under simultaneous loss and dephasing at low energy.pdf](papers/h15-35159/v1.0/Two-way%20communication%20under%20simultaneous%20loss%20and%20dephasing%20at%20low%20energy.pdf)
+
+## The sharp log-concavity threshold for initial vectors at the Bessel hard edge
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25224455](https://doi.org/10.5281/zenodo.25224455)
+- [The sharp log-concavity threshold for initial vectors at the Bessel hard edge.pdf](papers/h15-34731/v1.0/The%20sharp%20log-concavity%20threshold%20for%20initial%20vectors%20at%20the%20Bessel%20hard%20edge.pdf)
+
+## A real function and its prescribed translate with no common Sobolev reparametrization
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25224466](https://doi.org/10.5281/zenodo.25224466)
+- [A real function and its prescribed translate with no common Sobolev reparametrization.pdf](papers/h15-34921/v1.0/A%20real%20function%20and%20its%20prescribed%20translate%20with%20no%20common%20Sobolev%20reparametrization.pdf)
+
+## A linear gain in the edge count of square clusters on the symmetric moment curve
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25224477](https://doi.org/10.5281/zenodo.25224477)
+- [A linear gain in the edge count of square clusters on the symmetric moment curve.pdf](papers/n1208p1-c211-q35093-four-cluster-orbits-candidate/v1.0/A%20linear%20gain%20in%20the%20edge%20count%20of%20square%20clusters%20on%20the%20symmetric%20moment%20curve.pdf)
+
+## Monomial relaxation errors from the stationary point to two endpoint tangents
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25224509](https://doi.org/10.5281/zenodo.25224509)
+- [Monomial relaxation errors from the stationary point to two endpoint tangents.pdf](papers/s6-r2-original-21852/v1.1/Monomial%20relaxation%20errors%20from%20the%20stationary%20point%20to%20two%20endpoint%20tangents.pdf)
+
+## Equidistributed adjacent products and jointly uniform ratio phases with periodic residues
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25224541](https://doi.org/10.5281/zenodo.25224541)
+- [Equidistributed adjacent products and jointly uniform ratio phases with periodic residues.pdf](papers/abc-p-29682/v1.1/Equidistributed%20adjacent%20products%20and%20jointly%20uniform%20ratio%20phases%20with%20periodic%20residues.pdf)
+
+## Gap insertion in revised ascent words
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25224544](https://doi.org/10.5281/zenodo.25224544)
+- [Gap insertion in revised ascent words.pdf](papers/c2-4902/v1.1/Gap%20insertion%20in%20revised%20ascent%20words.pdf)
+
+## Small-volume density and certified finite mixtures for the Palm Poisson–Voronoi cell
+
+He, Zixuan. Version 1.2, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25224559](https://doi.org/10.5281/zenodo.25224559)
+- [Small-volume density and certified finite mixtures for the Palm Poisson–Voronoi cell.pdf](papers/small-volume-density-of-the-palm-poisson-voronoi-cell-6c9c6ce2/v1.2/Small-volume%20density%20and%20certified%20finite%20mixtures%20for%20the%20Palm%20Poisson%E2%80%93Voronoi%20cell.pdf)
+
+## Optimal photon laws for bosonic dephasing with sparse and periodic phase noise
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25224563](https://doi.org/10.5281/zenodo.25224563)
+- [Optimal photon laws for bosonic dephasing with sparse and periodic phase noise.pdf](papers/q2-4430/v1.1/Optimal%20photon%20laws%20for%20bosonic%20dephasing%20with%20sparse%20and%20periodic%20phase%20noise.pdf)
