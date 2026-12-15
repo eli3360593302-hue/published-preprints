@@ -58451,3 +58451,52 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25257712](https://doi.org/10.5281/zenodo.25257712)
 - [Local equilibrium and critical peaks in finite-population queues.pdf](papers/n1512-40632/v1.0/Local%20equilibrium%20and%20critical%20peaks%20in%20finite-population%20queues.pdf)
+
+## Trading queue length for rejection penalties with finite preview
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257963](https://doi.org/10.5281/zenodo.25257963)
+- [Trading queue length for rejection penalties with finite preview.pdf](papers/n1512-40493/v1.0/Trading%20queue%20length%20for%20rejection%20penalties%20with%20finite%20preview.pdf)
+
+## Preview and bottleneck multiplicity in synchronised admission
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257967](https://doi.org/10.5281/zenodo.25257967)
+- [Preview and bottleneck multiplicity in synchronised admission.pdf](papers/n1512-40496/v1.0/Preview%20and%20bottleneck%20multiplicity%20in%20synchronised%20admission.pdf)
+
+## Euler characteristic under polygonal approximation of Brownian paths
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257971](https://doi.org/10.5281/zenodo.25257971)
+- [Euler characteristic under polygonal approximation of Brownian paths.pdf](papers/n1512-40538/v1.0/Euler%20characteristic%20under%20polygonal%20approximation%20of%20Brownian%20paths.pdf)
+
+## Workload deviations at a prescribed arrival rank
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257973](https://doi.org/10.5281/zenodo.25257973)
+- [Workload deviations at a prescribed arrival rank.pdf](papers/n1512-40540/v1.0/Workload%20deviations%20at%20a%20prescribed%20arrival%20rank.pdf)
+
+## Two observation windows for a finite-duration Brownian cloud
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257976](https://doi.org/10.5281/zenodo.25257976)
+- [Two observation windows for a finite-duration Brownian cloud.pdf](papers/n1512-40464/v1.0/Two%20observation%20windows%20for%20a%20finite-duration%20Brownian%20cloud.pdf)
+
+## Exceptional radii of parallel volume in higher dimension
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257979](https://doi.org/10.5281/zenodo.25257979)
+- [Exceptional radii of parallel volume in higher dimension.pdf](papers/n1512-40549/v1.0/Exceptional%20radii%20of%20parallel%20volume%20in%20higher%20dimension.pdf)
+
+## Extremal parent-child rank gaps in a connected sparse random graph
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257981](https://doi.org/10.5281/zenodo.25257981)
+- [Extremal parent-child rank gaps in a connected sparse random graph.pdf](papers/n1512-40653/v1.0/Extremal%20parent-child%20rank%20gaps%20in%20a%20connected%20sparse%20random%20graph.pdf)
