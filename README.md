@@ -57502,3 +57502,24 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25226802](https://doi.org/10.5281/zenodo.25226802)
 - [Reconstructing a DKK triangulation from the Morales–Shi bijection.pdf](papers/late-39317/v1.0/Reconstructing%20a%20DKK%20triangulation%20from%20the%20Morales%E2%80%93Shi%20bijection.pdf)
+
+## Infinite coherence degrees with minimal failing states
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25227103](https://doi.org/10.5281/zenodo.25227103)
+- [Infinite coherence degrees with minimal failing states.pdf](papers/late-39659/v1.0/Infinite%20coherence%20degrees%20with%20minimal%20failing%20states.pdf)
+
+## Exact observation cost for finite Lanczos lifts with zero spectral leakage
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25227122](https://doi.org/10.5281/zenodo.25227122)
+- [Exact observation cost for finite Lanczos lifts with zero spectral leakage.pdf](papers/hist-lanczos/v1.0/Exact%20observation%20cost%20for%20finite%20Lanczos%20lifts%20with%20zero%20spectral%20leakage.pdf)
+
+## Polynomial space for pretransitive modal logics with fixed positive patterns
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25227174](https://doi.org/10.5281/zenodo.25227174)
+- [Polynomial space for pretransitive modal logics with fixed positive patterns.pdf](papers/joint-39426-39436/v1.0/Polynomial%20space%20for%20pretransitive%20modal%20logics%20with%20fixed%20positive%20patterns.pdf)
