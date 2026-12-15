@@ -57609,3 +57609,33 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25229007](https://doi.org/10.5281/zenodo.25229007)
 - [Unconditional volume convergence to a cylinder in magnetic Dirichlet shape optimization.pdf](papers/n1208p1-b05-q35163-dirichlet-cylinder-volume/v1.1/Unconditional%20volume%20convergence%20to%20a%20cylinder%20in%20magnetic%20Dirichlet%20shape%20optimization.pdf)
+
+## An independent proof of order monotonicity for positive Mittag-Leffler arguments on [2,4]
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25250671](https://doi.org/10.5281/zenodo.25250671)
+- [An independent proof of order monotonicity for positive Mittag-Leffler arguments on \[2,4\].pdf](papers/n1512-40345/v1.0/An%20independent%20proof%20of%20order%20monotonicity%20for%20positive%20Mittag-Leffler%20arguments%20on%20%5B2%2C4%5D.pdf)
+- [Positive argument - interval certificate.zip](papers/n1512-40345/v1.0/Positive%20argument%20-%20interval%20certificate.zip)
+
+## Order monotonicity of the Mittag-Leffler function at negative arguments
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25250712](https://doi.org/10.5281/zenodo.25250712)
+- [Order monotonicity of the Mittag-Leffler function at negative arguments.pdf](papers/n1512-40352/v1.0/Order%20monotonicity%20of%20the%20Mittag-Leffler%20function%20at%20negative%20arguments.pdf)
+- [Negative argument - interval certificate.zip](papers/n1512-40352/v1.0/Negative%20argument%20-%20interval%20certificate.zip)
+
+## The computational cost of the centred graph spectrum near its two ends
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25250779](https://doi.org/10.5281/zenodo.25250779)
+- [The computational cost of the centred graph spectrum near its two ends.pdf](papers/n1512-40362/v1.0/The%20computational%20cost%20of%20the%20centred%20graph%20spectrum%20near%20its%20two%20ends.pdf)
+
+## Sharpness for transitive frog kernels and geometric lifetimes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25250820](https://doi.org/10.5281/zenodo.25250820)
+- [Sharpness for transitive frog kernels and geometric lifetimes.pdf](papers/n1512-40379/v1.0/Sharpness%20for%20transitive%20frog%20kernels%20and%20geometric%20lifetimes.pdf)
