@@ -57315,3 +57315,40 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25225077](https://doi.org/10.5281/zenodo.25225077)
 - [Growth of purely imaginary independence roots at fixed independence number.pdf](papers/n1208p1-c211-discrete-parent-root-growth-held/v1.0/Growth%20of%20purely%20imaginary%20independence%20roots%20at%20fixed%20independence%20number.pdf)
+
+## Why the exceptional Fano eigenvalues have multiplicity 52
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25225185](https://doi.org/10.5281/zenodo.25225185)
+- [Why the exceptional Fano eigenvalues have multiplicity 52.pdf](papers/n1208p1-c211-q34298-fano-excess-multiplicity-candidate/v1.0/Why%20the%20exceptional%20Fano%20eigenvalues%20have%20multiplicity%2052.pdf)
+- [Invariant cubic coefficient check.zip](papers/n1208p1-c211-q34298-fano-excess-multiplicity-candidate/v1.0/Invariant%20cubic%20coefficient%20check.zip)
+
+## Signed flux and invariant matchings at the scale of holes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25225187](https://doi.org/10.5281/zenodo.25225187)
+- [Signed flux and invariant matchings at the scale of holes.pdf](papers/n1208p2-b06-hole-optimal-signed-flux-matchings/v1.0/Signed%20flux%20and%20invariant%20matchings%20at%20the%20scale%20of%20holes.pdf)
+
+## A shared endpoint separates Slepian persistence from Gaussian moving averages
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25225193](https://doi.org/10.5281/zenodo.25225193)
+- [A shared endpoint separates Slepian persistence from Gaussian moving averages.pdf](papers/late-39614/v1.0/A%20shared%20endpoint%20separates%20Slepian%20persistence%20from%20Gaussian%20moving%20averages.pdf)
+
+## Unimodality and log-concavity thresholds for clique coronas with unequal private cliques
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25225195](https://doi.org/10.5281/zenodo.25225195)
+- [Unimodality and log-concavity thresholds for clique coronas with unequal private cliques.pdf](papers/n1208p1-c211-q34293-heterogeneous-corona-candidate/v1.0/Unimodality%20and%20log-concavity%20thresholds%20for%20clique%20coronas%20with%20unequal%20private%20cliques.pdf)
+
+## A stronger instability bound from two metric modes on the eight-torus
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25225201](https://doi.org/10.5281/zenodo.25225201)
+- [A stronger instability bound from two metric modes on the eight-torus.pdf](papers/n1208p1-c211-b34358-missing-pinned-parent/v1.0/A%20stronger%20instability%20bound%20from%20two%20metric%20modes%20on%20the%20eight-torus.pdf)
+- [Two-mode metric block checks.zip](papers/n1208p1-c211-b34358-missing-pinned-parent/v1.0/Two-mode%20metric%20block%20checks.zip)
