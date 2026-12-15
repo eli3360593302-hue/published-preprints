@@ -57551,3 +57551,18 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25227372](https://doi.org/10.5281/zenodo.25227372)
 - [Confinement and return rank in the derivative Lyness recurrence.pdf](papers/legacy-10696/v1.0/Confinement%20and%20return%20rank%20in%20the%20derivative%20Lyness%20recurrence.pdf)
+
+## Digit growth for prescribed sums of forward continued-fraction tails
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25227864](https://doi.org/10.5281/zenodo.25227864)
+- [Digit growth for prescribed sums of forward continued-fraction tails.pdf](papers/p01-l-102/v1.0/Digit%20growth%20for%20prescribed%20sums%20of%20forward%20continued-fraction%20tails.pdf)
+
+## Five excluded orders for products of two class transpositions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25227991](https://doi.org/10.5281/zenodo.25227991)
+- [Five excluded orders for products of two class transpositions.pdf](papers/p01-l-101/v1.0/Five%20excluded%20orders%20for%20products%20of%20two%20class%20transpositions.pdf)
+- [Cycle and order checks.zip](papers/p01-l-101/v1.0/Cycle%20and%20order%20checks.zip)
