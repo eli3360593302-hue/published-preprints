@@ -57395,3 +57395,25 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25225709](https://doi.org/10.5281/zenodo.25225709)
 - [Parallel Bell distribution at fixed error under a hard photon cutoff.pdf](papers/late-39162/v1.0/Parallel%20Bell%20distribution%20at%20fixed%20error%20under%20a%20hard%20photon%20cutoff.pdf)
+
+## Continuous onset of optimal resetting for one-dimensional confining diffusions
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25225833](https://doi.org/10.5281/zenodo.25225833)
+- [Continuous onset of optimal resetting for one-dimensional confining diffusions.pdf](papers/d14-g1-a01-02/v1.1/Continuous%20onset%20of%20optimal%20resetting%20for%20one-dimensional%20confining%20diffusions.pdf)
+
+## Polynomial, intermediate and exponential automorphic growth
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25225841](https://doi.org/10.5281/zenodo.25225841)
+- [Polynomial, intermediate and exponential automorphic growth.pdf](papers/d14-g02-m05/v1.1/Polynomial%2C%20intermediate%20and%20exponential%20automorphic%20growth.pdf)
+
+## Real curvature of central q-binomial polynomials and q-Catalan ratios
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25225847](https://doi.org/10.5281/zenodo.25225847)
+- [Real curvature of central q-binomial polynomials and q-Catalan ratios.pdf](papers/d13-p01-r-016/v1.1/Real%20curvature%20of%20central%20q-binomial%20polynomials%20and%20q-Catalan%20ratios.pdf)
+- [Bernstein and Hankel certificates for q-Catalan derivatives.zip](papers/d13-p01-r-016/v1.1/Bernstein%20and%20Hankel%20certificates%20for%20q-Catalan%20derivatives.zip)
