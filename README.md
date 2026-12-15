@@ -57588,3 +57588,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 - [Zenodo version DOI: 10.5281/zenodo.25227954](https://doi.org/10.5281/zenodo.25227954)
 - [Single-peak spine geodesics for non-increasing Dyck paths.pdf](papers/p01-c-046/v1.0/Single-peak%20spine%20geodesics%20for%20non-increasing%20Dyck%20paths.pdf)
 - [Spine distance solver.zip](papers/p01-c-046/v1.0/Spine%20distance%20solver.zip)
+
+## Occupation parity for the Jacobi theta walk on an odd cycle
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25227404](https://doi.org/10.5281/zenodo.25227404)
+- [Occupation parity for the Jacobi theta walk on an odd cycle.pdf](papers/hist-parity/v1.0/Occupation%20parity%20for%20the%20Jacobi%20theta%20walk%20on%20an%20odd%20cycle.pdf)
