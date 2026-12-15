@@ -58763,3 +58763,105 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25258883](https://doi.org/10.5281/zenodo.25258883)
 - [Running maxima when major claims arrive in endogenous batches.pdf](papers/n1512-40643/v1.0/Running%20maxima%20when%20major%20claims%20arrive%20in%20endogenous%20batches.pdf)
+
+## Exact adjacency matrix factorisation is NP-complete on connected cubic graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259076](https://doi.org/10.5281/zenodo.25259076)
+- [Exact adjacency matrix factorisation is NP-complete on connected cubic graphs.pdf](papers/n1512-40664/v1.0/Exact%20adjacency%20matrix%20factorisation%20is%20NP-complete%20on%20connected%20cubic%20graphs.pdf)
+
+## Sortable inputs for vincular stacks: identical runs and a Schröder enumeration
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259079](https://doi.org/10.5281/zenodo.25259079)
+- [Sortable inputs for vincular stacks - identical runs and a Schröder enumeration.pdf](papers/n1512-40666/v1.0/Sortable%20inputs%20for%20vincular%20stacks%20-%20identical%20runs%20and%20a%20Schr%C3%B6der%20enumeration.pdf)
+
+## Residue corrections for adjacent differences of three multinomial counts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259087](https://doi.org/10.5281/zenodo.25259087)
+- [Residue corrections for adjacent differences of three multinomial counts.pdf](papers/n1512-40667/v1.0/Residue%20corrections%20for%20adjacent%20differences%20of%20three%20multinomial%20counts.pdf)
+
+## Adjacency matrix factorisation with a prescribed singular left factor
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259094](https://doi.org/10.5281/zenodo.25259094)
+- [Adjacency matrix factorisation with a prescribed singular left factor.pdf](papers/n1512-40668/v1.0/Adjacency%20matrix%20factorisation%20with%20a%20prescribed%20singular%20left%20factor.pdf)
+
+## The sharp weighted trace bound for a squared operator product
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259098](https://doi.org/10.5281/zenodo.25259098)
+- [The sharp weighted trace bound for a squared operator product.pdf](papers/n1512-40673/v1.0/The%20sharp%20weighted%20trace%20bound%20for%20a%20squared%20operator%20product.pdf)
+
+## The exact common power of two in designated-partition counts at indices 4n+3
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259105](https://doi.org/10.5281/zenodo.25259105)
+- [The exact common power of two in designated-partition counts at indices 4n+3.pdf](papers/n1512-40674/v1.0/The%20exact%20common%20power%20of%20two%20in%20designated-partition%20counts%20at%20indices%204n%2B3.pdf)
+- [designated-partition-checks.zip](papers/n1512-40674/v1.0/designated-partition-checks.zip)
+
+## Large preimage sets for stacks avoiding the vincular patterns 1-23 and 3-21
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259108](https://doi.org/10.5281/zenodo.25259108)
+- [Large preimage sets for stacks avoiding the vincular patterns 1-23 and 3-21.pdf](papers/n1512-40676/v1.0/Large%20preimage%20sets%20for%20stacks%20avoiding%20the%20vincular%20patterns%201-23%20and%203-21.pdf)
+- [vincular-stack-preimages.zip](papers/n1512-40676/v1.0/vincular-stack-preimages.zip)
+
+## Permutation criteria for four exponent families over extensions of the field of four elements and their power-sum compositions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259117](https://doi.org/10.5281/zenodo.25259117)
+- [Permutation criteria for four exponent families over extensions of the field of four elements and their power-sum compositions.pdf](papers/n1512-40678/v1.0/Permutation%20criteria%20for%20four%20exponent%20families%20over%20extensions%20of%20the%20field%20of%20four%20elements%20and%20their%20power-sum%20compositions.pdf)
+- [Finite field permutation checks.zip](papers/n1512-40678/v1.0/Finite%20field%20permutation%20checks.zip)
+
+## Dictatorship and submenu delegation in sequential choice
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259122](https://doi.org/10.5281/zenodo.25259122)
+- [Dictatorship and submenu delegation in sequential choice.pdf](papers/n1512-40684/v1.0/Dictatorship%20and%20submenu%20delegation%20in%20sequential%20choice.pdf)
+- [Sequential choice checks.zip](papers/n1512-40684/v1.0/Sequential%20choice%20checks.zip)
+
+## A sharp bound for the sum of gcds of consecutive divisors
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259129](https://doi.org/10.5281/zenodo.25259129)
+- [A sharp bound for the sum of gcds of consecutive divisors.pdf](papers/n1512-40689/v1.0/A%20sharp%20bound%20for%20the%20sum%20of%20gcds%20of%20consecutive%20divisors.pdf)
+
+## Parity and even fixed points of sums of second common divisors
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259133](https://doi.org/10.5281/zenodo.25259133)
+- [Parity and even fixed points of sums of second common divisors.pdf](papers/n1512-40690/v1.0/Parity%20and%20even%20fixed%20points%20of%20sums%20of%20second%20common%20divisors.pdf)
+
+## Strict records of a totient statistic from a doubling recurrence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259144](https://doi.org/10.5281/zenodo.25259144)
+- [Strict records of a totient statistic from a doubling recurrence.pdf](papers/n1512-40697/v1.0/Strict%20records%20of%20a%20totient%20statistic%20from%20a%20doubling%20recurrence.pdf)
+
+## The last decreasing run in two-pop-stack-sortable permutations with equally many ascents and descents
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259146](https://doi.org/10.5281/zenodo.25259146)
+- [The last decreasing run in two-pop-stack-sortable permutations with equally many ascents and descents.pdf](papers/n1512-40698/v1.0/The%20last%20decreasing%20run%20in%20two-pop-stack-sortable%20permutations%20with%20equally%20many%20ascents%20and%20descents.pdf)
+
+## Prime tests for the first multifactorial step at consecutive arguments
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259157](https://doi.org/10.5281/zenodo.25259157)
+- [Prime tests for the first multifactorial step at consecutive arguments.pdf](papers/n1512-40699/v1.0/Prime%20tests%20for%20the%20first%20multifactorial%20step%20at%20consecutive%20arguments.pdf)
