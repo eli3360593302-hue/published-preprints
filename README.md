@@ -57417,3 +57417,31 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 - [Zenodo version DOI: 10.5281/zenodo.25225847](https://doi.org/10.5281/zenodo.25225847)
 - [Real curvature of central q-binomial polynomials and q-Catalan ratios.pdf](papers/d13-p01-r-016/v1.1/Real%20curvature%20of%20central%20q-binomial%20polynomials%20and%20q-Catalan%20ratios.pdf)
 - [Bernstein and Hankel certificates for q-Catalan derivatives.zip](papers/d13-p01-r-016/v1.1/Bernstein%20and%20Hankel%20certificates%20for%20q-Catalan%20derivatives.zip)
+
+## Optimal sub-Gaussian variance proxies and prescribed contacts for finite laws
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25226228](https://doi.org/10.5281/zenodo.25226228)
+- [Optimal sub-Gaussian variance proxies and prescribed contacts for finite laws.pdf](papers/late-39655/v1.0/Optimal%20sub-Gaussian%20variance%20proxies%20and%20prescribed%20contacts%20for%20finite%20laws.pdf)
+
+## The outer spectral edge of periodic tridiagonal matrices with disk entries
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25226236](https://doi.org/10.5281/zenodo.25226236)
+- [The outer spectral edge of periodic tridiagonal matrices with disk entries.pdf](papers/late-39225/v1.0/The%20outer%20spectral%20edge%20of%20periodic%20tridiagonal%20matrices%20with%20disk%20entries.pdf)
+
+## Terminal spectral strips for bounded uniform imaginary disorder
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25226242](https://doi.org/10.5281/zenodo.25226242)
+- [Terminal spectral strips for bounded uniform imaginary disorder.pdf](papers/late-39245/v1.0/Terminal%20spectral%20strips%20for%20bounded%20uniform%20imaginary%20disorder.pdf)
+
+## The high-dimensional reset transition for a power potential
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25226246](https://doi.org/10.5281/zenodo.25226246)
+- [The high-dimensional reset transition for a power potential.pdf](papers/late-39283/v1.0/The%20high-dimensional%20reset%20transition%20for%20a%20power%20potential.pdf)
