@@ -58500,3 +58500,38 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25257981](https://doi.org/10.5281/zenodo.25257981)
 - [Extremal parent-child rank gaps in a connected sparse random graph.pdf](papers/n1512-40653/v1.0/Extremal%20parent-child%20rank%20gaps%20in%20a%20connected%20sparse%20random%20graph.pdf)
+
+## Local preview in symmetric resource pooling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258105](https://doi.org/10.5281/zenodo.25258105)
+- [Local preview in symmetric resource pooling.pdf](papers/n1512-40485/v1.0/Local%20preview%20in%20symmetric%20resource%20pooling.pdf)
+
+## Which smoothed hole counts of a drifted planar Wiener sausage have positive variance?
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258107](https://doi.org/10.5281/zenodo.25258107)
+- [Which smoothed hole counts of a drifted planar Wiener sausage have positive variance.pdf](papers/n1512-40504/v1.0/Which%20smoothed%20hole%20counts%20of%20a%20drifted%20planar%20Wiener%20sausage%20have%20positive%20variance.pdf)
+
+## Admission by job count and admission by workload
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258115](https://doi.org/10.5281/zenodo.25258115)
+- [Admission by job count and admission by workload.pdf](papers/n1512-40505/v1.0/Admission%20by%20job%20count%20and%20admission%20by%20workload.pdf)
+
+## A law of large numbers for persistence diagrams of drifted planar Brownian paths
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258117](https://doi.org/10.5281/zenodo.25258117)
+- [A law of large numbers for persistence diagrams of drifted planar Brownian paths.pdf](papers/n1512-40511/v1.0/A%20law%20of%20large%20numbers%20for%20persistence%20diagrams%20of%20drifted%20planar%20Brownian%20paths.pdf)
+
+## Normal jets for parabolic equations on moving hypersurfaces
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258124](https://doi.org/10.5281/zenodo.25258124)
+- [Normal jets for parabolic equations on moving hypersurfaces.pdf](papers/n1512-40566/v1.0/Normal%20jets%20for%20parabolic%20equations%20on%20moving%20hypersurfaces.pdf)
