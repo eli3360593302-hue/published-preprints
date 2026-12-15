@@ -57523,3 +57523,31 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25227174](https://doi.org/10.5281/zenodo.25227174)
 - [Polynomial space for pretransitive modal logics with fixed positive patterns.pdf](papers/joint-39426-39436/v1.0/Polynomial%20space%20for%20pretransitive%20modal%20logics%20with%20fixed%20positive%20patterns.pdf)
+
+## A mixed tame fragment of inquisitive first-order logic
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25227307](https://doi.org/10.5281/zenodo.25227307)
+- [A mixed tame fragment of inquisitive first-order logic.pdf](papers/late-39650/v1.0/A%20mixed%20tame%20fragment%20of%20inquisitive%20first-order%20logic.pdf)
+
+## Optimal cyclic Ingleton witnesses for even and odd necklaces
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25227343](https://doi.org/10.5281/zenodo.25227343)
+- [Optimal cyclic Ingleton witnesses for even and odd necklaces.pdf](papers/hist-necklaces/v1.0/Optimal%20cyclic%20Ingleton%20witnesses%20for%20even%20and%20odd%20necklaces.pdf)
+
+## Sharp information rates from the count of a binary quantum detector
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25227365](https://doi.org/10.5281/zenodo.25227365)
+- [Sharp information rates from the count of a binary quantum detector.pdf](papers/hist-detector/v1.0/Sharp%20information%20rates%20from%20the%20count%20of%20a%20binary%20quantum%20detector.pdf)
+
+## Confinement and return rank in the derivative Lyness recurrence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25227372](https://doi.org/10.5281/zenodo.25227372)
+- [Confinement and return rank in the derivative Lyness recurrence.pdf](papers/legacy-10696/v1.0/Confinement%20and%20return%20rank%20in%20the%20derivative%20Lyness%20recurrence.pdf)
