@@ -57301,3 +57301,17 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25224563](https://doi.org/10.5281/zenodo.25224563)
 - [Optimal photon laws for bosonic dephasing with sparse and periodic phase noise.pdf](papers/q2-4430/v1.1/Optimal%20photon%20laws%20for%20bosonic%20dephasing%20with%20sparse%20and%20periodic%20phase%20noise.pdf)
+
+## Generalized generating graphs of class-two groups of odd prime-power order
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25225067](https://doi.org/10.5281/zenodo.25225067)
+- [Generalized generating graphs of class-two groups of odd prime-power order.pdf](papers/hist-generating-graphs/v1.0/Generalized%20generating%20graphs%20of%20class-two%20groups%20of%20odd%20prime-power%20order.pdf)
+
+## Growth of purely imaginary independence roots at fixed independence number
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25225077](https://doi.org/10.5281/zenodo.25225077)
+- [Growth of purely imaginary independence roots at fixed independence number.pdf](papers/n1208p1-c211-discrete-parent-root-growth-held/v1.0/Growth%20of%20purely%20imaginary%20independence%20roots%20at%20fixed%20independence%20number.pdf)
