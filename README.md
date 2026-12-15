@@ -58535,3 +58535,77 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25258124](https://doi.org/10.5281/zenodo.25258124)
 - [Normal jets for parabolic equations on moving hypersurfaces.pdf](papers/n1512-40566/v1.0/Normal%20jets%20for%20parabolic%20equations%20on%20moving%20hypersurfaces.pdf)
+
+## Boundary classes and forbidden induced subgraphs for upper irredundance
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258344](https://doi.org/10.5281/zenodo.25258344)
+- [Boundary classes and forbidden induced subgraphs for upper irredundance.pdf](papers/n1512-40417/v1.0/Boundary%20classes%20and%20forbidden%20induced%20subgraphs%20for%20upper%20irredundance.pdf)
+
+## Curvature and the placement of small reactive patches
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258346](https://doi.org/10.5281/zenodo.25258346)
+- [Curvature and the placement of small reactive patches.pdf](papers/n1512-40598/v1.0/Curvature%20and%20the%20placement%20of%20small%20reactive%20patches.pdf)
+
+## Mean intrinsic volumes of Wiener sausages from contact formulas
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258352](https://doi.org/10.5281/zenodo.25258352)
+- [Mean intrinsic volumes of Wiener sausages from contact formulas.pdf](papers/n1512-40535/v1.0/Mean%20intrinsic%20volumes%20of%20Wiener%20sausages%20from%20contact%20formulas.pdf)
+
+## Moderate deviations for reflected finite-population queues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258354](https://doi.org/10.5281/zenodo.25258354)
+- [Moderate deviations for reflected finite-population queues.pdf](papers/n1512-40537/v1.0/Moderate%20deviations%20for%20reflected%20finite-population%20queues.pdf)
+
+## Edge charge and the logarithmic reaction correction for planar patches: a Steklov cutoff comparison
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258358](https://doi.org/10.5281/zenodo.25258358)
+- [Edge charge and the logarithmic reaction correction for planar patches - a Steklov cutoff comparison.pdf](papers/n1512-40606/v1.0/Edge%20charge%20and%20the%20logarithmic%20reaction%20correction%20for%20planar%20patches%20-%20a%20Steklov%20cutoff%20comparison.pdf)
+
+## Gaussian approximations to age on an even ring
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258364](https://doi.org/10.5281/zenodo.25258364)
+- [Gaussian approximations to age on an even ring.pdf](papers/n1512-40461/v1.0/Gaussian%20approximations%20to%20age%20on%20an%20even%20ring.pdf)
+
+## Strict convexity of the positive root of a gamma quotient equation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258370](https://doi.org/10.5281/zenodo.25258370)
+- [Strict convexity of the positive root of a gamma quotient equation.pdf](papers/n1512-40354/v1.0/Strict%20convexity%20of%20the%20positive%20root%20of%20a%20gamma%20quotient%20equation.pdf)
+- [Gamma quotient interval certificate.zip](papers/n1512-40354/v1.0/Gamma%20quotient%20interval%20certificate.zip)
+
+## When a primitive-root circulant has the predicted Smith form
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258374](https://doi.org/10.5281/zenodo.25258374)
+- [When a primitive-root circulant has the predicted Smith form.pdf](papers/n1512-40562/v1.0/When%20a%20primitive-root%20circulant%20has%20the%20predicted%20Smith%20form.pdf)
+- [Primitive-root circulant checks.zip](papers/n1512-40562/v1.0/Primitive-root%20circulant%20checks.zip)
+
+## Persistence and equilibrium selection in stochastic Mackey–Glass dynamics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258378](https://doi.org/10.5281/zenodo.25258378)
+- [Persistence and equilibrium selection in stochastic Mackey–Glass dynamics.pdf](papers/n1512-40601/v1.0/Persistence%20and%20equilibrium%20selection%20in%20stochastic%20Mackey%E2%80%93Glass%20dynamics.pdf)
+- [Mackey-Glass threshold comparisons.zip](papers/n1512-40601/v1.0/Mackey-Glass%20threshold%20comparisons.zip)
+
+## Upper domination and irredundance under uniform edge subdivision
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258380](https://doi.org/10.5281/zenodo.25258380)
+- [Upper domination and irredundance under uniform edge subdivision.pdf](papers/n1512-40404/v1.0/Upper%20domination%20and%20irredundance%20under%20uniform%20edge%20subdivision.pdf)
+- [Uniform subdivision path tables.zip](papers/n1512-40404/v1.0/Uniform%20subdivision%20path%20tables.zip)
