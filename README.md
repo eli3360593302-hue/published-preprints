@@ -57352,3 +57352,18 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 - [Zenodo version DOI: 10.5281/zenodo.25225201](https://doi.org/10.5281/zenodo.25225201)
 - [A stronger instability bound from two metric modes on the eight-torus.pdf](papers/n1208p1-c211-b34358-missing-pinned-parent/v1.0/A%20stronger%20instability%20bound%20from%20two%20metric%20modes%20on%20the%20eight-torus.pdf)
 - [Two-mode metric block checks.zip](papers/n1208p1-c211-b34358-missing-pinned-parent/v1.0/Two-mode%20metric%20block%20checks.zip)
+
+## The first nonzero digit of an even-power Franel sum at an odd prime
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25225386](https://doi.org/10.5281/zenodo.25225386)
+- [The first nonzero digit of an even-power Franel sum at an odd prime.pdf](papers/hist-franel/v1.0/The%20first%20nonzero%20digit%20of%20an%20even-power%20Franel%20sum%20at%20an%20odd%20prime.pdf)
+
+## Rooks on random crossword grids: Existence probabilities and mean counts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25225390](https://doi.org/10.5281/zenodo.25225390)
+- [Rooks on random crossword grids - Existence probabilities and mean counts.pdf](papers/hist-crossword-rooks/v1.0/Rooks%20on%20random%20crossword%20grids%20-%20Existence%20probabilities%20and%20mean%20counts.pdf)
+- [Crossword rook transfers and strip bound.zip](papers/hist-crossword-rooks/v1.0/Crossword%20rook%20transfers%20and%20strip%20bound.zip)
