@@ -58865,3 +58865,52 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25259157](https://doi.org/10.5281/zenodo.25259157)
 - [Prime tests for the first multifactorial step at consecutive arguments.pdf](papers/n1512-40699/v1.0/Prime%20tests%20for%20the%20first%20multifactorial%20step%20at%20consecutive%20arguments.pdf)
+
+## Planar worm percolation with infinite mean lifetime
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259247](https://doi.org/10.5281/zenodo.25259247)
+- [Planar worm percolation with infinite mean lifetime.pdf](papers/n1512-40427/v1.0/Planar%20worm%20percolation%20with%20infinite%20mean%20lifetime.pdf)
+
+## Critical-time constants for thin Wiener sausages
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259251](https://doi.org/10.5281/zenodo.25259251)
+- [Critical-time constants for thin Wiener sausages.pdf](papers/n1512-40454/v1.0/Critical-time%20constants%20for%20thin%20Wiener%20sausages.pdf)
+
+## Variance and upper deviations of Wiener capacity in four dimensions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259256](https://doi.org/10.5281/zenodo.25259256)
+- [Variance and upper deviations of Wiener capacity in four dimensions.pdf](papers/n1512-40457/v1.0/Variance%20and%20upper%20deviations%20of%20Wiener%20capacity%20in%20four%20dimensions.pdf)
+
+## How thin can a Brownian obstacle be and still close channels?
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259260](https://doi.org/10.5281/zenodo.25259260)
+- [How thin can a Brownian obstacle be and still close channels.pdf](papers/n1512-40486/v1.0/How%20thin%20can%20a%20Brownian%20obstacle%20be%20and%20still%20close%20channels.pdf)
+
+## Minimal differential order and parameter degeneracy for polynomial boundaries
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259263](https://doi.org/10.5281/zenodo.25259263)
+- [Minimal differential order and parameter degeneracy for polynomial boundaries.pdf](papers/n1512-40545/v1.0/Minimal%20differential%20order%20and%20parameter%20degeneracy%20for%20polynomial%20boundaries.pdf)
+
+## Compatibility and branching of commuting polynomial flows
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259269](https://doi.org/10.5281/zenodo.25259269)
+- [Compatibility and branching of commuting polynomial flows.pdf](papers/n1512-40565/v1.0/Compatibility%20and%20branching%20of%20commuting%20polynomial%20flows.pdf)
+
+## Early coverage and spectral extremes on the planar torus
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259271](https://doi.org/10.5281/zenodo.25259271)
+- [Early coverage and spectral extremes on the planar torus.pdf](papers/n1512-40471/v1.0/Early%20coverage%20and%20spectral%20extremes%20on%20the%20planar%20torus.pdf)
