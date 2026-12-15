@@ -57474,3 +57474,31 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25226586](https://doi.org/10.5281/zenodo.25226586)
 - [Exact Apostol criteria on the coordinate-positive quantum torus.pdf](papers/n1207-r-33288-quantum-torus-apostol-criteria/v1.1/Exact%20Apostol%20criteria%20on%20the%20coordinate-positive%20quantum%20torus.pdf)
+
+## Bounded regular representatives and a filiform obstruction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25226796](https://doi.org/10.5281/zenodo.25226796)
+- [Bounded regular representatives and a filiform obstruction.pdf](papers/late-18163/v1.0/Bounded%20regular%20representatives%20and%20a%20filiform%20obstruction.pdf)
+
+## How positivity fixes the initial values of the sextic Freud equation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25226798](https://doi.org/10.5281/zenodo.25226798)
+- [How positivity fixes the initial values of the sextic Freud equation.pdf](papers/legacy-19920/v1.0/How%20positivity%20fixes%20the%20initial%20values%20of%20the%20sextic%20Freud%20equation.pdf)
+
+## A convexity criterion for the asymptotic Brunn–Minkowski inequality
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25226800](https://doi.org/10.5281/zenodo.25226800)
+- [A convexity criterion for the asymptotic Brunn–Minkowski inequality.pdf](papers/late-39294/v1.0/A%20convexity%20criterion%20for%20the%20asymptotic%20Brunn%E2%80%93Minkowski%20inequality.pdf)
+
+## Reconstructing a DKK triangulation from the Morales–Shi bijection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25226802](https://doi.org/10.5281/zenodo.25226802)
+- [Reconstructing a DKK triangulation from the Morales–Shi bijection.pdf](papers/late-39317/v1.0/Reconstructing%20a%20DKK%20triangulation%20from%20the%20Morales%E2%80%93Shi%20bijection.pdf)
