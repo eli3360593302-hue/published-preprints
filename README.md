@@ -57133,3 +57133,108 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-12. License: cc-by-4.0.
 - [Zenodo version DOI: 10.5281/zenodo.25121229](https://doi.org/10.5281/zenodo.25121229)
 - [The facet-centroid chaos game on regular convex polytopes - attractors and Hausdorff dimensions.pdf](papers/n1212-p02-36314-facet-centroid-fractals/v1.0/The%20facet-centroid%20chaos%20game%20on%20regular%20convex%20polytopes%20-%20attractors%20and%20Hausdorff%20dimensions.pdf)
 - [Facet-centroid digit certificate.zip](papers/n1212-p02-36314-facet-centroid-fractals/v1.0/Facet-centroid%20digit%20certificate.zip)
+
+## Uniform fixed-count variance of the smeared two-dimensional causal action
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25223528](https://doi.org/10.5281/zenodo.25223528)
+- [Uniform fixed-count variance of the smeared two-dimensional causal action.pdf](papers/n1207-p-33248-fixed-count-causal-action-variance/v1.1/Uniform%20fixed-count%20variance%20of%20the%20smeared%20two-dimensional%20causal%20action.pdf)
+
+## Fixed-time error and ionization in deterministic splitting of the Coulomb ground state
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25223510](https://doi.org/10.5281/zenodo.25223510)
+- [Fixed-time error and ionization in deterministic splitting of the Coulomb ground state.pdf](papers/n1204b7-qs-coulomb-fixed-time-splitting/v1.1/Fixed-time%20error%20and%20ionization%20in%20deterministic%20splitting%20of%20the%20Coulomb%20ground%20state.pdf)
+
+## Full-fibre promotion orders and sum statistics on zig-zag posets
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25223521](https://doi.org/10.5281/zenodo.25223521)
+- [Full-fibre promotion orders and sum statistics on zig-zag posets.pdf](papers/s6-i1230-28396/v1.1/Full-fibre%20promotion%20orders%20and%20sum%20statistics%20on%20zig-zag%20posets.pdf)
+
+## An explicit smooth endpoint-generated fan with a fixed endpoint
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25223461](https://doi.org/10.5281/zenodo.25223461)
+- [An explicit smooth endpoint-generated fan with a fixed endpoint.pdf](papers/smooth-fan/v1.0/An%20explicit%20smooth%20endpoint-generated%20fan%20with%20a%20fixed%20endpoint.pdf)
+
+## A prefix-grid algorithm for bounded skew plane partitions with opposite row and column orders
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25223463](https://doi.org/10.5281/zenodo.25223463)
+- [A prefix-grid algorithm for bounded skew plane partitions with opposite row and column orders.pdf](papers/mixed-skew-prefix/v1.0/A%20prefix-grid%20algorithm%20for%20bounded%20skew%20plane%20partitions%20with%20opposite%20row%20and%20column%20orders.pdf)
+
+## Borel Fréchet mean sampling and measurable cardinals
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25223469](https://doi.org/10.5281/zenodo.25223469)
+- [Borel Fréchet mean sampling and measurable cardinals.pdf](papers/borel-frechet-measurable-cardinal/v1.0/Borel%20Fr%C3%A9chet%20mean%20sampling%20and%20measurable%20cardinals.pdf)
+
+## The hardest binary words for adaptive palindrome erasure
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25223545](https://doi.org/10.5281/zenodo.25223545)
+- [The hardest binary words for adaptive palindrome erasure.pdf](papers/h15-34113/v1.0/The%20hardest%20binary%20words%20for%20adaptive%20palindrome%20erasure.pdf)
+- [Palindrome erasure certificate.zip](papers/h15-34113/v1.0/Palindrome%20erasure%20certificate.zip)
+
+## Uniform sampling of maximal independent sets by exponential clocks on connected six-vertex graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25223549](https://doi.org/10.5281/zenodo.25223549)
+- [Uniform sampling of maximal independent sets by exponential clocks on connected six-vertex graphs.pdf](papers/h15-34631/v1.0/Uniform%20sampling%20of%20maximal%20independent%20sets%20by%20exponential%20clocks%20on%20connected%20six-vertex%20graphs.pdf)
+- [EGU-six-certificates.zip](papers/h15-34631/v1.0/EGU-six-certificates.zip)
+
+## The sixteen quotient orders with spectral rigidity of lens spaces in every dimension
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25223553](https://doi.org/10.5281/zenodo.25223553)
+- [The sixteen quotient orders with spectral rigidity of lens spaces in every dimension.pdf](papers/h15-34943/v1.0/The%20sixteen%20quotient%20orders%20with%20spectral%20rigidity%20of%20lens%20spaces%20in%20every%20dimension.pdf)
+- [Lens space rigidity checks.zip](papers/h15-34943/v1.0/Lens%20space%20rigidity%20checks.zip)
+
+## Orders of locked binary matrices with cubic polyhedral support
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25223561](https://doi.org/10.5281/zenodo.25223561)
+- [Orders of locked binary matrices with cubic polyhedral support.pdf](papers/h15-34953/v1.0/Orders%20of%20locked%20binary%20matrices%20with%20cubic%20polyhedral%20support.pdf)
+- [Locked binary matrices checks.zip](papers/h15-34953/v1.0/Locked%20binary%20matrices%20checks.zip)
+
+## Clockwise orders of tetromino fences enclosing nine squares
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25223563](https://doi.org/10.5281/zenodo.25223563)
+- [Clockwise orders of tetromino fences enclosing nine squares.pdf](papers/h15-35062/v1.0/Clockwise%20orders%20of%20tetromino%20fences%20enclosing%20nine%20squares.pdf)
+- [Tetromino fences.zip](papers/h15-35062/v1.0/Tetromino%20fences.zip)
+
+## The smallest square tiled by noncongruent integer rectangles of equal perimeter
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25223571](https://doi.org/10.5281/zenodo.25223571)
+- [The smallest square tiled by noncongruent integer rectangles of equal perimeter.pdf](papers/h15-35074/v1.0/The%20smallest%20square%20tiled%20by%20noncongruent%20integer%20rectangles%20of%20equal%20perimeter.pdf)
+- [Equal-perimeter square search data.zip](papers/h15-35074/v1.0/Equal-perimeter%20square%20search%20data.zip)
+
+## The exact leading constant for noisy selection at every rank
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25223577](https://doi.org/10.5281/zenodo.25223577)
+- [The exact leading constant for noisy selection at every rank.pdf](papers/h15-35341/v1.0/The%20exact%20leading%20constant%20for%20noisy%20selection%20at%20every%20rank.pdf)
+
+## Incomparable box tilings of cubes and the minimum volume in four dimensions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25223627](https://doi.org/10.5281/zenodo.25223627)
+- [Incomparable box tilings of cubes and the minimum volume in four dimensions.pdf](papers/h15-34771-c5/v1.0/Incomparable%20box%20tilings%20of%20cubes%20and%20the%20minimum%20volume%20in%20four%20dimensions.pdf)
+- [box-tilings.zip](papers/h15-34771-c5/v1.0/box-tilings.zip)
