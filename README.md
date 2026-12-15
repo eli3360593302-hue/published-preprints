@@ -58409,3 +58409,45 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25254657](https://doi.org/10.5281/zenodo.25254657)
 - [Shape dependence of planar reaction approximations - second-monopole monotonicity and unbounded relative capacity error.pdf](papers/n1512-40612/v1.0/Shape%20dependence%20of%20planar%20reaction%20approximations%20-%20second-monopole%20monotonicity%20and%20unbounded%20relative%20capacity%20error.pdf)
+
+## Better orientations on surfaces of fixed and variable genus
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257688](https://doi.org/10.5281/zenodo.25257688)
+- [Better orientations on surfaces of fixed and variable genus.pdf](papers/n1512-40355/v1.0/Better%20orientations%20on%20surfaces%20of%20fixed%20and%20variable%20genus.pdf)
+
+## Forced additive subsequences with unequal parameters in permutations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257694](https://doi.org/10.5281/zenodo.25257694)
+- [Forced additive subsequences with unequal parameters in permutations.pdf](papers/n1512-40348/v1.0/Forced%20additive%20subsequences%20with%20unequal%20parameters%20in%20permutations.pdf)
+
+## Distance ideals of directed cycles over the integers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257698](https://doi.org/10.5281/zenodo.25257698)
+- [Distance ideals of directed cycles over the integers.pdf](papers/n1512-40533/v1.0/Distance%20ideals%20of%20directed%20cycles%20over%20the%20integers.pdf)
+
+## From Gaussian fluctuations to lattice extremes in driven activated random walk
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257700](https://doi.org/10.5281/zenodo.25257700)
+- [From Gaussian fluctuations to lattice extremes in driven activated random walk.pdf](papers/n1512-40367/v1.0/From%20Gaussian%20fluctuations%20to%20lattice%20extremes%20in%20driven%20activated%20random%20walk.pdf)
+
+## Ballot estimates for shuffled numbers and their failure with Markov dependence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257706](https://doi.org/10.5281/zenodo.25257706)
+- [Ballot estimates for shuffled numbers and their failure with Markov dependence.pdf](papers/n1512-40656/v1.0/Ballot%20estimates%20for%20shuffled%20numbers%20and%20their%20failure%20with%20Markov%20dependence.pdf)
+
+## Local equilibrium and critical peaks in finite-population queues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257712](https://doi.org/10.5281/zenodo.25257712)
+- [Local equilibrium and critical peaks in finite-population queues.pdf](papers/n1512-40632/v1.0/Local%20equilibrium%20and%20critical%20peaks%20in%20finite-population%20queues.pdf)
