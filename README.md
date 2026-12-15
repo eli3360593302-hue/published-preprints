@@ -58609,3 +58609,66 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 - [Zenodo version DOI: 10.5281/zenodo.25258380](https://doi.org/10.5281/zenodo.25258380)
 - [Upper domination and irredundance under uniform edge subdivision.pdf](papers/n1512-40404/v1.0/Upper%20domination%20and%20irredundance%20under%20uniform%20edge%20subdivision.pdf)
 - [Uniform subdivision path tables.zip](papers/n1512-40404/v1.0/Uniform%20subdivision%20path%20tables.zip)
+
+## Abelian power avoidance and the limits of binary morphism tests
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258578](https://doi.org/10.5281/zenodo.25258578)
+- [Abelian power avoidance and the limits of binary morphism tests.pdf](papers/n1512-40351/v1.0/Abelian%20power%20avoidance%20and%20the%20limits%20of%20binary%20morphism%20tests.pdf)
+
+## Speed and roundness in the dilute Bernoulli frog model
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258581](https://doi.org/10.5281/zenodo.25258581)
+- [Speed and roundness in the dilute Bernoulli frog model.pdf](papers/n1512-40374/v1.0/Speed%20and%20roundness%20in%20the%20dilute%20Bernoulli%20frog%20model.pdf)
+
+## Oscillating competitors and pointwise delay-tail ratios
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258587](https://doi.org/10.5281/zenodo.25258587)
+- [Oscillating competitors and pointwise delay-tail ratios.pdf](papers/n1512-40431/v1.0/Oscillating%20competitors%20and%20pointwise%20delay-tail%20ratios.pdf)
+
+## Critical intensities for geometric walk soups in three dimensions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258593](https://doi.org/10.5281/zenodo.25258593)
+- [Critical intensities for geometric walk soups in three dimensions.pdf](papers/n1512-40435/v1.0/Critical%20intensities%20for%20geometric%20walk%20soups%20in%20three%20dimensions.pdf)
+
+## Waiting bounds for cancellable parallel setup in M/M/k queues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258595](https://doi.org/10.5281/zenodo.25258595)
+- [Waiting bounds for cancellable parallel setup in M-M-k queues.pdf](papers/n1512-40453/v1.0/Waiting%20bounds%20for%20cancellable%20parallel%20setup%20in%20M-M-k%20queues.pdf)
+
+## Age under processor sharing with and without cancellation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258598](https://doi.org/10.5281/zenodo.25258598)
+- [Age under processor sharing with and without cancellation.pdf](papers/n1512-40466/v1.0/Age%20under%20processor%20sharing%20with%20and%20without%20cancellation.pdf)
+
+## Finite coefficient and partition formulas for the GGPS polynomials
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258602](https://doi.org/10.5281/zenodo.25258602)
+- [Finite coefficient and partition formulas for the GGPS polynomials.pdf](papers/n1512-40477/v1.0/Finite%20coefficient%20and%20partition%20formulas%20for%20the%20GGPS%20polynomials.pdf)
+
+## A binomial basis for simultaneous avoidance of partial shuffles and 321
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258606](https://doi.org/10.5281/zenodo.25258606)
+- [A binomial basis for simultaneous avoidance of partial shuffles and 321.pdf](papers/n1512-40480/v1.0/A%20binomial%20basis%20for%20simultaneous%20avoidance%20of%20partial%20shuffles%20and%20321.pdf)
+
+## Graded heat zeros and Wronskians for higher-order sparse stationary equations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258608](https://doi.org/10.5281/zenodo.25258608)
+- [Graded heat zeros and Wronskians for higher-order sparse stationary equations.pdf](papers/n1512-40563/v1.0/Graded%20heat%20zeros%20and%20Wronskians%20for%20higher-order%20sparse%20stationary%20equations.pdf)
