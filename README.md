@@ -58970,3 +58970,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25259434](https://doi.org/10.5281/zenodo.25259434)
 - [Rare ruin in a finite pool with continuing background risk.pdf](papers/n1512-40644/v1.0/Rare%20ruin%20in%20a%20finite%20pool%20with%20continuing%20background%20risk.pdf)
+
+## How much preview is enough for heavy-traffic admission?
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259520](https://doi.org/10.5281/zenodo.25259520)
+- [How much preview is enough for heavy-traffic admission.pdf](papers/n1512-40488/v1.0/How%20much%20preview%20is%20enough%20for%20heavy-traffic%20admission.pdf)
