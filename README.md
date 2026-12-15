@@ -58914,3 +58914,59 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25259271](https://doi.org/10.5281/zenodo.25259271)
 - [Early coverage and spectral extremes on the planar torus.pdf](papers/n1512-40471/v1.0/Early%20coverage%20and%20spectral%20extremes%20on%20the%20planar%20torus.pdf)
+
+## Mean and strong-tail optimality conflict with two servers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259391](https://doi.org/10.5281/zenodo.25259391)
+- [Mean and strong-tail optimality conflict with two servers.pdf](papers/n1512-40481/v1.0/Mean%20and%20strong-tail%20optimality%20conflict%20with%20two%20servers.pdf)
+
+## Timing errors and missing service tokens in queue forecasts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259395](https://doi.org/10.5281/zenodo.25259395)
+- [Timing errors and missing service tokens in queue forecasts.pdf](papers/n1512-40490/v1.0/Timing%20errors%20and%20missing%20service%20tokens%20in%20queue%20forecasts.pdf)
+
+## Strong approximations for finite-population queues at two staffing scales
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259400](https://doi.org/10.5281/zenodo.25259400)
+- [Strong approximations for finite-population queues at two staffing scales.pdf](papers/n1512-40531/v1.0/Strong%20approximations%20for%20finite-population%20queues%20at%20two%20staffing%20scales.pdf)
+
+## Boundary dynamics beyond spherical noise: discrete and continuous linear attractors
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259406](https://doi.org/10.5281/zenodo.25259406)
+- [Boundary dynamics beyond spherical noise - discrete and continuous linear attractors.pdf](papers/n1512-40567/v1.0/Boundary%20dynamics%20beyond%20spherical%20noise%20-%20discrete%20and%20continuous%20linear%20attractors.pdf)
+
+## Low-frequency geometry and planar exterior reactions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259408](https://doi.org/10.5281/zenodo.25259408)
+- [Low-frequency geometry and planar exterior reactions.pdf](papers/n1512-40618/v1.0/Low-frequency%20geometry%20and%20planar%20exterior%20reactions.pdf)
+
+## Geometric limits of a boundary-averaged survival approximation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259423](https://doi.org/10.5281/zenodo.25259423)
+- [Geometric limits of a boundary-averaged survival approximation.pdf](papers/n1512-40621/v1.0/Geometric%20limits%20of%20a%20boundary-averaged%20survival%20approximation.pdf)
+
+## Transient bounds and repetition design for Markovian push-sum
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259428](https://doi.org/10.5281/zenodo.25259428)
+- [Transient bounds and repetition design for Markovian push-sum.pdf](papers/n1512-40624/v1.0/Transient%20bounds%20and%20repetition%20design%20for%20Markovian%20push-sum.pdf)
+
+## Rare ruin in a finite pool with continuing background risk
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25259434](https://doi.org/10.5281/zenodo.25259434)
+- [Rare ruin in a finite pool with continuing background risk.pdf](papers/n1512-40644/v1.0/Rare%20ruin%20in%20a%20finite%20pool%20with%20continuing%20background%20risk.pdf)
