@@ -57688,3 +57688,87 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25253397](https://doi.org/10.5281/zenodo.25253397)
 - [Random service order versus FCFS in redundancy queues with independent NBU copies.pdf](papers/n1512-40372/v1.0/Random%20service%20order%20versus%20FCFS%20in%20redundancy%20queues%20with%20independent%20NBU%20copies.pdf)
+
+## Visible wedges from a focus and a tangency in boundary dynamics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25251940](https://doi.org/10.5281/zenodo.25251940)
+- [Visible wedges from a focus and a tangency in boundary dynamics.pdf](papers/n1512-40575/v1.0/Visible%20wedges%20from%20a%20focus%20and%20a%20tangency%20in%20boundary%20dynamics.pdf)
+
+## Reconstructing joint boundary local times from Robin data
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25251973](https://doi.org/10.5281/zenodo.25251973)
+- [Reconstructing joint boundary local times from Robin data.pdf](papers/n1512-40576/v1.0/Reconstructing%20joint%20boundary%20local%20times%20from%20Robin%20data.pdf)
+
+## Charge, dipoles and mode mixing between small reactive patches
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25251996](https://doi.org/10.5281/zenodo.25251996)
+- [Charge, dipoles and mode mixing between small reactive patches.pdf](papers/n1512-40583/v1.0/Charge%2C%20dipoles%20and%20mode%20mixing%20between%20small%20reactive%20patches.pdf)
+
+## Resonant Steklov patches inside and outside a sphere
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252013](https://doi.org/10.5281/zenodo.25252013)
+- [Resonant Steklov patches inside and outside a sphere.pdf](papers/n1512-40595/v1.0/Resonant%20Steklov%20patches%20inside%20and%20outside%20a%20sphere.pdf)
+
+## Persistence and mixing for stochastic delay feedback
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252025](https://doi.org/10.5281/zenodo.25252025)
+- [Persistence and mixing for stochastic delay feedback.pdf](papers/n1512-40596/v1.0/Persistence%20and%20mixing%20for%20stochastic%20delay%20feedback.pdf)
+
+## Higher modes and degeneracy on simply connected patches
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252046](https://doi.org/10.5281/zenodo.25252046)
+- [Higher modes and degeneracy on simply connected patches.pdf](papers/n1512-40602/v1.0/Higher%20modes%20and%20degeneracy%20on%20simply%20connected%20patches.pdf)
+
+## Thin planar targets and the limits of a perimeter description
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252073](https://doi.org/10.5281/zenodo.25252073)
+- [Thin planar targets and the limits of a perimeter description.pdf](papers/n1512-40603/v1.0/Thin%20planar%20targets%20and%20the%20limits%20of%20a%20perimeter%20description.pdf)
+
+## Stationarity and mixing in stochastic Wright equations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252075](https://doi.org/10.5281/zenodo.25252075)
+- [Stationarity and mixing in stochastic Wright equations.pdf](papers/n1512-40607/v1.0/Stationarity%20and%20mixing%20in%20stochastic%20Wright%20equations.pdf)
+
+## Exceptional rates in packet-drop ratio consensus
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252112](https://doi.org/10.5281/zenodo.25252112)
+- [Exceptional rates in packet-drop ratio consensus.pdf](papers/n1512-40619/v1.0/Exceptional%20rates%20in%20packet-drop%20ratio%20consensus.pdf)
+
+## Long excursions and free maxima under parabolic drift
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252128](https://doi.org/10.5281/zenodo.25252128)
+- [Long excursions and free maxima under parabolic drift.pdf](papers/n1512-40636/v1.0/Long%20excursions%20and%20free%20maxima%20under%20parabolic%20drift.pdf)
+
+## Compensation and truncation in thinned Lévy limits
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252146](https://doi.org/10.5281/zenodo.25252146)
+- [Compensation and truncation in thinned Lévy limits.pdf](papers/n1512-40637/v1.0/Compensation%20and%20truncation%20in%20thinned%20L%C3%A9vy%20limits.pdf)
+
+## Large jobs, long first busy periods and finite-pool workload tails
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25252157](https://doi.org/10.5281/zenodo.25252157)
+- [Large jobs, long first busy periods and finite-pool workload tails.pdf](papers/n1512-40639/v1.0/Large%20jobs%2C%20long%20first%20busy%20periods%20and%20finite-pool%20workload%20tails.pdf)
