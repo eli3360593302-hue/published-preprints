@@ -57639,3 +57639,45 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25250820](https://doi.org/10.5281/zenodo.25250820)
 - [Sharpness for transitive frog kernels and geometric lifetimes.pdf](papers/n1512-40379/v1.0/Sharpness%20for%20transitive%20frog%20kernels%20and%20geometric%20lifetimes.pdf)
+
+## Contact bounds for random-length worms in dimensions three and four
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25251295](https://doi.org/10.5281/zenodo.25251295)
+- [Contact bounds for random-length worms in dimensions three and four.pdf](papers/n1512-40425/v1.0/Contact%20bounds%20for%20random-length%20worms%20in%20dimensions%20three%20and%20four.pdf)
+
+## Tail competitiveness across light and regularly varying service laws
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25251311](https://doi.org/10.5281/zenodo.25251311)
+- [Tail competitiveness across light and regularly varying service laws.pdf](papers/n1512-40440/v1.0/Tail%20competitiveness%20across%20light%20and%20regularly%20varying%20service%20laws.pdf)
+
+## A second-moment criterion for high-dimensional worm percolation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25251321](https://doi.org/10.5281/zenodo.25251321)
+- [A second-moment criterion for high-dimensional worm percolation.pdf](papers/n1512-40448/v1.0/A%20second-moment%20criterion%20for%20high-dimensional%20worm%20percolation.pdf)
+
+## Waiting and power with deterministic setup timers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25251348](https://doi.org/10.5281/zenodo.25251348)
+- [Waiting and power with deterministic setup timers.pdf](papers/n1512-40450/v1.0/Waiting%20and%20power%20with%20deterministic%20setup%20timers.pdf)
+
+## Version age on a ring and under switching
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25251368](https://doi.org/10.5281/zenodo.25251368)
+- [Version age on a ring and under switching.pdf](papers/n1512-40474/v1.0/Version%20age%20on%20a%20ring%20and%20under%20switching.pdf)
+
+## When a Gaussian limit of arrival bridges is Markov
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25251402](https://doi.org/10.5281/zenodo.25251402)
+- [When a Gaussian limit of arrival bridges is Markov.pdf](papers/n1512-40530/v1.0/When%20a%20Gaussian%20limit%20of%20arrival%20bridges%20is%20Markov.pdf)
