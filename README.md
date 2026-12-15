@@ -57681,3 +57681,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25251402](https://doi.org/10.5281/zenodo.25251402)
 - [When a Gaussian limit of arrival bridges is Markov.pdf](papers/n1512-40530/v1.0/When%20a%20Gaussian%20limit%20of%20arrival%20bridges%20is%20Markov.pdf)
+
+## Random service order versus FCFS in redundancy queues with independent NBU copies
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25253397](https://doi.org/10.5281/zenodo.25253397)
+- [Random service order versus FCFS in redundancy queues with independent NBU copies.pdf](papers/n1512-40372/v1.0/Random%20service%20order%20versus%20FCFS%20in%20redundancy%20queues%20with%20independent%20NBU%20copies.pdf)
