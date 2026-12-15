@@ -58136,3 +58136,108 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25253361](https://doi.org/10.5281/zenodo.25253361)
 - [Continuity of Brownian percolation at zero radius.pdf](papers/n1512-40451/v1.0/Continuity%20of%20Brownian%20percolation%20at%20zero%20radius.pdf)
+
+## Critical windows and interior transitions in breadth-first exploration
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254238](https://doi.org/10.5281/zenodo.25254238)
+- [Critical windows and interior transitions in breadth-first exploration.pdf](papers/n1512-40647/v1.0/Critical%20windows%20and%20interior%20transitions%20in%20breadth-first%20exploration.pdf)
+
+## A GI/G/1 busy tree conditioned on its exact population: Queue excursion and tree width
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254240](https://doi.org/10.5281/zenodo.25254240)
+- [A GI-G-1 busy tree conditioned on its exact population- Queue excursion and tree width.pdf](papers/n1512-40650/v1.0/A%20GI-G-1%20busy%20tree%20conditioned%20on%20its%20exact%20population-%20Queue%20excursion%20and%20tree%20width.pdf)
+
+## Joint visit fields for conditioned plane trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254255](https://doi.org/10.5281/zenodo.25254255)
+- [Joint visit fields for conditioned plane trees.pdf](papers/n1512-40654/v1.0/Joint%20visit%20fields%20for%20conditioned%20plane%20trees.pdf)
+
+## Continuum gluings and distance laws at fixed surplus
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257334](https://doi.org/10.5281/zenodo.25257334)
+- [Continuum gluings and distance laws at fixed surplus.pdf](papers/n1512-40660/v1.0/Continuum%20gluings%20and%20distance%20laws%20at%20fixed%20surplus.pdf)
+
+## Gaps and valleys in graphical Stirling sequences of planar graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254306](https://doi.org/10.5281/zenodo.25254306)
+- [Gaps and valleys in graphical Stirling sequences of planar graphs.pdf](papers/n1512-40347/v1.0/Gaps%20and%20valleys%20in%20graphical%20Stirling%20sequences%20of%20planar%20graphs.pdf)
+
+## The degree of an odd-order product over sign choices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254339](https://doi.org/10.5281/zenodo.25254339)
+- [The degree of an odd-order product over sign choices.pdf](papers/n1512-40360/v1.0/The%20degree%20of%20an%20odd-order%20product%20over%20sign%20choices.pdf)
+
+## A telescoping representation for iterated harmonic constants
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254378](https://doi.org/10.5281/zenodo.25254378)
+- [A telescoping representation for iterated harmonic constants.pdf](papers/n1512-40361/v1.0/A%20telescoping%20representation%20for%20iterated%20harmonic%20constants.pdf)
+
+## Confinement defeats linear growth in a Brownian frog process
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254404](https://doi.org/10.5281/zenodo.25254404)
+- [Confinement defeats linear growth in a Brownian frog process.pdf](papers/n1512-40377/v1.0/Confinement%20defeats%20linear%20growth%20in%20a%20Brownian%20frog%20process.pdf)
+
+## A cycle of overflow transfers that improves every provider
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254414](https://doi.org/10.5281/zenodo.25254414)
+- [A cycle of overflow transfers that improves every provider.pdf](papers/n1512-40384/v1.0/A%20cycle%20of%20overflow%20transfers%20that%20improves%20every%20provider.pdf)
+
+## A distance bound and a finite-lifetime obstruction for long jumps in the critical heavy-tailed frog model
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254417](https://doi.org/10.5281/zenodo.25254417)
+- [A distance bound and a finite-lifetime obstruction for long jumps in the critical heavy-tailed frog model.pdf](papers/n1512-40385/v1.0/A%20distance%20bound%20and%20a%20finite-lifetime%20obstruction%20for%20long%20jumps%20in%20the%20critical%20heavy-tailed%20frog%20model.pdf)
+
+## Uniqueness and off-critical continuity for mutual-neighbour percolation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254427](https://doi.org/10.5281/zenodo.25254427)
+- [Uniqueness and off-critical continuity for mutual-neighbour percolation.pdf](papers/n1512-40388/v1.0/Uniqueness%20and%20off-critical%20continuity%20for%20mutual-neighbour%20percolation.pdf)
+
+## Directed uniqueness for planar sticks and corners
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254445](https://doi.org/10.5281/zenodo.25254445)
+- [Directed uniqueness for planar sticks and corners.pdf](papers/n1512-40393/v1.0/Directed%20uniqueness%20for%20planar%20sticks%20and%20corners.pdf)
+
+## A pathwise comparison of pooled service and least-caseload assignment
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254473](https://doi.org/10.5281/zenodo.25254473)
+- [A pathwise comparison of pooled service and least-caseload assignment.pdf](papers/n1512-40394/v1.0/A%20pathwise%20comparison%20of%20pooled%20service%20and%20least-caseload%20assignment.pdf)
+
+## Stationary sojourn laws under small-frequent-job scaling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254499](https://doi.org/10.5281/zenodo.25254499)
+- [Stationary sojourn laws under small-frequent-job scaling.pdf](papers/n1512-40395/v1.0/Stationary%20sojourn%20laws%20under%20small-frequent-job%20scaling.pdf)
+
+## Cluster frequencies and the role of insertion tolerance
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257344](https://doi.org/10.5281/zenodo.25257344)
+- [Cluster frequencies and the role of insertion tolerance.pdf](papers/n1512-40396/v1.0/Cluster%20frequencies%20and%20the%20role%20of%20insertion%20tolerance.pdf)
