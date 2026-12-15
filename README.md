@@ -57445,3 +57445,18 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25226246](https://doi.org/10.5281/zenodo.25226246)
 - [The high-dimensional reset transition for a power potential.pdf](papers/late-39283/v1.0/The%20high-dimensional%20reset%20transition%20for%20a%20power%20potential.pdf)
+
+## The dominant exit wall for spectrally negative stable motion under resetting
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25226605](https://doi.org/10.5281/zenodo.25226605)
+- [The dominant exit wall for spectrally negative stable motion under resetting.pdf](papers/legacy-27607/v1.0/The%20dominant%20exit%20wall%20for%20spectrally%20negative%20stable%20motion%20under%20resetting.pdf)
+
+## Consecutive Dirichlet eigenvalue ratios in dimensions 3 through 9
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25226607](https://doi.org/10.5281/zenodo.25226607)
+- [Consecutive Dirichlet eigenvalue ratios in dimensions 3 through 9.pdf](papers/hist-dirichlet/v1.0/Consecutive%20Dirichlet%20eigenvalue%20ratios%20in%20dimensions%203%20through%209.pdf)
+- [Radial certificates in dimensions 3 to 9.zip](papers/hist-dirichlet/v1.0/Radial%20certificates%20in%20dimensions%203%20to%209.zip)
