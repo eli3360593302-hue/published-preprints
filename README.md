@@ -58672,3 +58672,94 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25258608](https://doi.org/10.5281/zenodo.25258608)
 - [Graded heat zeros and Wronskians for higher-order sparse stationary equations.pdf](papers/n1512-40563/v1.0/Graded%20heat%20zeros%20and%20Wronskians%20for%20higher-order%20sparse%20stationary%20equations.pdf)
+
+## Forecast revisions, conditional prices and irreversible queue decisions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258839](https://doi.org/10.5281/zenodo.25258839)
+- [Forecast revisions, conditional prices and irreversible queue decisions.pdf](papers/n1512-40499/v1.0/Forecast%20revisions%2C%20conditional%20prices%20and%20irreversible%20queue%20decisions.pdf)
+
+## Dynamic priorities, delay prices and waiting variances
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258841](https://doi.org/10.5281/zenodo.25258841)
+- [Dynamic priorities, delay prices and waiting variances.pdf](papers/n1512-40510/v1.0/Dynamic%20priorities%2C%20delay%20prices%20and%20waiting%20variances.pdf)
+
+## Small margins and short lifetimes of planar Wiener holes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258844](https://doi.org/10.5281/zenodo.25258844)
+- [Small margins and short lifetimes of planar Wiener holes.pdf](papers/n1512-40515/v1.0/Small%20margins%20and%20short%20lifetimes%20of%20planar%20Wiener%20holes.pdf)
+
+## Constants and fluctuations for holes of a planar Brownian path
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258846](https://doi.org/10.5281/zenodo.25258846)
+- [Constants and fluctuations for holes of a planar Brownian path.pdf](papers/n1512-40521/v1.0/Constants%20and%20fluctuations%20for%20holes%20of%20a%20planar%20Brownian%20path.pdf)
+
+## Fluid and diffusion limits across a queue’s emptying time
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258849](https://doi.org/10.5281/zenodo.25258849)
+- [Fluid and diffusion limits across a queue’s emptying time.pdf](papers/n1512-40527/v1.0/Fluid%20and%20diffusion%20limits%20across%20a%20queue%E2%80%99s%20emptying%20time.pdf)
+
+## Fluctuation limits for time-varying many-server loss queues with zero or proportional buffers
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258851](https://doi.org/10.5281/zenodo.25258851)
+- [Fluctuation limits for time-varying many-server loss queues with zero or proportional buffers.pdf](papers/n1512-40534/v1.0/Fluctuation%20limits%20for%20time-varying%20many-server%20loss%20queues%20with%20zero%20or%20proportional%20buffers.pdf)
+
+## Diagonal ratios in Delannoy recurrences with factorial and self-power boundaries
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258854](https://doi.org/10.5281/zenodo.25258854)
+- [Diagonal ratios in Delannoy recurrences with factorial and self-power boundaries.pdf](papers/n1512-40539/v1.0/Diagonal%20ratios%20in%20Delannoy%20recurrences%20with%20factorial%20and%20self-power%20boundaries.pdf)
+
+## Which planar radii force infinitely many distance-sphere components?
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258856](https://doi.org/10.5281/zenodo.25258856)
+- [Which planar radii force infinitely many distance-sphere components.pdf](papers/n1512-40554/v1.0/Which%20planar%20radii%20force%20infinitely%20many%20distance-sphere%20components.pdf)
+
+## Centre tests for eight planar boundary singularities
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258861](https://doi.org/10.5281/zenodo.25258861)
+- [Centre tests for eight planar boundary singularities.pdf](papers/n1512-40557/v1.0/Centre%20tests%20for%20eight%20planar%20boundary%20singularities.pdf)
+
+## Uniform reaction-rate asymptotics for a small planar target
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258867](https://doi.org/10.5281/zenodo.25258867)
+- [Uniform reaction-rate asymptotics for a small planar target.pdf](papers/n1512-40591/v1.0/Uniform%20reaction-rate%20asymptotics%20for%20a%20small%20planar%20target.pdf)
+
+## Invariant laws and stationary cycles in variance-reduced Langevin algorithms
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258872](https://doi.org/10.5281/zenodo.25258872)
+- [Invariant laws and stationary cycles in variance-reduced Langevin algorithms.pdf](papers/n1512-40617/v1.0/Invariant%20laws%20and%20stationary%20cycles%20in%20variance-reduced%20Langevin%20algorithms.pdf)
+
+## Extinction phases and clock allocation in binary interval consensus
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258876](https://doi.org/10.5281/zenodo.25258876)
+- [Extinction phases and clock allocation in binary interval consensus.pdf](papers/n1512-40642/v1.0/Extinction%20phases%20and%20clock%20allocation%20in%20binary%20interval%20consensus.pdf)
+
+## Running maxima when major claims arrive in endogenous batches
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25258883](https://doi.org/10.5281/zenodo.25258883)
+- [Running maxima when major claims arrive in endogenous batches.pdf](papers/n1512-40643/v1.0/Running%20maxima%20when%20major%20claims%20arrive%20in%20endogenous%20batches.pdf)
