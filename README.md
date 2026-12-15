@@ -57772,3 +57772,59 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25252157](https://doi.org/10.5281/zenodo.25252157)
 - [Large jobs, long first busy periods and finite-pool workload tails.pdf](papers/n1512-40639/v1.0/Large%20jobs%2C%20long%20first%20busy%20periods%20and%20finite-pool%20workload%20tails.pdf)
+
+## Upper deviations of planar Wiener sausage area
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254064](https://doi.org/10.5281/zenodo.25254064)
+- [Upper deviations of planar Wiener sausage area.pdf](papers/n1512-40462/v1.0/Upper%20deviations%20of%20planar%20Wiener%20sausage%20area.pdf)
+
+## Sharp additive age gaps under prescribed utilisation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254081](https://doi.org/10.5281/zenodo.25254081)
+- [Sharp additive age gaps under prescribed utilisation.pdf](papers/n1512-40470/v1.0/Sharp%20additive%20age%20gaps%20under%20prescribed%20utilisation.pdf)
+
+## Discarding obsolete packets can increase average age
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254116](https://doi.org/10.5281/zenodo.25254116)
+- [Discarding obsolete packets can increase average age.pdf](papers/n1512-40475/v1.0/Discarding%20obsolete%20packets%20can%20increase%20average%20age.pdf)
+
+## Capacity tails of vacant clusters at high interlacement levels
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254153](https://doi.org/10.5281/zenodo.25254153)
+- [Capacity tails of vacant clusters at high interlacement levels.pdf](papers/n1512-40482/v1.0/Capacity%20tails%20of%20vacant%20clusters%20at%20high%20interlacement%20levels.pdf)
+
+## Counting ideals in C-vines
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254156](https://doi.org/10.5281/zenodo.25254156)
+- [Counting ideals in C-vines.pdf](papers/n1512-40497/v1.0/Counting%20ideals%20in%20C-vines.pdf)
+
+## Renewal deletions as spare capacity vanishes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254164](https://doi.org/10.5281/zenodo.25254164)
+- [Renewal deletions as spare capacity vanishes.pdf](papers/n1512-40503/v1.0/Renewal%20deletions%20as%20spare%20capacity%20vanishes.pdf)
+
+## A hypergeometric product formula beyond the polynomial range
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254174](https://doi.org/10.5281/zenodo.25254174)
+- [A hypergeometric product formula beyond the polynomial range.pdf](papers/n1512-40513/v1.0/A%20hypergeometric%20product%20formula%20beyond%20the%20polynomial%20range.pdf)
+
+## Logarithmic parallel volume with oscillating normalized surface area
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254209](https://doi.org/10.5281/zenodo.25254209)
+- [Logarithmic parallel volume with oscillating normalized surface area.pdf](papers/n1512-40546/v1.0/Logarithmic%20parallel%20volume%20with%20oscillating%20normalized%20surface%20area.pdf)
