@@ -58332,3 +58332,80 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25253881](https://doi.org/10.5281/zenodo.25253881)
 - [Minimal variable capacity for pointwise workload constraints.pdf](papers/n1512-40641/v1.0/Minimal%20variable%20capacity%20for%20pointwise%20workload%20constraints.pdf)
+
+## Recognising algebraic attractors under spherical noise
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257248](https://doi.org/10.5281/zenodo.25257248)
+- [Recognising algebraic attractors under spherical noise.pdf](papers/n1512-40564/v1.0/Recognising%20algebraic%20attractors%20under%20spherical%20noise.pdf)
+
+## Joint boundary local times as separated targets meet
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254568](https://doi.org/10.5281/zenodo.25254568)
+- [Joint boundary local times as separated targets meet.pdf](papers/n1512-40578/v1.0/Joint%20boundary%20local%20times%20as%20separated%20targets%20meet.pdf)
+
+## Energy normalisation and spectral truncation for two boundary targets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254572](https://doi.org/10.5281/zenodo.25254572)
+- [Energy normalisation and spectral truncation for two boundary targets.pdf](papers/n1512-40579/v1.0/Energy%20normalisation%20and%20spectral%20truncation%20for%20two%20boundary%20targets.pdf)
+
+## Shared and separate encounter budgets for small spherical targets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254580](https://doi.org/10.5281/zenodo.25254580)
+- [Shared and separate encounter budgets for small spherical targets.pdf](papers/n1512-40586/v1.0/Shared%20and%20separate%20encounter%20budgets%20for%20small%20spherical%20targets.pdf)
+
+## Forward inclusion can fail to preserve the outward normal bundle under bounded controls
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254590](https://doi.org/10.5281/zenodo.25254590)
+- [Forward inclusion can fail to preserve the outward normal bundle under bounded controls.pdf](papers/n1512-40582/v1.0/Forward%20inclusion%20can%20fail%20to%20preserve%20the%20outward%20normal%20bundle%20under%20bounded%20controls.pdf)
+
+## A drift without terminal rational locking in the dissipative standard map
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257252](https://doi.org/10.5281/zenodo.25257252)
+- [A drift without terminal rational locking in the dissipative standard map.pdf](papers/n1512-40587/v1.0/A%20drift%20without%20terminal%20rational%20locking%20in%20the%20dissipative%20standard%20map.pdf)
+
+## Splitting between small exterior targets with a shared encounter budget
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257257](https://doi.org/10.5281/zenodo.25257257)
+- [Splitting between small exterior targets with a shared encounter budget.pdf](papers/n1512-40588/v1.0/Splitting%20between%20small%20exterior%20targets%20with%20a%20shared%20encounter%20budget.pdf)
+
+## When Robin capacity can be replaced by area data
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257263](https://doi.org/10.5281/zenodo.25257263)
+- [When Robin capacity can be replaced by area data.pdf](papers/n1512-40613/v1.0/When%20Robin%20capacity%20can%20be%20replaced%20by%20area%20data.pdf)
+
+## The onset of local time in a spherical shell
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254608](https://doi.org/10.5281/zenodo.25254608)
+- [The onset of local time in a spherical shell.pdf](papers/n1512-40590/v1.0/The%20onset%20of%20local%20time%20in%20a%20spherical%20shell.pdf)
+
+## A drift threshold for terminal drawups of a regulated Lévy integral
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254648](https://doi.org/10.5281/zenodo.25254648)
+- [A drift threshold for terminal drawups of a regulated Lévy integral.pdf](papers/n1512-40594/v1.0/A%20drift%20threshold%20for%20terminal%20drawups%20of%20a%20regulated%20L%C3%A9vy%20integral.pdf)
+
+## Shape dependence of planar reaction approximations: second-monopole monotonicity and unbounded relative capacity error
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25254657](https://doi.org/10.5281/zenodo.25254657)
+- [Shape dependence of planar reaction approximations - second-monopole monotonicity and unbounded relative capacity error.pdf](papers/n1512-40612/v1.0/Shape%20dependence%20of%20planar%20reaction%20approximations%20-%20second-monopole%20monotonicity%20and%20unbounded%20relative%20capacity%20error.pdf)
