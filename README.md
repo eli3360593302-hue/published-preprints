@@ -57828,3 +57828,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25254209](https://doi.org/10.5281/zenodo.25254209)
 - [Logarithmic parallel volume with oscillating normalized surface area.pdf](papers/n1512-40546/v1.0/Logarithmic%20parallel%20volume%20with%20oscillating%20normalized%20surface%20area.pdf)
+
+## Cache retention and recomputation between external calls: approximation bounds for weighted completion time
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25256945](https://doi.org/10.5281/zenodo.25256945)
+- [Cache retention and recomputation between external calls - approximation bounds for weighted completion time.pdf](papers/n1512-40526/v1.0/Cache%20retention%20and%20recomputation%20between%20external%20calls%20-%20approximation%20bounds%20for%20weighted%20completion%20time.pdf)
