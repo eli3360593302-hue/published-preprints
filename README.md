@@ -57460,3 +57460,17 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 - [Zenodo version DOI: 10.5281/zenodo.25226607](https://doi.org/10.5281/zenodo.25226607)
 - [Consecutive Dirichlet eigenvalue ratios in dimensions 3 through 9.pdf](papers/hist-dirichlet/v1.0/Consecutive%20Dirichlet%20eigenvalue%20ratios%20in%20dimensions%203%20through%209.pdf)
 - [Radial certificates in dimensions 3 to 9.zip](papers/hist-dirichlet/v1.0/Radial%20certificates%20in%20dimensions%203%20to%209.zip)
+
+## Exact dom-forcing numbers of pendant universal joins
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25226548](https://doi.org/10.5281/zenodo.25226548)
+- [Exact dom-forcing numbers of pendant universal joins.pdf](papers/n1208-p3-pendant-join-dom-forcing/v1.1/Exact%20dom-forcing%20numbers%20of%20pendant%20universal%20joins.pdf)
+
+## Exact Apostol criteria on the coordinate-positive quantum torus
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25226586](https://doi.org/10.5281/zenodo.25226586)
+- [Exact Apostol criteria on the coordinate-positive quantum torus.pdf](papers/n1207-r-33288-quantum-torus-apostol-criteria/v1.1/Exact%20Apostol%20criteria%20on%20the%20coordinate-positive%20quantum%20torus.pdf)
