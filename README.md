@@ -57573,3 +57573,18 @@ He, Zixuan. Version 1.1, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25227568](https://doi.org/10.5281/zenodo.25227568)
 - [Height laws for block binary search trees.pdf](papers/height-laws-for-block-binary-search-trees-70310fc3/v1.1/Height%20laws%20for%20block%20binary%20search%20trees.pdf)
+
+## Fixed delays and two decay rates in mixed-order Caputo diffusion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25228495](https://doi.org/10.5281/zenodo.25228495)
+- [Fixed delays and two decay rates in mixed-order Caputo diffusion.pdf](papers/legacy-28005/v1.0/Fixed%20delays%20and%20two%20decay%20rates%20in%20mixed-order%20Caputo%20diffusion.pdf)
+
+## Single-peak spine geodesics for non-increasing Dyck paths
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25227954](https://doi.org/10.5281/zenodo.25227954)
+- [Single-peak spine geodesics for non-increasing Dyck paths.pdf](papers/p01-c-046/v1.0/Single-peak%20spine%20geodesics%20for%20non-increasing%20Dyck%20paths.pdf)
+- [Spine distance solver.zip](papers/p01-c-046/v1.0/Spine%20distance%20solver.zip)
