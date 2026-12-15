@@ -57835,3 +57835,45 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25256945](https://doi.org/10.5281/zenodo.25256945)
 - [Cache retention and recomputation between external calls - approximation bounds for weighted completion time.pdf](papers/n1512-40526/v1.0/Cache%20retention%20and%20recomputation%20between%20external%20calls%20-%20approximation%20bounds%20for%20weighted%20completion%20time.pdf)
+
+## Reciprocal ratios of independent Mittag-Leffler clocks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257269](https://doi.org/10.5281/zenodo.25257269)
+- [Reciprocal ratios of independent Mittag-Leffler clocks.pdf](papers/n1512-40409/v1.0/Reciprocal%20ratios%20of%20independent%20Mittag-Leffler%20clocks.pdf)
+
+## Service support determines transience in bipartite pass-and-swap queues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257272](https://doi.org/10.5281/zenodo.25257272)
+- [Service support determines transience in bipartite pass-and-swap queues.pdf](papers/n1512-40413/v1.0/Service%20support%20determines%20transience%20in%20bipartite%20pass-and-swap%20queues.pdf)
+
+## Sojourn cumulants per unit of work and foreground-background service
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257274](https://doi.org/10.5281/zenodo.25257274)
+- [Sojourn cumulants per unit of work and foreground-background service.pdf](papers/n1512-40399/v1.0/Sojourn%20cumulants%20per%20unit%20of%20work%20and%20foreground-background%20service.pdf)
+
+## Two critical parameters for finite-lifetime frogs on transitive graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257277](https://doi.org/10.5281/zenodo.25257277)
+- [Two critical parameters for finite-lifetime frogs on transitive graphs.pdf](papers/n1512-40414/v1.0/Two%20critical%20parameters%20for%20finite-lifetime%20frogs%20on%20transitive%20graphs.pdf)
+
+## Mean and concentration of torsion outside Brownian paths
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257279](https://doi.org/10.5281/zenodo.25257279)
+- [Mean and concentration of torsion outside Brownian paths.pdf](papers/n1512-40465/v1.0/Mean%20and%20concentration%20of%20torsion%20outside%20Brownian%20paths.pdf)
+
+## Rare small holes and the spectrum of the Brownian complement
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25257285](https://doi.org/10.5281/zenodo.25257285)
+- [Rare small holes and the spectrum of the Brownian complement.pdf](papers/n1512-40476/v1.0/Rare%20small%20holes%20and%20the%20spectrum%20of%20the%20Brownian%20complement.pdf)
