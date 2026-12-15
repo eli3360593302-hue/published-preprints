@@ -57595,3 +57595,17 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-15. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25227404](https://doi.org/10.5281/zenodo.25227404)
 - [Occupation parity for the Jacobi theta walk on an odd cycle.pdf](papers/hist-parity/v1.0/Occupation%20parity%20for%20the%20Jacobi%20theta%20walk%20on%20an%20odd%20cycle.pdf)
+
+## The complementary-channel map-entropy frontier in every dimension
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25227439](https://doi.org/10.5281/zenodo.25227439)
+- [The complementary-channel map-entropy frontier in every dimension.pdf](papers/s6-b2-complementary-entropy-frontier/v1.1/The%20complementary-channel%20map-entropy%20frontier%20in%20every%20dimension.pdf)
+
+## Unconditional volume convergence to a cylinder in magnetic Dirichlet shape optimization
+
+He, Zixuan. Version 1.1, published on Zenodo on 2026-12-15. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25229007](https://doi.org/10.5281/zenodo.25229007)
+- [Unconditional volume convergence to a cylinder in magnetic Dirichlet shape optimization.pdf](papers/n1208p1-b05-q35163-dirichlet-cylinder-volume/v1.1/Unconditional%20volume%20convergence%20to%20a%20cylinder%20in%20magnetic%20Dirichlet%20shape%20optimization.pdf)
