@@ -58977,3 +58977,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25259520](https://doi.org/10.5281/zenodo.25259520)
 - [How much preview is enough for heavy-traffic admission.pdf](papers/n1512-40488/v1.0/How%20much%20preview%20is%20enough%20for%20heavy-traffic%20admission.pdf)
+
+## Low-entropy Gaussian mixtures and stability of the logarithmic Sobolev inequality
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25306607](https://doi.org/10.5281/zenodo.25306607)
+- [Low-entropy Gaussian mixtures and stability of the logarithmic Sobolev inequality.pdf](papers/els-gaussian-mixtures/v1.0/Low-entropy%20Gaussian%20mixtures%20and%20stability%20of%20the%20logarithmic%20Sobolev%20inequality.pdf)
