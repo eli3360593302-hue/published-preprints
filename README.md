@@ -59611,3 +59611,10 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25363217](https://doi.org/10.5281/zenodo.25363217)
 - [Work-state prices, deferral and exit in clarification decisions.pdf](papers/a0217-40976/v1.0/Work-state%20prices%2C%20deferral%20and%20exit%20in%20clarification%20decisions.pdf)
+
+## A six-vertex translation law and a bounded formula for degree-monotone path saturation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363223](https://doi.org/10.5281/zenodo.25363223)
+- [A six-vertex translation law and a bounded formula for degree-monotone path saturation.pdf](papers/a0217-36879/v1.0/A%20six-vertex%20translation%20law%20and%20a%20bounded%20formula%20for%20degree-monotone%20path%20saturation.pdf)
