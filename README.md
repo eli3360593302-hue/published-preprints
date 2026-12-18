@@ -58984,3 +58984,630 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-16. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25306607](https://doi.org/10.5281/zenodo.25306607)
 - [Low-entropy Gaussian mixtures and stability of the logarithmic Sobolev inequality.pdf](papers/els-gaussian-mixtures/v1.0/Low-entropy%20Gaussian%20mixtures%20and%20stability%20of%20the%20logarithmic%20Sobolev%20inequality.pdf)
+
+## Exact Shapley interactions by split regression and the limits of reweighting
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25362942](https://doi.org/10.5281/zenodo.25362942)
+- [Exact Shapley interactions by split regression and the limits of reweighting.pdf](papers/a0217-40917/v1.0/Exact%20Shapley%20interactions%20by%20split%20regression%20and%20the%20limits%20of%20reweighting.pdf)
+
+## Exact Brownian minimax detection under Pollak’s criterion and the limits of fixed boundaries
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25362945](https://doi.org/10.5281/zenodo.25362945)
+- [Exact Brownian minimax detection under Pollak’s criterion and the limits of fixed boundaries.pdf](papers/a0217-40788/v1.0/Exact%20Brownian%20minimax%20detection%20under%20Pollak%E2%80%99s%20criterion%20and%20the%20limits%20of%20fixed%20boundaries.pdf)
+
+## Exponential generalisation bounds for adaptive subsampling of arbitrary arity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25362948](https://doi.org/10.5281/zenodo.25362948)
+- [Exponential generalisation bounds for adaptive subsampling of arbitrary arity.pdf](papers/a0217-40931/v1.0/Exponential%20generalisation%20bounds%20for%20adaptive%20subsampling%20of%20arbitrary%20arity.pdf)
+
+## Prior support and deterministic stopping bounds for Bernoulli interval estimation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25362951](https://doi.org/10.5281/zenodo.25362951)
+- [Prior support and deterministic stopping bounds for Bernoulli interval estimation.pdf](papers/a0217-40762/v1.0/Prior%20support%20and%20deterministic%20stopping%20bounds%20for%20Bernoulli%20interval%20estimation.pdf)
+
+## Empty fibres and mutual visibility in strong prisms
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25362954](https://doi.org/10.5281/zenodo.25362954)
+- [Empty fibres and mutual visibility in strong prisms.pdf](papers/a0217-40785/v1.0/Empty%20fibres%20and%20mutual%20visibility%20in%20strong%20prisms.pdf)
+
+## Counting total mutual-visibility sets at the domination bound in a graph and its complement
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25362958](https://doi.org/10.5281/zenodo.25362958)
+- [Counting total mutual-visibility sets at the domination bound in a graph and its complement.pdf](papers/a0217-40784/v1.0/Counting%20total%20mutual-visibility%20sets%20at%20the%20domination%20bound%20in%20a%20graph%20and%20its%20complement.pdf)
+
+## A rank test and saturating graphs for holographic entropy facets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25362962](https://doi.org/10.5281/zenodo.25362962)
+- [A rank test and saturating graphs for holographic entropy facets.pdf](papers/a0217-40942/v1.0/A%20rank%20test%20and%20saturating%20graphs%20for%20holographic%20entropy%20facets.pdf)
+
+## One signed optimisation call per round for real-valued online prediction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25362964](https://doi.org/10.5281/zenodo.25362964)
+- [One signed optimisation call per round for real-valued online prediction.pdf](papers/a0217-40971/v1.0/One%20signed%20optimisation%20call%20per%20round%20for%20real-valued%20online%20prediction.pdf)
+
+## A directed covering entropy for renewal prediction at every horizon
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25362967](https://doi.org/10.5281/zenodo.25362967)
+- [A directed covering entropy for renewal prediction at every horizon.pdf](papers/a0217-40981/v1.0/A%20directed%20covering%20entropy%20for%20renewal%20prediction%20at%20every%20horizon.pdf)
+
+## The Euler regime and its breakdown for trees of bounded arity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25362969](https://doi.org/10.5281/zenodo.25362969)
+- [The Euler regime and its breakdown for trees of bounded arity.pdf](papers/a0217-40841/v1.0/The%20Euler%20regime%20and%20its%20breakdown%20for%20trees%20of%20bounded%20arity.pdf)
+
+## Envy-free division with costly conversion — a two-agent formula and optimisation hardness
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25362971](https://doi.org/10.5281/zenodo.25362971)
+- [Envy-free division with costly conversion — a two-agent formula and optimisation hardness.pdf](papers/a0217-40677/v1.0/Envy-free%20division%20with%20costly%20conversion%20%E2%80%94%20a%20two-agent%20formula%20and%20optimisation%20hardness.pdf)
+
+## Deterministic head starts for Brownian drift detection under two delay criteria
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25362975](https://doi.org/10.5281/zenodo.25362975)
+- [Deterministic head starts for Brownian drift detection under two delay criteria.pdf](papers/a0217-40764/v1.0/Deterministic%20head%20starts%20for%20Brownian%20drift%20detection%20under%20two%20delay%20criteria.pdf)
+
+## Small hazards and delayed changes in active Shiryaev sampling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25362980](https://doi.org/10.5281/zenodo.25362980)
+- [Small hazards and delayed changes in active Shiryaev sampling.pdf](papers/a0217-40800/v1.0/Small%20hazards%20and%20delayed%20changes%20in%20active%20Shiryaev%20sampling.pdf)
+
+## When independent sets preserve shortest paths
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25362984](https://doi.org/10.5281/zenodo.25362984)
+- [When independent sets preserve shortest paths.pdf](papers/a0217-40773/v1.0/When%20independent%20sets%20preserve%20shortest%20paths.pdf)
+
+## Total visibility in Cartesian prisms and membership in maximum sets
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25362990](https://doi.org/10.5281/zenodo.25362990)
+- [Total visibility in Cartesian prisms and membership in maximum sets.pdf](papers/a0217-40778/v1.0/Total%20visibility%20in%20Cartesian%20prisms%20and%20membership%20in%20maximum%20sets.pdf)
+
+## Connected mutual visibility by exchanges, elimination and planar cuts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363001](https://doi.org/10.5281/zenodo.25363001)
+- [Connected mutual visibility by exchanges, elimination and planar cuts.pdf](papers/a0217-40787/v1.0/Connected%20mutual%20visibility%20by%20exchanges%2C%20elimination%20and%20planar%20cuts.pdf)
+
+## Shortest paths of length two in cage visibility and near-Moore graphs
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363004](https://doi.org/10.5281/zenodo.25363004)
+- [Shortest paths of length two in cage visibility and near-Moore graphs.pdf](papers/a0217-40791/v1.0/Shortest%20paths%20of%20length%20two%20in%20cage%20visibility%20and%20near-Moore%20graphs.pdf)
+- [Reproduction-f10f8b27fd70.zip](papers/a0217-40791/v1.0/Reproduction-f10f8b27fd70.zip)
+
+## Directed visibility in tournaments at fixed diameter
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363006](https://doi.org/10.5281/zenodo.25363006)
+- [Directed visibility in tournaments at fixed diameter.pdf](papers/a0217-40796/v1.0/Directed%20visibility%20in%20tournaments%20at%20fixed%20diameter.pdf)
+
+## Swarm size and traversal time under general position and mutual visibility
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363009](https://doi.org/10.5281/zenodo.25363009)
+- [Swarm size and traversal time under general position and mutual visibility.pdf](papers/a0217-40802/v1.0/Swarm%20size%20and%20traversal%20time%20under%20general%20position%20and%20mutual%20visibility.pdf)
+- [Reproduction-008d39607f5c.zip](papers/a0217-40802/v1.0/Reproduction-008d39607f5c.zip)
+
+## Mobile general position in graph products and integer lattices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363012](https://doi.org/10.5281/zenodo.25363012)
+- [Mobile general position in graph products and integer lattices.pdf](papers/a0217-40811/v1.0/Mobile%20general%20position%20in%20graph%20products%20and%20integer%20lattices.pdf)
+- [Reproduction-94b6345b5b92.zip](papers/a0217-40811/v1.0/Reproduction-94b6345b5b92.zip)
+
+## Recovering an interval in noisy binary search with monotone probabilities
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363015](https://doi.org/10.5281/zenodo.25363015)
+- [Recovering an interval in noisy binary search with monotone probabilities.pdf](papers/a0217-40934/v1.0/Recovering%20an%20interval%20in%20noisy%20binary%20search%20with%20monotone%20probabilities.pdf)
+
+## Adaptive log loss under smooth contexts and misspecified labels
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363017](https://doi.org/10.5281/zenodo.25363017)
+- [Adaptive log loss under smooth contexts and misspecified labels.pdf](papers/a0217-40974/v1.0/Adaptive%20log%20loss%20under%20smooth%20contexts%20and%20misspecified%20labels.pdf)
+
+## Contextual normalised maximum likelihood with infinite labels
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363019](https://doi.org/10.5281/zenodo.25363019)
+- [Contextual normalised maximum likelihood with infinite labels.pdf](papers/a0217-40983/v1.0/Contextual%20normalised%20maximum%20likelihood%20with%20infinite%20labels.pdf)
+
+## Oracle-efficient online linear products and multicalibration with structured contexts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363021](https://doi.org/10.5281/zenodo.25363021)
+- [Oracle-efficient online linear products and multicalibration with structured contexts.pdf](papers/a0217-40959/v1.0/Oracle-efficient%20online%20linear%20products%20and%20multicalibration%20with%20structured%20contexts.pdf)
+
+## Minimax absolute coverage error for drifting score distributions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363023](https://doi.org/10.5281/zenodo.25363023)
+- [Minimax absolute coverage error for drifting score distributions.pdf](papers/a0217-40948/v1.0/Minimax%20absolute%20coverage%20error%20for%20drifting%20score%20distributions.pdf)
+
+## Two failures of stronger testing guarantees for stationary ergodic laws
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363027](https://doi.org/10.5281/zenodo.25363027)
+- [Two failures of stronger testing guarantees for stationary ergodic laws.pdf](papers/a0217-1768/v1.0/Two%20failures%20of%20stronger%20testing%20guarantees%20for%20stationary%20ergodic%20laws.pdf)
+
+## Monotone selection loss and exact row computation for product mixtures
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363033](https://doi.org/10.5281/zenodo.25363033)
+- [Monotone selection loss and exact row computation for product mixtures.pdf](papers/a0217-40878/v1.0/Monotone%20selection%20loss%20and%20exact%20row%20computation%20for%20product%20mixtures.pdf)
+
+## Distinct critical dimensions for testing and estimation in multiscale probability metrics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363036](https://doi.org/10.5281/zenodo.25363036)
+- [Distinct critical dimensions for testing and estimation in multiscale probability metrics.pdf](papers/a0217-40882/v1.0/Distinct%20critical%20dimensions%20for%20testing%20and%20estimation%20in%20multiscale%20probability%20metrics.pdf)
+
+## Delay bounds and first-order losses in Thompson sampling for change detection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363038](https://doi.org/10.5281/zenodo.25363038)
+- [Delay bounds and first-order losses in Thompson sampling for change detection.pdf](papers/a0217-40804/v1.0/Delay%20bounds%20and%20first-order%20losses%20in%20Thompson%20sampling%20for%20change%20detection.pdf)
+
+## Compensation, surviving histories and dimension in active change detection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363040](https://doi.org/10.5281/zenodo.25363040)
+- [Compensation, surviving histories and dimension in active change detection.pdf](papers/a0217-40810/v1.0/Compensation%2C%20surviving%20histories%20and%20dimension%20in%20active%20change%20detection.pdf)
+
+## The cost of reaching an unknown change with one or two active sensors
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363043](https://doi.org/10.5281/zenodo.25363043)
+- [The cost of reaching an unknown change with one or two active sensors.pdf](papers/a0217-40797/v1.0/The%20cost%20of%20reaching%20an%20unknown%20change%20with%20one%20or%20two%20active%20sensors.pdf)
+
+## The minimum Lubell weight of a maximal antichain of bounded rank
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363049](https://doi.org/10.5281/zenodo.25363049)
+- [The minimum Lubell weight of a maximal antichain of bounded rank.pdf](papers/a0217-40679/v1.0/The%20minimum%20Lubell%20weight%20of%20a%20maximal%20antichain%20of%20bounded%20rank.pdf)
+
+## A slower busy server reverses the optimal middle-server decision
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363054](https://doi.org/10.5281/zenodo.25363054)
+- [A slower busy server reverses the optimal middle-server decision.pdf](papers/a0217-40702/v1.0/A%20slower%20busy%20server%20reverses%20the%20optimal%20middle-server%20decision.pdf)
+- [Reproduction-051021e80048.zip](papers/a0217-40702/v1.0/Reproduction-051021e80048.zip)
+
+## An exact cutoff for threshold descent in a risk-sensitive multiserver queue
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363057](https://doi.org/10.5281/zenodo.25363057)
+- [An exact cutoff for threshold descent in a risk-sensitive multiserver queue.pdf](papers/a0217-40704/v1.0/An%20exact%20cutoff%20for%20threshold%20descent%20in%20a%20risk-sensitive%20multiserver%20queue.pdf)
+
+## Whittle indexability for entropy penalties under channel feedback
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363060](https://doi.org/10.5281/zenodo.25363060)
+- [Whittle indexability for entropy penalties under channel feedback.pdf](papers/a0217-40708/v1.0/Whittle%20indexability%20for%20entropy%20penalties%20under%20channel%20feedback.pdf)
+- [Reproduction-0e89ed7737b0.zip](papers/a0217-40708/v1.0/Reproduction-0e89ed7737b0.zip)
+
+## Existence and approximation of temporal EF1 allocations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363064](https://doi.org/10.5281/zenodo.25363064)
+- [Existence and approximation of temporal EF1 allocations.pdf](papers/a0217-40709/v1.0/Existence%20and%20approximation%20of%20temporal%20EF1%20allocations.pdf)
+- [Reproduction-cd404731c825.zip](papers/a0217-40709/v1.0/Reproduction-cd404731c825.zip)
+
+## Indexability and the order of channel states for a geometric job
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363066](https://doi.org/10.5281/zenodo.25363066)
+- [Indexability and the order of channel states for a geometric job.pdf](papers/a0217-40715/v1.0/Indexability%20and%20the%20order%20of%20channel%20states%20for%20a%20geometric%20job.pdf)
+
+## Measure overlap and deterministic tests for stationary processes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363068](https://doi.org/10.5281/zenodo.25363068)
+- [Measure overlap and deterministic tests for stationary processes.pdf](papers/a0217-40823/v1.0/Measure%20overlap%20and%20deterministic%20tests%20for%20stationary%20processes.pdf)
+
+## Why uniform reliability under adjacent edge failures forces almost regularity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363072](https://doi.org/10.5281/zenodo.25363072)
+- [Why uniform reliability under adjacent edge failures forces almost regularity.pdf](papers/a0217-40821/v1.0/Why%20uniform%20reliability%20under%20adjacent%20edge%20failures%20forces%20almost%20regularity.pdf)
+- [Reproduction-b1e18bfc2050.zip](papers/a0217-40821/v1.0/Reproduction-b1e18bfc2050.zip)
+
+## Oscillation and uniform approximation of the density of Yule correlation
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363074](https://doi.org/10.5281/zenodo.25363074)
+- [Oscillation and uniform approximation of the density of Yule correlation.pdf](papers/a0217-40822/v1.0/Oscillation%20and%20uniform%20approximation%20of%20the%20density%20of%20Yule%20correlation.pdf)
+
+## Compact moduli, monotone corrections and evolution spaces
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363076](https://doi.org/10.5281/zenodo.25363076)
+- [Compact moduli, monotone corrections and evolution spaces.pdf](papers/a0217-40885/v1.0/Compact%20moduli%2C%20monotone%20corrections%20and%20evolution%20spaces.pdf)
+
+## Uniform matching, paths and disconnected spaces of Carleson duals
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363078](https://doi.org/10.5281/zenodo.25363078)
+- [Uniform matching, paths and disconnected spaces of Carleson duals.pdf](papers/a0217-40900/v1.0/Uniform%20matching%2C%20paths%20and%20disconnected%20spaces%20of%20Carleson%20duals.pdf)
+
+## Delay, false names and binding reservations in dynamic freight sharing
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363082](https://doi.org/10.5281/zenodo.25363082)
+- [Delay, false names and binding reservations in dynamic freight sharing.pdf](papers/a0217-40905/v1.0/Delay%2C%20false%20names%20and%20binding%20reservations%20in%20dynamic%20freight%20sharing.pdf)
+
+## A finite coverage certificate for Gaussian weights fitted on calibration covariates
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363084](https://doi.org/10.5281/zenodo.25363084)
+- [A finite coverage certificate for Gaussian weights fitted on calibration covariates.pdf](papers/a0217-40910/v1.0/A%20finite%20coverage%20certificate%20for%20Gaussian%20weights%20fitted%20on%20calibration%20covariates.pdf)
+
+## Uniform weighted conformal coverage at the local variance scale
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363087](https://doi.org/10.5281/zenodo.25363087)
+- [Uniform weighted conformal coverage at the local variance scale.pdf](papers/a0217-40913/v1.0/Uniform%20weighted%20conformal%20coverage%20at%20the%20local%20variance%20scale.pdf)
+
+## Repairing EF1 and maximin-share allocations after a single valuation change
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363090](https://doi.org/10.5281/zenodo.25363090)
+- [Repairing EF1 and maximin-share allocations after a single valuation change.pdf](papers/a0217-40716/v1.0/Repairing%20EF1%20and%20maximin-share%20allocations%20after%20a%20single%20valuation%20change.pdf)
+
+## Exchange bounds for restoring EF1: Identical valuations and nondivisible bundle sizes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363094](https://doi.org/10.5281/zenodo.25363094)
+- [Exchange bounds for restoring EF1 - Identical valuations and nondivisible bundle sizes.pdf](papers/a0217-40719/v1.0/Exchange%20bounds%20for%20restoring%20EF1%20-%20Identical%20valuations%20and%20nondivisible%20bundle%20sizes.pdf)
+
+## Price indexability and computation for finite AIMD models
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363096](https://doi.org/10.5281/zenodo.25363096)
+- [Price indexability and computation for finite AIMD models.pdf](papers/a0217-40730/v1.0/Price%20indexability%20and%20computation%20for%20finite%20AIMD%20models.pdf)
+
+## Simultaneous fairness across days and nested groups
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363099](https://doi.org/10.5281/zenodo.25363099)
+- [Simultaneous fairness across days and nested groups.pdf](papers/a0217-40732/v1.0/Simultaneous%20fairness%20across%20days%20and%20nested%20groups.pdf)
+
+## From subsidies to fair division lotteries: exact envy-freeness and sharp envy bounds
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363102](https://doi.org/10.5281/zenodo.25363102)
+- [From subsidies to fair division lotteries - exact envy-freeness and sharp envy bounds.pdf](papers/a0217-40734/v1.0/From%20subsidies%20to%20fair%20division%20lotteries%20-%20exact%20envy-freeness%20and%20sharp%20envy%20bounds.pdf)
+
+## The logarithmic tail cost of private Wasserstein testing
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363106](https://doi.org/10.5281/zenodo.25363106)
+- [The logarithmic tail cost of private Wasserstein testing.pdf](papers/a0217-40826/v1.0/The%20logarithmic%20tail%20cost%20of%20private%20Wasserstein%20testing.pdf)
+
+## Three obstacles to almost-sure Gaussian prediction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363108](https://doi.org/10.5281/zenodo.25363108)
+- [Three obstacles to almost-sure Gaussian prediction.pdf](papers/a0217-40827/v1.0/Three%20obstacles%20to%20almost-sure%20Gaussian%20prediction.pdf)
+
+## Joint validity and sharp stopping budgets for combined tests
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363112](https://doi.org/10.5281/zenodo.25363112)
+- [Joint validity and sharp stopping budgets for combined tests.pdf](papers/a0217-40828/v1.0/Joint%20validity%20and%20sharp%20stopping%20budgets%20for%20combined%20tests.pdf)
+- [Reproduction-f71c987d7bb9.zip](papers/a0217-40828/v1.0/Reproduction-f71c987d7bb9.zip)
+
+## A higher-order factor obstruction to learning conditional independence
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363114](https://doi.org/10.5281/zenodo.25363114)
+- [A higher-order factor obstruction to learning conditional independence.pdf](papers/a0217-40834/v1.0/A%20higher-order%20factor%20obstruction%20to%20learning%20conditional%20independence.pdf)
+
+## Online conditional coverage for drifting Markov score laws
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363121](https://doi.org/10.5281/zenodo.25363121)
+- [Online conditional coverage for drifting Markov score laws.pdf](papers/a0217-40843/v1.0/Online%20conditional%20coverage%20for%20drifting%20Markov%20score%20laws.pdf)
+
+## The cost of adversarial coverage bands in disagreement and volume
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363123](https://doi.org/10.5281/zenodo.25363123)
+- [The cost of adversarial coverage bands in disagreement and volume.pdf](papers/a0217-40845/v1.0/The%20cost%20of%20adversarial%20coverage%20bands%20in%20disagreement%20and%20volume.pdf)
+
+## Gap reflections, stable layers and exceptional rates for numerical semigroup transforms
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363125](https://doi.org/10.5281/zenodo.25363125)
+- [Gap reflections, stable layers and exceptional rates for numerical semigroup transforms.pdf](papers/a0217-40848/v1.0/Gap%20reflections%2C%20stable%20layers%20and%20exceptional%20rates%20for%20numerical%20semigroup%20transforms.pdf)
+
+## Average-reward indexability for three-state collapsing bandits
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363129](https://doi.org/10.5281/zenodo.25363129)
+- [Average-reward indexability for three-state collapsing bandits.pdf](papers/a0217-40742/v1.0/Average-reward%20indexability%20for%20three-state%20collapsing%20bandits.pdf)
+
+## The loss of informed prophet gains under realisation-dependent ordering
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363132](https://doi.org/10.5281/zenodo.25363132)
+- [The loss of informed prophet gains under realisation-dependent ordering.pdf](papers/a0217-40743/v1.0/The%20loss%20of%20informed%20prophet%20gains%20under%20realisation-dependent%20ordering.pdf)
+
+## Performance loss and long horizons for imperfectly observed bandits
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363134](https://doi.org/10.5281/zenodo.25363134)
+- [Performance loss and long horizons for imperfectly observed bandits.pdf](papers/a0217-40746/v1.0/Performance%20loss%20and%20long%20horizons%20for%20imperfectly%20observed%20bandits.pdf)
+
+## Choosing complete Nash welfare maximisers for stronger fairness guarantees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363136](https://doi.org/10.5281/zenodo.25363136)
+- [Choosing complete Nash welfare maximisers for stronger fairness guarantees.pdf](papers/a0217-40747/v1.0/Choosing%20complete%20Nash%20welfare%20maximisers%20for%20stronger%20fairness%20guarantees.pdf)
+
+## Indifference prices, budget relaxation and noisy signals in discounted bandits
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363138](https://doi.org/10.5281/zenodo.25363138)
+- [Indifference prices, budget relaxation and noisy signals in discounted bandits.pdf](papers/a0217-40749/v1.0/Indifference%20prices%2C%20budget%20relaxation%20and%20noisy%20signals%20in%20discounted%20bandits.pdf)
+
+## When zero-frequency pattern deletion preserves consecutive popularities
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363142](https://doi.org/10.5281/zenodo.25363142)
+- [When zero-frequency pattern deletion preserves consecutive popularities.pdf](papers/a0217-40817/v1.0/When%20zero-frequency%20pattern%20deletion%20preserves%20consecutive%20popularities.pdf)
+- [Reproduction-e0f6924273d8.zip](papers/a0217-40817/v1.0/Reproduction-e0f6924273d8.zip)
+
+## Counting Class 10 permutations and the Gaussian ascent deficit
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363148](https://doi.org/10.5281/zenodo.25363148)
+- [Counting Class 10 permutations and the Gaussian ascent deficit.pdf](papers/a0217-40819/v1.0/Counting%20Class%2010%20permutations%20and%20the%20Gaussian%20ascent%20deficit.pdf)
+
+## Exact randomised marginal coverage and deterministic limits for stationary prediction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363150](https://doi.org/10.5281/zenodo.25363150)
+- [Exact randomised marginal coverage and deterministic limits for stationary prediction.pdf](papers/a0217-40818/v1.0/Exact%20randomised%20marginal%20coverage%20and%20deterministic%20limits%20for%20stationary%20prediction.pdf)
+
+## The first training size at which a fitted density score improves mean length
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363152](https://doi.org/10.5281/zenodo.25363152)
+- [The first training size at which a fitted density score improves mean length.pdf](papers/a0217-40850/v1.0/The%20first%20training%20size%20at%20which%20a%20fitted%20density%20score%20improves%20mean%20length.pdf)
+- [Reproduction-74bb33d7fcd6.zip](papers/a0217-40850/v1.0/Reproduction-74bb33d7fcd6.zip)
+
+## The volume cost of hard online coverage under unknown drift
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363158](https://doi.org/10.5281/zenodo.25363158)
+- [The volume cost of hard online coverage under unknown drift.pdf](papers/a0217-40853/v1.0/The%20volume%20cost%20of%20hard%20online%20coverage%20under%20unknown%20drift.pdf)
+
+## Uniform midpoint bounds for ordinarisation of supersymmetric numerical semigroups
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363161](https://doi.org/10.5281/zenodo.25363161)
+- [Uniform midpoint bounds for ordinarisation of supersymmetric numerical semigroups.pdf](papers/a0217-40852/v1.0/Uniform%20midpoint%20bounds%20for%20ordinarisation%20of%20supersymmetric%20numerical%20semigroups.pdf)
+
+## Identifying and estimating radial mixtures under censoring
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363164](https://doi.org/10.5281/zenodo.25363164)
+- [Identifying and estimating radial mixtures under censoring.pdf](papers/a0217-40866/v1.0/Identifying%20and%20estimating%20radial%20mixtures%20under%20censoring.pdf)
+
+## Sublinear discovery threshold queries after one common preprocessing
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363167](https://doi.org/10.5281/zenodo.25363167)
+- [Sublinear discovery threshold queries after one common preprocessing.pdf](papers/a0217-40871/v1.0/Sublinear%20discovery%20threshold%20queries%20after%20one%20common%20preprocessing.pdf)
+
+## Choosing covariate weights for a downstream score without target labels
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363169](https://doi.org/10.5281/zenodo.25363169)
+- [Choosing covariate weights for a downstream score without target labels.pdf](papers/a0217-40914/v1.0/Choosing%20covariate%20weights%20for%20a%20downstream%20score%20without%20target%20labels.pdf)
+
+## A minimax forecast combiner for two experts with common information
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363171](https://doi.org/10.5281/zenodo.25363171)
+- [A minimax forecast combiner for two experts with common information.pdf](papers/a0217-40922/v1.0/A%20minimax%20forecast%20combiner%20for%20two%20experts%20with%20common%20information.pdf)
+
+## An anytime confidence sequence from the observed delay schedule
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363173](https://doi.org/10.5281/zenodo.25363173)
+- [An anytime confidence sequence from the observed delay schedule.pdf](papers/a0217-40924/v1.0/An%20anytime%20confidence%20sequence%20from%20the%20observed%20delay%20schedule.pdf)
+
+## Scalar calibration of unequal forecast pools with pending observations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363175](https://doi.org/10.5281/zenodo.25363175)
+- [Scalar calibration of unequal forecast pools with pending observations.pdf](papers/a0217-40926/v1.0/Scalar%20calibration%20of%20unequal%20forecast%20pools%20with%20pending%20observations.pdf)
+
+## Joint confidence bounds for one adaptive answer per record
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363177](https://doi.org/10.5281/zenodo.25363177)
+- [Joint confidence bounds for one adaptive answer per record.pdf](papers/a0217-40927/v1.0/Joint%20confidence%20bounds%20for%20one%20adaptive%20answer%20per%20record.pdf)
+
+## Successive optimal part counts and finite-size corrections for clique gain
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363179](https://doi.org/10.5281/zenodo.25363179)
+- [Successive optimal part counts and finite-size corrections for clique gain.pdf](papers/a0217-40854/v1.0/Successive%20optimal%20part%20counts%20and%20finite-size%20corrections%20for%20clique%20gain.pdf)
+
+## The unavoidable cost of tail coupling under covariate shift
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363181](https://doi.org/10.5281/zenodo.25363181)
+- [The unavoidable cost of tail coupling under covariate shift.pdf](papers/a0217-40863/v1.0/The%20unavoidable%20cost%20of%20tail%20coupling%20under%20covariate%20shift.pdf)
+
+## Decision-directed design of a nested prediction menu
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363184](https://doi.org/10.5281/zenodo.25363184)
+- [Decision-directed design of a nested prediction menu.pdf](papers/a0217-40867/v1.0/Decision-directed%20design%20of%20a%20nested%20prediction%20menu.pdf)
+
+## Rank tests at and away from a composite zero set
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363189](https://doi.org/10.5281/zenodo.25363189)
+- [Rank tests at and away from a composite zero set.pdf](papers/a0217-40872/v1.0/Rank%20tests%20at%20and%20away%20from%20a%20composite%20zero%20set.pdf)
+- [Reproduction-735f52885b62.zip](papers/a0217-40872/v1.0/Reproduction-735f52885b62.zip)
+
+## Multiple servers, laminar class budgets and the edge obstruction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363193](https://doi.org/10.5281/zenodo.25363193)
+- [Multiple servers, laminar class budgets and the edge obstruction.pdf](papers/a0217-40877/v1.0/Multiple%20servers%2C%20laminar%20class%20budgets%20and%20the%20edge%20obstruction.pdf)
+
+## When fixed-size random subspaces can sample every strong pair more often
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363195](https://doi.org/10.5281/zenodo.25363195)
+- [When fixed-size random subspaces can sample every strong pair more often.pdf](papers/a0217-40937/v1.0/When%20fixed-size%20random%20subspaces%20can%20sample%20every%20strong%20pair%20more%20often.pdf)
+
+## Heterogeneous retraining with fresh and delayed observations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363200](https://doi.org/10.5281/zenodo.25363200)
+- [Heterogeneous retraining with fresh and delayed observations.pdf](papers/a0217-40954/v1.0/Heterogeneous%20retraining%20with%20fresh%20and%20delayed%20observations.pdf)
+
+## Collective spectral reduction at singular local response blocks
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363203](https://doi.org/10.5281/zenodo.25363203)
+- [Collective spectral reduction at singular local response blocks.pdf](papers/a0217-40958/v1.0/Collective%20spectral%20reduction%20at%20singular%20local%20response%20blocks.pdf)
+
+## Two clocks for online group coverage and forecast calibration
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363205](https://doi.org/10.5281/zenodo.25363205)
+- [Two clocks for online group coverage and forecast calibration.pdf](papers/a0217-40953/v1.0/Two%20clocks%20for%20online%20group%20coverage%20and%20forecast%20calibration.pdf)
+
+## Maintenance thresholds with periodic inspection, heterogeneous components and noisy health counts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363207](https://doi.org/10.5281/zenodo.25363207)
+- [Maintenance thresholds with periodic inspection, heterogeneous components and noisy health counts.pdf](papers/a0217-40960/v1.0/Maintenance%20thresholds%20with%20periodic%20inspection%2C%20heterogeneous%20components%20and%20noisy%20health%20counts.pdf)
+
+## Learning two repair probabilities from aggregate maintenance cycles
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363211](https://doi.org/10.5281/zenodo.25363211)
+- [Learning two repair probabilities from aggregate maintenance cycles.pdf](papers/a0217-40961/v1.0/Learning%20two%20repair%20probabilities%20from%20aggregate%20maintenance%20cycles.pdf)
+
+## Learning clarification policies under random recovery, unknown retention and changing users
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363215](https://doi.org/10.5281/zenodo.25363215)
+- [Learning clarification policies under random recovery, unknown retention and changing users.pdf](papers/a0217-40970/v1.0/Learning%20clarification%20policies%20under%20random%20recovery%2C%20unknown%20retention%20and%20changing%20users.pdf)
+
+## Work-state prices, deferral and exit in clarification decisions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363217](https://doi.org/10.5281/zenodo.25363217)
+- [Work-state prices, deferral and exit in clarification decisions.pdf](papers/a0217-40976/v1.0/Work-state%20prices%2C%20deferral%20and%20exit%20in%20clarification%20decisions.pdf)
