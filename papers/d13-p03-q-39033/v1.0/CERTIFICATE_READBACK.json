@@ -1,0 +1,23 @@
+{
+  "projected_rank_four": {
+    "vertices": 48,
+    "edges": 504,
+    "target": 11,
+    "nodes": 3,
+    "found": false
+  },
+  "quadratic_residuals": {
+    "8": {
+      "available_nonbasis_points": 73,
+      "compatible_tails": 1362,
+      "nonzero_weight_candidates": 0,
+      "passing": 0
+    },
+    "9": {
+      "available_nonbasis_points": 73,
+      "compatible_tails": 7548,
+      "nonzero_weight_candidates": 0,
+      "passing": 0
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "2": {
+    "number": 2,
+    "input_sha256": "b7cd2a004ade86133158ffa94292f1d79a1fa154874706bf33b9e841cd3fa4cb"
+  },
+  "3": {
+    "number": 4,
+    "input_sha256": "aefbaa12a956ed1f415fa897c455185134275a89a57ce1ef7d38f771c0d9129e"
+  },
+  "4": {
+    "number": 11,
+    "input_sha256": "c98e9d5ed38843ff55effb40b3ccc33e348027626268109e4811b64f4d7455ff"
+  },
+  "5": {
+    "number": 34,
+    "input_sha256": "9481bb6227eb9eb8e3de2a9d98ba29428dce99fb640bdb8f5752914b40ddc0fb"
+  },
+  "6": {
+    "number": 156,
+    "input_sha256": "3e854c54447bbde07316b94338a0b39ddb7d2c094dd63fb8867df829fdcc8043"
+  },
+  "7": {
+    "number": 1044,
+    "input_sha256": "5a878f1a46606da4733df250bf9a412d6ae0b3c73c2112e25d66ba00ae565b56"
+  },
+  "8": {
+    "number": 12346,
+    "input_sha256": "546a249902101c97d3aa590f93e53366854bd0a6f405aa59bdb32d25c57f845a"
+  }
+}

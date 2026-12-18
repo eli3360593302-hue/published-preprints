@@ -1,0 +1,12 @@
+Exact coefficient equality for all 381 encountered monomials.
+Positive rational Gram blocks: {4: 15, 15: 1}
+Smallest LDL pivot exceeds 1/10000: True
+Size-seven upper triangle:
+[-1600, 240, 24, -160, -37, 160, 48]
+[0, 1600, 320, -17, -240, 60, 160]
+[0, 0, -1600, 240, 3, -240, -37]
+[0, 0, 0, 1600, 240, -17, -160]
+[0, 0, 0, 0, -1600, 320, 24]
+[0, 0, 0, 0, 0, 1600, 240]
+[0, 0, 0, 0, 0, 0, -1600]
+Tr(A^4), Tr((T(A)^*T(A))^2), difference: 53089882106486 53090742353337 -860246851

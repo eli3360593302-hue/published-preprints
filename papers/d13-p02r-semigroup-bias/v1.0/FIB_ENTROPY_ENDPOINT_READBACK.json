@@ -1,0 +1,12 @@
+{
+  "cutoff": "1/128",
+  "M": 3,
+  "log_coefficient_at_zero": "0",
+  "log_coefficient_p_derivative_at_zero": "-1",
+  "log_coefficient_p_derivative_range": "[-1e+0 +/- 0.0235]",
+  "regular_slope_range": "[+/- 1.27]",
+  "tail_slope_upper_range": "0.19409179687500000000000000000000000000000000000",
+  "derivative_lower_range": "[+/- 3.50]",
+  "certified_rational_lower": "9/10",
+  "strict": true
+}

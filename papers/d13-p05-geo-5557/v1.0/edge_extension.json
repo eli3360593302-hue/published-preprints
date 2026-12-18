@@ -1,0 +1,18 @@
+{
+  "first": 129,
+  "last": 172,
+  "checks": {
+    "left": {
+      "checked_newton_coefficients": 13288,
+      "sha256": "c2fa726d611de913c048d671ecdc9b0014a810cfce2b6a7479e26f56b6870b74"
+    },
+    "right_even": {
+      "checked_newton_coefficients": 26620,
+      "sha256": "bcd7fdd1518fc1da12ded0ed193ec31c67dde1bd4eea225e821559e3526955f2"
+    },
+    "right_odd": {
+      "checked_newton_coefficients": 26620,
+      "sha256": "e98ca259c42c8a38acee6359af7be1c11c88032289a2ebff797be92d861ffb2f"
+    }
+  }
+}

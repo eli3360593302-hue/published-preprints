@@ -1,0 +1,81 @@
+{
+  "total": 537824,
+  "homogeneous": [
+    [
+      1,
+      0,
+      0,
+      0,
+      15,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      -10,
+      0,
+      6
+    ],
+    [
+      0,
+      0,
+      0,
+      -10,
+      0,
+      6
+    ],
+    [
+      0,
+      0,
+      0,
+      -10,
+      0,
+      6
+    ]
+  ],
+  "summary": [
+    {
+      "cubeInputs": 0,
+      "total": 7776,
+      "zero": 720,
+      "positive": 7056,
+      "equality": 7056
+    },
+    {
+      "cubeInputs": 1,
+      "total": 51840,
+      "zero": 960,
+      "positive": 50880,
+      "equality": 50880
+    },
+    {
+      "cubeInputs": 2,
+      "total": 138240,
+      "zero": 0,
+      "positive": 138240,
+      "equality": 46080
+    },
+    {
+      "cubeInputs": 3,
+      "total": 184320,
+      "zero": 0,
+      "positive": 184320,
+      "equality": 0
+    },
+    {
+      "cubeInputs": 4,
+      "total": 122880,
+      "zero": 0,
+      "positive": 122880,
+      "equality": 0
+    },
+    {
+      "cubeInputs": 5,
+      "total": 32768,
+      "zero": 0,
+      "positive": 32768,
+      "equality": 128
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "fe689940d26a6f4a15316f4bca534471b369d26858371733a361c77d0644dbfb",
+  "binary": "bb79711db09a6bb02f7ac117033138f32855f2ca85c854ea4f285a4b5c5680ba",
+  "regions": [
+    {
+      "mode": "slope",
+      "range": [
+        0.0078125,
+        0.40625
+      ],
+      "derivative_order": 1,
+      "leaves": 110,
+      "minimum_margin": 0.00011631627336149422,
+      "sha256": "e861fd01a3610f2dc015d1351716a11c371e8bc6540992c2309d485536a44a51"
+    },
+    {
+      "mode": "curvature",
+      "range": [
+        0.40625,
+        0.5
+      ],
+      "derivative_order": 2,
+      "leaves": 207,
+      "minimum_margin": 5.063368570830774e-05,
+      "sha256": "2fca93af6f281145aa49889de08d121111806cbee718f50c82497533f5f38fc6"
+    }
+  ]
+}

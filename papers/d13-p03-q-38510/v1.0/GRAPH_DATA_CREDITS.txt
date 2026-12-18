@@ -1,0 +1,9 @@
+Simple graphs of orders 2 through 8
+
+Brendan McKay, Australian National University
+https://users.cecs.anu.edu.au/~bdm/data/graphs.html
+
+The seven data files graph2.g6 through graph8.g6 are reproduced without changes.
+The data are licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+The source licence notice is at https://users.cecs.anu.edu.au/~bdm/data/

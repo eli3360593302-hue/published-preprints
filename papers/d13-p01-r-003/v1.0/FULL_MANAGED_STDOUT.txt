@@ -1,0 +1,17 @@
+width=4 phase=1 assigned=
+EXHAUSTED visits=1 models=1 connected=1 symmetric=1 symmetric_positive=1 tours=1 symmetric_tours=1 hash=76a3f3197ede00e0:da8fcc65fb780381 time=0.013
+width=4 phase=2 assigned=
+EXHAUSTED visits=1 models=1 connected=1 symmetric=1 symmetric_positive=1 tours=1 symmetric_tours=1 hash=d9f8b326fe1b2f74:67e2cc9bf86cbdd3 time=0.013
+width=8 phase=1 assigned=
+EXHAUSTED visits=137821 models=2833 connected=398 symmetric=75 symmetric_positive=0 tours=373270 symmetric_tours=0 hash=fd71f1d899a839c4:0ce61190d26bfcf3 time=3.026
+width=8 phase=2 assigned=
+EXHAUSTED visits=93870 models=2272 connected=477 symmetric=136 symmetric_positive=0 tours=943238 symmetric_tours=0 hash=95669aa1cc4fff59:f60507a21ebaf22e time=2.036
+width=8 phase=3 assigned=
+EXHAUSTED visits=75263 models=2559 connected=559 symmetric=109 symmetric_positive=0 tours=1126742 symmetric_tours=0 hash=c0131a026042ac89:4dc07c404c432582 time=1.625
+width=8 phase=4 assigned=
+EXHAUSTED visits=74802 models=2559 connected=559 symmetric=109 symmetric_positive=0 tours=1126742 symmetric_tours=0 hash=e517d9a5a9acc0b1:69cde3588f0f1c4c time=1.563
+width=8 phase=5 assigned=
+EXHAUSTED visits=78267 models=2272 connected=477 symmetric=136 symmetric_positive=0 tours=943238 symmetric_tours=0 hash=74b44459b865366f:24fd8ba59687ee97 time=1.646
+width=8 phase=6 assigned=
+EXHAUSTED visits=142499 models=2833 connected=398 symmetric=75 symmetric_positive=0 tours=373270 symmetric_tours=0 hash=7b523475136f37b6:cebd94fda699719a time=3.060
+ALL PHASE COMMANDS FINISHED

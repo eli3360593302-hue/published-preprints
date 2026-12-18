@@ -1,0 +1,305 @@
+# Titles 501–600
+
+[Previous](titles-005.md) · [All titles](README.md) · [Next](titles-007.md)
+
+- **A fractional commutator admits symbol-dependent weighting for every symbol**  
+  [PDF](../papers/s6-i1230-28404/v1.0/A%20fractional%20commutator%20admits%20symbol-dependent%20weighting%20for%20every%20symbol.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24804324
+
+- **A fractional endpoint singularity in the hard-wall quantum walk**  
+  [PDF](../papers/n1207e-p-33440/v1.0/A%20fractional%20endpoint%20singularity%20in%20the%20hard-wall%20quantum%20walk.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25036607
+
+- **A framed bicategory with a square of vertical length two**  
+  [PDF](../papers/s6-r2-original-23379/v1.0/A%20framed%20bicategory%20with%20a%20square%20of%20vertical%20length%20two.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24766753
+
+- **A Fredholm formula for the Brownian valley discretisation error**  
+  [PDF](../papers/d14-g1-a01-09/v1.0/A%20Fredholm%20formula%20for%20the%20Brownian%20valley%20discretisation%20error.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25179312
+
+- **A free immersion of the sphere times a circle into nine-dimensional Euclidean space**  
+  [PDF](../papers/a-free-immersion-of-the-sphere-times-a-circle-into-nine-dimensional-euclidean-space-aae152f5/v1.0/A%20free%20immersion%20of%20the%20sphere%20times%20a%20circle%20into%20nine-dimensional%20Euclidean%20space.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24858713
+
+- **A free symmetric-group action on the exact padded inversion-colouring set**  
+  [PDF](../papers/n1207-q-32617-free-symmetric-padded-color-action/v1.0/A%20free%20symmetric-group%20action%20on%20the%20exact%20padded%20inversion-colouring%20set.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25066742
+
+- **A free-slot Stirling statistic on 000,101-avoiding inversion sequences**  
+  [PDF](../papers/c3-7612/v1.0/A%20free-slot%20Stirling%20statistic%20on%20000%2C101-avoiding%20inversion%20sequences.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700505
+
+- **A free-space cloud whose inversion peak misses its state-optimal decay scale**  
+  [PDF](../papers/d13-p03-r-6852/v1.0/A%20free-space%20cloud%20whose%20inversion%20peak%20misses%20its%20state-optimal%20decay%20scale.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25147811
+
+- **A frequency-budget counterexample to Drivet’s Open Problem 5.2**  
+  [PDF](../papers/s6-i1230-28784/v1.0/A%20frequency-budget%20counterexample%20to%20Drivet%E2%80%99s%20Open%20Problem%205.2.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24797142
+
+- **A frozen-chain injection for distant monotone patterns**  
+  [PDF](../papers/p01-distant-monotone-swap-injection/v1.0/A%20frozen-chain%20injection%20for%20distant%20monotone%20patterns.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25121285
+
+- **A full eccentric-subgraph core need not imply vertex transitivity**  
+  [PDF](../papers/a-full-eccentric-subgraph-core-need-not-imply-vertex-transitivity-f6ff2172/v1.0/A%20full%20eccentric-subgraph%20core%20need%20not%20imply%20vertex%20transitivity.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24859114
+
+- **A full embedding of skew left braces into involutive braid solutions**  
+  [PDF](../papers/n1212-p03-braces-involutive-full-embedding/v1.0/A%20full%20embedding%20of%20skew%20left%20braces%20into%20involutive%20braid%20solutions.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25123867
+
+- **A full nodal spectrum for weighted multipoint p-Laplacian problems**  
+  [PDF](../papers/s6-b2-rp-4980/v1.0/A%20full%20nodal%20spectrum%20for%20weighted%20multipoint%20p-Laplacian%20problems.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24767344
+
+- **A full-dimensional zero-negativity region with anyonic fusion multiplicity**  
+  [PDF](../papers/n1207-q-33072-full-volume-zero-anyonic-negativity/v1.0/A%20full-dimensional%20zero-negativity%20region%20with%20anyonic%20fusion%20multiplicity.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25027399
+
+- **A full-dual quantum channel without an ambient extension in a separable representation**  
+  [PDF](../papers/n1212-p03-full-dual-channel-nonextension/v1.0/A%20full-dual%20quantum%20channel%20without%20an%20ambient%20extension%20in%20a%20separable%20representation.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25123895
+
+- **A full-support asymptotic for a bivariate rational array**  
+  [PDF](../papers/d13-p02a-38394/v1.0/A%20full-support%20asymptotic%20for%20a%20bivariate%20rational%20array.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25141347
+
+- **A full-tableau tally extension of weighted Catalan numbers**  
+  [PDF](../papers/n1212-full-tally-weighted-catalan/v1.0/A%20full-tableau%20tally%20extension%20of%20weighted%20Catalan%20numbers.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25122474
+
+- **A fully translation-invariant colorful Motzkin ground state on odd rings**  
+  [PDF](../papers/s6-i1230-original-6862/v1.0/A%20fully%20translation-invariant%20colorful%20Motzkin%20ground%20state%20on%20odd%20rings.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24798560
+
+- **A Gabor orthonormal basis with a non-tiling indicator window of twelve unit squares**  
+  [PDF](../papers/abc-p-3124/v1.0/A%20Gabor%20orthonormal%20basis%20with%20a%20non-tiling%20indicator%20window%20of%20twelve%20unit%20squares.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24767635
+
+- **A gamma Bernoulli coding of the exponential Brownian Pitman map**  
+  [PDF](../papers/d15-g04-b29/v1.0/A%20gamma%20Bernoulli%20coding%20of%20the%20exponential%20Brownian%20Pitman%20map.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25210567
+
+- **A gauge-matched counterexample to the second Griffiths inequality**  
+  [PDF](../papers/p3-7927/v1.0/A%20gauge-matched%20counterexample%20to%20the%20second%20Griffiths%20inequality.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701316
+
+- **A Gaussian limit for the complete critical-tree clade histogram**  
+  [PDF](../papers/d15-g05-p-39950/v1.0/A%20Gaussian%20limit%20for%20the%20complete%20critical-tree%20clade%20histogram.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25212331
+
+- **A Gaussian-chaos profile for the random-to-random shuffle**  
+  [PDF](../papers/d15-g05-p-39779/v1.0/A%20Gaussian-chaos%20profile%20for%20the%20random-to-random%20shuffle.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25211119
+
+- **A geodesic boundary comparison for conditioned Brownian lifetimes**  
+  [PDF](../papers/abc-p-2886/v1.0/A%20geodesic%20boundary%20comparison%20for%20conditioned%20Brownian%20lifetimes.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24797587
+
+- **A geodesic metric space with a free space that is not weakly almost square**  
+  [PDF](../papers/s6-b2-rp-2103/v1.0/A%20geodesic%20metric%20space%20with%20a%20free%20space%20that%20is%20not%20weakly%20almost%20square.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24765528
+
+- **A geometric tail obstruction to constant Chern scalar curvature**  
+  [PDF](../papers/n1212-p02-36363-chern-yamabe-tail-obstruction/v1.0/A%20geometric%20tail%20obstruction%20to%20constant%20Chern%20scalar%20curvature.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25120807
+
+- **A GI/G/1 busy tree conditioned on its exact population: Queue excursion and tree width**  
+  [PDF](../papers/n1512-40650/v1.0/A%20GI-G-1%20busy%20tree%20conditioned%20on%20its%20exact%20population-%20Queue%20excursion%20and%20tree%20width.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25254240
+
+- **A girth-five obstruction to modal-degree domination bounds**  
+  [PDF](../papers/g2-578/v1.0/A%20girth-five%20obstruction%20to%20modal-degree%20domination%20bounds.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24665939
+
+- **A global analytic coordinate on the maximum-rotation Josephson spectral branch**  
+  [PDF](../papers/s6-r2-original-19827/v1.0/A%20global%20analytic%20coordinate%20on%20the%20maximum-rotation%20Josephson%20spectral%20branch.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24801979
+
+- **A global chart for saturated pairs of vector-valued Lipschitz maps**  
+  [PDF](../papers/d13-p03-m-37661/v1.0/A%20global%20chart%20for%20saturated%20pairs%20of%20vector-valued%20Lipschitz%20maps.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25147628
+
+- **A global polynomial lower bound for birth-clipped Whitney-disk features**  
+  [PDF](../papers/n1206b3-as-whitney-disk-distortion/v1.0/A%20global%20polynomial%20lower%20bound%20for%20birth-clipped%20Whitney-disk%20features.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24909625
+
+- **A global probability law for parity-consistent unclosed Pauli contexts**  
+  [PDF](../papers/n03-22916/v1.0/A%20global%20probability%20law%20for%20parity-consistent%20unclosed%20Pauli%20contexts.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24699551
+
+- **A globally convergent moment-driven flow for real orthogonal roots**  
+  [PDF](../papers/n1207-p-32588-moment-root-flow/v1.0/A%20globally%20convergent%20moment-driven%20flow%20for%20real%20orthogonal%20roots.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25058387
+
+- **A globally optimal off-segment route under constant short-hop path loss**  
+  [PDF](../papers/s6-r5-original-21744/v1.0/A%20globally%20optimal%20off-segment%20route%20under%20constant%20short-hop%20path%20loss.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24797258
+
+- **A gluing obstruction to three total dominating sets in triangular plane graphs**  
+  [PDF](../papers/g2-1290/v1.0/A%20gluing%20obstruction%20to%20three%20total%20dominating%20sets%20in%20triangular%20plane%20graphs.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24669472
+
+- **A goal-depth hierarchy for verifying private gossip protocols**  
+  [PDF](../papers/d15-g04-l11/v1.0/A%20goal-depth%20hierarchy%20for%20verifying%20private%20gossip%20protocols.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25215406
+
+- **A good scalar sequence with no fixed-lag ratio limit**  
+  [PDF](../papers/abc-p-29087/v1.0/A%20good%20scalar%20sequence%20with%20no%20fixed-lag%20ratio%20limit.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24799136
+
+- **A graded bijection for the heavy Bruhat reduction**  
+  [PDF](../papers/n1212-p05-heavy-bruhat-bijection/v1.0/A%20graded%20bijection%20for%20the%20heavy%20Bruhat%20reduction.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25121297
+
+- **A Gram obstruction to a proposed five-value graph spectrum**  
+  [PDF](../papers/q2-1200/v1.0/A%20Gram%20obstruction%20to%20a%20proposed%20five-value%20graph%20spectrum.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24666514
+
+- **A graph-preserving branch and sharp return probability in maximal-paid contact**  
+  [PDF](../papers/p3-7583/v1.0/A%20graph-preserving%20branch%20and%20sharp%20return%20probability%20in%20maximal-paid%20contact.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701268
+
+- **A group-invariant quantum Latin square separating two Cayley graphs**  
+  [PDF](../papers/n03-26778/v1.0/A%20group-invariant%20quantum%20Latin%20square%20separating%20two%20Cayley%20graphs.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24699576
+
+- **A half-budget support construction for proper incident-sum labellings**  
+  [PDF](../papers/c3-1558/v1.0/A%20half-budget%20support%20construction%20for%20proper%20incident-sum%20labellings.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700429
+
+- **A half-chain decoder saturates reset-age information**  
+  [PDF](../papers/p2-4356/v1.0/A%20half-chain%20decoder%20saturates%20reset-age%20information.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24670398
+
+- **A half-order fixed-time error bound for deterministic Lie and Strang splitting of the Coulomb ground state**  
+  [PDF](../papers/n1204b7-qs-coulomb-fixed-time-splitting/v1.0/A%20half-order%20fixed-time%20error%20bound%20for%20deterministic%20Lie%20and%20Strang%20splitting%20of%20the%20Coulomb%20ground%20state.pdf) · v1.0 · 2026-12-08 · 10.5281/zenodo.24959004 · earlier version
+
+- **A Hall permutation selects a good pair at every eligible vertex**  
+  [PDF](../papers/s6-i1230-original-28843/v1.0/A%20Hall%20permutation%20selects%20a%20good%20pair%20at%20every%20eligible%20vertex.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24766589
+
+- **A Hamiltonian continuum leak for a longitudinal Bernoulli-pumped cavity**  
+  [PDF](../papers/p2-4988/v1.0/A%20Hamiltonian%20continuum%20leak%20for%20a%20longitudinal%20Bernoulli-pumped%20cavity.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24670476
+
+- **A hand proof of the tight Desargues obstruction at order 30**  
+  [PDF](../papers/s6-i1230-original-28281/v1.0/A%20hand%20proof%20of%20the%20tight%20Desargues%20obstruction%20at%20order%2030.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24765786
+
+- **A harmonic-trap variance obstruction to q-Wiener representations of nonlinear diffusion**  
+  [PDF](../papers/s6-b2-rp-27663/v1.0/A%20harmonic-trap%20variance%20obstruction%20to%20q-Wiener%20representations%20of%20nonlinear%20diffusion.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24805487
+
+- **A Hausdorff moment criterion for reciprocal Heinz mixtures**  
+  [PDF](../papers/d01-22917-v3427/v1.0/A%20Hausdorff%20moment%20criterion%20for%20reciprocal%20Heinz%20mixtures.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25042781
+
+- **A Hausdorff, non-Tychonoff nowhere almost P-space**  
+  [PDF](../papers/s6-r5-original-23401/v1.0/A%20Hausdorff%2C%20non-Tychonoff%20nowhere%20almost%20P-space.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24795766
+
+- **A Hausdorff-open obstruction to uniform rigidity in connected weakly mixing subshifts**  
+  [PDF](../papers/abc-p-5128/v1.0/A%20Hausdorff-open%20obstruction%20to%20uniform%20rigidity%20in%20connected%20weakly%20mixing%20subshifts.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24803582
+
+- **A heat limit for the symmetric FOMO recursion**  
+  [PDF](../papers/d13-p04-d-37955/v1.0/A%20heat%20limit%20for%20the%20symmetric%20FOMO%20recursion.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25147820
+
+- **A height-two poset with a non-real-rooted associahedral h-polynomial**  
+  [PDF](../papers/s6-b2-rp-27866/v1.0/A%20height-two%20poset%20with%20a%20non-real-rooted%20associahedral%20h-polynomial.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24807887
+
+- **A height-two-layer circle packing that forces seven common sphere contacts**  
+  [PDF](../papers/s6-r3-original-20124/v1.0/A%20height-two-layer%20circle%20packing%20that%20forces%20seven%20common%20sphere%20contacts.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24766854
+
+- **A hereditarily frequently hypercyclic operator with only the zero periodic point**  
+  [PDF](../papers/abc-p-2133/v1.0/A%20hereditarily%20frequently%20hypercyclic%20operator%20with%20only%20the%20zero%20periodic%20point.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24767639
+
+- **A hereditary bounded-reachability class without the finite model property**  
+  [PDF](../papers/d14-g02-l28/v1.0/A%20hereditary%20bounded-reachability%20class%20without%20the%20finite%20model%20property.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25192447
+
+- **A Herglotz reduction of the Krein detuning sum rule**  
+  [PDF](../papers/n1206b3-as-krein-herglotz-reduction/v1.0/A%20Herglotz%20reduction%20of%20the%20Krein%20detuning%20sum%20rule.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24909524
+
+- **A hiccup sequence outside morphic dynamics**  
+  [PDF](../papers/n1207e-p-33488/v1.0/A%20hiccup%20sequence%20outside%20morphic%20dynamics.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25032241
+
+- **A higher-order factor obstruction to learning conditional independence**  
+  [PDF](../papers/a0217-40834/v1.0/A%20higher-order%20factor%20obstruction%20to%20learning%20conditional%20independence.pdf) · v1.0 · 2026-12-18 · 10.5281/zenodo.25363114
+
+- **A Hölder derivative for the Brownian continuum random tree distance density**  
+  [PDF](../papers/abc-p-29798/v1.0/A%20H%C3%B6lder%20derivative%20for%20the%20Brownian%20continuum%20random%20tree%20distance%20density.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24803487
+
+- **A homogeneous metric on SU(4) with no homogeneous local model on PSU(4)**  
+  [PDF](../papers/n1212-p05-su4-homogeneous-quotient/v1.0/A%20homogeneous%20metric%20on%20SU%284%29%20with%20no%20homogeneous%20local%20model%20on%20PSU%284%29.pdf) · [PY 1](../papers/n1212-p05-su4-homogeneous-quotient/v1.0/SU4%20isotropy%20jet%20certificate.py) · v1.0 · 2026-12-12 · 10.5281/zenodo.25134494
+
+- **A homogeneous strip-excursion formula for shifted noncrossing partition patterns**  
+  [PDF](../papers/n1212-strip-excursion-noncrossing-partitions/v1.0/A%20homogeneous%20strip-excursion%20formula%20for%20shifted%20noncrossing%20partition%20patterns.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25117709
+
+- **A Hopf–Galois object without a unital semi-colinear twisted trace**  
+  [PDF](../papers/s6-r2-original-23494/v1.0/A%20Hopf%E2%80%93Galois%20object%20without%20a%20unital%20semi-colinear%20twisted%20trace.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24767782
+
+- **A hypergeometric product formula beyond the polynomial range**  
+  [PDF](../papers/n1512-40513/v1.0/A%20hypergeometric%20product%20formula%20beyond%20the%20polynomial%20range.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25254174
+
+- **A join obstruction to low-degree bounds on independent domination**  
+  [PDF](../papers/g2-789/v1.0/A%20join%20obstruction%20to%20low-degree%20bounds%20on%20independent%20domination.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24670208
+
+- **A joint Barnes continuation of the rectangular Gaussian coefficient**  
+  [PDF](../papers/s6-i1230-28499/v1.0/A%20joint%20Barnes%20continuation%20of%20the%20rectangular%20Gaussian%20coefficient.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24801837
+
+- **A joint local limit and rare separation for two interacting elephants**  
+  [PDF](../papers/d15-g04-b15/v1.0/A%20joint%20local%20limit%20and%20rare%20separation%20for%20two%20interacting%20elephants.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25210559
+
+- **A joint residue-population obstruction to scalar Marsden rings**  
+  [PDF](../papers/o386-b03-marsden-conservation/v1.0/A%20joint%20residue-population%20obstruction%20to%20scalar%20Marsden%20rings.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033464
+
+- **A (k+1)L upper bound for mixed linear-reciprocal Rado numbers at fixed k**  
+  [PDF](../papers/n1204b5-ser-fixed-arity-mixed-rado/v1.0/A%20%28k%2B1%29L%20upper%20bound%20for%20mixed%20linear-reciprocal%20Rado%20numbers%20at%20fixed%20k.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25029514
+
+- **A label-preserving bijection for circular large descents**  
+  [PDF](../papers/n1212-p03-37248/v1.0/A%20label-preserving%20bijection%20for%20circular%20large%20descents.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25125884
+
+- **A lacunary obstruction to fixed-degree central limit theorems in sparse graphex processes**  
+  [PDF](../papers/n1207-p-11769-lacunary-graphex/v1.0/A%20lacunary%20obstruction%20to%20fixed-degree%20central%20limit%20theorems%20in%20sparse%20graphex%20processes.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25038278
+
+- **A Lagrangian estimate for the bulk enstrophy front in two-dimensional Euler flow**  
+  [PDF](../papers/n1212-euler-bulk-spectral-front-lusin/v1.0/A%20Lagrangian%20estimate%20for%20the%20bulk%20enstrophy%20front%20in%20two-dimensional%20Euler%20flow.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25126250
+
+- **A Lambert W quadrature for diagonal mean water capacity**  
+  [PDF](../papers/n1212-diagonal-water-lambert-quadrature/v1.0/A%20Lambert%20W%20quadrature%20for%20diagonal%20mean%20water%20capacity.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25121669
+
+- **A Landau bound for Dehornoy class with abelian permutation groups**  
+  [PDF](../papers/n03-22277/v1.0/A%20Landau%20bound%20for%20Dehornoy%20class%20with%20abelian%20permutation%20groups.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24699533
+
+- **A lattice index changes the quotient sectors of two-planar gauging**  
+  [PDF](../papers/n1208-p3-planar-gauging-lattice-index/v1.0/A%20lattice%20index%20changes%20the%20quotient%20sectors%20of%20two-planar%20gauging.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25030274
+
+- **A lattice tiling with no repeated lengths, angles or areas between tiles**  
+  [PDF](../papers/n1208p2-b07-lattice-triangles-with-distinct-metrics/v1.0/A%20lattice%20tiling%20with%20no%20repeated%20lengths%2C%20angles%20or%20areas%20between%20tiles.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25067793
+
+- **A lattice-convex homometric pair without a geometric factorization**  
+  [PDF](../papers/n1207e-p-33988/v1.0/A%20lattice-convex%20homometric%20pair%20without%20a%20geometric%20factorization.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25037235
+
+- **A law of large numbers for persistence diagrams of drifted planar Brownian paths**  
+  [PDF](../papers/n1512-40511/v1.0/A%20law%20of%20large%20numbers%20for%20persistence%20diagrams%20of%20drifted%20planar%20Brownian%20paths.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25258117
+
+- **A leaf sink gives linear sandpile mixing without cutoff on stars**  
+  [PDF](../papers/n1208p2-b07-leaf-sink-sandpile-linear-mixing/v1.0/A%20leaf%20sink%20gives%20linear%20sandpile%20mixing%20without%20cutoff%20on%20stars.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25034371
+
+- **A learnable finite gap between revision depth and expected revisions**  
+  [PDF](../papers/n1207-q-32834-learnable-revision-depth-gap/v1.0/A%20learnable%20finite%20gap%20between%20revision%20depth%20and%20expected%20revisions.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25030396
+
+- **A legal adaptive qubit protocol exceeds the reported optimum**  
+  [PDF](../papers/n1207-q-32832-adaptive-qubit-score-counterexample/v1.0/A%20legal%20adaptive%20qubit%20protocol%20exceeds%20the%20reported%20optimum.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25030365
+
+- **A length-100 obstruction to four-letter unbordered partial words**  
+  [PDF](../papers/c3-1611/v1.0/A%20length-100%20obstruction%20to%20four-letter%20unbordered%20partial%20words.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700435
+
+- **A length-five Toeplitz obstruction to factors of constant speedups**  
+  [PDF](../papers/n01-m-03642/v1.0/A%20length-five%20Toeplitz%20obstruction%20to%20factors%20of%20constant%20speedups.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24699005
+
+- **A light-neighbor threshold of 17 for planar graphs of minimum degree at least three**  
+  [PDF](../papers/a-light-neighbor-threshold-of-17-for-planar-graphs-of-minimum-degree-at-least-three-ca620bb0/v1.0/A%20light-neighbor%20threshold%20of%2017%20for%20planar%20graphs%20of%20minimum%20degree%20at%20least%20three.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24858776
+
+- **A linear approximation-ratio counterexample for Siriaisa v0.0.9**  
+  [PDF](../papers/n1212-p03-36856/v1.0/A%20linear%20approximation-ratio%20counterexample%20for%20Siriaisa%20v0.0.9.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25125851
+
+- **A linear bijection from 012-avoiding inversion sequences to Boolean permutations**  
+  [PDF](../papers/a-linear-bijection-from-012-avoiding-inversion-sequences-to-boolean-permutations-26d48bba/v1.0/A%20linear%20bijection%20from%20012-avoiding%20inversion%20sequences%20to%20Boolean%20permutations.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24871019
+
+- **A linear deficit is necessary for universal equi-square reconfiguration**  
+  [PDF](../papers/d13-p02g-equi-square-reconfiguration/v1.0/A%20linear%20deficit%20is%20necessary%20for%20universal%20equi-square%20reconfiguration.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25144515
+
+- **A linear exact scan for the fairest binomial threshold**  
+  [PDF](../papers/n1212-binomial-fair-threshold-linear-scan/v1.0/A%20linear%20exact%20scan%20for%20the%20fairest%20binomial%20threshold.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25119196
+
+- **A linear excess bound for critical Property O hypergraphs**  
+  [PDF](../papers/n1212-p03-36871/v1.0/A%20linear%20excess%20bound%20for%20critical%20Property%20O%20hypergraphs.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25125623
+
+- **A linear gain in the edge count of square clusters on the symmetric moment curve**  
+  [PDF](../papers/n1208p1-c211-q35093-four-cluster-orbits-candidate/v1.0/A%20linear%20gain%20in%20the%20edge%20count%20of%20square%20clusters%20on%20the%20symmetric%20moment%20curve.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25224477
+
+- **A linear lower bound for the largest product overlap of complex tensors**  
+  [PDF](../papers/abc-p-2774/v1.0/A%20linear%20lower%20bound%20for%20the%20largest%20product%20overlap%20of%20complex%20tensors.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24776300
+
+- **A linear lower bound on the worst-case iteration count of iterative reweighted matching**  
+  [PDF](../papers/q2-4363/v1.0/A%20linear%20lower%20bound%20on%20the%20worst-case%20iteration%20count%20of%20iterative%20reweighted%20matching.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24670596
+
+- **A linear prefactor for lattice-translation tiles in a square**  
+  [PDF](../papers/abc-p-4210/v1.0/A%20linear%20prefactor%20for%20lattice-translation%20tiles%20in%20a%20square.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24803535
+
+- **A linear prefactor for planar translation tiles**  
+  [PDF](../papers/a-translation-tile-prefactor/v1.0/A%20linear%20prefactor%20for%20planar%20translation%20tiles.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25039247
+
+- **A linear threshold recurrence for the bivariate Entringer polynomials**  
+  [PDF](../papers/s6-i1230-28868/v1.0/A%20linear%20threshold%20recurrence%20for%20the%20bivariate%20Entringer%20polynomials.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24767159
+
+- **A linear universal partial word with unrestricted wildcards for eight-permutations**  
+  [PDF](../papers/d13-p01-r-012/v1.0/A%20linear%20universal%20partial%20word%20with%20unrestricted%20wildcards%20for%20eight-permutations.pdf) · [PY 1](../papers/d13-p01-r-012/v1.0/kpv_wildcard_order8_certificate.py) · [TXT 2](../papers/d13-p01-r-012/v1.0/kpv_wildcard_order8_word.txt) · v1.0 · 2026-12-13 · 10.5281/zenodo.25147465
+
+- **A linear upper bound for the low-intensity Poisson–Voronoi existence threshold in hyperbolic space**  
+  [PDF](../papers/n1207e-p-33500/v1.0/A%20linear%20upper%20bound%20for%20the%20low-intensity%20Poisson%E2%80%93Voronoi%20existence%20threshold%20in%20hyperbolic%20space.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25038163
+
+- **A linear-order binomial Pfaffian for doubly reflected Aztec domino tilings**  
+  [PDF](../papers/s6-i1230-28574/v1.0/A%20linear-order%20binomial%20Pfaffian%20for%20doubly%20reflected%20Aztec%20domino%20tilings.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24777403
+
+- **A Liouville walk whose late position semigroups are proper**  
+  [PDF](../papers/n1207-p-32798-infinite-rank-semigroup-recurrence/v1.0/A%20Liouville%20walk%20whose%20late%20position%20semigroups%20are%20proper.pdf) · v1.0 · 2026-12-09 · 10.5281/zenodo.25025366
+
+- **A literal counterexample to promotion-digraph reconstruction and a two-hole criterion**  
+  [PDF](../papers/s6-r2-original-27153/v1.0/A%20literal%20counterexample%20to%20promotion-digraph%20reconstruction%20and%20a%20two-hole%20criterion.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24807717
+
+[Previous](titles-005.md) · [All titles](README.md) · [Next](titles-007.md)

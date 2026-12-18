@@ -1,0 +1,17 @@
+{
+  "width": 128,
+  "checks": {
+    "left": {
+      "checked_newton_coefficients": 16640,
+      "sha256": "ddc31710127f93d64f4a827f6c64583e5024a7e275d13cc3713cc9fe4cb4216f"
+    },
+    "right_even": {
+      "checked_newton_coefficients": 33408,
+      "sha256": "0f259ff892b91de58843573a0aadfe56403a84fdda46bd794910aa6f4eb0e368"
+    },
+    "right_odd": {
+      "checked_newton_coefficients": 33408,
+      "sha256": "a73d273da6ec655649af4c799f9623a91d31679bc5ca1fea2b86259b3b64afb5"
+    }
+  }
+}

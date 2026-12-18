@@ -1,0 +1,570 @@
+[
+  {
+    "kept": "AC",
+    "momentum_sectors": {
+      "1": {
+        "q2_generator": {
+          "IXXI": -2,
+          "IYYI": -2,
+          "IZZI": -2,
+          "XXZI": 1,
+          "IXXZ": 1,
+          "ZXXI": -1,
+          "IZXX": -1
+        },
+        "rank_mod1009": 224,
+        "augmented_rank_mod1009": 225,
+        "zero_row_rhs_witnesses": [
+          [
+            "IXXIZI",
+            8
+          ],
+          [
+            "IXXIZZ",
+            -4
+          ],
+          [
+            "IXXZIZ",
+            4
+          ],
+          [
+            "IZIXXI",
+            8
+          ],
+          [
+            "ZIZXXI",
+            -4
+          ],
+          [
+            "ZZIXXI",
+            4
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "kept": "AD",
+    "momentum_sectors": {
+      "1": {
+        "q2_generator": {
+          "IXXI": -2,
+          "IYYI": -2,
+          "IZZI": -2,
+          "XXZI": 1,
+          "IXXZ": 1,
+          "ZYYI": -1,
+          "IZYY": -1
+        },
+        "rank_mod1009": 224,
+        "augmented_rank_mod1009": 225,
+        "zero_row_rhs_witnesses": [
+          [
+            "IXIIXI",
+            4
+          ],
+          [
+            "IXXIZI",
+            8
+          ],
+          [
+            "IXXIZZ",
+            -4
+          ],
+          [
+            "IXXZIZ",
+            4
+          ],
+          [
+            "IYIIYI",
+            -4
+          ],
+          [
+            "IZIYYI",
+            8
+          ],
+          [
+            "ZIZYYI",
+            -4
+          ],
+          [
+            "ZZIYYI",
+            4
+          ]
+        ]
+      },
+      "-1": {
+        "q2_generator": {
+          "IZZI": 1
+        },
+        "rank_mod1009": 224,
+        "augmented_rank_mod1009": 225,
+        "zero_row_rhs_witnesses": []
+      }
+    }
+  },
+  {
+    "kept": "BC",
+    "momentum_sectors": {
+      "1": {
+        "q2_generator": {
+          "IXXI": -2,
+          "IYYI": -2,
+          "IZZI": -2,
+          "YYZI": 1,
+          "IYYZ": 1,
+          "ZXXI": -1,
+          "IZXX": -1
+        },
+        "rank_mod1009": 224,
+        "augmented_rank_mod1009": 225,
+        "zero_row_rhs_witnesses": [
+          [
+            "IXIIXI",
+            -4
+          ],
+          [
+            "IYIIYI",
+            4
+          ],
+          [
+            "IYYIZI",
+            8
+          ],
+          [
+            "IYYIZZ",
+            -4
+          ],
+          [
+            "IYYZIZ",
+            4
+          ],
+          [
+            "IZIXXI",
+            8
+          ],
+          [
+            "ZIZXXI",
+            -4
+          ],
+          [
+            "ZZIXXI",
+            4
+          ]
+        ]
+      },
+      "-1": {
+        "q2_generator": {
+          "IZZI": 1
+        },
+        "rank_mod1009": 224,
+        "augmented_rank_mod1009": 225,
+        "zero_row_rhs_witnesses": []
+      }
+    }
+  },
+  {
+    "kept": "BD",
+    "momentum_sectors": {
+      "1": {
+        "q2_generator": {
+          "IXXI": -2,
+          "IYYI": -2,
+          "IZZI": -2,
+          "YYZI": 1,
+          "IYYZ": 1,
+          "ZYYI": -1,
+          "IZYY": -1
+        },
+        "rank_mod1009": 224,
+        "augmented_rank_mod1009": 225,
+        "zero_row_rhs_witnesses": [
+          [
+            "IYYIZI",
+            8
+          ],
+          [
+            "IYYIZZ",
+            -4
+          ],
+          [
+            "IYYZIZ",
+            4
+          ],
+          [
+            "IZIYYI",
+            8
+          ],
+          [
+            "ZIZYYI",
+            -4
+          ],
+          [
+            "ZZIYYI",
+            4
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "kept": "ABC",
+    "momentum_sectors": {
+      "1": {
+        "q2_generator": {
+          "IXXI": -2,
+          "IYYI": -2,
+          "IZZI": -2,
+          "XXZI": 1,
+          "IXXZ": 1,
+          "YYZI": 1,
+          "IYYZ": 1,
+          "ZXXI": -1,
+          "IZXX": -1
+        },
+        "rank_mod1009": 224,
+        "augmented_rank_mod1009": 225,
+        "zero_row_rhs_witnesses": [
+          [
+            "IXIIXZ",
+            -2
+          ],
+          [
+            "IXXIZZ",
+            -8
+          ],
+          [
+            "IXXZIZ",
+            8
+          ],
+          [
+            "IYIIYI",
+            4
+          ],
+          [
+            "IYIIYZ",
+            -4
+          ],
+          [
+            "IYYIZZ",
+            -8
+          ],
+          [
+            "IYYZIZ",
+            8
+          ],
+          [
+            "IZIXXI",
+            8
+          ],
+          [
+            "IZZYYI",
+            4
+          ],
+          [
+            "IZZYYZ",
+            -2
+          ],
+          [
+            "ZIZXXI",
+            -4
+          ],
+          [
+            "ZZIXXI",
+            4
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "kept": "ABD",
+    "momentum_sectors": {
+      "1": {
+        "q2_generator": {
+          "IXXI": -2,
+          "IYYI": -2,
+          "IZZI": -2,
+          "XXZI": 1,
+          "IXXZ": 1,
+          "YYZI": 1,
+          "IYYZ": 1,
+          "ZYYI": -1,
+          "IZYY": -1
+        },
+        "rank_mod1009": 224,
+        "augmented_rank_mod1009": 225,
+        "zero_row_rhs_witnesses": [
+          [
+            "IXIIXI",
+            4
+          ],
+          [
+            "IXIIXZ",
+            -4
+          ],
+          [
+            "IXXIZZ",
+            -8
+          ],
+          [
+            "IXXZIZ",
+            8
+          ],
+          [
+            "IYIIYZ",
+            -2
+          ],
+          [
+            "IYYIZZ",
+            -8
+          ],
+          [
+            "IYYZIZ",
+            8
+          ],
+          [
+            "IZIYYI",
+            8
+          ],
+          [
+            "IZZXXI",
+            4
+          ],
+          [
+            "IZZXXZ",
+            -2
+          ],
+          [
+            "ZIZYYI",
+            -4
+          ],
+          [
+            "ZZIYYI",
+            4
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "kept": "ACD",
+    "momentum_sectors": {
+      "1": {
+        "q2_generator": {
+          "IXXI": -2,
+          "IYYI": -2,
+          "IZZI": -2,
+          "XXZI": 1,
+          "IXXZ": 1,
+          "ZXXI": -1,
+          "IZXX": -1,
+          "ZYYI": -1,
+          "IZYY": -1
+        },
+        "rank_mod1009": 224,
+        "augmented_rank_mod1009": 225,
+        "zero_row_rhs_witnesses": [
+          [
+            "IXXIZI",
+            8
+          ],
+          [
+            "IXXIZZ",
+            -4
+          ],
+          [
+            "IXXZIZ",
+            4
+          ],
+          [
+            "IYIIYI",
+            -4
+          ],
+          [
+            "IYYZZI",
+            -4
+          ],
+          [
+            "ZIZXXI",
+            -8
+          ],
+          [
+            "ZIZYYI",
+            -8
+          ],
+          [
+            "ZXIIXI",
+            -2
+          ],
+          [
+            "ZYIIYI",
+            -4
+          ],
+          [
+            "ZYYZZI",
+            -2
+          ],
+          [
+            "ZZIXXI",
+            8
+          ],
+          [
+            "ZZIYYI",
+            8
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "kept": "BCD",
+    "momentum_sectors": {
+      "1": {
+        "q2_generator": {
+          "IXXI": -2,
+          "IYYI": -2,
+          "IZZI": -2,
+          "YYZI": 1,
+          "IYYZ": 1,
+          "ZXXI": -1,
+          "IZXX": -1,
+          "ZYYI": -1,
+          "IZYY": -1
+        },
+        "rank_mod1009": 224,
+        "augmented_rank_mod1009": 225,
+        "zero_row_rhs_witnesses": [
+          [
+            "IXIIXI",
+            -4
+          ],
+          [
+            "IXXZZI",
+            -4
+          ],
+          [
+            "IYYIZI",
+            8
+          ],
+          [
+            "IYYIZZ",
+            -4
+          ],
+          [
+            "IYYZIZ",
+            4
+          ],
+          [
+            "ZIZXXI",
+            -8
+          ],
+          [
+            "ZIZYYI",
+            -8
+          ],
+          [
+            "ZXIIXI",
+            -4
+          ],
+          [
+            "ZXXZZI",
+            -2
+          ],
+          [
+            "ZYIIYI",
+            -2
+          ],
+          [
+            "ZZIXXI",
+            8
+          ],
+          [
+            "ZZIYYI",
+            8
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "kept": "ABCD",
+    "momentum_sectors": {
+      "1": {
+        "q2_generator": {
+          "IXXI": -2,
+          "IYYI": -2,
+          "IZZI": -2,
+          "XXZI": 1,
+          "IXXZ": 1,
+          "YYZI": 1,
+          "IYYZ": 1,
+          "ZXXI": -1,
+          "IZXX": -1,
+          "ZYYI": -1,
+          "IZYY": -1
+        },
+        "rank_mod1009": 224,
+        "augmented_rank_mod1009": 225,
+        "zero_row_rhs_witnesses": [
+          [
+            "IXIIXZ",
+            -4
+          ],
+          [
+            "IXXIZZ",
+            -8
+          ],
+          [
+            "IXXZIZ",
+            8
+          ],
+          [
+            "IYIIYZ",
+            -4
+          ],
+          [
+            "IYYIZZ",
+            -8
+          ],
+          [
+            "IYYZIZ",
+            8
+          ],
+          [
+            "ZIZXXI",
+            -8
+          ],
+          [
+            "ZIZYYI",
+            -8
+          ],
+          [
+            "ZXIIXI",
+            -4
+          ],
+          [
+            "ZYIIYI",
+            -4
+          ],
+          [
+            "ZZIXXI",
+            8
+          ],
+          [
+            "ZZIYYI",
+            8
+          ]
+        ]
+      },
+      "-1": {
+        "q2_generator": {
+          "IZZI": 1
+        },
+        "rank_mod1009": 224,
+        "augmented_rank_mod1009": 225,
+        "zero_row_rhs_witnesses": []
+      }
+    }
+  }
+]

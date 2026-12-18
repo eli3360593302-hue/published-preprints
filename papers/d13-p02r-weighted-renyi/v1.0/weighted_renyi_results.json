@@ -1,0 +1,82 @@
+{
+  "order": 100,
+  "lambda": "189/200",
+  "binaryUpperBound": "189/200",
+  "binary": [
+    {
+      "first": 0,
+      "second": 1,
+      "nodes": 3077,
+      "outside": 92,
+      "tails": 2,
+      "erasure": 446,
+      "corners": 999,
+      "splits": 1538,
+      "maxDepth": 46,
+      "minCornerGap": 0.00014145503584708574
+    },
+    {
+      "first": 0,
+      "second": 2,
+      "nodes": 2897,
+      "outside": 92,
+      "tails": 2,
+      "erasure": 443,
+      "corners": 912,
+      "splits": 1448,
+      "maxDepth": 46,
+      "minCornerGap": 0.00014147147830309085
+    },
+    {
+      "first": 1,
+      "second": 0,
+      "nodes": 534423,
+      "outside": 92,
+      "tails": 2,
+      "erasure": 1003,
+      "corners": 266115,
+      "splits": 267211,
+      "maxDepth": 46,
+      "minCornerGap": 0.000010331552644515796
+    },
+    {
+      "first": 1,
+      "second": 2,
+      "nodes": 38815,
+      "outside": 92,
+      "tails": 2,
+      "erasure": 740,
+      "corners": 18574,
+      "splits": 19407,
+      "maxDepth": 46,
+      "minCornerGap": 0.00007654448730676222
+    },
+    {
+      "first": 2,
+      "second": 0,
+      "nodes": 34659,
+      "outside": 92,
+      "tails": 2,
+      "erasure": 863,
+      "corners": 16373,
+      "splits": 17329,
+      "maxDepth": 46,
+      "minCornerGap": 0.0001414903810815627
+    },
+    {
+      "first": 2,
+      "second": 1,
+      "nodes": 101505,
+      "outside": 92,
+      "tails": 2,
+      "erasure": 935,
+      "corners": 49724,
+      "splits": 50752,
+      "maxDepth": 46,
+      "minCornerGap": 0.00002982185678490623
+    }
+  ],
+  "inputValue": 117.53914161384616,
+  "outputValue": 111.16870577746502,
+  "witnessGap": 0.09421695238040684
+}

@@ -1,0 +1,305 @@
+# Titles 1,001–1,100
+
+[Previous](titles-010.md) · [All titles](README.md) · [Next](titles-012.md)
+
+- **A sharp lower bound for two self-powers and two cross-powers**  
+  [PDF](../papers/n1212-p03-self-cross-power-sharp/v1.0/A%20sharp%20lower%20bound%20for%20two%20self-powers%20and%20two%20cross-powers.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25129709
+
+- **A sharp lower bound on the entropy-polytope convex roof from one GHZ fidelity**  
+  [PDF](../papers/abc-p-29621/v1.0/A%20sharp%20lower%20bound%20on%20the%20entropy-polytope%20convex%20roof%20from%20one%20GHZ%20fidelity.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24802538
+
+- **A sharp matrix-ball maximum and the Gaussian limit of full Haar-unitary permanents**  
+  [PDF](../papers/p3-8418/v1.0/A%20sharp%20matrix-ball%20maximum%20and%20the%20Gaussian%20limit%20of%20full%20Haar-unitary%20permanents.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701448
+
+- **A sharp missing block-sum bound from a forced prefix**  
+  [PDF](../papers/g2-5484/v1.0/A%20sharp%20missing%20block-sum%20bound%20from%20a%20forced%20prefix.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24670053
+
+- **A sharp mixed-state entropy reduction for forbidden Fano dimensions**  
+  [PDF](../papers/n1206n2-q-fano-entropy-gap/v1.0/A%20sharp%20mixed-state%20entropy%20reduction%20for%20forbidden%20Fano%20dimensions.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24914395
+
+- **A sharp multiplayer scale for the first elimination time in fair exchange games**  
+  [PDF](../papers/d15-g04-p15/v1.0/A%20sharp%20multiplayer%20scale%20for%20the%20first%20elimination%20time%20in%20fair%20exchange%20games.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25211982
+
+- **A sharp one-line cutoff and compressed enumeration for rooted 321-avoiding cycles**  
+  [PDF](../papers/a-sharp-one-line-cutoff-and-compressed-enumeration-for-rooted-321-avoiding-cycles-b01e9852/v1.0/A%20sharp%20one-line%20cutoff%20and%20compressed%20enumeration%20for%20rooted%20321-avoiding%20cycles.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24859320
+
+- **A sharp overlap bound for quantum channel blocks**  
+  [PDF](../papers/q2-0671/v1.0/A%20sharp%20overlap%20bound%20for%20quantum%20channel%20blocks.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24666360
+
+- **A sharp perimeter bound below diameter four and the two-moons criterion**  
+  [PDF](../papers/n1208-p3-two-moons-curvature-perimeter/v1.0/A%20sharp%20perimeter%20bound%20below%20diameter%20four%20and%20the%20two-moons%20criterion.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25027620
+
+- **A sharp purity-product bound for the second Nichols–Wootters entropy**  
+  [PDF](../papers/d13-p03-q-35104/v1.0/A%20sharp%20purity-product%20bound%20for%20the%20second%20Nichols%E2%80%93Wootters%20entropy.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25143239
+
+- **A sharp rotation-family obstruction to permanental Hua inequalities**  
+  [PDF](../papers/d13-p05-r-38966-hua-permanent/v1.0/A%20sharp%20rotation-family%20obstruction%20to%20permanental%20Hua%20inequalities.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25142687
+
+- **A Sharp Schatten-Four Nehari Inequality for Bilinear Polynomials and Its Near-Extremizers**  
+  [PDF](../papers/bilinear-nehari-schatten-four/v1.0/A%20Sharp%20Schatten-Four%20Nehari%20Inequality%20for%20Bilinear%20Polynomials%20and%20Its%20Near-Extremizers.pdf) · v1.0 · 2026-12-02 · 10.5281/zenodo.24745320
+
+- **A sharp Schmidt-amplitude threshold separates finite and limiting full nonlocality**  
+  [PDF](../papers/n1206n2-q-pure-full-nonlocality/v1.0/A%20sharp%20Schmidt-amplitude%20threshold%20separates%20finite%20and%20limiting%20full%20nonlocality.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24914769
+
+- **A sharp sign interval for the even Robin Green trace on a reactive segment**  
+  [PDF](../papers/n1512-40627/v1.0/A%20sharp%20sign%20interval%20for%20the%20even%20Robin%20Green%20trace%20on%20a%20reactive%20segment.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25253709
+
+- **A sharp support criterion for coarse injectivity of an FPP ladder**  
+  [PDF](../papers/n1208-p3-fpp-ladder-coarse-injectivity/v1.0/A%20sharp%20support%20criterion%20for%20coarse%20injectivity%20of%20an%20FPP%20ladder.pdf) · v1.0 · 2026-12-09 · 10.5281/zenodo.25026502
+
+- **A sharp support threshold for one-dimensional cubic bistable fractional diffusion**  
+  [PDF](../papers/abc-p-3343/v1.0/A%20sharp%20support%20threshold%20for%20one-dimensional%20cubic%20bistable%20fractional%20diffusion.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24803505
+
+- **A sharp torsion budget for signed-permutation torus mapping tori**  
+  [PDF](../papers/n1212-signed-torus-torsion-budget/v1.0/A%20sharp%20torsion%20budget%20for%20signed-permutation%20torus%20mapping%20tori.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25130448
+
+- **A sharp trace-norm inequality and all-level optimization for the line–simplex pair**  
+  [PDF](../papers/q3-7593/v1.0/A%20sharp%20trace-norm%20inequality%20and%20all-level%20optimization%20for%20the%20line%E2%80%93simplex%20pair.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24702027
+
+- **A sharp transversal cap for flat cubic quantum Latin squares of order six**  
+  [PDF](../papers/n1207-s-27808-cubic-transversal/v1.0/A%20sharp%20transversal%20cap%20for%20flat%20cubic%20quantum%20Latin%20squares%20of%20order%20six.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25068118
+
+- **A sharp two-bond bound for acoustic fusion at every dimerization**  
+  [PDF](../papers/n1207-q-33108-sharp-acoustic-optical-vertex/v1.0/A%20sharp%20two-bond%20bound%20for%20acoustic%20fusion%20at%20every%20dimerization.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25042574
+
+- **A sharp uniform quadratic Talenti deficit for planar Robin torsion**  
+  [PDF](../papers/a3-8730/v1.0/A%20sharp%20uniform%20quadratic%20Talenti%20deficit%20for%20planar%20Robin%20torsion.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700313
+
+- **A sharp upper-critical criterion under monotone regular variation**  
+  [PDF](../papers/d13-p04-d-38704/v1.0/A%20sharp%20upper-critical%20criterion%20under%20monotone%20regular%20variation.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25147864
+
+- **A sharp world-boundary for Craig interpolation in inquisitive predicate logic**  
+  [PDF](../papers/d15-g04-l03/v1.0/A%20sharp%20world-boundary%20for%20Craig%20interpolation%20in%20inquisitive%20predicate%20logic.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25215875
+
+- **A sharp-rate intrinsic Brownian maximum bound before exit**  
+  [PDF](../papers/n1208p1-c211-q35353-intrinsic-brownian-maximum/v1.0/A%20sharp-rate%20intrinsic%20Brownian%20maximum%20bound%20before%20exit.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25040571
+
+- **A shell-wise zero–one law for reciprocal p-adic approximation**  
+  [PDF](../papers/s6-b2-rp-1441/v1.0/A%20shell-wise%20zero%E2%80%93one%20law%20for%20reciprocal%20p-adic%20approximation.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24794591
+
+- **A shift-annihilator proof of the Somos-4 Maclaurin recurrence**  
+  [PDF](../papers/a3-9339/v1.0/A%20shift-annihilator%20proof%20of%20the%20Somos-4%20Maclaurin%20recurrence.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700360
+
+- **A shifted disk reverses the weighted Brock comparison**  
+  [PDF](../papers/s6-r2-original-21533/v1.0/A%20shifted%20disk%20reverses%20the%20weighted%20Brock%20comparison.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24797230
+
+- **A shifted parity identity for the A125790 transform**  
+  [PDF](../papers/n1212-p03-35773/v1.0/A%20shifted%20parity%20identity%20for%20the%20A125790%20transform.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25124359
+
+- **A shifted-tail criterion fails for minimal Cantorval generators**  
+  [PDF](../papers/t3-6645/v1.0/A%20shifted-tail%20criterion%20fails%20for%20minimal%20Cantorval%20generators.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24702157
+
+- **A short-cycle criterion for bootstrap percolation with a triangle factor**  
+  [PDF](../papers/n1208p2-b06-direct-triangle-bootstrap/v1.0/A%20short-cycle%20criterion%20for%20bootstrap%20percolation%20with%20a%20triangle%20factor.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25035227
+
+- **A shortest irreducible double transformation within an ME class**  
+  [PDF](../papers/d13-p01-w-031/v1.0/A%20shortest%20irreducible%20double%20transformation%20within%20an%20ME%20class.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25141337
+
+- **A short-seed classification of locally biased and stable signs on the integers**  
+  [PDF](../papers/d14-g02-g25/v1.0/A%20short-seed%20classification%20of%20locally%20biased%20and%20stable%20signs%20on%20the%20integers.pdf) · [ZIP 1](../papers/d14-g02-g25/v1.0/cyclotomic-check.zip) · v1.0 · 2026-12-14 · 10.5281/zenodo.25193187
+
+- **A shrinking response pole rules out uniform exponential local bounds for stationary modular-Hamiltonian coefficients**  
+  [PDF](../papers/o386-b01-modular-pole/v1.0/A%20shrinking%20response%20pole%20rules%20out%20uniform%20exponential%20local%20bounds%20for%20stationary%20modular-Hamiltonian%20coefficients.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033343
+
+- **A sign change on totally positive matrices for a nonsmooth Kazhdan–Lusztig immanant**  
+  [PDF](../papers/abc-p-29155/v1.0/A%20sign%20change%20on%20totally%20positive%20matrices%20for%20a%20nonsmooth%20Kazhdan%E2%80%93Lusztig%20immanant.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24776535
+
+- **A signed Abel criterion for the constant mean term of a fringe functional**  
+  [PDF](../papers/d14-g1-a02-08/v1.0/A%20signed%20Abel%20criterion%20for%20the%20constant%20mean%20term%20of%20a%20fringe%20functional.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25182431
+
+- **A signed cancellation proof for marked Dyck paths of bounded height**  
+  [PDF](../papers/d13-p01-a-38726/v1.0/A%20signed%20cancellation%20proof%20for%20marked%20Dyck%20paths%20of%20bounded%20height.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25143362
+
+- **A signed combinatorial proof of an S--T fraction identity**  
+  [PDF](../papers/c2-5753/v1.0/A%20signed%20combinatorial%20proof%20of%20an%20S--T%20fraction%20identity.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24665850
+
+- **A signed nonlinear Landau inequality for variable magnetic fields**  
+  [PDF](../papers/n1208-p3-variable-signed-nonlinear-landau-bound/v1.0/A%20signed%20nonlinear%20Landau%20inequality%20for%20variable%20magnetic%20fields.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25031883
+
+- **A signed ordinary-discriminant identity for two-seed polynomial Wronskians**  
+  [PDF](../papers/o386-b03-wronskian-discriminants/v1.0/A%20signed%20ordinary-discriminant%20identity%20for%20two-seed%20polynomial%20Wronskians.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25068000
+
+- **A signed Pauli-flow cost misses the product mixing scale**  
+  [PDF](../papers/n01-o-6245/v1.0/A%20signed%20Pauli-flow%20cost%20misses%20the%20product%20mixing%20scale.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24699380
+
+- **A signed reflection formula for all elliptic caustic cusps**  
+  [PDF](../papers/g3-8768/v1.0/A%20signed%20reflection%20formula%20for%20all%20elliptic%20caustic%20cusps.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24698993
+
+- **A signed weighted-walk proof of the descent continued fraction for 4321- and 4231-avoiding involutions**  
+  [PDF](../papers/a-signed-weighted-walk-proof-of-the-descent-continued-fraction-for-4321-and-4231-avoid-0dbeb580/v1.0/A%20signed%20weighted-walk%20proof%20of%20the%20descent%20continued%20fraction%20for%204321-%20and%204231-avoiding%20involutions.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24859346
+
+- **A signed-combinatorial proof of the Motzkin Hankel backward shift**  
+  [PDF](../papers/s6-i1230-28278/v1.0/A%20signed-combinatorial%20proof%20of%20the%20Motzkin%20Hankel%20backward%20shift.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24766314
+
+- **A signed-coordinate construction of a hyperbolic orbifold with torus underlying space**  
+  [PDF](../papers/n1207-q-1919-signed-coordinate-torus/v1.0/A%20signed-coordinate%20construction%20of%20a%20hyperbolic%20orbifold%20with%20torus%20underlying%20space.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25063784
+
+- **A signed-permutation model for a marked strict-partition rank polynomial**  
+  [PDF](../papers/n1212-marked-partition-coxeter-rank/v1.0/A%20signed-permutation%20model%20for%20a%20marked%20strict-partition%20rank%20polynomial.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25125346
+
+- **A sign-reversing history involution for Eulerian–Stirling coefficients of the cube**  
+  [PDF](../papers/d13-p01-c-030/v1.0/A%20sign-reversing%20history%20involution%20for%20Eulerian%E2%80%93Stirling%20coefficients%20of%20the%20cube.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25147422
+
+- **A sign-reversing involution for two Hankel reflection identities of unrestricted Motzkin paths**  
+  [PDF](../papers/p05-unrestricted-path-reflection-involution/v1.0/A%20sign-reversing%20involution%20for%20two%20Hankel%20reflection%20identities%20of%20unrestricted%20Motzkin%20paths.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25128986
+
+- **A sign-reversing tiling involution for Duarte–Guedes de Oliveira’s alternating sum**  
+  [PDF](../papers/s6-b2-rp-27895/v1.0/A%20sign-reversing%20tiling%20involution%20for%20Duarte%E2%80%93Guedes%20de%20Oliveira%E2%80%99s%20alternating%20sum.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24807271
+
+- **A simple axial algebra with an automorphism acting by minus one on its Frobenius form line**  
+  [PDF](../papers/d13-p05-an-38249/v1.0/A%20simple%20axial%20algebra%20with%20an%20automorphism%20acting%20by%20minus%20one%20on%20its%20Frobenius%20form%20line.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25144222
+
+- **A simple flat-cone-sphere ray whose ambient closure is pinched at a cone point**  
+  [PDF](../papers/s6-r2-original-1922/v1.0/A%20simple%20flat-cone-sphere%20ray%20whose%20ambient%20closure%20is%20pinched%20at%20a%20cone%20point.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24766708
+
+- **A simple planar host whose connected spanning-subgraph poset is not Sperner**  
+  [PDF](../papers/n1206b3-ps-cographic-sperner-counterexample/v1.0/A%20simple%20planar%20host%20whose%20connected%20spanning-subgraph%20poset%20is%20not%20Sperner.pdf) · v1.0 · 2026-12-09 · 10.5281/zenodo.25026256
+
+- **A simple three-dimensional counterexample to the section-distance question**  
+  [PDF](../papers/s6-r2-original-21750/v1.0/A%20simple%20three-dimensional%20counterexample%20to%20the%20section-distance%20question.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24800429
+
+- **A simplex inequality for powers of distance products in metric spaces**  
+  [PDF](../papers/n1204b5-g-metric-distance-product/v1.1/A%20simplex%20inequality%20for%20powers%20of%20distance%20products%20in%20metric%20spaces.pdf) · v1.1 · 2026-12-05 · 10.5281/zenodo.24873931
+
+- **A simplex inequality for powers of distance products in metric spaces**  
+  [PDF](../papers/a-simplex-inequality-for-powers-of-distance-products-in-metric-spaces-8e96c495/v1.0/A%20simplex%20inequality%20for%20powers%20of%20distance%20products%20in%20metric%20spaces.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24858703 · earlier version
+
+- **A simplicial cone with finite orbit generation and repeated irrational eigenvalues**  
+  [PDF](../papers/s6-b2-rp-27682/v1.0/A%20simplicial%20cone%20with%20finite%20orbit%20generation%20and%20repeated%20irrational%20eigenvalues.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24804097
+
+- **A simultaneous integer transfer for distance signless spectra and coronals of threshold graphs**  
+  [PDF](../papers/n1207-s-32493-threshold-integer-spectral-coronal-transfer/v1.0/A%20simultaneous%20integer%20transfer%20for%20distance%20signless%20spectra%20and%20coronals%20of%20threshold%20graphs.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25058949
+
+- **A simultaneous normal form for restricted Fishburn permutations**  
+  [PDF](../papers/c2-4092/v1.0/A%20simultaneous%20normal%20form%20for%20restricted%20Fishburn%20permutations.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24668363
+
+- **A single boundary deformation avoids any positive Neumann energy**  
+  [PDF](../papers/n1206b3-as-neumann-energy-avoidance/v1.0/A%20single%20boundary%20deformation%20avoids%20any%20positive%20Neumann%20energy.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24909544
+
+- **A single correction of the NEW-tableau partition bijection**  
+  [PDF](../papers/n1208p2-b07-new-partition-one-swap/v1.0/A%20single%20correction%20of%20the%20NEW-tableau%20partition%20bijection.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25035889
+
+- **A single erasure-rate defect separates Markov length from conditional-information amplitude**  
+  [PDF](../papers/d13-p03-r-38158/v1.0/A%20single%20erasure-rate%20defect%20separates%20Markov%20length%20from%20conditional-information%20amplitude.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25146039
+
+- **A single holding site controls alternating return tails**  
+  [PDF](../papers/n1207-p-32040-holding/v1.0/A%20single%20holding%20site%20controls%20alternating%20return%20tails.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25038482
+
+- **A single inseparable line, circle or torus in homogeneous manifolds**  
+  [PDF](../papers/a-single-inseparable-line-circle-or-torus-in-homogeneous-manifolds-e5b49467/v1.0/A%20single%20inseparable%20line%2C%20circle%20or%20torus%20in%20homogeneous%20manifolds.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24872212
+
+- **A single load threshold for parking on oriented stars**  
+  [PDF](../papers/n1212-p02-35941-star-parking-load-threshold/v1.0/A%20single%20load%20threshold%20for%20parking%20on%20oriented%20stars.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25119849
+
+- **A single non-Gaussian coupling exceeds two Wasserstein maxima over Gaussian couplings**  
+  [PDF](../papers/abc-p-29701/v1.0/A%20single%20non-Gaussian%20coupling%20exceeds%20two%20Wasserstein%20maxima%20over%20Gaussian%20couplings.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24802658
+
+- **A single observation rule destroys DA forward closure**  
+  [PDF](../papers/s6-b2-rp-27932/v1.0/A%20single%20observation%20rule%20destroys%20DA%20forward%20closure.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24795307
+
+- **A Single Peierls Threshold in the Three-Periodic Honeycomb Hückel Model**  
+  [PDF](../papers/n1204b7-qs-honeycomb-peierls-single-transition/v1.0/A%20Single%20Peierls%20Threshold%20in%20the%20Three-Periodic%20Honeycomb%20H%C3%BCckel%20Model.pdf) · v1.0 · 2026-12-08 · 10.5281/zenodo.24959008
+
+- **A single positive trace-class probe detects integrability on LCA phase spaces**  
+  [PDF](../papers/p3-7681/v1.0/A%20single%20positive%20trace-class%20probe%20detects%20integrability%20on%20LCA%20phase%20spaces.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701296
+
+- **A single sign change in the fractional-Poisson order derivative**  
+  [PDF](../papers/s6-b2-rp-27713/v1.0/A%20single%20sign%20change%20in%20the%20fractional-Poisson%20order%20derivative.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24805495
+
+- **A single tridiagonal chain for first-order triaxial surface splitting**  
+  [PDF](../papers/o386-b02-triaxial-splitting/v1.0/A%20single%20tridiagonal%20chain%20for%20first-order%20triaxial%20surface%20splitting.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25027386
+
+- **A single-cell rank recurrence for terminal-minimum stack sorting**  
+  [PDF](../papers/c3-8956/v1.0/A%20single-cell%20rank%20recurrence%20for%20terminal-minimum%20stack%20sorting.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700733
+
+- **A single-law obstruction to universal logarithmic normalisation**  
+  [PDF](../papers/d13-p04-d-38773/v1.0/A%20single-law%20obstruction%20to%20universal%20logarithmic%20normalisation.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25147869
+
+- **A single-leaf compression that raises half-order Laplacian entropy**  
+  [PDF](../papers/n1212-p04-leaf-compression-half-entropy/v1.0/A%20single-leaf%20compression%20that%20raises%20half-order%20Laplacian%20entropy.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25129675
+
+- **A single-pass test for frustration-free quantum ground spaces**  
+  [PDF](../papers/n1207-q-32235-one-pass-ground-test/v1.0/A%20single-pass%20test%20for%20frustration-free%20quantum%20ground%20spaces.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033544
+
+- **A single-radical transfer for regular abba-free set partitions**  
+  [PDF](../papers/n1212-abba-regular-single-radical/v1.0/A%20single-radical%20transfer%20for%20regular%20abba-free%20set%20partitions.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25121665
+
+- **A singular BV obstruction to valuation retracts of countably tested products**  
+  [PDF](../papers/n1207-p-32086-valuation-bv/v1.0/A%20singular%20BV%20obstruction%20to%20valuation%20retracts%20of%20countably%20tested%20products.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25038510
+
+- **A singular-safe determinant formula for the power-of-two distance kernel**  
+  [PDF](../papers/p3-9566/v1.0/A%20singular-safe%20determinant%20formula%20for%20the%20power-of-two%20distance%20kernel.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701858
+
+- **A six-colour obstruction to the odd-distance circulant classification**  
+  [PDF](../papers/d14-g02-g26/v1.0/A%20six-colour%20obstruction%20to%20the%20odd-distance%20circulant%20classification.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25193439
+
+- **A six-colour singular quandle 3-cocycle beyond the bounded Kirk reductions**  
+  [PDF](../papers/p05-six-colour-kirk-reduction-separation/v1.0/A%20six-colour%20singular%20quandle%203-cocycle%20beyond%20the%20bounded%20Kirk%20reductions.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25128968
+
+- **A six-dimensional counterexample for the Karpov–Daems–Cerf memory-channel conjecture**  
+  [PDF](../papers/s6-i1230-original-28787/v1.0/A%20six-dimensional%20counterexample%20for%20the%20Karpov%E2%80%93Daems%E2%80%93Cerf%20memory-channel%20conjecture.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24766579
+
+- **A six-element dissociated subset of any 64 distinct real numbers**  
+  [PDF](../papers/abc-p-28003/v1.0/A%20six-element%20dissociated%20subset%20of%20any%2064%20distinct%20real%20numbers.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24797574
+
+- **A six-letter counterexample to a converse criterion for Schubert local complete intersections**  
+  [PDF](../papers/n1212-p02-35589-schubert-converse/v1.0/A%20six-letter%20counterexample%20to%20a%20converse%20criterion%20for%20Schubert%20local%20complete%20intersections.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25117604
+
+- **A six-point obstruction to four-point testing of ordinal line embeddability**  
+  [PDF](../papers/o386-b02-ordinal-helly-six-point/v1.0/A%20six-point%20obstruction%20to%20four-point%20testing%20of%20ordinal%20line%20embeddability.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25068075
+
+- **A six-point principal-pattern obstruction and a missing likelihood degree**  
+  [PDF](../papers/n1208-p3-six-point-hypersimplex-realizability/v1.0/A%20six-point%20principal-pattern%20obstruction%20and%20a%20missing%20likelihood%20degree.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25026930
+
+- **A six-qubit Dicke Clifford orbit leaves the stabilizer entropy cone**  
+  [PDF](../papers/n1207-q-32700-dicke-clifford-ingleton-counterexample/v1.0/A%20six-qubit%20Dicke%20Clifford%20orbit%20leaves%20the%20stabilizer%20entropy%20cone.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25027258
+
+- **A six-state obstruction to exact five-state binary equilibrium compression**  
+  [PDF](../papers/abc-p-29123/v1.0/A%20six-state%20obstruction%20to%20exact%20five-state%20binary%20equilibrium%20compression.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24799163
+
+- **A sixth-iterate failure of the Laguerre inequalities inside ℒ𝒫⁺**  
+  [PDF](../papers/p3-7299/v1.0/A%20sixth-iterate%20failure%20of%20the%20Laguerre%20inequalities%20inside%20%E2%84%92%F0%9D%92%AB%E2%81%BA.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701146
+
+- **A six-vertex obstruction to every peak-unimodal negative-energy completion**  
+  [PDF](../papers/n1207-s-32000-energy-all-orders/v1.0/A%20six-vertex%20obstruction%20to%20every%20peak-unimodal%20negative-energy%20completion.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25029471
+
+- **A six-vertex translation law and a bounded formula for degree-monotone path saturation**  
+  [PDF](../papers/a0217-36879/v1.0/A%20six-vertex%20translation%20law%20and%20a%20bounded%20formula%20for%20degree-monotone%20path%20saturation.pdf) · v1.0 · 2026-12-18 · 10.5281/zenodo.25363223
+
+- **A size-preserving bijection for the two 1123-avoiding partition classes**  
+  [PDF](../papers/s6-b2-rp-28151/v1.0/A%20size-preserving%20bijection%20for%20the%20two%201123-avoiding%20partition%20classes.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24807228
+
+- **A size-preserving injection from almost-321 to almost-231 avoiders**  
+  [PDF](../papers/s6-r5-original-27135/v1.0/A%20size-preserving%20injection%20from%20almost-321%20to%20almost-231%20avoiders.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24767037
+
+- **A size-three obstruction to the Fishburn joint record identity**  
+  [PDF](../papers/q2-4122/v1.0/A%20size-three%20obstruction%20to%20the%20Fishburn%20joint%20record%20identity.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24666537
+
+- **A size-uniform strong-pump gap in a dissipative spin ladder**  
+  [PDF](../papers/n1207e-p-33679/v1.0/A%20size-uniform%20strong-pump%20gap%20in%20a%20dissipative%20spin%20ladder.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033502
+
+- **A slow bond with a Brownian limit leaves no density interface in symmetric exclusion**  
+  [PDF](../papers/n1212-ssep-moving-bond-heat/v1.0/A%20slow%20bond%20with%20a%20Brownian%20limit%20leaves%20no%20density%20interface%20in%20symmetric%20exclusion.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25129767
+
+- **A slower busy server reverses the optimal middle-server decision**  
+  [PDF](../papers/a0217-40702/v1.0/A%20slower%20busy%20server%20reverses%20the%20optimal%20middle-server%20decision.pdf) · [ZIP 1](../papers/a0217-40702/v1.0/Reproduction-051021e80048.zip) · v1.0 · 2026-12-18 · 10.5281/zenodo.25363054
+
+- **A small-dimensional channel pair with Rényi-additivity violations on both sides of one**  
+  [PDF](../papers/n1208p2-b07-small-dimension-two-sided-renyi-additivity/v1.0/A%20small-dimensional%20channel%20pair%20with%20R%C3%A9nyi-additivity%20violations%20on%20both%20sides%20of%20one.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25065895
+
+- **A smaller universal upper bound on geodesic path counts in connected graphs**  
+  [PDF](../papers/a-smaller-universal-upper-bound-on-geodesic-path-counts-in-connected-graphs-7c3961dc/v1.0/A%20smaller%20universal%20upper%20bound%20on%20geodesic%20path%20counts%20in%20connected%20graphs.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24858661
+
+- **A smallest counterexample to series-parallel preservation by P-partition equivalence**  
+  [PDF](../papers/s6-i1230-28200/v1.0/A%20smallest%20counterexample%20to%20series-parallel%20preservation%20by%20P-partition%20equivalence.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24807790
+
+- **A smallest southwest Ferrers obstruction to a partial-permutation equivalence**  
+  [PDF](../papers/p01-sw-ferrers-counterexample/v1.0/A%20smallest%20southwest%20Ferrers%20obstruction%20to%20a%20partial-permutation%20equivalence.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25123380
+
+- **A smallest-color Boolean graphon separating two notions of perfection**  
+  [PDF](../papers/n1206b3-ps-proper-graphon-perfection/v1.0/A%20smallest-color%20Boolean%20graphon%20separating%20two%20notions%20of%20perfection.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24909796
+
+- **A small-extension test for additive preferences on bounded multisets**  
+  [PDF](../papers/d13-p05-a02-38892/v1.0/A%20small-extension%20test%20for%20additive%20preferences%20on%20bounded%20multisets.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25143094
+
+[Previous](titles-010.md) · [All titles](README.md) · [Next](titles-012.md)

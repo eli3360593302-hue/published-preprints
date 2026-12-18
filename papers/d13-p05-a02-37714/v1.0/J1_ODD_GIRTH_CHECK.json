@@ -1,0 +1,71 @@
+{
+  "group_order": 175560,
+  "composite_order_counts": {
+    "6": 29260,
+    "10": 35112,
+    "15": 23408
+  },
+  "part_sizes": {
+    "2": 1463,
+    "3": 2926,
+    "5": 2926
+  },
+  "degree_by_prime": {
+    "2": 16,
+    "3": 6,
+    "5": 4
+  },
+  "edge_counts": {
+    "6": 14630,
+    "10": 8778,
+    "15": 2926
+  },
+  "shortest_closed_odd_walk_from_each_prime": {
+    "2": 7,
+    "3": 7,
+    "5": 7
+  },
+  "odd_girth": 7,
+  "cycle": [
+    {
+      "id": 0,
+      "prime": 2,
+      "representative_sha256": "71c981dd6cb76817186e8b44b17061c8e65d785d59a50b9ee55287b2308c9798"
+    },
+    {
+      "id": 1464,
+      "prime": 3,
+      "representative_sha256": "54459e46306b9fd35840b3f095f2f61390bd20ec3eaccde0fcd8b7e45191df7b"
+    },
+    {
+      "id": 164,
+      "prime": 2,
+      "representative_sha256": "b22dbd30f941bdb736ed752ff37e82ecd663bff71686d2b1bcfdd2532430c979"
+    },
+    {
+      "id": 1870,
+      "prime": 3,
+      "representative_sha256": "70b876fdb0789e5653068a35343b4848b1d49d26aa1fbe6565b7158d862bbe41"
+    },
+    {
+      "id": 762,
+      "prime": 2,
+      "representative_sha256": "df1bfcb3274de34500f99afa5edc9a790605f09394c995cb150ffabe1cf6e100"
+    },
+    {
+      "id": 5459,
+      "prime": 5,
+      "representative_sha256": "a3b922b3d04b2b61e9cb6b6c8160f952ec303a64e54f850f91d1ea508351ec20"
+    },
+    {
+      "id": 3802,
+      "prime": 3,
+      "representative_sha256": "edb29b68c24d5b4d535c2df2c49d0a5337ded6161e425005e1b4ab0b64890a63"
+    },
+    {
+      "id": 0,
+      "prime": 2,
+      "representative_sha256": "71c981dd6cb76817186e8b44b17061c8e65d785d59a50b9ee55287b2308c9798"
+    }
+  ]
+}
