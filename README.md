@@ -59618,3 +59618,283 @@ He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
 
 - [Zenodo version DOI: 10.5281/zenodo.25363223](https://doi.org/10.5281/zenodo.25363223)
 - [A six-vertex translation law and a bounded formula for degree-monotone path saturation.pdf](papers/a0217-36879/v1.0/A%20six-vertex%20translation%20law%20and%20a%20bounded%20formula%20for%20degree-monotone%20path%20saturation.pdf)
+
+## Transience, extinction and stationary weights in growing binary trees
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363227](https://doi.org/10.5281/zenodo.25363227)
+- [Transience, extinction and stationary weights in growing binary trees.pdf](papers/a0217-40943/v1.0/Transience%2C%20extinction%20and%20stationary%20weights%20in%20growing%20binary%20trees.pdf)
+
+## Terminal thresholds and successive policy improvements in the Poisson Robbins problem
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363230](https://doi.org/10.5281/zenodo.25363230)
+- [Terminal thresholds and successive policy improvements in the Poisson Robbins problem.pdf](papers/a0217-40938/v1.0/Terminal%20thresholds%20and%20successive%20policy%20improvements%20in%20the%20Poisson%20Robbins%20problem.pdf)
+
+## A finite-discount reversal of Gaussian knowledge-gradient and Gittins bonuses
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363232](https://doi.org/10.5281/zenodo.25363232)
+- [A finite-discount reversal of Gaussian knowledge-gradient and Gittins bonuses.pdf](papers/a0217-40752/v1.0/A%20finite-discount%20reversal%20of%20Gaussian%20knowledge-gradient%20and%20Gittins%20bonuses.pdf)
+
+## When mixtures of elementary symmetric means preserve total monotonicity
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363235](https://doi.org/10.5281/zenodo.25363235)
+- [When mixtures of elementary symmetric means preserve total monotonicity.pdf](papers/a0217-1141/v1.0/When%20mixtures%20of%20elementary%20symmetric%20means%20preserve%20total%20monotonicity.pdf)
+
+## Quasi-stationary errors and the calibrated delay of the Shiryaev–Roberts diffusion
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363237](https://doi.org/10.5281/zenodo.25363237)
+- [Quasi-stationary errors and the calibrated delay of the Shiryaev–Roberts diffusion.pdf](papers/a0217-40772/v1.0/Quasi-stationary%20errors%20and%20the%20calibrated%20delay%20of%20the%20Shiryaev%E2%80%93Roberts%20diffusion.pdf)
+
+## Exact and asymptotic choices of head start in discrete Pollak detection
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363242](https://doi.org/10.5281/zenodo.25363242)
+- [Exact and asymptotic choices of head start in discrete Pollak detection.pdf](papers/a0217-40777/v1.0/Exact%20and%20asymptotic%20choices%20of%20head%20start%20in%20discrete%20Pollak%20detection.pdf)
+
+## Degree and betweenness rankings from trees to exact reversal
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363245](https://doi.org/10.5281/zenodo.25363245)
+- [Degree and betweenness rankings from trees to exact reversal.pdf](papers/a0217-40755/v1.0/Degree%20and%20betweenness%20rankings%20from%20trees%20to%20exact%20reversal.pdf)
+- [Reproduction-af7471dfbdca.zip](papers/a0217-40755/v1.0/Reproduction-af7471dfbdca.zip)
+
+## Disjoint geodesics and obstructions to fault-tolerant visibility
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363248](https://doi.org/10.5281/zenodo.25363248)
+- [Disjoint geodesics and obstructions to fault-tolerant visibility.pdf](papers/a0217-40767/v1.0/Disjoint%20geodesics%20and%20obstructions%20to%20fault-tolerant%20visibility.pdf)
+- [Reproduction-06da8fc7a1df.zip](papers/a0217-40767/v1.0/Reproduction-06da8fc7a1df.zip)
+
+## Approximation hardness for redundant and length-relaxed graph visibility
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363254](https://doi.org/10.5281/zenodo.25363254)
+- [Approximation hardness for redundant and length-relaxed graph visibility.pdf](papers/a0217-40765/v1.0/Approximation%20hardness%20for%20redundant%20and%20length-relaxed%20graph%20visibility.pdf)
+
+## Finding strong Shapley interactions and choosing when to stop decomposition
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363258](https://doi.org/10.5281/zenodo.25363258)
+- [Finding strong Shapley interactions and choosing when to stop decomposition.pdf](papers/a0217-40921/v1.0/Finding%20strong%20Shapley%20interactions%20and%20choosing%20when%20to%20stop%20decomposition.pdf)
+
+## One-bit tracking of coverage and size for overlapping groups
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363263](https://doi.org/10.5281/zenodo.25363263)
+- [One-bit tracking of coverage and size for overlapping groups.pdf](papers/a0217-40949/v1.0/One-bit%20tracking%20of%20coverage%20and%20size%20for%20overlapping%20groups.pdf)
+
+## Scale information, transport anchors and random grids for multiscale probability metrics
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363265](https://doi.org/10.5281/zenodo.25363265)
+- [Scale information, transport anchors and random grids for multiscale probability metrics.pdf](papers/a0217-40879/v1.0/Scale%20information%2C%20transport%20anchors%20and%20random%20grids%20for%20multiscale%20probability%20metrics.pdf)
+
+## Ordering Bayesian bandit values under changes of prior
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363267](https://doi.org/10.5281/zenodo.25363267)
+- [Ordering Bayesian bandit values under changes of prior.pdf](papers/a0217-40754/v1.0/Ordering%20Bayesian%20bandit%20values%20under%20changes%20of%20prior.pdf)
+
+## Exact dispatch by nested finite action tests for heterogeneous parallel queues
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363269](https://doi.org/10.5281/zenodo.25363269)
+- [Exact dispatch by nested finite action tests for heterogeneous parallel queues.pdf](papers/a0217-7469/v1.0/Exact%20dispatch%20by%20nested%20finite%20action%20tests%20for%20heterogeneous%20parallel%20queues.pdf)
+
+## Balancing speeds increases optimal primary sojourn up to the two-server plateau
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363271](https://doi.org/10.5281/zenodo.25363271)
+- [Balancing speeds increases optimal primary sojourn up to the two-server plateau.pdf](papers/a0217-40703/v1.0/Balancing%20speeds%20increases%20optimal%20primary%20sojourn%20up%20to%20the%20two-server%20plateau.pdf)
+
+## All discounts in the binary link-sampling conjecture
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363273](https://doi.org/10.5281/zenodo.25363273)
+- [All discounts in the binary link-sampling conjecture.pdf](papers/a0217-40710/v1.0/All%20discounts%20in%20the%20binary%20link-sampling%20conjecture.pdf)
+
+## Visibility and stability in spectral reconstruction from linkage data
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363275](https://doi.org/10.5281/zenodo.25363275)
+- [Visibility and stability in spectral reconstruction from linkage data.pdf](papers/a0217-40892/v1.0/Visibility%20and%20stability%20in%20spectral%20reconstruction%20from%20linkage%20data.pdf)
+
+## What a sketch retains for conformal calibration under covariate shift
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363279](https://doi.org/10.5281/zenodo.25363279)
+- [What a sketch retains for conformal calibration under covariate shift.pdf](papers/a0217-40899/v1.0/What%20a%20sketch%20retains%20for%20conformal%20calibration%20under%20covariate%20shift.pdf)
+- [Reproduction-8744aeaa8944.zip](papers/a0217-40899/v1.0/Reproduction-8744aeaa8944.zip)
+
+## Computing stable freight quotes and funding uncertain closings
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363281](https://doi.org/10.5281/zenodo.25363281)
+- [Computing stable freight quotes and funding uncertain closings.pdf](papers/a0217-40909/v1.0/Computing%20stable%20freight%20quotes%20and%20funding%20uncertain%20closings.pdf)
+- [Reproduction-59e99897a9be.zip](papers/a0217-40909/v1.0/Reproduction-59e99897a9be.zip)
+
+## Price thresholds and reversals in two-state retransmission channels
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363285](https://doi.org/10.5281/zenodo.25363285)
+- [Price thresholds and reversals in two-state retransmission channels.pdf](papers/a0217-40718/v1.0/Price%20thresholds%20and%20reversals%20in%20two-state%20retransmission%20channels.pdf)
+- [Reproduction-1cbbc4598c59.zip](papers/a0217-40718/v1.0/Reproduction-1cbbc4598c59.zip)
+
+## File size, service hazards and channel order in scheduling indices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363288](https://doi.org/10.5281/zenodo.25363288)
+- [File size, service hazards and channel order in scheduling indices.pdf](papers/a0217-40722/v1.0/File%20size%2C%20service%20hazards%20and%20channel%20order%20in%20scheduling%20indices.pdf)
+
+## Honest confidence bounds and kernel errors for dependent observations
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363294](https://doi.org/10.5281/zenodo.25363294)
+- [Honest confidence bounds and kernel errors for dependent observations.pdf](papers/a0217-40836/v1.0/Honest%20confidence%20bounds%20and%20kernel%20errors%20for%20dependent%20observations.pdf)
+
+## What price histories and European quotes determine about Bermudan puts
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363296](https://doi.org/10.5281/zenodo.25363296)
+- [What price histories and European quotes determine about Bermudan puts.pdf](papers/a0217-40837/v1.0/What%20price%20histories%20and%20European%20quotes%20determine%20about%20Bermudan%20puts.pdf)
+
+## Feature atoms and the value of additional prediction intervals
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363300](https://doi.org/10.5281/zenodo.25363300)
+- [Feature atoms and the value of additional prediction intervals.pdf](papers/a0217-40840/v1.0/Feature%20atoms%20and%20the%20value%20of%20additional%20prediction%20intervals.pdf)
+
+## The diagonal asymptotic of the iterated Euler transform
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363304](https://doi.org/10.5281/zenodo.25363304)
+- [The diagonal asymptotic of the iterated Euler transform.pdf](papers/a0217-40846/v1.0/The%20diagonal%20asymptotic%20of%20the%20iterated%20Euler%20transform.pdf)
+- [Reproduction-adac5ac01f37.zip](papers/a0217-40846/v1.0/Reproduction-adac5ac01f37.zip)
+
+## The hardness of computing strong FEF1 between agents and ordinary FEF1 towards charity with common item sizes
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363309](https://doi.org/10.5281/zenodo.25363309)
+- [The hardness of computing strong FEF1 between agents and ordinary FEF1 towards charity with common item sizes.pdf](papers/a0217-40736/v1.0/The%20hardness%20of%20computing%20strong%20FEF1%20between%20agents%20and%20ordinary%20FEF1%20towards%20charity%20with%20common%20item%20sizes.pdf)
+
+## Performance bounds for imprecise Whittle indices in finite age-of-information scheduling
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363311](https://doi.org/10.5281/zenodo.25363311)
+- [Performance bounds for imprecise Whittle indices in finite age-of-information scheduling.pdf](papers/a0217-40740/v1.0/Performance%20bounds%20for%20imprecise%20Whittle%20indices%20in%20finite%20age-of-information%20scheduling.pdf)
+
+## Moment errors and data-driven balancing in conformal prediction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363316](https://doi.org/10.5281/zenodo.25363316)
+- [Moment errors and data-driven balancing in conformal prediction.pdf](papers/a0217-40916/v1.0/Moment%20errors%20and%20data-driven%20balancing%20in%20conformal%20prediction.pdf)
+
+## The partition law on three subjects identifies the tournament parameters, but one growing partition need not
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363322](https://doi.org/10.5281/zenodo.25363322)
+- [The partition law on three subjects identifies the tournament parameters, but one growing partition need not.pdf](papers/a0217-40928/v1.0/The%20partition%20law%20on%20three%20subjects%20identifies%20the%20tournament%20parameters%2C%20but%20one%20growing%20partition%20need%20not.pdf)
+- [Reproduction-32f3605f317a.zip](papers/a0217-40928/v1.0/Reproduction-32f3605f317a.zip)
+
+## Shared tournament outcomes in exchangeable partitions and sequential network inference
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363324](https://doi.org/10.5281/zenodo.25363324)
+- [Shared tournament outcomes in exchangeable partitions and sequential network inference.pdf](papers/a0217-40932/v1.0/Shared%20tournament%20outcomes%20in%20exchangeable%20partitions%20and%20sequential%20network%20inference.pdf)
+
+## Joint bandwidth and radius selection can destroy parent-intensity coverage
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363326](https://doi.org/10.5281/zenodo.25363326)
+- [Joint bandwidth and radius selection can destroy parent-intensity coverage.pdf](papers/a0217-40935/v1.0/Joint%20bandwidth%20and%20radius%20selection%20can%20destroy%20parent-intensity%20coverage.pdf)
+
+## Crowding prices and the limits of safe gain correction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363332](https://doi.org/10.5281/zenodo.25363332)
+- [Crowding prices and the limits of safe gain correction.pdf](papers/a0217-40950/v1.0/Crowding%20prices%20and%20the%20limits%20of%20safe%20gain%20correction.pdf)
+
+## Widths, exact computation and assignment uncertainty in model-selected conformal prediction
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363336](https://doi.org/10.5281/zenodo.25363336)
+- [Widths, exact computation and assignment uncertainty in model-selected conformal prediction.pdf](papers/a0217-40857/v1.0/Widths%2C%20exact%20computation%20and%20assignment%20uncertainty%20in%20model-selected%20conformal%20prediction.pdf)
+
+## Rolling conformal prediction with dependent data, weighted targets and selected checkpoints
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363339](https://doi.org/10.5281/zenodo.25363339)
+- [Rolling conformal prediction with dependent data, weighted targets and selected checkpoints.pdf](papers/a0217-40859/v1.0/Rolling%20conformal%20prediction%20with%20dependent%20data%2C%20weighted%20targets%20and%20selected%20checkpoints.pdf)
+
+## Compact convex families of copulas with an exact Lipschitz exponent
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363342](https://doi.org/10.5281/zenodo.25363342)
+- [Compact convex families of copulas with an exact Lipschitz exponent.pdf](papers/a0217-40864/v1.0/Compact%20convex%20families%20of%20copulas%20with%20an%20exact%20Lipschitz%20exponent.pdf)
+
+## Anytime rolling coverage with local margins, adaptive tuning and bounded predictions
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363346](https://doi.org/10.5281/zenodo.25363346)
+- [Anytime rolling coverage with local margins, adaptive tuning and bounded predictions.pdf](papers/a0217-40865/v1.0/Anytime%20rolling%20coverage%20with%20local%20margins%2C%20adaptive%20tuning%20and%20bounded%20predictions.pdf)
+
+## Stability regions and angular recovery for continuous channel gains
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363348](https://doi.org/10.5281/zenodo.25363348)
+- [Stability regions and angular recovery for continuous channel gains.pdf](papers/a0217-40875/v1.0/Stability%20regions%20and%20angular%20recovery%20for%20continuous%20channel%20gains.pdf)
+
+## Operator fluctuations and common exposure in cosine alignment matrices
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363351](https://doi.org/10.5281/zenodo.25363351)
+- [Operator fluctuations and common exposure in cosine alignment matrices.pdf](papers/a0217-40951/v1.0/Operator%20fluctuations%20and%20common%20exposure%20in%20cosine%20alignment%20matrices.pdf)
+
+## Question timing, lock-out and Bayes loss in clarification learning
+
+He, Zixuan. Version 1.0, published on Zenodo on 2026-12-18. License: cc-by-4.0.
+
+- [Zenodo version DOI: 10.5281/zenodo.25363355](https://doi.org/10.5281/zenodo.25363355)
+- [Question timing, lock-out and Bayes loss in clarification learning.pdf](papers/a0217-40968/v1.0/Question%20timing%2C%20lock-out%20and%20Bayes%20loss%20in%20clarification%20learning.pdf)
