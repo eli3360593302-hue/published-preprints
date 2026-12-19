@@ -284,6 +284,9 @@
 - **Near-unit stable autoregressions: persistence rates and conditioned paths**  
   [PDF](../papers/d14-g1-a01-29/v1.0/Near-unit%20stable%20autoregressions%20-%20persistence%20rates%20and%20conditioned%20paths.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25180576
 
+- **Nearly orthogonal states at first passage under identical homodyne current laws**  
+  [PDF](../papers/wrs-p010530/v1.0/Nearly%20orthogonal%20states%20at%20first%20passage%20under%20identical%20homodyne%20current%20laws.pdf) · v1.0 · 2026-12-19 · [WRS-P010530-v1](https://worldresearchstate.com/research/papers/WRS-P010530/v/1/)
+
 - **Necessary exponential separation in two-sided Jacobi heat-kernel bounds**  
   [PDF](../papers/p3-8788/v1.0/Necessary%20exponential%20separation%20in%20two-sided%20Jacobi%20heat-kernel%20bounds.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701562
 

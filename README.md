@@ -6,6 +6,12 @@
 
 Papers by Zixuan He. Use the file links here for access. Zenodo version DOIs identify the original records and may no longer resolve.
 
+## Nearly orthogonal states at first passage under identical homodyne current laws
+
+Zixuan He, University of Glasgow. First published on WRS Research on 19 December 2026. Version 1.0.
+
+[Read the preprint](papers/wrs-p010530/v1.0/Nearly%20orthogonal%20states%20at%20first%20passage%20under%20identical%20homodyne%20current%20laws.pdf) · [Research summary and citation](https://worldresearchstate.com/research/papers/WRS-P010530/v/1/) · WRS-P010530-v1
+
 ## The sharp two-photon probability bound for Wigner-positive states
 
 Zixuan He, University of Glasgow. Version 1.0, published on Zenodo on 28 November 2026.
