@@ -1,4 +1,4 @@
-# Titles 601–700
+# Titles 609–710
 
 [Previous](titles-006.md) · [All titles](README.md) · [Next](titles-008.md)
 
@@ -16,6 +16,9 @@
 
 - **A local equality criterion for the tensor product bound for the noncommutative minimum**  
   [PDF](../papers/a-local-equality-criterion-for-the-tensor-product-bound-for-the-noncommutative-minimum-0d802cf0/v1.0/A%20local%20equality%20criterion%20for%20the%20tensor%20product%20bound%20for%20the%20noncommutative%20minimum.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24859266
+
+- **A local grammar for equality of independent and locating domination on trees**  
+  [PDF](../papers/wrs-p010490/v1.0/A%20local%20grammar%20for%20equality%20of%20independent%20and%20locating%20domination%20on%20trees.pdf) · v1.0 · 2026-12-19 · [WRS-P010490-v1](https://worldresearchstate.com/research/papers/WRS-P010490/v/1/)
 
 - **A local Kendall--Blackwell renewal criterion when the index can vanish**  
   [PDF](../papers/n1212-p03-kendall-vanishing-index/v1.0/A%20local%20Kendall--Blackwell%20renewal%20criterion%20when%20the%20index%20can%20vanish.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25123861
@@ -172,6 +175,9 @@
 
 - **A minimax forecast combiner for two experts with common information**  
   [PDF](../papers/a0217-40922/v1.0/A%20minimax%20forecast%20combiner%20for%20two%20experts%20with%20common%20information.pdf) · v1.0 · 2026-12-18 · 10.5281/zenodo.25363171
+
+- **A minimum-degree disk for connected domination roots**  
+  [PDF](../papers/wrs-p010471/v1.0/A%20minimum-degree%20disk%20for%20connected%20domination%20roots.pdf) · v1.0 · 2026-12-19 · [WRS-P010471-v1](https://worldresearchstate.com/research/papers/WRS-P010471/v/1/)
 
 - **A minimum-degree domatic bound for induced-double-star-free split graphs**  
   [PDF](../papers/c3-7865/v1.0/A%20minimum-degree%20domatic%20bound%20for%20induced-double-star-free%20split%20graphs.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700576

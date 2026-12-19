@@ -1,4 +1,4 @@
-# Titles 1,401–1,500
+# Titles 1,420–1,520
 
 [Previous](titles-014.md) · [All titles](README.md) · [Next](titles-016.md)
 
@@ -94,6 +94,9 @@
 
 - **Admissible deletions in residual 1324-avoiding permutations**  
   [PDF](../papers/admissible-deletions-in-residual-1324-avoiding-permutations/v1.0/Admissible%20deletions%20in%20residual%201324-avoiding%20permutations.pdf) · [ZIP 1](../papers/admissible-deletions-in-residual-1324-avoiding-permutations/v1.0/verification-certificates.zip) · v1.0 · 2026-12-05 · 10.5281/zenodo.24874616
+
+- **Admissible scales in entropic graphon regularity**  
+  [PDF](../papers/wrs-p010385/v1.0/Admissible%20scales%20in%20entropic%20graphon%20regularity.pdf) · v1.0 · 2026-12-19 · [WRS-P010385-v1](https://worldresearchstate.com/research/papers/WRS-P010385/v/1/)
 
 - **Admission by job count and admission by workload**  
   [PDF](../papers/n1512-40505/v1.0/Admission%20by%20job%20count%20and%20admission%20by%20workload.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25258115

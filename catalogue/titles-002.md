@@ -1,4 +1,4 @@
-# Titles 101–200
+# Titles 105–205
 
 [Previous](titles-001.md) · [All titles](README.md) · [Next](titles-003.md)
 
@@ -16,6 +16,9 @@
 
 - **A column transfer for negative entries in alternating sign matrices**  
   [PDF](../papers/asm-negative-column-profile-transfer/v1.0/A%20column%20transfer%20for%20negative%20entries%20in%20alternating%20sign%20matrices.pdf) · v1.0 · 2026-12-08 · 10.5281/zenodo.24981958
+
+- **A comb with burning number ten that defeats every greedy offset**  
+  [PDF](../papers/wrs-p010329/v1.0/A%20comb%20with%20burning%20number%20ten%20that%20defeats%20every%20greedy%20offset.pdf) · v1.0 · 2026-12-19 · [WRS-P010329-v1](https://worldresearchstate.com/research/papers/WRS-P010329/v/1/)
 
 - **A combinatorial bijection between primitive Cayley derivatives and pairs of Cayley words**  
   [PDF](../papers/s6-r5-original-27125/v1.0/A%20combinatorial%20bijection%20between%20primitive%20Cayley%20derivatives%20and%20pairs%20of%20Cayley%20words.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24767035

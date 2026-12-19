@@ -1,4 +1,4 @@
-# Titles 201–300
+# Titles 206–306
 
 [Previous](titles-002.md) · [All titles](README.md) · [Next](titles-004.md)
 
@@ -46,6 +46,9 @@
 
 - **A covariant Laplacian enlargement with full-spectrum Arnold surjectivity and a movable constant mode**  
   [PDF](../papers/n1204b7-ga-moving-constant-arnold-family/v1.0/A%20covariant%20Laplacian%20enlargement%20with%20full-spectrum%20Arnold%20surjectivity%20and%20a%20movable%20constant%20mode.pdf) · v1.0 · 2026-12-08 · 10.5281/zenodo.24959063
+
+- **A critical continuum polymer from a deterministic point**  
+  [PDF](../papers/wrs-p010381/v1.0/A%20critical%20continuum%20polymer%20from%20a%20deterministic%20point.pdf) · v1.0 · 2026-12-19 · [WRS-P010381-v1](https://worldresearchstate.com/research/papers/WRS-P010381/v/1/)
 
 - **A critical periodic orbit with strictly decreasing middle-zone time in a three-zone equation**  
   [PDF](../papers/n1212-p05-critical-three-zone-strict-negative-witness/v1.0/A%20critical%20periodic%20orbit%20with%20strictly%20decreasing%20middle-zone%20time%20in%20a%20three-zone%20equation.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25120237

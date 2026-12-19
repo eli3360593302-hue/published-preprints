@@ -1,4 +1,4 @@
-# Titles 501–600
+# Titles 507–608
 
 [Previous](titles-005.md) · [All titles](README.md) · [Next](titles-007.md)
 
@@ -176,6 +176,9 @@
 - **A hiccup sequence outside morphic dynamics**  
   [PDF](../papers/n1207e-p-33488/v1.0/A%20hiccup%20sequence%20outside%20morphic%20dynamics.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25032241
 
+- **A hidden population detectable from one particle path**  
+  [PDF](../papers/wrs-p010297/v1.0/A%20hidden%20population%20detectable%20from%20one%20particle%20path.pdf) · v1.0 · 2026-12-19 · [WRS-P010297-v1](https://worldresearchstate.com/research/papers/WRS-P010297/v/1/)
+
 - **A higher-order factor obstruction to learning conditional independence**  
   [PDF](../papers/a0217-40834/v1.0/A%20higher-order%20factor%20obstruction%20to%20learning%20conditional%20independence.pdf) · v1.0 · 2026-12-18 · 10.5281/zenodo.25363114
 
@@ -199,6 +202,9 @@
 
 - **A joint Barnes continuation of the rectangular Gaussian coefficient**  
   [PDF](../papers/s6-i1230-28499/v1.0/A%20joint%20Barnes%20continuation%20of%20the%20rectangular%20Gaussian%20coefficient.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24801837
+
+- **A joint local law for length, vertices and loops in directed growth histories**  
+  [PDF](../papers/wrs-p010434/v1.0/A%20joint%20local%20law%20for%20length%2C%20vertices%20and%20loops%20in%20directed%20growth%20histories.pdf) · v1.0 · 2026-12-19 · [WRS-P010434-v1](https://worldresearchstate.com/research/papers/WRS-P010434/v/1/)
 
 - **A joint local limit and rare separation for two interacting elephants**  
   [PDF](../papers/d15-g04-b15/v1.0/A%20joint%20local%20limit%20and%20rare%20separation%20for%20two%20interacting%20elephants.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25210559

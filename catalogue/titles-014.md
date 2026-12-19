@@ -1,4 +1,4 @@
-# Titles 1,301–1,400
+# Titles 1,318–1,419
 
 [Previous](titles-013.md) · [All titles](README.md) · [Next](titles-015.md)
 
@@ -116,6 +116,9 @@
 - **A vanishing criterion for every signed odd-length descent class**  
   [PDF](../papers/s6-b2-rp-27626/v1.0/A%20vanishing%20criterion%20for%20every%20signed%20odd-length%20descent%20class.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24806720
 
+- **A vanishing sliced Poincaré–Korn gap for one isotropic analytic law**  
+  [PDF](../papers/wrs-p010394/v1.0/A%20vanishing%20sliced%20Poincar%C3%A9%E2%80%93Korn%20gap%20for%20one%20isotropic%20analytic%20law.pdf) · v1.0 · 2026-12-19 · [WRS-P010394-v1](https://worldresearchstate.com/research/papers/WRS-P010394/v/1/)
+
 - **A variable-coefficient resonance Weyl law on weighted-unbalanced quantum graphs**  
   [PDF](../papers/p3-5051/v1.0/A%20variable-coefficient%20resonance%20Weyl%20law%20on%20weighted-unbalanced%20quantum%20graphs.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701110
 
@@ -169,6 +172,9 @@
 
 - **A window-only successor for the exact Greedy XNOR cycles**  
   [PDF](../papers/s6-b2-rp-27993/v1.0/A%20window-only%20successor%20for%20the%20exact%20Greedy%20XNOR%20cycles.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24807197
+
+- **A Wishart entropy bound from a Bartlett Stein kernel**  
+  [PDF](../papers/wrs-p010408/v1.0/A%20Wishart%20entropy%20bound%20from%20a%20Bartlett%20Stein%20kernel.pdf) · v1.0 · 2026-12-19 · [WRS-P010408-v1](https://worldresearchstate.com/research/papers/WRS-P010408/v/1/)
 
 - **A word of zero cost and infinite zero-dimension**  
   [PDF](../papers/d13-p01-w-011/v1.0/A%20word%20of%20zero%20cost%20and%20infinite%20zero-dimension.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25143380

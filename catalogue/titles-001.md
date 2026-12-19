@@ -1,4 +1,4 @@
-# Titles 1–100
+# Titles 1–104
 
 [All titles](README.md) · [Next](titles-002.md)
 
@@ -77,6 +77,9 @@
 - **A binomial polynomial for interval-closed sets of three-chain boxes**  
   [PDF](../papers/s6-i1230-28502/v1.0/A%20binomial%20polynomial%20for%20interval-closed%20sets%20of%20three-chain%20boxes.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24798724
 
+- **A block intersection obstruction to uniform harmonic centrality**  
+  [PDF](../papers/wrs-p010491/v1.0/A%20block%20intersection%20obstruction%20to%20uniform%20harmonic%20centrality.pdf) · v1.0 · 2026-12-19 · [WRS-P010491-v1](https://worldresearchstate.com/research/papers/WRS-P010491/v/1/)
+
 - **A block-preserving bijection for joint descents and recoils in two avoidance classes**  
   [PDF](../papers/d13-p01-c-040/v1.0/A%20block-preserving%20bijection%20for%20joint%20descents%20and%20recoils%20in%20two%20avoidance%20classes.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25147439
 
@@ -85,6 +88,9 @@
 
 - **A boundary determinant for descents and inverse descents of vexillary permutations**  
   [PDF](../papers/c3-7630/v1.0/A%20boundary%20determinant%20for%20descents%20and%20inverse%20descents%20of%20vexillary%20permutations.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700518
+
+- **A boundary layer obstructs Gaussian limits for intrinsic volumes**  
+  [PDF](../papers/wrs-p010390/v1.0/A%20boundary%20layer%20obstructs%20Gaussian%20limits%20for%20intrinsic%20volumes.pdf) · v1.0 · 2026-12-19 · [WRS-P010390-v1](https://worldresearchstate.com/research/papers/WRS-P010390/v/1/)
 
 - **A boundary obstruction for finite king–knight configurations**  
   [PDF](../papers/d13-p02p-37817/v1.0/A%20boundary%20obstruction%20for%20finite%20king%E2%80%93knight%20configurations.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25142984
@@ -127,6 +133,9 @@
 
 - **A branch-group Schreier graph with a continuum of ends**  
   [PDF](../papers/d14-g02-m14/v1.0/A%20branch-group%20Schreier%20graph%20with%20a%20continuum%20of%20ends.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25182997
+
+- **A branching inequality for online cube avoidance and exact prefix lower bounds**  
+  [PDF](../papers/wrs-p010306/v1.0/A%20branching%20inequality%20for%20online%20cube%20avoidance%20and%20exact%20prefix%20lower%20bounds.pdf) · v1.0 · 2026-12-19 · [WRS-P010306-v1](https://worldresearchstate.com/research/papers/WRS-P010306/v/1/)
 
 - **A Brouwer counterexample with no clique-neighborhood minimum cut**  
   [PDF](../papers/a-brouwer-counterexample-with-no-clique-neighborhood-minimum-cut-778978da/v1.0/A%20Brouwer%20counterexample%20with%20no%20clique-neighborhood%20minimum%20cut.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24858667
@@ -277,6 +286,9 @@
 
 - **A coconnected counterexample to the double-star maximum for Laplacian average mixing**  
   [PDF](../papers/p3-9061/v1.0/A%20coconnected%20counterexample%20to%20the%20double-star%20maximum%20for%20Laplacian%20average%20mixing.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701695
+
+- **A coefficient proof of the one-third exponent for BCK(1) terms**  
+  [PDF](../papers/wrs-p010424/v1.0/A%20coefficient%20proof%20of%20the%20one-third%20exponent%20for%20BCK%281%29%20terms.pdf) · v1.0 · 2026-12-19 · [WRS-P010424-v1](https://worldresearchstate.com/research/papers/WRS-P010424/v/1/)
 
 - **A coefficient-transfer proof for Hanna’s implicit differential equation**  
   [PDF](../papers/n1207-q-32230-hanna-implicit-ode/v1.0/A%20coefficient-transfer%20proof%20for%20Hanna%E2%80%99s%20implicit%20differential%20equation.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033106

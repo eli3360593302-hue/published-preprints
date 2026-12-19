@@ -1,4 +1,4 @@
-# Titles 801–900
+# Titles 813–913
 
 [Previous](titles-008.md) · [All titles](README.md) · [Next](titles-010.md)
 
@@ -49,6 +49,9 @@
 
 - **A power dispersive bound for every periodic lattice Schrödinger operator**  
   [PDF](../papers/n1207-s-32779-multidimensional-dispersion/v1.0/A%20power%20dispersive%20bound%20for%20every%20periodic%20lattice%20Schr%C3%B6dinger%20operator.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25030610
+
+- **A power saving in the number of Maker tokens at fixed rank**  
+  [PDF](../papers/wrs-p010310/v1.0/A%20power%20saving%20in%20the%20number%20of%20Maker%20tokens%20at%20fixed%20rank.pdf) · v1.0 · 2026-12-19 · [WRS-P010310-v1](https://worldresearchstate.com/research/papers/WRS-P010310/v/1/)
 
 - **A power-law failure of logarithmic perimeter variance**  
   [PDF](../papers/s6-b2-rp-27902/v1.0/A%20power-law%20failure%20of%20logarithmic%20perimeter%20variance.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24805527

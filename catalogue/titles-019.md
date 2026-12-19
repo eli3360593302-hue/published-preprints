@@ -1,4 +1,4 @@
-# Titles 1,801–1,900
+# Titles 1,822–2,135
 
 [Previous](titles-018.md) · [All titles](README.md) · [Next](titles-020.md)
 
@@ -188,6 +188,9 @@
 - **An unbounded ratio of two-fold isomorphism class size to graph automorphism order**  
   [PDF](../papers/an-unbounded-ratio-of-two-fold-isomorphism-class-size-to-graph-automorphism-order-56567b39/v1.0/An%20unbounded%20ratio%20of%20two-fold%20isomorphism%20class%20size%20to%20graph%20automorphism%20order.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24858617
 
+- **An unbounded treatment-number jump at a third component**  
+  [PDF](../papers/wrs-p010478/v1.0/An%20unbounded%20treatment-number%20jump%20at%20a%20third%20component.pdf) · v1.0 · 2026-12-19 · [WRS-P010478-v1](https://worldresearchstate.com/research/papers/WRS-P010478/v/1/)
+
 - **An unrestarted gate: ordering, marked detection, and renewal-moment thresholds**  
   [PDF](../papers/p2-5552/v1.0/An%20unrestarted%20gate%20-%20ordering%2C%20marked%20detection%2C%20and%20renewal-moment%20thresholds.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24670520
 
@@ -247,6 +250,645 @@
 
 - **Ancillary energy required to approximate Gaussian time-translation covariant channels**  
   [PDF](../papers/abc-p-29796/v1.0/Ancillary%20energy%20required%20to%20approximate%20Gaussian%20time-translation%20covariant%20channels.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24803477
+
+- **Automata for weak strategies and two-dimensional combinatorial games**  
+  [PDF](../papers/wrs-p010522/v1.0/Automata%20for%20weak%20strategies%20and%20two-dimensional%20combinatorial%20games.pdf) · v1.0 · 2026-12-19 · [WRS-P010522-v1](https://worldresearchstate.com/research/papers/WRS-P010522/v/1/)
+
+- **Averaged and quenched path rates for asymmetric Langevin spin glasses**  
+  [PDF](../papers/wrs-p010351/v1.0/Averaged%20and%20quenched%20path%20rates%20for%20asymmetric%20Langevin%20spin%20glasses.pdf) · v1.0 · 2026-12-19 · [WRS-P010351-v1](https://worldresearchstate.com/research/papers/WRS-P010351/v/1/)
+
+- **Averaging cutoff from a typical vertex of the supercritical giant**  
+  [PDF](../papers/wrs-p010356/v1.0/Averaging%20cutoff%20from%20a%20typical%20vertex%20of%20the%20supercritical%20giant.pdf) · v1.0 · 2026-12-19 · [WRS-P010356-v1](https://worldresearchstate.com/research/papers/WRS-P010356/v/1/)
+
+- **Bad pairs and strong metric dimension on infinite graphs**  
+  [PDF](../papers/wrs-p010529/v1.0/Bad%20pairs%20and%20strong%20metric%20dimension%20on%20infinite%20graphs.pdf) · v1.0 · 2026-12-19 · [WRS-P010529-v1](https://worldresearchstate.com/research/papers/WRS-P010529/v/1/)
+
+- **Bias and weighted consensus in broadcast gossip**  
+  [PDF](../papers/wrs-p010315/v1.0/Bias%20and%20weighted%20consensus%20in%20broadcast%20gossip.pdf) · v1.0 · 2026-12-19 · [WRS-P010315-v1](https://worldresearchstate.com/research/papers/WRS-P010315/v/1/)
+
+- **Block gluing and simultaneous failures of clique log-concavity**  
+  [PDF](../papers/wrs-p010466/v1.0/Block%20gluing%20and%20simultaneous%20failures%20of%20clique%20log-concavity.pdf) · v1.0 · 2026-12-19 · [WRS-P010466-v1](https://worldresearchstate.com/research/papers/WRS-P010466/v/1/)
+
+- **Bounds for adaptive black-peg Mastermind with as many colours as positions**  
+  [PDF](../papers/wrs-p010328/v1.0/Bounds%20for%20adaptive%20black-peg%20Mastermind%20with%20as%20many%20colours%20as%20positions.pdf) · v1.0 · 2026-12-19 · [WRS-P010328-v1](https://worldresearchstate.com/research/papers/WRS-P010328/v/1/)
+
+- **Branching and selection in the web limit of spiking disagreements**  
+  [PDF](../papers/wrs-p010368/v1.0/Branching%20and%20selection%20in%20the%20web%20limit%20of%20spiking%20disagreements.pdf) · v1.0 · 2026-12-19 · [WRS-P010368-v1](https://worldresearchstate.com/research/papers/WRS-P010368/v/1/)
+
+- **Carries and the number of bracket terms in subtraction games**  
+  [PDF](../papers/wrs-p010357/v1.0/Carries%20and%20the%20number%20of%20bracket%20terms%20in%20subtraction%20games.pdf) · v1.0 · 2026-12-19 · [WRS-P010357-v1](https://worldresearchstate.com/research/papers/WRS-P010357/v/1/)
+
+- **Cartesian products and tensorisation of resistance curvature**  
+  [PDF](../papers/wrs-p010412/v1.0/Cartesian%20products%20and%20tensorisation%20of%20resistance%20curvature.pdf) · v1.0 · 2026-12-19 · [WRS-P010412-v1](https://worldresearchstate.com/research/papers/WRS-P010412/v/1/)
+
+- **Cauchy drift corrections and strict logarithmic Sobolev improvement**  
+  [PDF](../papers/wrs-p010488/v1.0/Cauchy%20drift%20corrections%20and%20strict%20logarithmic%20Sobolev%20improvement.pdf) · v1.0 · 2026-12-19 · [WRS-P010488-v1](https://worldresearchstate.com/research/papers/WRS-P010488/v/1/)
+
+- **Clock and tree obstructions to voter consensus on configuration models**  
+  [PDF](../papers/wrs-p010379/v1.0/Clock%20and%20tree%20obstructions%20to%20voter%20consensus%20on%20configuration%20models.pdf) · v1.0 · 2026-12-19 · [WRS-P010379-v1](https://worldresearchstate.com/research/papers/WRS-P010379/v/1/)
+
+- **Coalescence before global mixing on sparse configuration models**  
+  [PDF](../papers/wrs-p010518/v1.0/Coalescence%20before%20global%20mixing%20on%20sparse%20configuration%20models.pdf) · v1.0 · 2026-12-19 · [WRS-P010518-v1](https://worldresearchstate.com/research/papers/WRS-P010518/v/1/)
+
+- **Coefficient criteria for well-posed Markovian projections**  
+  [PDF](../papers/wrs-p010474/v1.0/Coefficient%20criteria%20for%20well-posed%20Markovian%20projections.pdf) · v1.0 · 2026-12-19 · [WRS-P010474-v1](https://worldresearchstate.com/research/papers/WRS-P010474/v/1/)
+
+- **Comparing two-node trades and two-edge shuffles in hypergraphs**  
+  [PDF](../papers/wrs-p010373/v1.0/Comparing%20two-node%20trades%20and%20two-edge%20shuffles%20in%20hypergraphs.pdf) · v1.0 · 2026-12-19 · [WRS-P010373-v1](https://worldresearchstate.com/research/papers/WRS-P010373/v/1/)
+
+- **Completing a prescribed word in a graph representation**  
+  [PDF](../papers/wrs-p010502/v1.0/Completing%20a%20prescribed%20word%20in%20a%20graph%20representation.pdf) · v1.0 · 2026-12-19 · [WRS-P010502-v1](https://worldresearchstate.com/research/papers/WRS-P010502/v/1/)
+
+- **Conditional dimension and coordinate choice in empirical copula rates**  
+  [PDF](../papers/wrs-p010520/v1.0/Conditional%20dimension%20and%20coordinate%20choice%20in%20empirical%20copula%20rates.pdf) · v1.0 · 2026-12-19 · [WRS-P010520-v1](https://worldresearchstate.com/research/papers/WRS-P010520/v/1/)
+
+- **Conditional projection errors for slow variables without direct noise**  
+  [PDF](../papers/wrs-p010472/v1.0/Conditional%20projection%20errors%20for%20slow%20variables%20without%20direct%20noise.pdf) · v1.0 · 2026-12-19 · [WRS-P010472-v1](https://worldresearchstate.com/research/papers/WRS-P010472/v/1/)
+
+- **Conditional supports and weak attraction under additive fractional noise**  
+  [PDF](../papers/wrs-p010429/v1.0/Conditional%20supports%20and%20weak%20attraction%20under%20additive%20fractional%20noise.pdf) · v1.0 · 2026-12-19 · [WRS-P010429-v1](https://worldresearchstate.com/research/papers/WRS-P010429/v/1/)
+
+- **Consistent and robust maximin shares with bundle upgrades**  
+  [PDF](../papers/wrs-p010446/v1.0/Consistent%20and%20robust%20maximin%20shares%20with%20bundle%20upgrades.pdf) · v1.0 · 2026-12-19 · [WRS-P010446-v1](https://worldresearchstate.com/research/papers/WRS-P010446/v/1/)
+
+- **Contraction of the Li–Wang collision-time chain at zero exponent loss**  
+  [PDF](../papers/wrs-p010397/v1.0/Contraction%20of%20the%20Li%E2%80%93Wang%20collision-time%20chain%20at%20zero%20exponent%20loss.pdf) · v1.0 · 2026-12-19 · [WRS-P010397-v1](https://worldresearchstate.com/research/papers/WRS-P010397/v/1/)
+
+- **Convergence times and activation laws for multiple voting**  
+  [PDF](../papers/wrs-p010300/v1.0/Convergence%20times%20and%20activation%20laws%20for%20multiple%20voting.pdf) · v1.0 · 2026-12-19 · [WRS-P010300-v1](https://worldresearchstate.com/research/papers/WRS-P010300/v/1/)
+
+- **Cooperation, dissent and pivotal contributions in public goods games with opinions**  
+  [PDF](../papers/wrs-p010323/v1.0/Cooperation%2C%20dissent%20and%20pivotal%20contributions%20in%20public%20goods%20games%20with%20opinions.pdf) · v1.0 · 2026-12-19 · [WRS-P010323-v1](https://worldresearchstate.com/research/papers/WRS-P010323/v/1/)
+
+- **Correlated Hopfield networks beyond Gaussian disorder**  
+  [PDF](../papers/wrs-p010514/v1.0/Correlated%20Hopfield%20networks%20beyond%20Gaussian%20disorder.pdf) · v1.0 · 2026-12-19 · [WRS-P010514-v1](https://worldresearchstate.com/research/papers/WRS-P010514/v/1/)
+
+- **Correlation norm monotonicity for boundary steps and cube walks**  
+  [PDF](../papers/wrs-p010375/v1.0/Correlation%20norm%20monotonicity%20for%20boundary%20steps%20and%20cube%20walks.pdf) · v1.0 · 2026-12-19 · [WRS-P010375-v1](https://worldresearchstate.com/research/papers/WRS-P010375/v/1/)
+
+- **Corridors and the limits of coalescence laws on reversible random graphs**  
+  [PDF](../papers/wrs-p010519/v1.0/Corridors%20and%20the%20limits%20of%20coalescence%20laws%20on%20reversible%20random%20graphs.pdf) · v1.0 · 2026-12-19 · [WRS-P010519-v1](https://worldresearchstate.com/research/papers/WRS-P010519/v/1/)
+
+- **Counting and connecting reduced binary trees with a prescribed depth profile**  
+  [PDF](../papers/wrs-p010427/v1.0/Counting%20and%20connecting%20reduced%20binary%20trees%20with%20a%20prescribed%20depth%20profile.pdf) · v1.0 · 2026-12-19 · [WRS-P010427-v1](https://worldresearchstate.com/research/papers/WRS-P010427/v/1/)
+
+- **Counting degree-constrained spanning trees after pseudoforest deletions**  
+  [PDF](../papers/wrs-p010333/v1.0/Counting%20degree-constrained%20spanning%20trees%20after%20pseudoforest%20deletions.pdf) · v1.0 · 2026-12-19 · [WRS-P010333-v1](https://worldresearchstate.com/research/papers/WRS-P010333/v/1/)
+
+- **Counting distance-magic labellings of Cartesian products of cycles**  
+  [PDF](../papers/wrs-p010445/v1.0/Counting%20distance-magic%20labellings%20of%20Cartesian%20products%20of%20cycles.pdf) · v1.0 · 2026-12-19 · [WRS-P010445-v1](https://worldresearchstate.com/research/papers/WRS-P010445/v/1/)
+
+- **Counting friezes over five exceptional imaginary quadratic rings**  
+  [PDF](../papers/wrs-p010487/v1.0/Counting%20friezes%20over%20five%20exceptional%20imaginary%20quadratic%20rings.pdf) · v1.0 · 2026-12-19 · [WRS-P010487-v1](https://worldresearchstate.com/research/papers/WRS-P010487/v/1/)
+
+- **Cycle restrictions and exact multiplicity for longest caged subsequences**  
+  [PDF](../papers/wrs-p010496/v1.0/Cycle%20restrictions%20and%20exact%20multiplicity%20for%20longest%20caged%20subsequences.pdf) · v1.0 · 2026-12-19 · [WRS-P010496-v1](https://worldresearchstate.com/research/papers/WRS-P010496/v/1/)
+
+- **Degree dependence in first-entry estimates on transitive graphs**  
+  [PDF](../papers/wrs-p010521/v1.0/Degree%20dependence%20in%20first-entry%20estimates%20on%20transitive%20graphs.pdf) · v1.0 · 2026-12-19 · [WRS-P010521-v1](https://worldresearchstate.com/research/papers/WRS-P010521/v/1/)
+
+- **Deleting rank triangles to avoid homogeneous ordered matchings**  
+  [PDF](../papers/wrs-p010295/v1.0/Deleting%20rank%20triangles%20to%20avoid%20homogeneous%20ordered%20matchings.pdf) · v1.0 · 2026-12-19 · [WRS-P010295-v1](https://worldresearchstate.com/research/papers/WRS-P010295/v/1/)
+
+- **Deterministic online proportionality up to one good with and without item forecasts**  
+  [PDF](../papers/wrs-p010296/v1.0/Deterministic%20online%20proportionality%20up%20to%20one%20good%20with%20and%20without%20item%20forecasts.pdf) · v1.0 · 2026-12-19 · [WRS-P010296-v1](https://worldresearchstate.com/research/papers/WRS-P010296/v/1/)
+
+- **Direct commitment and information replacement in public goods games**  
+  [PDF](../papers/wrs-p010346/v1.0/Direct%20commitment%20and%20information%20replacement%20in%20public%20goods%20games.pdf) · v1.0 · 2026-12-19 · [WRS-P010346-v1](https://worldresearchstate.com/research/papers/WRS-P010346/v/1/)
+
+- **Dirichlet minimization on fixed-diameter trees and maximal planar graphs**  
+  [PDF](../papers/wrs-p010345/v1.0/Dirichlet%20minimization%20on%20fixed-diameter%20trees%20and%20maximal%20planar%20graphs.pdf) · v1.0 · 2026-12-19 · [WRS-P010345-v1](https://worldresearchstate.com/research/papers/WRS-P010345/v/1/)
+
+- **Displacement monotonicity and the limits of flat convexity in uniform propagation of chaos**  
+  [PDF](../papers/wrs-p010327/v1.0/Displacement%20monotonicity%20and%20the%20limits%20of%20flat%20convexity%20in%20uniform%20propagation%20of%20chaos.pdf) · v1.0 · 2026-12-19 · [WRS-P010327-v1](https://worldresearchstate.com/research/papers/WRS-P010327/v/1/)
+
+- **Distance magic on tetravalent abelian Cayley graphs**  
+  [PDF](../papers/wrs-p010449/v1.0/Distance%20magic%20on%20tetravalent%20abelian%20Cayley%20graphs.pdf) · v1.0 · 2026-12-19 · [WRS-P010449-v1](https://worldresearchstate.com/research/papers/WRS-P010449/v/1/)
+
+- **Diversity, timing and effort in broadcast control**  
+  [PDF](../papers/wrs-p010354/v1.0/Diversity%2C%20timing%20and%20effort%20in%20broadcast%20control.pdf) · v1.0 · 2026-12-19 · [WRS-P010354-v1](https://worldresearchstate.com/research/papers/WRS-P010354/v/1/)
+
+- **Early coalescence on transitive graphs at quadratic growth and diameter scales**  
+  [PDF](../papers/wrs-p010516/v1.0/Early%20coalescence%20on%20transitive%20graphs%20at%20quadratic%20growth%20and%20diameter%20scales.pdf) · v1.0 · 2026-12-19 · [WRS-P010516-v1](https://worldresearchstate.com/research/papers/WRS-P010516/v/1/)
+
+- **Edge thresholds and saturation for Lin–Lu–Yau curvature**  
+  [PDF](../papers/wrs-p010409/v1.0/Edge%20thresholds%20and%20saturation%20for%20Lin%E2%80%93Lu%E2%80%93Yau%20curvature.pdf) · v1.0 · 2026-12-19 · [WRS-P010409-v1](https://worldresearchstate.com/research/papers/WRS-P010409/v/1/)
+
+- **Election horizons for dynamical sensitivity of voter majorities**  
+  [PDF](../papers/wrs-p010350/v1.0/Election%20horizons%20for%20dynamical%20sensitivity%20of%20voter%20majorities.pdf) · v1.0 · 2026-12-19 · [WRS-P010350-v1](https://worldresearchstate.com/research/papers/WRS-P010350/v/1/)
+
+- **Energy drops and the limits of concentration for randomized gossip**  
+  [PDF](../papers/wrs-p010311/v1.0/Energy%20drops%20and%20the%20limits%20of%20concentration%20for%20randomized%20gossip.pdf) · v1.0 · 2026-12-19 · [WRS-P010311-v1](https://worldresearchstate.com/research/papers/WRS-P010311/v/1/)
+
+- **Entrance laws and the limits of conditional transport for reverse entropy**  
+  [PDF](../papers/wrs-p010508/v1.0/Entrance%20laws%20and%20the%20limits%20of%20conditional%20transport%20for%20reverse%20entropy.pdf) · v1.0 · 2026-12-19 · [WRS-P010508-v1](https://worldresearchstate.com/research/papers/WRS-P010508/v/1/)
+
+- **Entropy and cutoff for mass exchange on sparse expanders**  
+  [PDF](../papers/wrs-p010360/v1.0/Entropy%20and%20cutoff%20for%20mass%20exchange%20on%20sparse%20expanders.pdf) · v1.0 · 2026-12-19 · [WRS-P010360-v1](https://worldresearchstate.com/research/papers/WRS-P010360/v/1/)
+
+- **Entropy decay and direct sampling for nonlinear hard-core exchange**  
+  [PDF](../papers/wrs-p010336/v1.0/Entropy%20decay%20and%20direct%20sampling%20for%20nonlinear%20hard-core%20exchange.pdf) · v1.0 · 2026-12-19 · [WRS-P010336-v1](https://worldresearchstate.com/research/papers/WRS-P010336/v/1/)
+
+- **Entropy loss under aggregation of continuous and discrete Markov dynamics**  
+  [PDF](../papers/wrs-p010464/v1.0/Entropy%20loss%20under%20aggregation%20of%20continuous%20and%20discrete%20Markov%20dynamics.pdf) · v1.0 · 2026-12-19 · [WRS-P010464-v1](https://worldresearchstate.com/research/papers/WRS-P010464/v/1/)
+
+- **Enumeration and mean depth of closed linear normal lambda terms**  
+  [PDF](../papers/wrs-p010428/v1.0/Enumeration%20and%20mean%20depth%20of%20closed%20linear%20normal%20lambda%20terms.pdf) · v1.0 · 2026-12-19 · [WRS-P010428-v1](https://worldresearchstate.com/research/papers/WRS-P010428/v/1/)
+
+- **Equilibrium, stability and cycling in coupled action and opinion dynamics**  
+  [PDF](../papers/wrs-p010326/v1.0/Equilibrium%2C%20stability%20and%20cycling%20in%20coupled%20action%20and%20opinion%20dynamics.pdf) · v1.0 · 2026-12-19 · [WRS-P010326-v1](https://worldresearchstate.com/research/papers/WRS-P010326/v/1/)
+
+- **Evaluating and optimizing welfare over implicitly represented groups**  
+  [PDF](../papers/wrs-p010469/v1.0/Evaluating%20and%20optimizing%20welfare%20over%20implicitly%20represented%20groups.pdf) · v1.0 · 2026-12-19 · [WRS-P010469-v1](https://worldresearchstate.com/research/papers/WRS-P010469/v/1/)
+
+- **Exact degree growth under iterated line graphs**  
+  [PDF](../papers/wrs-p010337/v1.0/Exact%20degree%20growth%20under%20iterated%20line%20graphs.pdf) · v1.0 · 2026-12-19 · [WRS-P010337-v1](https://worldresearchstate.com/research/papers/WRS-P010337/v/1/)
+
+- **Exact total-variation rates for Khatri's matrix series**  
+  [PDF](../papers/wrs-p010411/v1.0/Exact%20total-variation%20rates%20for%20Khatri%27s%20matrix%20series.pdf) · v1.0 · 2026-12-19 · [WRS-P010411-v1](https://worldresearchstate.com/research/papers/WRS-P010411/v/1/)
+
+- **Exact-distance domination on square grids at distance three and beyond**  
+  [PDF](../papers/wrs-p010517/v1.0/Exact-distance%20domination%20on%20square%20grids%20at%20distance%20three%20and%20beyond.pdf) · v1.0 · 2026-12-19 · [WRS-P010517-v1](https://worldresearchstate.com/research/papers/WRS-P010517/v/1/)
+
+- **Exponential concentration and nonuniversal fluctuations in recurrent networks**  
+  [PDF](../papers/wrs-p010510/v1.0/Exponential%20concentration%20and%20nonuniversal%20fluctuations%20in%20recurrent%20networks.pdf) · v1.0 · 2026-12-19 · [WRS-P010510-v1](https://worldresearchstate.com/research/papers/WRS-P010510/v/1/)
+
+- **Extending edge-girth sequences by a new cycle length**  
+  [PDF](../papers/wrs-p010465/v1.0/Extending%20edge-girth%20sequences%20by%20a%20new%20cycle%20length.pdf) · v1.0 · 2026-12-19 · [WRS-P010465-v1](https://worldresearchstate.com/research/papers/WRS-P010465/v/1/)
+
+- **Extremal Laplacian and alpha spectra of k-paths**  
+  [PDF](../papers/wrs-p010325/v1.0/Extremal%20Laplacian%20and%20alpha%20spectra%20of%20k-paths.pdf) · v1.0 · 2026-12-19 · [WRS-P010325-v1](https://worldresearchstate.com/research/papers/WRS-P010325/v/1/)
+
+- **Extremal size and typical uniqueness of betweenness centres**  
+  [PDF](../papers/wrs-p010493/v1.0/Extremal%20size%20and%20typical%20uniqueness%20of%20betweenness%20centres.pdf) · v1.0 · 2026-12-19 · [WRS-P010493-v1](https://worldresearchstate.com/research/papers/WRS-P010493/v/1/)
+
+- **Face-magic labellings on Klein bottle and projective grids**  
+  [PDF](../papers/wrs-p010524/v1.0/Face-magic%20labellings%20on%20Klein%20bottle%20and%20projective%20grids.pdf) · v1.0 · 2026-12-19 · [WRS-P010524-v1](https://worldresearchstate.com/research/papers/WRS-P010524/v/1/)
+
+- **Failure of the natural-kernel Gaussian midpoint bound for planar polymer covariances**  
+  [PDF](../papers/wrs-p010393/v1.0/Failure%20of%20the%20natural-kernel%20Gaussian%20midpoint%20bound%20for%20planar%20polymer%20covariances.pdf) · v1.0 · 2026-12-19 · [WRS-P010393-v1](https://worldresearchstate.com/research/papers/WRS-P010393/v/1/)
+
+- **Finite matching weights for spanning tree marginals**  
+  [PDF](../papers/wrs-p010423/v1.0/Finite%20matching%20weights%20for%20spanning%20tree%20marginals.pdf) · v1.0 · 2026-12-19 · [WRS-P010423-v1](https://worldresearchstate.com/research/papers/WRS-P010423/v/1/)
+
+- **Finite optima and infinite strategies for binary interval refinement**  
+  [PDF](../papers/wrs-p010498/v1.0/Finite%20optima%20and%20infinite%20strategies%20for%20binary%20interval%20refinement.pdf) · v1.0 · 2026-12-19 · [WRS-P010498-v1](https://worldresearchstate.com/research/papers/WRS-P010498/v/1/)
+
+- **Finite-time marginal transport for kinetic consensus-based optimization: a quadratic bound and an atomic obstruction**  
+  [PDF](../papers/wrs-p010384/v1.0/Finite-time%20marginal%20transport%20for%20kinetic%20consensus-based%20optimization-%20a%20quadratic%20bound%20and%20an%20atomic%20obstruction.pdf) · v1.0 · 2026-12-19 · [WRS-P010384-v1](https://worldresearchstate.com/research/papers/WRS-P010384/v/1/)
+
+- **Five multiplicity tests for an unbalanced transport extension**  
+  [PDF](../papers/wrs-p010439/v1.0/Five%20multiplicity%20tests%20for%20an%20unbalanced%20transport%20extension.pdf) · v1.0 · 2026-12-19 · [WRS-P010439-v1](https://worldresearchstate.com/research/papers/WRS-P010439/v/1/)
+
+- **Forward and reverse entropy rates at intermediate temperatures**  
+  [PDF](../papers/wrs-p010320/v1.0/Forward%20and%20reverse%20entropy%20rates%20at%20intermediate%20temperatures.pdf) · v1.0 · 2026-12-19 · [WRS-P010320-v1](https://worldresearchstate.com/research/papers/WRS-P010320/v/1/)
+
+- **Fractional curvature on circles and anisotropic tori**  
+  [PDF](../papers/wrs-p010525/v1.0/Fractional%20curvature%20on%20circles%20and%20anisotropic%20tori.pdf) · v1.0 · 2026-12-19 · [WRS-P010525-v1](https://worldresearchstate.com/research/papers/WRS-P010525/v/1/)
+
+- **From the planar delta Bose gas to sharp moments of the critical heat flow**  
+  [PDF](../papers/wrs-p010302/v1.0/From%20the%20planar%20delta%20Bose%20gas%20to%20sharp%20moments%20of%20the%20critical%20heat%20flow.pdf) · v1.0 · 2026-12-19 · [WRS-P010302-v1](https://worldresearchstate.com/research/papers/WRS-P010302/v/1/)
+
+- **Gaussian fluctuations and their failure for coalescing walks**  
+  [PDF](../papers/wrs-p010415/v1.0/Gaussian%20fluctuations%20and%20their%20failure%20for%20coalescing%20walks.pdf) · v1.0 · 2026-12-19 · [WRS-P010415-v1](https://worldresearchstate.com/research/papers/WRS-P010415/v/1/)
+
+- **Gaussian row sums and quenched randomness in nonlinear neural networks**  
+  [PDF](../papers/wrs-p010367/v1.0/Gaussian%20row%20sums%20and%20quenched%20randomness%20in%20nonlinear%20neural%20networks.pdf) · v1.0 · 2026-12-19 · [WRS-P010367-v1](https://worldresearchstate.com/research/papers/WRS-P010367/v/1/)
+
+- **Geometric tests for the stability of quadratic transport potentials**  
+  [PDF](../papers/wrs-p010414/v1.0/Geometric%20tests%20for%20the%20stability%20of%20quadratic%20transport%20potentials.pdf) · v1.0 · 2026-12-19 · [WRS-P010414-v1](https://worldresearchstate.com/research/papers/WRS-P010414/v/1/)
+
+- **Gilbreath extensions of width at most nine**  
+  [PDF](../papers/wrs-p010484/v1.0/Gilbreath%20extensions%20of%20width%20at%20most%20nine.pdf) · v1.0 · 2026-12-19 · [WRS-P010484-v1](https://worldresearchstate.com/research/papers/WRS-P010484/v/1/)
+
+- **Graph thresholds for voter stability under exclusion and Brownian perturbations**  
+  [PDF](../papers/wrs-p010330/v1.0/Graph%20thresholds%20for%20voter%20stability%20under%20exclusion%20and%20Brownian%20perturbations.pdf) · v1.0 · 2026-12-19 · [WRS-P010330-v1](https://worldresearchstate.com/research/papers/WRS-P010330/v/1/)
+
+- **Hardness of maximin serial decompositions of random serial dictatorship**  
+  [PDF](../papers/wrs-p010399/v1.0/Hardness%20of%20maximin%20serial%20decompositions%20of%20random%20serial%20dictatorship.pdf) · v1.0 · 2026-12-19 · [WRS-P010399-v1](https://worldresearchstate.com/research/papers/WRS-P010399/v/1/)
+
+- **Heat-bath entropy contraction and signed interactions in strong random fields**  
+  [PDF](../papers/wrs-p010340/v1.0/Heat-bath%20entropy%20contraction%20and%20signed%20interactions%20in%20strong%20random%20fields.pdf) · v1.0 · 2026-12-19 · [WRS-P010340-v1](https://worldresearchstate.com/research/papers/WRS-P010340/v/1/)
+
+- **Heavy-tailed neural networks, random path laws and the Cauchy threshold**  
+  [PDF](../papers/wrs-p010363/v1.0/Heavy-tailed%20neural%20networks%2C%20random%20path%20laws%20and%20the%20Cauchy%20threshold.pdf) · v1.0 · 2026-12-19 · [WRS-P010363-v1](https://worldresearchstate.com/research/papers/WRS-P010363/v/1/)
+
+- **High restart and the dimension of personalized PageRank**  
+  [PDF](../papers/wrs-p010395/v1.0/High%20restart%20and%20the%20dimension%20of%20personalized%20PageRank.pdf) · v1.0 · 2026-12-19 · [WRS-P010395-v1](https://worldresearchstate.com/research/papers/WRS-P010395/v/1/)
+
+- **High-temperature Wasserstein contraction for kinetic Langevin dynamics**  
+  [PDF](../papers/wrs-p010396/v1.0/High-temperature%20Wasserstein%20contraction%20for%20kinetic%20Langevin%20dynamics.pdf) · v1.0 · 2026-12-19 · [WRS-P010396-v1](https://worldresearchstate.com/research/papers/WRS-P010396/v/1/)
+
+- **Identical spectral rigidity profiles with opposite total variation cutoff behaviour**  
+  [PDF](../papers/wrs-p010348/v1.0/Identical%20spectral%20rigidity%20profiles%20with%20opposite%20total%20variation%20cutoff%20behaviour.pdf) · v1.0 · 2026-12-19 · [WRS-P010348-v1](https://worldresearchstate.com/research/papers/WRS-P010348/v/1/)
+
+- **Incidence statistics for faster and slower fair coupon collection**  
+  [PDF](../papers/wrs-p010486/v1.0/Incidence%20statistics%20for%20faster%20and%20slower%20fair%20coupon%20collection.pdf) · v1.0 · 2026-12-19 · [WRS-P010486-v1](https://worldresearchstate.com/research/papers/WRS-P010486/v/1/)
+
+- **Individual moment bounds for symmetric networks with convex interactions**  
+  [PDF](../papers/wrs-p010392/v1.0/Individual%20moment%20bounds%20for%20symmetric%20networks%20with%20convex%20interactions.pdf) · v1.0 · 2026-12-19 · [WRS-P010392-v1](https://worldresearchstate.com/research/papers/WRS-P010392/v/1/)
+
+- **Information limits for stable fractional and integral matching**  
+  [PDF](../papers/wrs-p010455/v1.0/Information%20limits%20for%20stable%20fractional%20and%20integral%20matching.pdf) · v1.0 · 2026-12-19 · [WRS-P010455-v1](https://worldresearchstate.com/research/papers/WRS-P010455/v/1/)
+
+- **Initial entropy and sampling weights for heterogeneous propagation of chaos**  
+  [PDF](../papers/wrs-p010515/v1.0/Initial%20entropy%20and%20sampling%20weights%20for%20heterogeneous%20propagation%20of%20chaos.pdf) · v1.0 · 2026-12-19 · [WRS-P010515-v1](https://worldresearchstate.com/research/papers/WRS-P010515/v/1/)
+
+- **Integer friezes agreeing on a lightning bolt**  
+  [PDF](../papers/wrs-p010485/v1.0/Integer%20friezes%20agreeing%20on%20a%20lightning%20bolt.pdf) · v1.0 · 2026-12-19 · [WRS-P010485-v1](https://worldresearchstate.com/research/papers/WRS-P010485/v/1/)
+
+- **Label gaps and cherry constructions along pinned binary spines**  
+  [PDF](../papers/wrs-p010459/v1.0/Label%20gaps%20and%20cherry%20constructions%20along%20pinned%20binary%20spines.pdf) · v1.0 · 2026-12-19 · [WRS-P010459-v1](https://worldresearchstate.com/research/papers/WRS-P010459/v/1/)
+
+- **Large deviations for spatial neural networks with delays and state-dependent synapses**  
+  [PDF](../papers/wrs-p010380/v1.0/Large%20deviations%20for%20spatial%20neural%20networks%20with%20delays%20and%20state-dependent%20synapses.pdf) · v1.0 · 2026-12-19 · [WRS-P010380-v1](https://worldresearchstate.com/research/papers/WRS-P010380/v/1/)
+
+- **Large heaps in Auxiliary Nim and hypergraph Nim**  
+  [PDF](../papers/wrs-p010506/v1.0/Large%20heaps%20in%20Auxiliary%20Nim%20and%20hypergraph%20Nim.pdf) · v1.0 · 2026-12-19 · [WRS-P010506-v1](https://worldresearchstate.com/research/papers/WRS-P010506/v/1/)
+
+- **Learning optimal serial orders from actions and values**  
+  [PDF](../papers/wrs-p010403/v1.0/Learning%20optimal%20serial%20orders%20from%20actions%20and%20values.pdf) · v1.0 · 2026-12-19 · [WRS-P010403-v1](https://worldresearchstate.com/research/papers/WRS-P010403/v/1/)
+
+- **Legal swaps and connectivity for directed hypergraph incidences**  
+  [PDF](../papers/wrs-p010370/v1.0/Legal%20swaps%20and%20connectivity%20for%20directed%20hypergraph%20incidences.pdf) · v1.0 · 2026-12-19 · [WRS-P010370-v1](https://worldresearchstate.com/research/papers/WRS-P010370/v/1/)
+
+- **Limits of transport shadows and uniqueness of the joint projection**  
+  [PDF](../papers/wrs-p010425/v1.0/Limits%20of%20transport%20shadows%20and%20uniqueness%20of%20the%20joint%20projection.pdf) · v1.0 · 2026-12-19 · [WRS-P010425-v1](https://worldresearchstate.com/research/papers/WRS-P010425/v/1/)
+
+- **Linear movement cost for prey annihilation from a guarded pile on cubic expanders**  
+  [PDF](../papers/wrs-p010422/v1.0/Linear%20movement%20cost%20for%20prey%20annihilation%20from%20a%20guarded%20pile%20on%20cubic%20expanders.pdf) · v1.0 · 2026-12-19 · [WRS-P010422-v1](https://worldresearchstate.com/research/papers/WRS-P010422/v/1/)
+
+- **Local characterisation of the left-right Brownian web**  
+  [PDF](../papers/wrs-p010374/v1.0/Local%20characterisation%20of%20the%20left-right%20Brownian%20web.pdf) · v1.0 · 2026-12-19 · [WRS-P010374-v1](https://worldresearchstate.com/research/papers/WRS-P010374/v/1/)
+
+- **Local jumps and monotone paths in the unit-transfer partition graph**  
+  [PDF](../papers/wrs-p010503/v1.0/Local%20jumps%20and%20monotone%20paths%20in%20the%20unit-transfer%20partition%20graph.pdf) · v1.0 · 2026-12-19 · [WRS-P010503-v1](https://worldresearchstate.com/research/papers/WRS-P010503/v/1/)
+
+- **Local mixing and finite tests for backward exploration in reset Hawkes networks**  
+  [PDF](../papers/wrs-p010451/v1.0/Local%20mixing%20and%20finite%20tests%20for%20backward%20exploration%20in%20reset%20Hawkes%20networks.pdf) · v1.0 · 2026-12-19 · [WRS-P010451-v1](https://worldresearchstate.com/research/papers/WRS-P010451/v/1/)
+
+- **Local observation of a single colouring trajectory**  
+  [PDF](../papers/wrs-p010460/v1.0/Local%20observation%20of%20a%20single%20colouring%20trajectory.pdf) · v1.0 · 2026-12-19 · [WRS-P010460-v1](https://worldresearchstate.com/research/papers/WRS-P010460/v/1/)
+
+- **Local obstructions to Helmholtzian integrality and a cubelike criterion**  
+  [PDF](../papers/wrs-p010495/v1.0/Local%20obstructions%20to%20Helmholtzian%20integrality%20and%20a%20cubelike%20criterion.pdf) · v1.0 · 2026-12-19 · [WRS-P010495-v1](https://worldresearchstate.com/research/papers/WRS-P010495/v/1/)
+
+- **Log-concavity and sharp limiting root bounds for co-maximal domination polynomials**  
+  [PDF](../papers/wrs-p010322/v1.0/Log-concavity%20and%20sharp%20limiting%20root%20bounds%20for%20co-maximal%20domination%20polynomials.pdf) · v1.0 · 2026-12-19 · [WRS-P010322-v1](https://worldresearchstate.com/research/papers/WRS-P010322/v/1/)
+
+- **Low-temperature Wasserstein contraction in a nonconvex potential**  
+  [PDF](../papers/wrs-p010400/v1.0/Low-temperature%20Wasserstein%20contraction%20in%20a%20nonconvex%20potential.pdf) · v1.0 · 2026-12-19 · [WRS-P010400-v1](https://worldresearchstate.com/research/papers/WRS-P010400/v/1/)
+
+- **Mass removal and centring in periodic elastic polymers**  
+  [PDF](../papers/wrs-p010410/v1.0/Mass%20removal%20and%20centring%20in%20periodic%20elastic%20polymers.pdf) · v1.0 · 2026-12-19 · [WRS-P010410-v1](https://worldresearchstate.com/research/papers/WRS-P010410/v/1/)
+
+- **Maximal depth of iterated differences with and without rearrangement**  
+  [PDF](../papers/wrs-p010437/v1.0/Maximal%20depth%20of%20iterated%20differences%20with%20and%20without%20rearrangement.pdf) · v1.0 · 2026-12-19 · [WRS-P010437-v1](https://worldresearchstate.com/research/papers/WRS-P010437/v/1/)
+
+- **Maximum diameter of a two-connected graph covered by short cycles**  
+  [PDF](../papers/wrs-p010462/v1.0/Maximum%20diameter%20of%20a%20two-connected%20graph%20covered%20by%20short%20cycles.pdf) · v1.0 · 2026-12-19 · [WRS-P010462-v1](https://worldresearchstate.com/research/papers/WRS-P010462/v/1/)
+
+- **Mesoscopic fluctuations and localisation in quasi-critical polymer moment estimates**  
+  [PDF](../papers/wrs-p010386/v1.0/Mesoscopic%20fluctuations%20and%20localisation%20in%20quasi-critical%20polymer%20moment%20estimates.pdf) · v1.0 · 2026-12-19 · [WRS-P010386-v1](https://worldresearchstate.com/research/papers/WRS-P010386/v/1/)
+
+- **Modular polynomial certificates for magic and antimagic vertex sums**  
+  [PDF](../papers/wrs-p010453/v1.0/Modular%20polynomial%20certificates%20for%20magic%20and%20antimagic%20vertex%20sums.pdf) · v1.0 · 2026-12-19 · [WRS-P010453-v1](https://worldresearchstate.com/research/papers/WRS-P010453/v/1/)
+
+- **Moment pressures and quenched free energy of the planar polymer at high temperature**  
+  [PDF](../papers/wrs-p010507/v1.0/Moment%20pressures%20and%20quenched%20free%20energy%20of%20the%20planar%20polymer%20at%20high%20temperature.pdf) · v1.0 · 2026-12-19 · [WRS-P010507-v1](https://worldresearchstate.com/research/papers/WRS-P010507/v/1/)
+
+- **Moment thresholds and sharp path rates for weak random synapses**  
+  [PDF](../papers/wrs-p010509/v1.0/Moment%20thresholds%20and%20sharp%20path%20rates%20for%20weak%20random%20synapses.pdf) · v1.0 · 2026-12-19 · [WRS-P010509-v1](https://worldresearchstate.com/research/papers/WRS-P010509/v/1/)
+
+- **Mutual visibility through blocks and iterated line graphs**  
+  [PDF](../papers/wrs-p010341/v1.0/Mutual%20visibility%20through%20blocks%20and%20iterated%20line%20graphs.pdf) · v1.0 · 2026-12-19 · [WRS-P010341-v1](https://worldresearchstate.com/research/papers/WRS-P010341/v/1/)
+
+- **Near-optimal additive committees with logarithmically many value queries**  
+  [PDF](../papers/wrs-p010436/v1.0/Near-optimal%20additive%20committees%20with%20logarithmically%20many%20value%20queries.pdf) · v1.0 · 2026-12-19 · [WRS-P010436-v1](https://worldresearchstate.com/research/papers/WRS-P010436/v/1/)
+
+- **Non-Gaussian disorder and moment comparisons for directed polymers**  
+  [PDF](../papers/wrs-p010389/v1.0/Non-Gaussian%20disorder%20and%20moment%20comparisons%20for%20directed%20polymers.pdf) · v1.0 · 2026-12-19 · [WRS-P010389-v1](https://worldresearchstate.com/research/papers/WRS-P010389/v/1/)
+
+- **Non-Lipschitz intrinsic dynamics in Gaussian neural networks: large deviations from a prescribed path law**  
+  [PDF](../papers/wrs-p010512/v1.0/Non-Lipschitz%20intrinsic%20dynamics%20in%20Gaussian%20neural%20networks-%20large%20deviations%20from%20a%20prescribed%20path%20law.pdf) · v1.0 · 2026-12-19 · [WRS-P010512-v1](https://worldresearchstate.com/research/papers/WRS-P010512/v/1/)
+
+- **Nonadaptive value queries in deterministic voting**  
+  [PDF](../papers/wrs-p010448/v1.0/Nonadaptive%20value%20queries%20in%20deterministic%20voting.pdf) · v1.0 · 2026-12-19 · [WRS-P010448-v1](https://worldresearchstate.com/research/papers/WRS-P010448/v/1/)
+
+- **Nonlinear hockey-stick profiles for Metropolis kernels**  
+  [PDF](../papers/wrs-p010404/v1.0/Nonlinear%20hockey-stick%20profiles%20for%20Metropolis%20kernels.pdf) · v1.0 · 2026-12-19 · [WRS-P010404-v1](https://worldresearchstate.com/research/papers/WRS-P010404/v/1/)
+
+- **One-point fluctuations and the critical KPZ field for aperiodic planar polymers**  
+  [PDF](../papers/wrs-p010309/v1.0/One-point%20fluctuations%20and%20the%20critical%20KPZ%20field%20for%20aperiodic%20planar%20polymers.pdf) · v1.0 · 2026-12-19 · [WRS-P010309-v1](https://worldresearchstate.com/research/papers/WRS-P010309/v/1/)
+
+- **One-step entropy contraction and rectangle bounds for reversible kernels**  
+  [PDF](../papers/wrs-p010528/v1.0/One-step%20entropy%20contraction%20and%20rectangle%20bounds%20for%20reversible%20kernels.pdf) · v1.0 · 2026-12-19 · [WRS-P010528-v1](https://worldresearchstate.com/research/papers/WRS-P010528/v/1/)
+
+- **Optimal filters and the delta prescription on finite cycles**  
+  [PDF](../papers/wrs-p010307/v1.0/Optimal%20filters%20and%20the%20delta%20prescription%20on%20finite%20cycles.pdf) · v1.0 · 2026-12-19 · [WRS-P010307-v1](https://worldresearchstate.com/research/papers/WRS-P010307/v/1/)
+
+- **Optimizing broadcast gossip with and without collisions**  
+  [PDF](../papers/wrs-p010319/v1.0/Optimizing%20broadcast%20gossip%20with%20and%20without%20collisions.pdf) · v1.0 · 2026-12-19 · [WRS-P010319-v1](https://worldresearchstate.com/research/papers/WRS-P010319/v/1/)
+
+- **Order spectra and enumeration of edge-girth realisations**  
+  [PDF](../papers/wrs-p010523/v1.0/Order%20spectra%20and%20enumeration%20of%20edge-girth%20realisations.pdf) · v1.0 · 2026-12-19 · [WRS-P010523-v1](https://worldresearchstate.com/research/papers/WRS-P010523/v/1/)
+
+- **Packing chromatic jumps under vertex deletion in lobsters**  
+  [PDF](../papers/wrs-p010497/v1.0/Packing%20chromatic%20jumps%20under%20vertex%20deletion%20in%20lobsters.pdf) · v1.0 · 2026-12-19 · [WRS-P010497-v1](https://worldresearchstate.com/research/papers/WRS-P010497/v/1/)
+
+- **Packing colorings of subcubic graphs with triangles at the cubic vertices**  
+  [PDF](../papers/wrs-p010318/v1.0/Packing%20colorings%20of%20subcubic%20graphs%20with%20triangles%20at%20the%20cubic%20vertices.pdf) · v1.0 · 2026-12-19 · [WRS-P010318-v1](https://worldresearchstate.com/research/papers/WRS-P010318/v/1/)
+
+- **Packing disjoint diameter paths on proper interval graphs and at bounded treewidth**  
+  [PDF](../papers/wrs-p010526/v1.0/Packing%20disjoint%20diameter%20paths%20on%20proper%20interval%20graphs%20and%20at%20bounded%20treewidth.pdf) · v1.0 · 2026-12-19 · [WRS-P010526-v1](https://worldresearchstate.com/research/papers/WRS-P010526/v/1/)
+
+- **Paired extremal trees in higher dimensions**  
+  [PDF](../papers/wrs-p010501/v1.0/Paired%20extremal%20trees%20in%20higher%20dimensions.pdf) · v1.0 · 2026-12-19 · [WRS-P010501-v1](https://worldresearchstate.com/research/papers/WRS-P010501/v/1/)
+
+- **Particle-uniform mixing for immediate exchange and block redistribution**  
+  [PDF](../papers/wrs-p010364/v1.0/Particle-uniform%20mixing%20for%20immediate%20exchange%20and%20block%20redistribution.pdf) · v1.0 · 2026-12-19 · [WRS-P010364-v1](https://worldresearchstate.com/research/papers/WRS-P010364/v/1/)
+
+- **Path contacts and spacetime carriers of critical planar polymers**  
+  [PDF](../papers/wrs-p010513/v1.0/Path%20contacts%20and%20spacetime%20carriers%20of%20critical%20planar%20polymers.pdf) · v1.0 · 2026-12-19 · [WRS-P010513-v1](https://worldresearchstate.com/research/papers/WRS-P010513/v/1/)
+
+- **Permanent agreement and least periods in Lengyel games**  
+  [PDF](../papers/wrs-p010361/v1.0/Permanent%20agreement%20and%20least%20periods%20in%20Lengyel%20games.pdf) · v1.0 · 2026-12-19 · [WRS-P010361-v1](https://worldresearchstate.com/research/papers/WRS-P010361/v/1/)
+
+- **Permutation displacement shells and the third logarithmic term for Wilf partitions**  
+  [PDF](../papers/wrs-p010417/v1.0/Permutation%20displacement%20shells%20and%20the%20third%20logarithmic%20term%20for%20Wilf%20partitions.pdf) · v1.0 · 2026-12-19 · [WRS-P010417-v1](https://worldresearchstate.com/research/papers/WRS-P010417/v/1/)
+
+- **Permutation guessing with block-count feedback**  
+  [PDF](../papers/wrs-p010479/v1.0/Permutation%20guessing%20with%20block-count%20feedback.pdf) · v1.0 · 2026-12-19 · [WRS-P010479-v1](https://worldresearchstate.com/research/papers/WRS-P010479/v/1/)
+
+- **Pole structure and inverse problems for random walk returns on trees**  
+  [PDF](../papers/wrs-p010463/v1.0/Pole%20structure%20and%20inverse%20problems%20for%20random%20walk%20returns%20on%20trees.pdf) · v1.0 · 2026-12-19 · [WRS-P010463-v1](https://worldresearchstate.com/research/papers/WRS-P010463/v/1/)
+
+- **Positivity and discontinuity of functional inequalities for countable jump chains**  
+  [PDF](../papers/wrs-p010461/v1.0/Positivity%20and%20discontinuity%20of%20functional%20inequalities%20for%20countable%20jump%20chains.pdf) · v1.0 · 2026-12-19 · [WRS-P010461-v1](https://worldresearchstate.com/research/papers/WRS-P010461/v/1/)
+
+- **Power savings for graph cover times under infrequent steering**  
+  [PDF](../papers/wrs-p010358/v1.0/Power%20savings%20for%20graph%20cover%20times%20under%20infrequent%20steering.pdf) · v1.0 · 2026-12-19 · [WRS-P010358-v1](https://worldresearchstate.com/research/papers/WRS-P010358/v/1/)
+
+- **Pricing action commitments, opinion constraints and broadcast interventions**  
+  [PDF](../papers/wrs-p010338/v1.0/Pricing%20action%20commitments%2C%20opinion%20constraints%20and%20broadcast%20interventions.pdf) · v1.0 · 2026-12-19 · [WRS-P010338-v1](https://worldresearchstate.com/research/papers/WRS-P010338/v/1/)
+
+- **Propagation of chaos for the uncorrected empirical mean under two noises**  
+  [PDF](../papers/wrs-p010316/v1.0/Propagation%20of%20chaos%20for%20the%20uncorrected%20empirical%20mean%20under%20two%20noises.pdf) · v1.0 · 2026-12-19 · [WRS-P010316-v1](https://worldresearchstate.com/research/papers/WRS-P010316/v/1/)
+
+- **Pure period vectors of two-dimensional transfer games**  
+  [PDF](../papers/wrs-p010369/v1.0/Pure%20period%20vectors%20of%20two-dimensional%20transfer%20games.pdf) · v1.0 · 2026-12-19 · [WRS-P010369-v1](https://worldresearchstate.com/research/papers/WRS-P010369/v/1/)
+
+- **Quadratic path entropy bounds for power series interactions**  
+  [PDF](../papers/wrs-p010347/v1.0/Quadratic%20path%20entropy%20bounds%20for%20power%20series%20interactions.pdf) · v1.0 · 2026-12-19 · [WRS-P010347-v1](https://worldresearchstate.com/research/papers/WRS-P010347/v/1/)
+
+- **Quantitative chaos and replica decoupling for symmetric Gaussian spin glasses**  
+  [PDF](../papers/wrs-p010355/v1.0/Quantitative%20chaos%20and%20replica%20decoupling%20for%20symmetric%20Gaussian%20spin%20glasses.pdf) · v1.0 · 2026-12-19 · [WRS-P010355-v1](https://worldresearchstate.com/research/papers/WRS-P010355/v/1/)
+
+- **Query barriers for serial optimization and truthful payments**  
+  [PDF](../papers/wrs-p010419/v1.0/Query%20barriers%20for%20serial%20optimization%20and%20truthful%20payments.pdf) · v1.0 · 2026-12-19 · [WRS-P010419-v1](https://worldresearchstate.com/research/papers/WRS-P010419/v/1/)
+
+- **Real roots of node reliability and the cost of real-rootedness**  
+  [PDF](../papers/wrs-p010473/v1.0/Real%20roots%20of%20node%20reliability%20and%20the%20cost%20of%20real-rootedness.pdf) · v1.0 · 2026-12-19 · [WRS-P010473-v1](https://worldresearchstate.com/research/papers/WRS-P010473/v/1/)
+
+- **Reassignment costs for online allocations with bundle upgrades**  
+  [PDF](../papers/wrs-p010442/v1.0/Reassignment%20costs%20for%20online%20allocations%20with%20bundle%20upgrades.pdf) · v1.0 · 2026-12-19 · [WRS-P010442-v1](https://worldresearchstate.com/research/papers/WRS-P010442/v/1/)
+
+- **Reconstruction from connected domination after matching deletions**  
+  [PDF](../papers/wrs-p010468/v1.0/Reconstruction%20from%20connected%20domination%20after%20matching%20deletions.pdf) · v1.0 · 2026-12-19 · [WRS-P010468-v1](https://worldresearchstate.com/research/papers/WRS-P010468/v/1/)
+
+- **Relative accuracy of tangent bounds for balanced trees**  
+  [PDF](../papers/wrs-p010304/v1.0/Relative%20accuracy%20of%20tangent%20bounds%20for%20balanced%20trees.pdf) · v1.0 · 2026-12-19 · [WRS-P010304-v1](https://worldresearchstate.com/research/papers/WRS-P010304/v/1/)
+
+- **Releasing commitments and controlling mixed outcomes in action and opinion dynamics**  
+  [PDF](../papers/wrs-p010334/v1.0/Releasing%20commitments%20and%20controlling%20mixed%20outcomes%20in%20action%20and%20opinion%20dynamics.pdf) · v1.0 · 2026-12-19 · [WRS-P010334-v1](https://worldresearchstate.com/research/papers/WRS-P010334/v/1/)
+
+- **Reliable prefixes and targeted verification in hybrid voting**  
+  [PDF](../papers/wrs-p010458/v1.0/Reliable%20prefixes%20and%20targeted%20verification%20in%20hybrid%20voting.pdf) · v1.0 · 2026-12-19 · [WRS-P010458-v1](https://worldresearchstate.com/research/papers/WRS-P010458/v/1/)
+
+- **Removable sets for the Brownian web and the two noises of Arratia’s flow**  
+  [PDF](../papers/wrs-p010313/v1.0/Removable%20sets%20for%20the%20Brownian%20web%20and%20the%20two%20noises%20of%20Arratia%E2%80%99s%20flow.pdf) · v1.0 · 2026-12-19 · [WRS-P010313-v1](https://worldresearchstate.com/research/papers/WRS-P010313/v/1/)
+
+- **Repetitions, zeros and cyclic boundaries in iterated differences**  
+  [PDF](../papers/wrs-p010441/v1.0/Repetitions%2C%20zeros%20and%20cyclic%20boundaries%20in%20iterated%20differences.pdf) · v1.0 · 2026-12-19 · [WRS-P010441-v1](https://worldresearchstate.com/research/papers/WRS-P010441/v/1/)
+
+- **Scalar synchronization under fractional noise and the ordering of Hurst indices**  
+  [PDF](../papers/wrs-p010433/v1.0/Scalar%20synchronization%20under%20fractional%20noise%20and%20the%20ordering%20of%20Hurst%20indices.pdf) · v1.0 · 2026-12-19 · [WRS-P010433-v1](https://worldresearchstate.com/research/papers/WRS-P010433/v/1/)
+
+- **Selecting an entropic particle law without linearised uniqueness**  
+  [PDF](../papers/wrs-p010343/v1.0/Selecting%20an%20entropic%20particle%20law%20without%20linearised%20uniqueness.pdf) · v1.0 · 2026-12-19 · [WRS-P010343-v1](https://worldresearchstate.com/research/papers/WRS-P010343/v/1/)
+
+- **Self-matched spider legs with a prescribed leaf budget**  
+  [PDF](../papers/wrs-p010456/v1.0/Self-matched%20spider%20legs%20with%20a%20prescribed%20leaf%20budget.pdf) · v1.0 · 2026-12-19 · [WRS-P010456-v1](https://worldresearchstate.com/research/papers/WRS-P010456/v/1/)
+
+- **Shape and smoothness thresholds for Wishart Stein factors**  
+  [PDF](../papers/wrs-p010406/v1.0/Shape%20and%20smoothness%20thresholds%20for%20Wishart%20Stein%20factors.pdf) · v1.0 · 2026-12-19 · [WRS-P010406-v1](https://worldresearchstate.com/research/papers/WRS-P010406/v/1/)
+
+- **Sharp Bennett bounds for local edge counts with prescribed degrees**  
+  [PDF](../papers/wrs-p010388/v1.0/Sharp%20Bennett%20bounds%20for%20local%20edge%20counts%20with%20prescribed%20degrees.pdf) · v1.0 · 2026-12-19 · [WRS-P010388-v1](https://worldresearchstate.com/research/papers/WRS-P010388/v/1/)
+
+- **Sharp condition number dependence of typical total correlation**  
+  [PDF](../papers/wrs-p010339/v1.0/Sharp%20condition%20number%20dependence%20of%20typical%20total%20correlation.pdf) · v1.0 · 2026-12-19 · [WRS-P010339-v1](https://worldresearchstate.com/research/papers/WRS-P010339/v/1/)
+
+- **Sharp dilution thresholds for interacting diffusions on random graphs**  
+  [PDF](../papers/wrs-p010308/v1.0/Sharp%20dilution%20thresholds%20for%20interacting%20diffusions%20on%20random%20graphs.pdf) · v1.0 · 2026-12-19 · [WRS-P010308-v1](https://worldresearchstate.com/research/papers/WRS-P010308/v/1/)
+
+- **Sharp hardness thresholds for stable assignment by applicant counts and house counts**  
+  [PDF](../papers/wrs-p010480/v1.0/Sharp%20hardness%20thresholds%20for%20stable%20assignment%20by%20applicant%20counts%20and%20house%20counts.pdf) · v1.0 · 2026-12-19 · [WRS-P010480-v1](https://worldresearchstate.com/research/papers/WRS-P010480/v/1/)
+
+- **Sharp span capacities, extremal graphs and the Cartesian tree problem**  
+  [PDF](../papers/wrs-p010504/v1.0/Sharp%20span%20capacities%2C%20extremal%20graphs%20and%20the%20Cartesian%20tree%20problem.pdf) · v1.0 · 2026-12-19 · [WRS-P010504-v1](https://worldresearchstate.com/research/papers/WRS-P010504/v/1/)
+
+- **Sharp stability and instability for the Poisson–Moser coupling**  
+  [PDF](../papers/wrs-p010418/v1.0/Sharp%20stability%20and%20instability%20for%20the%20Poisson%E2%80%93Moser%20coupling.pdf) · v1.0 · 2026-12-19 · [WRS-P010418-v1](https://worldresearchstate.com/research/papers/WRS-P010418/v/1/)
+
+- **Singularity of the critical heat flow law to Gaussian multiplicative chaos**  
+  [PDF](../papers/wrs-p010407/v1.0/Singularity%20of%20the%20critical%20heat%20flow%20law%20to%20Gaussian%20multiplicative%20chaos.pdf) · v1.0 · 2026-12-19 · [WRS-P010407-v1](https://worldresearchstate.com/research/papers/WRS-P010407/v/1/)
+
+- **Small balls, composite tests and training-sample transport for point processes**  
+  [PDF](../papers/wrs-p010435/v1.0/Small%20balls%2C%20composite%20tests%20and%20training-sample%20transport%20for%20point%20processes.pdf) · v1.0 · 2026-12-19 · [WRS-P010435-v1](https://worldresearchstate.com/research/papers/WRS-P010435/v/1/)
+
+- **Source localization at large times requires more than logarithmic lists**  
+  [PDF](../papers/wrs-p010440/v1.0/Source%20localization%20at%20large%20times%20requires%20more%20than%20logarithmic%20lists.pdf) · v1.0 · 2026-12-19 · [WRS-P010440-v1](https://worldresearchstate.com/research/papers/WRS-P010440/v/1/)
+
+- **Sparse matching extensions from bounded value queries**  
+  [PDF](../papers/wrs-p010444/v1.0/Sparse%20matching%20extensions%20from%20bounded%20value%20queries.pdf) · v1.0 · 2026-12-19 · [WRS-P010444-v1](https://worldresearchstate.com/research/papers/WRS-P010444/v/1/)
+
+- **Spectral gaps for random-walk and subgradient Metropolis samplers with composite potentials**  
+  [PDF](../papers/wrs-p010344/v1.0/Spectral%20gaps%20for%20random-walk%20and%20subgradient%20Metropolis%20samplers%20with%20composite%20potentials.pdf) · v1.0 · 2026-12-19 · [WRS-P010344-v1](https://worldresearchstate.com/research/papers/WRS-P010344/v/1/)
+
+- **Spectral gaps under local edge reweighting and the random cubic threshold**  
+  [PDF](../papers/wrs-p010362/v1.0/Spectral%20gaps%20under%20local%20edge%20reweighting%20and%20the%20random%20cubic%20threshold.pdf) · v1.0 · 2026-12-19 · [WRS-P010362-v1](https://worldresearchstate.com/research/papers/WRS-P010362/v/1/)
+
+- **Stable housing assignments with few units, few agents or one approval**  
+  [PDF](../papers/wrs-p010477/v1.0/Stable%20housing%20assignments%20with%20few%20units%2C%20few%20agents%20or%20one%20approval.pdf) · v1.0 · 2026-12-19 · [WRS-P010477-v1](https://worldresearchstate.com/research/papers/WRS-P010477/v/1/)
+
+- **Stable housing beyond richness and Simpson diversity**  
+  [PDF](../papers/wrs-p010483/v1.0/Stable%20housing%20beyond%20richness%20and%20Simpson%20diversity.pdf) · v1.0 · 2026-12-19 · [WRS-P010483-v1](https://worldresearchstate.com/research/papers/WRS-P010483/v/1/)
+
+- **Star avoidance under labelled tree contractions**  
+  [PDF](../papers/wrs-p010475/v1.0/Star%20avoidance%20under%20labelled%20tree%20contractions.pdf) · v1.0 · 2026-12-19 · [WRS-P010475-v1](https://worldresearchstate.com/research/papers/WRS-P010475/v/1/)
+
+- **Starting laws and cutoff windows for noisy voter chains**  
+  [PDF](../papers/wrs-p010452/v1.0/Starting%20laws%20and%20cutoff%20windows%20for%20noisy%20voter%20chains.pdf) · v1.0 · 2026-12-19 · [WRS-P010452-v1](https://worldresearchstate.com/research/papers/WRS-P010452/v/1/)
+
+- **Strong optimality under nonuniform priors in permutation guessing**  
+  [PDF](../papers/wrs-p010476/v1.0/Strong%20optimality%20under%20nonuniform%20priors%20in%20permutation%20guessing.pdf) · v1.0 · 2026-12-19 · [WRS-P010476-v1](https://worldresearchstate.com/research/papers/WRS-P010476/v/1/)
+
+- **Strong propagation of chaos on the half-line for jump-diffusion consensus optimization**  
+  [PDF](../papers/wrs-p010378/v1.0/Strong%20propagation%20of%20chaos%20on%20the%20half-line%20for%20jump-diffusion%20consensus%20optimization.pdf) · v1.0 · 2026-12-19 · [WRS-P010378-v1](https://worldresearchstate.com/research/papers/WRS-P010378/v/1/)
+
+- **Strong solutions for discontinuous conditional statistics under common noise**  
+  [PDF](../papers/wrs-p010312/v1.0/Strong%20solutions%20for%20discontinuous%20conditional%20statistics%20under%20common%20noise.pdf) · v1.0 · 2026-12-19 · [WRS-P010312-v1](https://worldresearchstate.com/research/papers/WRS-P010312/v/1/)
+
+- **Structural stability at the triangular up-Laplacian staircase**  
+  [PDF](../papers/wrs-p010500/v1.0/Structural%20stability%20at%20the%20triangular%20up-Laplacian%20staircase.pdf) · v1.0 · 2026-12-19 · [WRS-P010500-v1](https://worldresearchstate.com/research/papers/WRS-P010500/v/1/)
+
+- **Submodular resistance capacity without nonnegative curvature**  
+  [PDF](../papers/wrs-p010420/v1.0/Submodular%20resistance%20capacity%20without%20nonnegative%20curvature.pdf) · v1.0 · 2026-12-19 · [WRS-P010420-v1](https://worldresearchstate.com/research/papers/WRS-P010420/v/1/)
+
+- **Targeting multilevel actions and continuous attributes in supermodular games**  
+  [PDF](../papers/wrs-p010342/v1.0/Targeting%20multilevel%20actions%20and%20continuous%20attributes%20in%20supermodular%20games.pdf) · v1.0 · 2026-12-19 · [WRS-P010342-v1](https://worldresearchstate.com/research/papers/WRS-P010342/v/1/)
+
+- **Temperature barriers and unbounded losses in consensus-based optimization**  
+  [PDF](../papers/wrs-p010372/v1.0/Temperature%20barriers%20and%20unbounded%20losses%20in%20consensus-based%20optimization.pdf) · v1.0 · 2026-12-19 · [WRS-P010372-v1](https://worldresearchstate.com/research/papers/WRS-P010372/v/1/)
+
+- **Tensorizing curvature along moving reference laws on directed chains**  
+  [PDF](../papers/wrs-p010467/v1.0/Tensorizing%20curvature%20along%20moving%20reference%20laws%20on%20directed%20chains.pdf) · v1.0 · 2026-12-19 · [WRS-P010467-v1](https://worldresearchstate.com/research/papers/WRS-P010467/v/1/)
+
+- **Terminal control in online balancing from finite horizons to the infinite past**  
+  [PDF](../papers/wrs-p010447/v1.0/Terminal%20control%20in%20online%20balancing%20from%20finite%20horizons%20to%20the%20infinite%20past.pdf) · v1.0 · 2026-12-19 · [WRS-P010447-v1](https://worldresearchstate.com/research/papers/WRS-P010447/v/1/)
+
+- **The asymptotic broadcast chromatic number of a thick path**  
+  [PDF](../papers/wrs-p010499/v1.0/The%20asymptotic%20broadcast%20chromatic%20number%20of%20a%20thick%20path.pdf) · v1.0 · 2026-12-19 · [WRS-P010499-v1](https://worldresearchstate.com/research/papers/WRS-P010499/v/1/)
+
+- **The bounded averaging window on random regular graphs**  
+  [PDF](../papers/wrs-p010352/v1.0/The%20bounded%20averaging%20window%20on%20random%20regular%20graphs.pdf) · v1.0 · 2026-12-19 · [WRS-P010352-v1](https://worldresearchstate.com/research/papers/WRS-P010352/v/1/)
+
+- **The cost of adaptive quantitative group testing in the growing sparse regime**  
+  [PDF](../papers/wrs-p010324/v1.0/The%20cost%20of%20adaptive%20quantitative%20group%20testing%20in%20the%20growing%20sparse%20regime.pdf) · v1.0 · 2026-12-19 · [WRS-P010324-v1](https://worldresearchstate.com/research/papers/WRS-P010324/v/1/)
+
+- **The critical KPZ field from the logarithm of the noise-mollified heat equation**  
+  [PDF](../papers/wrs-p010401/v1.0/The%20critical%20KPZ%20field%20from%20the%20logarithm%20of%20the%20noise-mollified%20heat%20equation.pdf) · v1.0 · 2026-12-19 · [WRS-P010401-v1](https://worldresearchstate.com/research/papers/WRS-P010401/v/1/)
+
+- **The generator and singleton excursions of the Brownian net point set**  
+  [PDF](../papers/wrs-p010377/v1.0/The%20generator%20and%20singleton%20excursions%20of%20the%20Brownian%20net%20point%20set.pdf) · v1.0 · 2026-12-19 · [WRS-P010377-v1](https://worldresearchstate.com/research/papers/WRS-P010377/v/1/)
+
+- **The large-count tail of the Brownian web**  
+  [PDF](../papers/wrs-p010371/v1.0/The%20large-count%20tail%20of%20the%20Brownian%20web.pdf) · v1.0 · 2026-12-19 · [WRS-P010371-v1](https://worldresearchstate.com/research/papers/WRS-P010371/v/1/)
+
+- **The maximum number of spanning trees at fixed order and diameter**  
+  [PDF](../papers/wrs-p010332/v1.0/The%20maximum%20number%20of%20spanning%20trees%20at%20fixed%20order%20and%20diameter.pdf) · v1.0 · 2026-12-19 · [WRS-P010332-v1](https://worldresearchstate.com/research/papers/WRS-P010332/v/1/)
+
+- **The minimal differential equation and sector asymptotics of linearised BCK transforms**  
+  [PDF](../papers/wrs-p010421/v1.0/The%20minimal%20differential%20equation%20and%20sector%20asymptotics%20of%20linearised%20BCK%20transforms.pdf) · v1.0 · 2026-12-19 · [WRS-P010421-v1](https://worldresearchstate.com/research/papers/WRS-P010421/v/1/)
+
+- **The minimum Wiener index at prescribed transmission complexity**  
+  [PDF](../papers/wrs-p010299/v1.0/The%20minimum%20Wiener%20index%20at%20prescribed%20transmission%20complexity.pdf) · v1.0 · 2026-12-19 · [WRS-P010299-v1](https://worldresearchstate.com/research/papers/WRS-P010299/v/1/)
+
+- **The optimal universal rank guarantee in every window of days**  
+  [PDF](../papers/wrs-p010349/v1.0/The%20optimal%20universal%20rank%20guarantee%20in%20every%20window%20of%20days.pdf) · v1.0 · 2026-12-19 · [WRS-P010349-v1](https://worldresearchstate.com/research/papers/WRS-P010349/v/1/)
+
+- **The sharp transport-map exponent on regular regions of sub-Riemannian spaces**  
+  [PDF](../papers/wrs-p010402/v1.0/The%20sharp%20transport-map%20exponent%20on%20regular%20regions%20of%20sub-Riemannian%20spaces.pdf) · v1.0 · 2026-12-19 · [WRS-P010402-v1](https://worldresearchstate.com/research/papers/WRS-P010402/v/1/)
+
+- **The stability region for single-peaked electorates**  
+  [PDF](../papers/wrs-p010450/v1.0/The%20stability%20region%20for%20single-peaked%20electorates.pdf) · v1.0 · 2026-12-19 · [WRS-P010450-v1](https://worldresearchstate.com/research/papers/WRS-P010450/v/1/)
+
+- **The weighted zero-error capacity curve of the binary adder with complete feedback**  
+  [PDF](../papers/wrs-p010321/v1.0/The%20weighted%20zero-error%20capacity%20curve%20of%20the%20binary%20adder%20with%20complete%20feedback.pdf) · v1.0 · 2026-12-19 · [WRS-P010321-v1](https://worldresearchstate.com/research/papers/WRS-P010321/v/1/)
+
+- **Three closure questions for quasi-periodic McKean–Vlasov entrance laws**  
+  [PDF](../papers/wrs-p010443/v1.0/Three%20closure%20questions%20for%20quasi-periodic%20McKean%E2%80%93Vlasov%20entrance%20laws.pdf) · v1.0 · 2026-12-19 · [WRS-P010443-v1](https://worldresearchstate.com/research/papers/WRS-P010443/v/1/)
+
+- **Threshold approval for large committees, adaptive queries and symmetric norms**  
+  [PDF](../papers/wrs-p010430/v1.0/Threshold%20approval%20for%20large%20committees%2C%20adaptive%20queries%20and%20symmetric%20norms.pdf) · v1.0 · 2026-12-19 · [WRS-P010430-v1](https://worldresearchstate.com/research/papers/WRS-P010430/v/1/)
+
+- **Top-tier representation by solid coalition refinement**  
+  [PDF](../papers/wrs-p010454/v1.0/Top-tier%20representation%20by%20solid%20coalition%20refinement.pdf) · v1.0 · 2026-12-19 · [WRS-P010454-v1](https://worldresearchstate.com/research/papers/WRS-P010454/v/1/)
+
+- **Total variation cutoff for beta redistribution and the Kac walk**  
+  [PDF](../papers/wrs-p010298/v1.0/Total%20variation%20cutoff%20for%20beta%20redistribution%20and%20the%20Kac%20walk.pdf) · v1.0 · 2026-12-19 · [WRS-P010298-v1](https://worldresearchstate.com/research/papers/WRS-P010298/v/1/)
+
+- **Transient Wasserstein bounds for aggregation with nonuniform curvature**  
+  [PDF](../papers/wrs-p010527/v1.0/Transient%20Wasserstein%20bounds%20for%20aggregation%20with%20nonuniform%20curvature.pdf) · v1.0 · 2026-12-19 · [WRS-P010527-v1](https://worldresearchstate.com/research/papers/WRS-P010527/v/1/)
+
+- **Tree and face tests for nonnegative resistance curvature**  
+  [PDF](../papers/wrs-p010416/v1.0/Tree%20and%20face%20tests%20for%20nonnegative%20resistance%20curvature.pdf) · v1.0 · 2026-12-19 · [WRS-P010416-v1](https://worldresearchstate.com/research/papers/WRS-P010416/v/1/)
+
+- **Turn order and the loss of a color in the domatic number game**  
+  [PDF](../papers/wrs-p010314/v1.0/Turn%20order%20and%20the%20loss%20of%20a%20color%20in%20the%20domatic%20number%20game.pdf) · v1.0 · 2026-12-19 · [WRS-P010314-v1](https://worldresearchstate.com/research/papers/WRS-P010314/v/1/)
+
+- **Two consecutive retreats force the terminal triangle in directed chip firing**  
+  [PDF](../papers/wrs-p010303/v1.0/Two%20consecutive%20retreats%20force%20the%20terminal%20triangle%20in%20directed%20chip%20firing.pdf) · v1.0 · 2026-12-19 · [WRS-P010303-v1](https://worldresearchstate.com/research/papers/WRS-P010303/v/1/)
+
+- **Two measure derivatives suffice for sharp path entropy in mean-field diffusions**  
+  [PDF](../papers/wrs-p010331/v1.0/Two%20measure%20derivatives%20suffice%20for%20sharp%20path%20entropy%20in%20mean-field%20diffusions.pdf) · v1.0 · 2026-12-19 · [WRS-P010331-v1](https://worldresearchstate.com/research/papers/WRS-P010331/v/1/)
+
+- **Two obstructions to representing sequences by rational dynamics**  
+  [PDF](../papers/wrs-p010353/v1.0/Two%20obstructions%20to%20representing%20sequences%20by%20rational%20dynamics.pdf) · v1.0 · 2026-12-19 · [WRS-P010353-v1](https://worldresearchstate.com/research/papers/WRS-P010353/v/1/)
+
+- **Two tree laws and the concentration scale of voter discordance**  
+  [PDF](../papers/wrs-p010426/v1.0/Two%20tree%20laws%20and%20the%20concentration%20scale%20of%20voter%20discordance.pdf) · v1.0 · 2026-12-19 · [WRS-P010426-v1](https://worldresearchstate.com/research/papers/WRS-P010426/v/1/)
+
+- **Two uniform time estimates for Euler consensus-based optimization**  
+  [PDF](../papers/wrs-p010511/v1.0/Two%20uniform%20time%20estimates%20for%20Euler%20consensus-based%20optimization.pdf) · v1.0 · 2026-12-19 · [WRS-P010511-v1](https://worldresearchstate.com/research/papers/WRS-P010511/v/1/)
+
+- **Two-level homomorphism counts from signed induced-subgraph data**  
+  [PDF](../papers/wrs-p010489/v1.0/Two-level%20homomorphism%20counts%20from%20signed%20induced-subgraph%20data.pdf) · v1.0 · 2026-12-19 · [WRS-P010489-v1](https://worldresearchstate.com/research/papers/WRS-P010489/v/1/)
+
+- **Unbounded switch sizes in simple uniform hypergraphs**  
+  [PDF](../papers/wrs-p010366/v1.0/Unbounded%20switch%20sizes%20in%20simple%20uniform%20hypergraphs.pdf) · v1.0 · 2026-12-19 · [WRS-P010366-v1](https://worldresearchstate.com/research/papers/WRS-P010366/v/1/)
+
+- **Uniform kinetic consensus estimates with unbounded objectives**  
+  [PDF](../papers/wrs-p010387/v1.0/Uniform%20kinetic%20consensus%20estimates%20with%20unbounded%20objectives.pdf) · v1.0 · 2026-12-19 · [WRS-P010387-v1](https://worldresearchstate.com/research/papers/WRS-P010387/v/1/)
+
+- **Uniform propagation for three additive consensus schemes without empirical contraction**  
+  [PDF](../papers/wrs-p010382/v1.0/Uniform%20propagation%20for%20three%20additive%20consensus%20schemes%20without%20empirical%20contraction.pdf) · v1.0 · 2026-12-19 · [WRS-P010382-v1](https://worldresearchstate.com/research/papers/WRS-P010382/v/1/)
+
+- **Uniqueness of the all-ones invariant in SetNim**  
+  [PDF](../papers/wrs-p010505/v1.0/Uniqueness%20of%20the%20all-ones%20invariant%20in%20SetNim.pdf) · v1.0 · 2026-12-19 · [WRS-P010505-v1](https://worldresearchstate.com/research/papers/WRS-P010505/v/1/)
+
+- **Universality with and without noise for two-state neural interactions**  
+  [PDF](../papers/wrs-p010376/v1.0/Universality%20with%20and%20without%20noise%20for%20two-state%20neural%20interactions.pdf) · v1.0 · 2026-12-19 · [WRS-P010376-v1](https://worldresearchstate.com/research/papers/WRS-P010376/v/1/)
+
+- **Vertex counts in weighted graph and hypergraph growth histories**  
+  [PDF](../papers/wrs-p010432/v1.0/Vertex%20counts%20in%20weighted%20graph%20and%20hypergraph%20growth%20histories.pdf) · v1.0 · 2026-12-19 · [WRS-P010432-v1](https://worldresearchstate.com/research/papers/WRS-P010432/v/1/)
+
+- **Vertical toggles and diagonal periods in subtraction-transfer games**  
+  [PDF](../papers/wrs-p010365/v1.0/Vertical%20toggles%20and%20diagonal%20periods%20in%20subtraction-transfer%20games.pdf) · v1.0 · 2026-12-19 · [WRS-P010365-v1](https://worldresearchstate.com/research/papers/WRS-P010365/v/1/)
+
+- **Voter consensus constants for heterogeneous degrees and the Eulerian comparison**  
+  [PDF](../papers/wrs-p010383/v1.0/Voter%20consensus%20constants%20for%20heterogeneous%20degrees%20and%20the%20Eulerian%20comparison.pdf) · v1.0 · 2026-12-19 · [WRS-P010383-v1](https://worldresearchstate.com/research/papers/WRS-P010383/v/1/)
+
+- **Wandering and replica symmetry in the elastic polymer**  
+  [PDF](../papers/wrs-p010413/v1.0/Wandering%20and%20replica%20symmetry%20in%20the%20elastic%20polymer.pdf) · v1.0 · 2026-12-19 · [WRS-P010413-v1](https://worldresearchstate.com/research/papers/WRS-P010413/v/1/)
+
+- **Wasserstein barycenter stability under sectional and Ricci curvature bounds**  
+  [PDF](../papers/wrs-p010398/v1.0/Wasserstein%20barycenter%20stability%20under%20sectional%20and%20Ricci%20curvature%20bounds.pdf) · v1.0 · 2026-12-19 · [WRS-P010398-v1](https://worldresearchstate.com/research/papers/WRS-P010398/v/1/)
+
+- **Wasserstein contraction of every order from Gaussian quantiles**  
+  [PDF](../papers/wrs-p010301/v1.0/Wasserstein%20contraction%20of%20every%20order%20from%20Gaussian%20quantiles.pdf) · v1.0 · 2026-12-19 · [WRS-P010301-v1](https://worldresearchstate.com/research/papers/WRS-P010301/v/1/)
+
+- **Welfare gains and support constraints in school lotteries**  
+  [PDF](../papers/wrs-p010391/v1.0/Welfare%20gains%20and%20support%20constraints%20in%20school%20lotteries.pdf) · v1.0 · 2026-12-19 · [WRS-P010391-v1](https://worldresearchstate.com/research/papers/WRS-P010391/v/1/)
+
+- **What interchange labels reveal at a single vertex**  
+  [PDF](../papers/wrs-p010457/v1.0/What%20interchange%20labels%20reveal%20at%20a%20single%20vertex.pdf) · v1.0 · 2026-12-19 · [WRS-P010457-v1](https://worldresearchstate.com/research/papers/WRS-P010457/v/1/)
+
+- **When factor spectra determine the Helmholtzian spectrum of a graph product**  
+  [PDF](../papers/wrs-p010492/v1.0/When%20factor%20spectra%20determine%20the%20Helmholtzian%20spectrum%20of%20a%20graph%20product.pdf) · v1.0 · 2026-12-19 · [WRS-P010492-v1](https://worldresearchstate.com/research/papers/WRS-P010492/v/1/)
+
+- **When quenched chaos holds simultaneously across system sizes**  
+  [PDF](../papers/wrs-p010359/v1.0/When%20quenched%20chaos%20holds%20simultaneously%20across%20system%20sizes.pdf) · v1.0 · 2026-12-19 · [WRS-P010359-v1](https://worldresearchstate.com/research/papers/WRS-P010359/v/1/)
+
+- **Which interaction matrices preserve diffusion limits and fluctuations?**  
+  [PDF](../papers/wrs-p010305/v1.0/Which%20interaction%20matrices%20preserve%20diffusion%20limits%20and%20fluctuations-.pdf) · v1.0 · 2026-12-19 · [WRS-P010305-v1](https://worldresearchstate.com/research/papers/WRS-P010305/v/1/)
+
+- **Worst configurations and average constants for Euclidean ranking by insertion**  
+  [PDF](../papers/wrs-p010494/v1.0/Worst%20configurations%20and%20average%20constants%20for%20Euclidean%20ranking%20by%20insertion.pdf) · v1.0 · 2026-12-19 · [WRS-P010494-v1](https://worldresearchstate.com/research/papers/WRS-P010494/v/1/)
+
+- **Worst profiles and distortion for supporting-size schemes**  
+  [PDF](../papers/wrs-p010438/v1.0/Worst%20profiles%20and%20distortion%20for%20supporting-size%20schemes.pdf) · v1.0 · 2026-12-19 · [WRS-P010438-v1](https://worldresearchstate.com/research/papers/WRS-P010438/v/1/)
 
 - **∆and super ∆points on a radius**  
   [PDF](../papers/s6-r5-original-27541/v1.0/%E2%88%86and%20super%20%E2%88%86points%20on%20a%20radius.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24801828

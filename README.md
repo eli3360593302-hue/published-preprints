@@ -6,6 +6,8 @@
 
 Papers by Zixuan He. Use the file links here for access. Zenodo version DOIs identify the original records and may no longer resolve.
 
+[235 preprints first published on 19 December 2026](catalogue/2026-12-19-235.md)
+
 ## Nearly orthogonal states at first passage under identical homodyne current laws
 
 Zixuan He, University of Glasgow. First published on WRS Research on 19 December 2026. Version 1.0.

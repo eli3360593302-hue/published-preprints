@@ -1,4 +1,4 @@
-# Titles 1,001–1,100
+# Titles 1,014–1,114
 
 [Previous](titles-010.md) · [All titles](README.md) · [Next](titles-012.md)
 
@@ -265,6 +265,9 @@
 
 - **A six-vertex translation law and a bounded formula for degree-monotone path saturation**  
   [PDF](../papers/a0217-36879/v1.0/A%20six-vertex%20translation%20law%20and%20a%20bounded%20formula%20for%20degree-monotone%20path%20saturation.pdf) · v1.0 · 2026-12-18 · 10.5281/zenodo.25363223
+
+- **A sixth-order obstruction for the master gradient of a monotone game**  
+  [PDF](../papers/wrs-p010335/v1.0/A%20sixth-order%20obstruction%20for%20the%20master%20gradient%20of%20a%20monotone%20game.pdf) · v1.0 · 2026-12-19 · [WRS-P010335-v1](https://worldresearchstate.com/research/papers/WRS-P010335/v/1/)
 
 - **A size-preserving bijection for the two 1123-avoiding partition classes**  
   [PDF](../papers/s6-b2-rp-28151/v1.0/A%20size-preserving%20bijection%20for%20the%20two%201123-avoiding%20partition%20classes.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24807228

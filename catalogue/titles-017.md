@@ -1,4 +1,4 @@
-# Titles 1,601–1,700
+# Titles 1,621–1,721
 
 [Previous](titles-016.md) · [All titles](README.md) · [Next](titles-018.md)
 
@@ -46,6 +46,9 @@
 
 - **An anytime confidence sequence from the observed delay schedule**  
   [PDF](../papers/a0217-40924/v1.0/An%20anytime%20confidence%20sequence%20from%20the%20observed%20delay%20schedule.pdf) · v1.0 · 2026-12-18 · 10.5281/zenodo.25363173
+
+- **An arithmetic characterisation of arc-girth sequences**  
+  [PDF](../papers/wrs-p010470/v1.0/An%20arithmetic%20characterisation%20of%20arc-girth%20sequences.pdf) · v1.0 · 2026-12-19 · [WRS-P010470-v1](https://worldresearchstate.com/research/papers/WRS-P010470/v/1/)
 
 - **An arithmetic progression of binary partitions in a two-term nested recurrence**  
   [PDF](../papers/s6-i1230-28304/v1.0/An%20arithmetic%20progression%20of%20binary%20partitions%20in%20a%20two-term%20nested%20recurrence.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24800522

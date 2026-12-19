@@ -1,4 +1,4 @@
-# Titles 1,201–1,300
+# Titles 1,215–1,317
 
 [Previous](titles-012.md) · [All titles](README.md) · [Next](titles-014.md)
 
@@ -53,6 +53,9 @@
 - **A three-colour necklace requiring six cuts during once-per-bead exchanges**  
   [PDF](../papers/n1208-p3-necklace-once-flipped-cut-counterexample/v1.0/A%20three-colour%20necklace%20requiring%20six%20cuts%20during%20once-per-bead%20exchanges.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25030418
 
+- **A three-dimensional black noise from the critical stochastic heat flow**  
+  [PDF](../papers/wrs-p010317/v1.0/A%20three-dimensional%20black%20noise%20from%20the%20critical%20stochastic%20heat%20flow.pdf) · v1.0 · 2026-12-19 · [WRS-P010317-v1](https://worldresearchstate.com/research/papers/WRS-P010317/v/1/)
+
 - **A three-eigenvalue graph beyond both valency-class star-complement searches**  
   [PDF](../papers/n1207-s-32227-three-eigenvalue-star-complement/v1.0/A%20three-eigenvalue%20graph%20beyond%20both%20valency-class%20star-complement%20searches.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033189
 
@@ -80,6 +83,9 @@
 - **A three-state quantum reset clock violates the exponential uncertainty bound**  
   [PDF](../papers/n01-o-26807/v1.0/A%20three-state%20quantum%20reset%20clock%20violates%20the%20exponential%20uncertainty%20bound.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24699309
 
+- **A three-variable basis and the subvarieties of the height algebra**  
+  [PDF](../papers/wrs-p010431/v1.0/A%20three-variable%20basis%20and%20the%20subvarieties%20of%20the%20height%20algebra.pdf) · v1.0 · 2026-12-19 · [WRS-P010431-v1](https://worldresearchstate.com/research/papers/WRS-P010431/v/1/)
+
 - **A three-variable counterexample to Leake–Ryder Conjecture 3.5 on finite free convolution**  
   [PDF](../papers/a-three-variable-counterexample-to-leakeryder-conjecture-3-5-on-finite-free-convolutio-250ae6a3/v1.0/A%20three-variable%20counterexample%20to%20Leake%E2%80%93Ryder%20Conjecture%203.5%20on%20finite%20free%20convolution.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24859651
 
@@ -94,6 +100,9 @@
 
 - **A tighter certified interval for worst-case waiting at half load**  
   [PDF](../papers/n1212-half-load-queue-bracket/v1.0/A%20tighter%20certified%20interval%20for%20worst-case%20waiting%20at%20half%20load.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25116278
+
+- **A time tightness obstruction for critical lattice KPZ heights**  
+  [PDF](../papers/wrs-p010405/v1.0/A%20time%20tightness%20obstruction%20for%20critical%20lattice%20KPZ%20heights.pdf) · v1.0 · 2026-12-19 · [WRS-P010405-v1](https://worldresearchstate.com/research/papers/WRS-P010405/v/1/)
 
 - **A total-product minor for mixed rectangular coenergy**  
   [PDF](../papers/d15-g03-b-mixed-rectangle-coenergy-minor/v1.0/A%20total-product%20minor%20for%20mixed%20rectangular%20coenergy.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25210493

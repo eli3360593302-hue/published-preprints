@@ -1,4 +1,4 @@
-# Titles 701–800
+# Titles 711–812
 
 [Previous](titles-007.md) · [All titles](README.md) · [Next](titles-009.md)
 
@@ -268,6 +268,12 @@
 
 - **A polynomial state recurrence for distant increasing patterns**  
   [PDF](../papers/p01-distant-increasing-state-recurrence/v1.0/A%20polynomial%20state%20recurrence%20for%20distant%20increasing%20patterns.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25119455
+
+- **A polynomial test for the sabotage number of a unicyclic graph**  
+  [PDF](../papers/wrs-p010481/v1.0/A%20polynomial%20test%20for%20the%20sabotage%20number%20of%20a%20unicyclic%20graph.pdf) · v1.0 · 2026-12-19 · [WRS-P010481-v1](https://worldresearchstate.com/research/papers/WRS-P010481/v/1/)
+
+- **A polynomial threshold for majorisation of star forests**  
+  [PDF](../papers/wrs-p010482/v1.0/A%20polynomial%20threshold%20for%20majorisation%20of%20star%20forests.pdf) · v1.0 · 2026-12-19 · [WRS-P010482-v1](https://worldresearchstate.com/research/papers/WRS-P010482/v/1/)
 
 - **A polynomial triangle-factor algorithm under the exact Li–Zhang degree sequence**  
   [PDF](../papers/n1207-p-33299-constructive-triangle-factor/v1.0/A%20polynomial%20triangle-factor%20algorithm%20under%20the%20exact%20Li%E2%80%93Zhang%20degree%20sequence.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25068351
