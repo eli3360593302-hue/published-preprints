@@ -1,4 +1,4 @@
-# Titles 721–824
+# Titles 724–829
 
 [Previous](titles-007.md) · [All titles](README.md) · [Next](titles-009.md)
 
@@ -164,6 +164,9 @@
 - **A path-domino tiling model for rational q-FiboCatalan numbers**  
   [PDF](../papers/s6-r2-original-27553/v1.0/A%20path-domino%20tiling%20model%20for%20rational%20q-FiboCatalan%20numbers.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24807745
 
+- **A path-parameter enumeration of Cayley labellings for a restricted stack**  
+  [PDF](../papers/wrs-p010802/v1.0/A%20path-parameter%20enumeration%20of%20Cayley%20labellings%20for%20a%20restricted%20stack.pdf) · v1.0 · 2026-12-20 · [WRS-P010802-v1](https://worldresearchstate.com/research/papers/WRS-P010802/v/1/)
+
 - **A pathwise comparison of pooled service and least-caseload assignment**  
   [PDF](../papers/n1512-40394/v1.0/A%20pathwise%20comparison%20of%20pooled%20service%20and%20least-caseload%20assignment.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25254473
 
@@ -214,6 +217,9 @@
 
 - **A pivot-shift cancellation resolving signed inversion Class 141**  
   [PDF](../papers/c3-7496/v1.0/A%20pivot-shift%20cancellation%20resolving%20signed%20inversion%20Class%20141.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700469
+
+- **A planar counterexample to the improved small-ball to Fourier-decay implication**  
+  [PDF](../papers/wrs-p010789/v1.0/A%20planar%20counterexample%20to%20the%20improved%20small-ball%20to%20Fourier-decay%20implication.pdf) · v1.0 · 2026-12-20 · [WRS-P010789-v1](https://worldresearchstate.com/research/papers/WRS-P010789/v/1/)
 
 - **A planar Fano nerve and the obstruction to its exact convex code**  
   [PDF](../papers/a-planar-fano-nerve-and-the-obstruction-to-its-exact-convex-code-9b61e0d8/v1.0/A%20planar%20Fano%20nerve%20and%20the%20obstruction%20to%20its%20exact%20convex%20code.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24872085

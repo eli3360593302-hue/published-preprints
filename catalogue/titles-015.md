@@ -1,4 +1,4 @@
-# Titles 1,442–1,545
+# Titles 1,455–1,559
 
 [Previous](titles-014.md) · [All titles](README.md) · [Next](titles-016.md)
 
@@ -7,6 +7,9 @@
 
 - **Adding target mass can move an existing atom to a different branched Voronoi basin**  
   [PDF](../papers/s6-r2-original-23437/v1.0/Adding%20target%20mass%20can%20move%20an%20existing%20atom%20to%20a%20different%20branched%20Voronoi%20basin.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24796804
+
+- **Additional typical real ranks of ternary forms in selected degrees**  
+  [PDF](../papers/wrs-p010914/v1.0/Additional%20typical%20real%20ranks%20of%20ternary%20forms%20in%20selected%20degrees.pdf) · v1.0 · 2026-12-20 · [WRS-P010914-v1](https://worldresearchstate.com/research/papers/WRS-P010914/v/1/)
 
 - **Additive binomial identities and inversion for Gaussian rectangles**  
   [PDF](../papers/s6-i1230-rectangular-binomial-laws/v1.0/Additive%20binomial%20identities%20and%20inversion%20for%20Gaussian%20rectangles.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24804987

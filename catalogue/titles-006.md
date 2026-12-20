@@ -1,4 +1,4 @@
-# Titles 509–615
+# Titles 509–616
 
 [Previous](titles-005.md) · [All titles](README.md) · [Next](titles-007.md)
 
@@ -127,6 +127,9 @@
 
 - **A graph-preserving branch and sharp return probability in maximal-paid contact**  
   [PDF](../papers/p3-7583/v1.0/A%20graph-preserving%20branch%20and%20sharp%20return%20probability%20in%20maximal-paid%20contact.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701268
+
+- **A graphon orbit accumulating at both empty and complete graphs**  
+  [PDF](../papers/wrs-p010809/v1.0/A%20graphon%20orbit%20accumulating%20at%20both%20empty%20and%20complete%20graphs.pdf) · v1.0 · 2026-12-20 · [WRS-P010809-v1](https://worldresearchstate.com/research/papers/WRS-P010809/v/1/)
 
 - **A group-invariant quantum Latin square separating two Cayley graphs**  
   [PDF](../papers/n03-26778/v1.0/A%20group-invariant%20quantum%20Latin%20square%20separating%20two%20Cayley%20graphs.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24699576

@@ -1,4 +1,4 @@
-# Titles 1,546–1,647
+# Titles 1,560–1,663
 
 [Previous](titles-015.md) · [All titles](README.md) · [Next](titles-017.md)
 
@@ -43,6 +43,9 @@
 
 - **All thirteen end-count triples for invariant percolation on one cubic planar Cayley graph**  
   [PDF](../papers/n1212-cubic-cayley-percolation/v1.0/All%20thirteen%20end-count%20triples%20for%20invariant%20percolation%20on%20one%20cubic%20planar%20Cayley%20graph.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25121273
+
+- **All three inverse statistics coincide on every 1324-cluster**  
+  [PDF](../papers/wrs-p010825/v1.0/All%20three%20inverse%20statistics%20coincide%20on%20every%201324-cluster.pdf) · v1.0 · 2026-12-20 · [WRS-P010825-v1](https://worldresearchstate.com/research/papers/WRS-P010825/v/1/)
 
 - **All two-qubit Clifford-stabilizer rays**  
   [PDF](../papers/n1207e-p-33901/v1.0/All%20two-qubit%20Clifford-stabilizer%20rays.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25038216
@@ -250,6 +253,9 @@
 
 - **Ambient sum closure for quantum instruments**  
   [PDF](../papers/q2-0688/v1.0/Ambient%20sum%20closure%20for%20quantum%20instruments.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24666379
+
+- **Amplification of reversed averages under convex inclusion**  
+  [PDF](../papers/wrs-p010895/v1.0/Amplification%20of%20reversed%20averages%20under%20convex%20inclusion.pdf) · v1.0 · 2026-12-20 · [WRS-P010895-v1](https://worldresearchstate.com/research/papers/WRS-P010895/v/1/)
 
 - **Amplification resources for photon counting with thermal dark counts**  
   [PDF](../papers/n1212-thermal-counter-amplifiers/v1.0/Amplification%20resources%20for%20photon%20counting%20with%20thermal%20dark%20counts.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25117523

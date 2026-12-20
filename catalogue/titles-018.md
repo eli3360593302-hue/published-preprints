@@ -1,4 +1,4 @@
-# Titles 1,749–1,848
+# Titles 1,766–1,866
 
 [Previous](titles-017.md) · [All titles](README.md) · [Next](titles-019.md)
 
@@ -13,6 +13,9 @@
 
 - **An exact lower bound for the periodic 8×8 frustrated Heisenberg model**  
   [PDF](../papers/an-exact-lower-bound-for-the-periodic-88-frustrated-heisenberg-model-eaa7456b/v1.0/An%20exact%20lower%20bound%20for%20the%20periodic%208%C3%978%20frustrated%20Heisenberg%20model.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24872071
+
+- **An exact matching test for the almost-Lipschitz scale, with sharp Besov boundaries**  
+  [PDF](../papers/wrs-p010784/v1.0/An%20exact%20matching%20test%20for%20the%20almost-Lipschitz%20scale%2C%20with%20sharp%20Besov%20boundaries.pdf) · v1.0 · 2026-12-20 · [WRS-P010784-v1](https://worldresearchstate.com/research/papers/WRS-P010784/v/1/)
 
 - **An Exact Max Cut Encoding with Two Boxes in Three-Stage Static Robust Policy Evaluation**  
   [PDF](../papers/abc-p-21997/v1.0/An%20Exact%20Max%20Cut%20Encoding%20with%20Two%20Boxes%20in%20Three-Stage%20Static%20Robust%20Policy%20Evaluation.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24797541

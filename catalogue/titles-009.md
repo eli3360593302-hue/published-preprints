@@ -1,4 +1,4 @@
-# Titles 825–925
+# Titles 830–932
 
 [Previous](titles-008.md) · [All titles](README.md) · [Next](titles-010.md)
 
@@ -163,6 +163,12 @@
 
 - **A quantitative deterministic-game lift for every finite nonlocal behavior**  
   [PDF](../papers/o386-b03-deterministic-bell-games/v1.0/A%20quantitative%20deterministic-game%20lift%20for%20every%20finite%20nonlocal%20behavior.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25068284
+
+- **A quantitative limit for top-rank selection in Borghi's Boltzmann optimization model**  
+  [PDF](../papers/wrs-p010894/v1.0/A%20quantitative%20limit%20for%20top-rank%20selection%20in%20Borghi%27s%20Boltzmann%20optimization%20model.pdf) · v1.0 · 2026-12-20 · [WRS-P010894-v1](https://worldresearchstate.com/research/papers/WRS-P010894/v/1/)
+
+- **A quantitative lower bound for the prime-difference game**  
+  [PDF](../papers/wrs-p010848/v1.0/A%20quantitative%20lower%20bound%20for%20the%20prime-difference%20game.pdf) · v1.0 · 2026-12-20 · [WRS-P010848-v1](https://worldresearchstate.com/research/papers/WRS-P010848/v/1/)
 
 - **A quantitative recursive-tree limit for spherical nearest-neighbour attachment**  
   [PDF](../papers/d13-p04-r-38388/v1.0/A%20quantitative%20recursive-tree%20limit%20for%20spherical%20nearest-neighbour%20attachment.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25147982

@@ -1,4 +1,4 @@
-# Titles 1,130–1,232
+# Titles 1,141–1,245
 
 [Previous](titles-011.md) · [All titles](README.md) · [Next](titles-013.md)
 
@@ -13,6 +13,9 @@
 
 - **A smooth run-away diffeomorphism with returns at square times**  
   [PDF](../papers/s6-r5-original-2138/v1.0/A%20smooth%20run-away%20diffeomorphism%20with%20returns%20at%20square%20times.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24808692
+
+- **A smooth tandem test with unbounded third Stein derivatives**  
+  [PDF](../papers/wrs-p010768/v1.0/A%20smooth%20tandem%20test%20with%20unbounded%20third%20Stein%20derivatives.pdf) · v1.0 · 2026-12-20 · [WRS-P010768-v1](https://worldresearchstate.com/research/papers/WRS-P010768/v/1/)
 
 - **A smoothly embedded four-ball with open ball and boundary projections**  
   [PDF](../papers/n1208p1-c211-q34946-smooth-ball-open-projection/v1.0/A%20smoothly%20embedded%20four-ball%20with%20open%20ball%20and%20boundary%20projections.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25068364
@@ -109,6 +112,9 @@
 
 - **A stationary renewal counterexample to the Strong 2R conjecture for Hegselmann–Krause dynamics**  
   [PDF](../papers/a-stationary-renewal-counterexample-to-the-strong-2r-conjecture-for-hegselmannkrause-d-e8b82560/v1.0/A%20stationary%20renewal%20counterexample%20to%20the%20Strong%202R%20conjecture%20for%20Hegselmann%E2%80%93Krause%20dynamics.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24859770
+
+- **A Steinerberger boundary transition in split graphs with a planted exceptional vertex**  
+  [PDF](../papers/wrs-p010819/v1.0/A%20Steinerberger%20boundary%20transition%20in%20split%20graphs%20with%20a%20planted%20exceptional%20vertex.pdf) · v1.0 · 2026-12-20 · [WRS-P010819-v1](https://worldresearchstate.com/research/papers/WRS-P010819/v/1/)
 
 - **A stepped WZ proof of a harmonic half-prime congruence at base −2²⁰**  
   [PDF](../papers/s6-r4-original-27249/v1.0/A%20stepped%20WZ%20proof%20of%20a%20harmonic%20half-prime%20congruence%20at%20base%20%E2%88%922%C2%B2%E2%81%B0.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24800503

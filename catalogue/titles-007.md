@@ -1,4 +1,4 @@
-# Titles 616–720
+# Titles 617–723
 
 [Previous](titles-006.md) · [All titles](README.md) · [Next](titles-008.md)
 
@@ -143,6 +143,9 @@
 - **A maximal Clifford-hierarchy permutation group cannot coexist with a non-Clifford diagonal transversal**  
   [PDF](../papers/s6-r5-original-22886/v1.0/A%20maximal%20Clifford-hierarchy%20permutation%20group%20cannot%20coexist%20with%20a%20non-Clifford%20diagonal%20transversal.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24795925
 
+- **A maximally entangled basis that two collective copies cannot distinguish locally**  
+  [PDF](../papers/wrs-p010735/v1.0/A%20maximally%20entangled%20basis%20that%20two%20collective%20copies%20cannot%20distinguish%20locally.pdf) · v1.0 · 2026-12-20 · [WRS-P010735-v1](https://worldresearchstate.com/research/papers/WRS-P010735/v/1/) · [Supplement](../papers/wrs-p010735/v1.0/Supplement.zip)
+
 - **A maximum decomposition for restricted-growth words avoiding 213 and 312**  
   [PDF](../papers/n1208-p3-rgf-213-312-fibonacci-enumeration/v1.0/A%20maximum%20decomposition%20for%20restricted-growth%20words%20avoiding%20213%20and%20312.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25037265
 
@@ -163,6 +166,9 @@
 
 - **A memory margin for incremental passivity and a monotone-DC counterexample**  
   [PDF](../papers/n1205b1-fm-memristor-passivity/v1.0/A%20memory%20margin%20for%20incremental%20passivity%20and%20a%20monotone-DC%20counterexample.pdf) · v1.0 · 2026-12-09 · 10.5281/zenodo.25026416
+
+- **A mesh test for layered decreasing paths and the two incidence trees of a 132-avoider**  
+  [PDF](../papers/wrs-p010814/v1.0/A%20mesh%20test%20for%20layered%20decreasing%20paths%20and%20the%20two%20incidence%20trees%20of%20a%20132-avoider.pdf) · v1.0 · 2026-12-20 · [WRS-P010814-v1](https://worldresearchstate.com/research/papers/WRS-P010814/v/1/)
 
 - **A minimal counterexample for the position of the maximum in two-stack sorting**  
   [PDF](../papers/n1212-p02-37213-two-stack-max-position/v1.0/A%20minimal%20counterexample%20for%20the%20position%20of%20the%20maximum%20in%20two-stack%20sorting.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25120647

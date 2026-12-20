@@ -1,4 +1,4 @@
-# Titles 1,648–1,748
+# Titles 1,664–1,765
 
 [Previous](titles-016.md) · [All titles](README.md) · [Next](titles-018.md)
 
@@ -46,6 +46,9 @@
 
 - **An anytime confidence sequence from the observed delay schedule**  
   [PDF](../papers/a0217-40924/v1.0/An%20anytime%20confidence%20sequence%20from%20the%20observed%20delay%20schedule.pdf) · v1.0 · 2026-12-18 · 10.5281/zenodo.25363173
+
+- **An aperiodic infinite interaction graph cannot replace aperiodicity of reinforcement**  
+  [PDF](../papers/wrs-p010874/v1.0/An%20aperiodic%20infinite%20interaction%20graph%20cannot%20replace%20aperiodicity%20of%20reinforcement.pdf) · v1.0 · 2026-12-20 · [WRS-P010874-v1](https://worldresearchstate.com/research/papers/WRS-P010874/v/1/)
 
 - **An arithmetic characterisation of arc-girth sequences**  
   [PDF](../papers/wrs-p010470/v1.0/An%20arithmetic%20characterisation%20of%20arc-girth%20sequences.pdf) · v1.0 · 2026-12-19 · [WRS-P010470-v1](https://worldresearchstate.com/research/papers/WRS-P010470/v/1/)

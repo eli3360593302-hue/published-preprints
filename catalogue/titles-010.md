@@ -1,4 +1,4 @@
-# Titles 926–1,026
+# Titles 933–1,034
 
 [Previous](titles-009.md) · [All titles](README.md) · [Next](titles-011.md)
 
@@ -181,6 +181,9 @@
 
 - **A sharp asymptotic size bound for exact global uniform mixing**  
   [PDF](../papers/p3-9114/v1.0/A%20sharp%20asymptotic%20size%20bound%20for%20exact%20global%20uniform%20mixing.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701722
+
+- **A sharp avoidance law for the maximum local time of walks with drift**  
+  [PDF](../papers/wrs-p010793/v1.0/A%20sharp%20avoidance%20law%20for%20the%20maximum%20local%20time%20of%20walks%20with%20drift.pdf) · v1.0 · 2026-12-20 · [WRS-P010793-v1](https://worldresearchstate.com/research/papers/WRS-P010793/v/1/)
 
 - **A sharp bound for the sum of gcds of consecutive divisors**  
   [PDF](../papers/n1512-40689/v1.0/A%20sharp%20bound%20for%20the%20sum%20of%20gcds%20of%20consecutive%20divisors.pdf) · v1.0 · 2026-12-16 · 10.5281/zenodo.25259129

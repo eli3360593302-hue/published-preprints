@@ -1,4 +1,4 @@
-# Titles 1,027–1,129
+# Titles 1,035–1,140
 
 [Previous](titles-010.md) · [All titles](README.md) · [Next](titles-012.md)
 
@@ -92,6 +92,9 @@
 - **A shifted-tail criterion fails for minimal Cantorval generators**  
   [PDF](../papers/t3-6645/v1.0/A%20shifted-tail%20criterion%20fails%20for%20minimal%20Cantorval%20generators.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24702157
 
+- **A short congruence classification for both directions of the four-jump circulant**  
+  [PDF](../papers/wrs-p010873/v1.0/A%20short%20congruence%20classification%20for%20both%20directions%20of%20the%20four-jump%20circulant.pdf) · v1.0 · 2026-12-20 · [WRS-P010873-v1](https://worldresearchstate.com/research/papers/WRS-P010873/v/1/)
+
 - **A short-cycle criterion for bootstrap percolation with a triangle factor**  
   [PDF](../papers/n1208p2-b06-direct-triangle-bootstrap/v1.0/A%20short-cycle%20criterion%20for%20bootstrap%20percolation%20with%20a%20triangle%20factor.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25035227
 
@@ -118,6 +121,9 @@
 
 - **A signed nonlinear Landau inequality for variable magnetic fields**  
   [PDF](../papers/n1208-p3-variable-signed-nonlinear-landau-bound/v1.0/A%20signed%20nonlinear%20Landau%20inequality%20for%20variable%20magnetic%20fields.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25031883
+
+- **A signed obstruction classification for power domination of prisms**  
+  [PDF](../papers/wrs-p010822/v1.0/A%20signed%20obstruction%20classification%20for%20power%20domination%20of%20prisms.pdf) · v1.0 · 2026-12-20 · [WRS-P010822-v1](https://worldresearchstate.com/research/papers/WRS-P010822/v/1/)
 
 - **A signed ordinary-discriminant identity for two-seed polynomial Wronskians**  
   [PDF](../papers/o386-b03-wronskian-discriminants/v1.0/A%20signed%20ordinary-discriminant%20identity%20for%20two-seed%20polynomial%20Wronskians.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25068000
@@ -211,6 +217,9 @@
 
 - **A single sign change in the fractional-Poisson order derivative**  
   [PDF](../papers/s6-b2-rp-27713/v1.0/A%20single%20sign%20change%20in%20the%20fractional-Poisson%20order%20derivative.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24805495
+
+- **A single streaming pass for polyregular functions**  
+  [PDF](../papers/wrs-p010759/v1.0/A%20single%20streaming%20pass%20for%20polyregular%20functions.pdf) · v1.0 · 2026-12-20 · [WRS-P010759-v1](https://worldresearchstate.com/research/papers/WRS-P010759/v/1/)
 
 - **A single tridiagonal chain for first-order triaxial surface splitting**  
   [PDF](../papers/o386-b02-triaxial-splitting/v1.0/A%20single%20tridiagonal%20chain%20for%20first-order%20triaxial%20surface%20splitting.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25027386
