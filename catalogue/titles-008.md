@@ -1,4 +1,4 @@
-# Titles 718–820
+# Titles 721–824
 
 [Previous](titles-007.md) · [All titles](README.md) · [Next](titles-009.md)
 
@@ -133,6 +133,9 @@
 
 - **A paired-density proof of the Pareto Potts critical-point bound**  
   [PDF](../papers/p3-7943/v1.0/A%20paired-density%20proof%20of%20the%20Pareto%20Potts%20critical-point%20bound.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701325
+
+- **A pairwise priority certificate without future arrivals**  
+  [PDF](../papers/wrs-p010672/v1.0/A%20pairwise%20priority%20certificate%20without%20future%20arrivals.pdf) · v1.0 · 2026-12-20 · [WRS-P010672-v1](https://worldresearchstate.com/research/papers/WRS-P010672/v/1/)
 
 - **A palette-compatible path bijection for coloured plane trees**  
   [PDF](../papers/d13-p01-c-013/v1.0/A%20palette-compatible%20path%20bijection%20for%20coloured%20plane%20trees.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25145796

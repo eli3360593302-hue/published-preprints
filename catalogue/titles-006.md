@@ -1,4 +1,4 @@
-# Titles 508–613
+# Titles 509–615
 
 [Previous](titles-005.md) · [All titles](README.md) · [Next](titles-007.md)
 
@@ -262,6 +262,9 @@
 
 - **A length-five Toeplitz obstruction to factors of constant speedups**  
   [PDF](../papers/n01-m-03642/v1.0/A%20length-five%20Toeplitz%20obstruction%20to%20factors%20of%20constant%20speedups.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24699005
+
+- **A levelwise norm bound for Brownian signature projections**  
+  [PDF](../papers/wrs-p010677/v1.0/A%20levelwise%20norm%20bound%20for%20Brownian%20signature%20projections.pdf) · v1.0 · 2026-12-20 · [WRS-P010677-v1](https://worldresearchstate.com/research/papers/WRS-P010677/v/1/)
 
 - **A light-neighbor threshold of 17 for planar graphs of minimum degree at least three**  
   [PDF](../papers/a-light-neighbor-threshold-of-17-for-planar-graphs-of-minimum-degree-at-least-three-ca620bb0/v1.0/A%20light-neighbor%20threshold%20of%2017%20for%20planar%20graphs%20of%20minimum%20degree%20at%20least%20three.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24858776

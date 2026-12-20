@@ -1,4 +1,4 @@
-# Titles 1–104
+# Titles 1–105
 
 [All titles](README.md) · [Next](titles-002.md)
 
@@ -103,6 +103,9 @@
 
 - **A bounded analytic perturbation separates Witten and kinetic Fokker–Planck resolvent compactness**  
   [PDF](../papers/n1204b7-pf-analytic-kinetic-compactness-separation/v1.0/A%20bounded%20analytic%20perturbation%20separates%20Witten%20and%20kinetic%20Fokker%E2%80%93Planck%20resolvent%20compactness.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25032125
+
+- **A bounded base-stock gap for Pareto-type demand**  
+  [PDF](../papers/wrs-p010685/v1.0/A%20bounded%20base-stock%20gap%20for%20Pareto-type%20demand.pdf) · v1.0 · 2026-12-20 · [WRS-P010685-v1](https://worldresearchstate.com/research/papers/WRS-P010685/v/1/)
 
 - **A bounded dense simplex has quasi-relative interior but no face relative interior**  
   [PDF](../papers/s6-r2-original-21649/v1.0/A%20bounded%20dense%20simplex%20has%20quasi-relative%20interior%20but%20no%20face%20relative%20interior.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24800540

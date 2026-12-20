@@ -1,4 +1,4 @@
-# Titles 922–1,021
+# Titles 926–1,026
 
 [Previous](titles-009.md) · [All titles](README.md) · [Next](titles-011.md)
 
@@ -22,6 +22,9 @@
 
 - **A relative prefix criterion for J+zL and a counterexample with componentwise linear quotients**  
   [PDF](../papers/p05-mixed-degree-linear-quotients/v1.0/A%20relative%20prefix%20criterion%20for%20J%2BzL%20and%20a%20counterexample%20with%20componentwise%20linear%20quotients.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25127651
+
+- **A robust separable face of the convex fermionic Gaussian set**  
+  [PDF](../papers/wrs-p010654/v1.0/A%20robust%20separable%20face%20of%20the%20convex%20fermionic%20Gaussian%20set.pdf) · v1.0 · 2026-12-20 · [WRS-P010654-v1](https://worldresearchstate.com/research/papers/WRS-P010654/v/1/)
 
 - **A Rényi-negativity transition in local clock steady states**  
   [PDF](../papers/n01-o-26914/v1.0/A%20R%C3%A9nyi-negativity%20transition%20in%20local%20clock%20steady%20states.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24699366

@@ -1,4 +1,4 @@
-# Titles 1,022–1,122
+# Titles 1,027–1,129
 
 [Previous](titles-010.md) · [All titles](README.md) · [Next](titles-012.md)
 
@@ -61,6 +61,9 @@
 
 - **A sharp two-bond bound for acoustic fusion at every dimerization**  
   [PDF](../papers/n1207-q-33108-sharp-acoustic-optical-vertex/v1.0/A%20sharp%20two-bond%20bound%20for%20acoustic%20fusion%20at%20every%20dimerization.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25042574
+
+- **A sharp two-point bound for the polar budget frontier of every cograph**  
+  [PDF](../papers/wrs-p010724/v1.0/A%20sharp%20two-point%20bound%20for%20the%20polar%20budget%20frontier%20of%20every%20cograph.pdf) · v1.0 · 2026-12-20 · [WRS-P010724-v1](https://worldresearchstate.com/research/papers/WRS-P010724/v/1/)
 
 - **A sharp uniform quadratic Talenti deficit for planar Robin torsion**  
   [PDF](../papers/a3-8730/v1.0/A%20sharp%20uniform%20quadratic%20Talenti%20deficit%20for%20planar%20Robin%20torsion.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700313
@@ -166,6 +169,9 @@
 
 - **A simplicial cone with finite orbit generation and repeated irrational eigenvalues**  
   [PDF](../papers/s6-b2-rp-27682/v1.0/A%20simplicial%20cone%20with%20finite%20orbit%20generation%20and%20repeated%20irrational%20eigenvalues.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24804097
+
+- **A simplicial polytope with nonunimodal coherent path counts**  
+  [PDF](../papers/wrs-p010712/v1.0/A%20simplicial%20polytope%20with%20nonunimodal%20coherent%20path%20counts.pdf) · v1.0 · 2026-12-20 · [WRS-P010712-v1](https://worldresearchstate.com/research/papers/WRS-P010712/v/1/)
 
 - **A simultaneous integer transfer for distance signless spectra and coronals of threshold graphs**  
   [PDF](../papers/n1207-s-32493-threshold-integer-spectral-coronal-transfer/v1.0/A%20simultaneous%20integer%20transfer%20for%20distance%20signless%20spectra%20and%20coronals%20of%20threshold%20graphs.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25058949

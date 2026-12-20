@@ -1,4 +1,4 @@
-# Titles 614–717
+# Titles 616–720
 
 [Previous](titles-006.md) · [All titles](README.md) · [Next](titles-008.md)
 
@@ -73,6 +73,9 @@
 
 - **A logarithmic moduli model for the handlebody classifying space**  
   [PDF](../papers/d13-p05-r-38905-log-handlebody/v1.0/A%20logarithmic%20moduli%20model%20for%20the%20handlebody%20classifying%20space.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25142679
+
+- **A logarithmic rank profile for stretched-exponential branching walks with selection**  
+  [PDF](../papers/wrs-p010686/v1.0/A%20logarithmic%20rank%20profile%20for%20stretched-exponential%20branching%20walks%20with%20selection.pdf) · v1.0 · 2026-12-20 · [WRS-P010686-v1](https://worldresearchstate.com/research/papers/WRS-P010686/v/1/)
 
 - **A logarithmic singularity in pattern-avoiding rooted forests**  
   [PDF](../papers/s6-b2-forest-log-singularity/v1.0/A%20logarithmic%20singularity%20in%20pattern-avoiding%20rooted%20forests.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24767307

@@ -1,4 +1,4 @@
-# Titles 1,331–1,433
+# Titles 1,338–1,441
 
 [Previous](titles-013.md) · [All titles](README.md) · [Next](titles-015.md)
 
@@ -253,6 +253,9 @@
 
 - **Active Brownian motion with independent position and angle reset clocks**  
   [PDF](../papers/s6-r5-original-27388/v1.0/Active%20Brownian%20motion%20with%20independent%20position%20and%20angle%20reset%20clocks.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24795900
+
+- **Active cells and left-to-right minima of 132-sortable permutations**  
+  [PDF](../papers/wrs-p010710/v1.0/Active%20cells%20and%20left-to-right%20minima%20of%20132-sortable%20permutations.pdf) · v1.0 · 2026-12-20 · [WRS-P010710-v1](https://worldresearchstate.com/research/papers/WRS-P010710/v/1/)
 
 - **Active gaps and exact Fishburn refinements**  
   [PDF](../papers/c2-4111/v1.0/Active%20gaps%20and%20exact%20Fishburn%20refinements.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24665811
