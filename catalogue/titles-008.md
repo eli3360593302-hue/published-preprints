@@ -1,4 +1,4 @@
-# Titles 724–829
+# Titles 764–876
 
 [Previous](titles-007.md) · [All titles](README.md) · [Next](titles-009.md)
 
@@ -110,11 +110,17 @@
 - **A Normally Minimal Model for an Oblique Pure SU(3) Seiberg–Witten Slice**  
   [PDF](../papers/abc-p-21034/v1.0/A%20Normally%20Minimal%20Model%20for%20an%20Oblique%20Pure%20SU%283%29%20Seiberg%E2%80%93Witten%20Slice.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24793820
 
+- **A numerical semigroup for packing total colourings of cycles**  
+  [PDF](../papers/wrs-p010929/v1.0/A%20numerical%20semigroup%20for%20packing%20total%20colourings%20of%20cycles.pdf) · v1.0 · 2026-12-20 · [WRS-P010929-v1](https://worldresearchstate.com/research/papers/WRS-P010929/v/1/)
+
 - **A one-bit disclosure rule with discontinuous Maker–Breaker transitions**  
   [PDF](../papers/d15-g05-p-40153/v1.0/A%20one-bit%20disclosure%20rule%20with%20discontinuous%20Maker%E2%80%93Breaker%20transitions.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25215159
 
 - **A one-half leading coefficient for rectilinear ternary Hamming drawings**  
   [PDF](../papers/n1207-s-32013-rectilinear-half/v1.0/A%20one-half%20leading%20coefficient%20for%20rectilinear%20ternary%20Hamming%20drawings.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25029477
+
+- **A one-point Gram criterion for polynomial totality in Schwartz space**  
+  [PDF](../papers/wrs-p011016/v1.0/A%20one-point%20Gram%20criterion%20for%20polynomial%20totality%20in%20Schwartz%20space.pdf) · v1.0 · 2026-12-20 · [WRS-P011016-v1](https://worldresearchstate.com/research/papers/WRS-P011016/v/1/)
 
 - **A one-sided Ky Fan commutator bound near the square-zero matrix unit**  
   [PDF](../papers/a-one-sided-ky-fan-commutator-bound-near-the-square-zero-matrix-unit-56e15f49/v1.0/A%20one-sided%20Ky%20Fan%20commutator%20bound%20near%20the%20square-zero%20matrix%20unit.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24859659
@@ -236,6 +242,9 @@
 - **A pointwise plane tiling by pairwise noncongruent acute golden triangles**  
   [PDF](../papers/n1207-s-32074-proper-acute-golden-tiling/v1.0/A%20pointwise%20plane%20tiling%20by%20pairwise%20noncongruent%20acute%20golden%20triangles.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25058840
 
+- **A Poisson criterion for common edges of two uniform spanning trees**  
+  [PDF](../papers/wrs-p011148/v1.0/A%20Poisson%20criterion%20for%20common%20edges%20of%20two%20uniform%20spanning%20trees.pdf) · v1.0 · 2026-12-20 · [WRS-P011148-v1](https://worldresearchstate.com/research/papers/WRS-P011148/v/1/)
+
 - **A Poisson gap limit for inversions of uniform partition matrices**  
   [PDF](../papers/o386-b01-partition-inversions/v1.0/A%20Poisson%20gap%20limit%20for%20inversions%20of%20uniform%20partition%20matrices.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25034244
 
@@ -245,11 +254,17 @@
 - **A Poisson queue behind the Lambert-W constant of a triangular selection sequence**  
   [PDF](../papers/n1207-p-32130-triangular-lambert-w/v1.0/A%20Poisson%20queue%20behind%20the%20Lambert-W%20constant%20of%20a%20triangular%20selection%20sequence.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25038517
 
+- **A Poisson window for longest paths in random acyclic orientations of complete bipartite graphs**  
+  [PDF](../papers/wrs-p011147/v1.0/A%20Poisson%20window%20for%20longest%20paths%20in%20random%20acyclic%20orientations%20of%20complete%20bipartite%20graphs.pdf) · v1.0 · 2026-12-20 · [WRS-P011147-v1](https://worldresearchstate.com/research/papers/WRS-P011147/v/1/)
+
 - **A Poisson-envelope representation for continuously accumulating priorities**  
   [PDF](../papers/d15-n261214-g02-b40111/v1.0/A%20Poisson-envelope%20representation%20for%20continuously%20accumulating%20priorities.pdf) · [ZIP 1](../papers/d15-n261214-g02-b40111/v1.0/paired-busy-periods.zip) · v1.0 · 2026-12-15 · 10.5281/zenodo.25215471
 
 - **A polarised symbol test for linear operators preserving complex sectors**  
   [PDF](../papers/a-polarised-symbol-test-for-linear-operators-preserving-complex-sectors-d3a30e4e/v1.0/A%20polarised%20symbol%20test%20for%20linear%20operators%20preserving%20complex%20sectors.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24871373
+
+- **A polarized flag matroid invariant and bounds for interior face numbers**  
+  [PDF](../papers/wrs-p011508/v1.0/A%20polarized%20flag%20matroid%20invariant%20and%20bounds%20for%20interior%20face%20numbers.pdf) · v1.0 · 2026-12-20 · [WRS-P011508-v1](https://worldresearchstate.com/research/papers/WRS-P011508/v/1/)
 
 - **A polygon order polytope with a negative Ehrhart coefficient**  
   [PDF](../papers/c2-5385/v1.0/A%20polygon%20order%20polytope%20with%20a%20negative%20Ehrhart%20coefficient.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24665844
@@ -265,6 +280,9 @@
 
 - **A polynomial gain from feedback in a finite award menu**  
   [PDF](../papers/n1212-award-feedback-prefactor/v1.0/A%20polynomial%20gain%20from%20feedback%20in%20a%20finite%20award%20menu.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25119159
+
+- **A polynomial improvement over inverse time for the heaviest particle in branching Brownian motion with mass decay**  
+  [PDF](../papers/wrs-p011636/v1.0/A%20polynomial%20improvement%20over%20inverse%20time%20for%20the%20heaviest%20particle%20in%20branching%20Brownian%20motion%20with%20mass%20decay.pdf) · v1.0 · 2026-12-20 · [WRS-P011636-v1](https://worldresearchstate.com/research/papers/WRS-P011636/v/1/)
 
 - **A polynomial interval algorithm for synchronous last coverage**  
   [PDF](../papers/n1207-p-32482-cycle-last-coverage/v1.0/A%20polynomial%20interval%20algorithm%20for%20synchronous%20last%20coverage.pdf) · v1.0 · 2026-12-09 · 10.5281/zenodo.25025471
@@ -292,6 +310,9 @@
 
 - **A polynomial-size exact transition record for finite-chain triangular norms**  
   [PDF](../papers/abc-p-29773/v1.0/A%20polynomial-size%20exact%20transition%20record%20for%20finite-chain%20triangular%20norms.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24767611
+
+- **A polynomial-space weight enumerator for Roman domination by cluster deletion**  
+  [PDF](../papers/wrs-p011018/v1.0/A%20polynomial-space%20weight%20enumerator%20for%20Roman%20domination%20by%20cluster%20deletion.pdf) · v1.0 · 2026-12-20 · [WRS-P011018-v1](https://worldresearchstate.com/research/papers/WRS-P011018/v/1/)
 
 - **A positive bath number-difference detector for a spin–boson model with memory**  
   [PDF](../papers/n1212-p03-memory-bath-number-detector/v1.0/A%20positive%20bath%20number-difference%20detector%20for%20a%20spin%E2%80%93boson%20model%20with%20memory.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25123745

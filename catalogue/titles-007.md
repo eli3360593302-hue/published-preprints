@@ -1,4 +1,4 @@
-# Titles 617–723
+# Titles 650–763
 
 [Previous](titles-006.md) · [All titles](README.md) · [Next](titles-008.md)
 
@@ -31,6 +31,9 @@
 
 - **A local set-partition characterization of the Wiener process**  
   [PDF](../papers/d15-d14-094357-g01-b02-19/v1.0/A%20local%20set-partition%20characterization%20of%20the%20Wiener%20process.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25211005
+
+- **A local test for general position beyond the clique number in strongly regular graphs**  
+  [PDF](../papers/wrs-p011370/v1.0/A%20local%20test%20for%20general%20position%20beyond%20the%20clique%20number%20in%20strongly%20regular%20graphs.pdf) · v1.0 · 2026-12-20 · [WRS-P011370-v1](https://worldresearchstate.com/research/papers/WRS-P011370/v/1/)
 
 - **A locally finitely presentable category with FP ACC and without global ACC**  
   [PDF](../papers/s6-r5-original-27028/v1.0/A%20locally%20finitely%20presentable%20category%20with%20FP%20ACC%20and%20without%20global%20ACC.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24766044
@@ -98,6 +101,9 @@
 - **A map of distinguished triangles with unequal vertical cone objects**  
   [PDF](../papers/s6-r2-original-23749/v1.0/A%20map%20of%20distinguished%20triangles%20with%20unequal%20vertical%20cone%20objects.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24796810
 
+- **A marginal insertion bound for relevant work in multiserver queues**  
+  [PDF](../papers/wrs-p011632/v1.0/A%20marginal%20insertion%20bound%20for%20relevant%20work%20in%20multiserver%20queues.pdf) · v1.0 · 2026-12-20 · [WRS-P011632-v1](https://worldresearchstate.com/research/papers/WRS-P011632/v/1/)
+
 - **A marginal-law criterion for the critical Bresar companion product**  
   [PDF](../papers/s6-i1230-original-28266/v1.0/A%20marginal-law%20criterion%20for%20the%20critical%20Bresar%20companion%20product.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24796002
 
@@ -142,6 +148,9 @@
 
 - **A maximal Clifford-hierarchy permutation group cannot coexist with a non-Clifford diagonal transversal**  
   [PDF](../papers/s6-r5-original-22886/v1.0/A%20maximal%20Clifford-hierarchy%20permutation%20group%20cannot%20coexist%20with%20a%20non-Clifford%20diagonal%20transversal.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24795925
+
+- **A maximal inequality for nested residuals and nearly linear Chebyshev step counts**  
+  [PDF](../papers/wrs-p011574/v1.0/A%20maximal%20inequality%20for%20nested%20residuals%20and%20nearly%20linear%20Chebyshev%20step%20counts.pdf) · v1.0 · 2026-12-20 · [WRS-P011574-v1](https://worldresearchstate.com/research/papers/WRS-P011574/v/1/)
 
 - **A maximally entangled basis that two collective copies cannot distinguish locally**  
   [PDF](../papers/wrs-p010735/v1.0/A%20maximally%20entangled%20basis%20that%20two%20collective%20copies%20cannot%20distinguish%20locally.pdf) · v1.0 · 2026-12-20 · [WRS-P010735-v1](https://worldresearchstate.com/research/papers/WRS-P010735/v/1/) · [Supplement](../papers/wrs-p010735/v1.0/Supplement.zip)
@@ -242,11 +251,20 @@
 - **A movable ascent mark for the colored q-Stirling transform**  
   [PDF](../papers/d13-p03-m-38976/v1.0/A%20movable%20ascent%20mark%20for%20the%20colored%20q-Stirling%20transform.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25144536
 
+- **A moving contact process with zero directional exponent and local extinction**  
+  [PDF](../papers/wrs-p011434/v1.0/A%20moving%20contact%20process%20with%20zero%20directional%20exponent%20and%20local%20extinction.pdf) · v1.0 · 2026-12-20 · [WRS-P011434-v1](https://worldresearchstate.com/research/papers/WRS-P011434/v/1/)
+
+- **A moving entangled pair front violates inverse-square Markov scaling**  
+  [PDF](../papers/wrs-p011030/v1.0/A%20moving%20entangled%20pair%20front%20violates%20inverse-square%20Markov%20scaling.pdf) · v1.0 · 2026-12-20 · [WRS-P011030-v1](https://worldresearchstate.com/research/papers/WRS-P011030/v/1/)
+
 - **A moving Gaussian saddle for a double-factorial transform of Simsun descents**  
   [PDF](../papers/d13-p01-c-027/v1.0/A%20moving%20Gaussian%20saddle%20for%20a%20double-factorial%20transform%20of%20Simsun%20descents.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25145810
 
 - **A moving-cut entropy obstruction in the critically decaying XY chain**  
   [PDF](../papers/n1208-p3-decaying-xy-moving-cut-entropy/v1.0/A%20moving-cut%20entropy%20obstruction%20in%20the%20critically%20decaying%20XY%20chain.pdf) · v1.0 · 2026-12-09 · 10.5281/zenodo.25025968
+
+- **A moving-plane test for convergence with free relaxation**  
+  [PDF](../papers/wrs-p011637/v1.0/A%20moving-plane%20test%20for%20convergence%20with%20free%20relaxation.pdf) · v1.0 · 2026-12-20 · [WRS-P011637-v1](https://worldresearchstate.com/research/papers/WRS-P011637/v/1/)
 
 - **A multiplication-table construction of Stanley’s commutator module**  
   [PDF](../papers/s6-b2-rp-2595/v1.0/A%20multiplication-table%20construction%20of%20Stanley%E2%80%99s%20commutator%20module.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24806736
@@ -256,6 +274,9 @@
 
 - **A multiplicative asymptotic for graphical partitions of fixed size**  
   [PDF](../papers/d14-g1-a01-38/v1.0/A%20multiplicative%20asymptotic%20for%20graphical%20partitions%20of%20fixed%20size.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25180681
+
+- **A multiplicative asymptotic for powered Catalan numbers**  
+  [PDF](../papers/wrs-p011056/v1.0/A%20multiplicative%20asymptotic%20for%20powered%20Catalan%20numbers.pdf) · v1.0 · 2026-12-20 · [WRS-P011056-v1](https://worldresearchstate.com/research/papers/WRS-P011056/v/1/)
 
 - **A Narayana factorisation for two squared sides of a random disk triangle**  
   [PDF](../papers/d13-p04-g-38315/v1.0/A%20Narayana%20factorisation%20for%20two%20squared%20sides%20of%20a%20random%20disk%20triangle.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25145472

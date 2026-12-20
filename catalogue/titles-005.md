@@ -1,4 +1,4 @@
-# Titles 409–508
+# Titles 430–533
 
 [Previous](titles-004.md) · [All titles](README.md) · [Next](titles-006.md)
 
@@ -245,6 +245,9 @@
 - **A folded-normal obstruction to the random-signing nodal-surplus CLT**  
   [PDF](../papers/p3-8502/v1.0/A%20folded-normal%20obstruction%20to%20the%20random-signing%20nodal-surplus%20CLT.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701489
 
+- **A forest matching test for minimal kernel zero sets of hypertrees**  
+  [PDF](../papers/wrs-p011502/v1.0/A%20forest%20matching%20test%20for%20minimal%20kernel%20zero%20sets%20of%20hypertrees.pdf) · v1.0 · 2026-12-20 · [WRS-P011502-v1](https://worldresearchstate.com/research/papers/WRS-P011502/v/1/)
+
 - **A formal-residue proof of Amdeberhan’s even-index binomial identity**  
   [PDF](../papers/abc-p-28998/v1.0/A%20formal-residue%20proof%20of%20Amdeberhan%E2%80%99s%20even-index%20binomial%20identity.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24776832
 
@@ -256,6 +259,9 @@
 
 - **A four-basis positive witness for every odd path graph state**  
   [PDF](../papers/n1207e-p-33569/v1.0/A%20four-basis%20positive%20witness%20for%20every%20odd%20path%20graph%20state.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25040252
+
+- **A four-block proof of odd-position descent avoidance in two-row tableaux**  
+  [PDF](../papers/wrs-p011344/v1.0/A%20four-block%20proof%20of%20odd-position%20descent%20avoidance%20in%20two-row%20tableaux.pdf) · v1.0 · 2026-12-20 · [WRS-P011344-v1](https://worldresearchstate.com/research/papers/WRS-P011344/v/1/)
 
 - **A four-count transfer for the ambient Aztec-diamond q-rook polynomial**  
   [PDF](../papers/n1207-p-32743-aztec-qrook-transfer/v1.0/A%20four-count%20transfer%20for%20the%20ambient%20Aztec-diamond%20q-rook%20polynomial.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25067281
@@ -272,6 +278,9 @@
 - **A four-dimensional real symmetric counterexample to Bourin’s Conjecture A**  
   [PDF](../papers/abc-p-29280/v1.0/A%20four-dimensional%20real%20symmetric%20counterexample%20to%20Bourin%E2%80%99s%20Conjecture%20A.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24776509
 
+- **A four-state nearest-neighbour system with a periodic law on an amenable Cayley graph**  
+  [PDF](../papers/wrs-p011504/v1.0/A%20four-state%20nearest-neighbour%20system%20with%20a%20periodic%20law%20on%20an%20amenable%20Cayley%20graph.pdf) · v1.0 · 2026-12-20 · [WRS-P011504-v1](https://worldresearchstate.com/research/papers/WRS-P011504/v/1/)
+
 - **A fourfold whose codimension-two Chow order exceeds its ray index**  
   [PDF](../papers/o386-b02-toric-chow-divisibility/v1.0/A%20fourfold%20whose%20codimension-two%20Chow%20order%20exceeds%20its%20ray%20index.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25027380
 
@@ -286,6 +295,9 @@
 
 - **A four-state error floor for stationary event probabilities with all subset-lumping cuts**  
   [PDF](../papers/n1212-subset-lumping-gap/v1.0/A%20four-state%20error%20floor%20for%20stationary%20event%20probabilities%20with%20all%20subset-lumping%20cuts.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25126207
+
+- **A Fourier proof of the discrete cube centroid formula near one quarter**  
+  [PDF](../papers/wrs-p011059/v1.0/A%20Fourier%20proof%20of%20the%20discrete%20cube%20centroid%20formula%20near%20one%20quarter.pdf) · v1.0 · 2026-12-20 · [WRS-P011059-v1](https://worldresearchstate.com/research/papers/WRS-P011059/v/1/)
 
 - **A fourteen-atom certificate attaining maximal cancellation width**  
   [PDF](../papers/d13-p05-a02-38907/v1.0/A%20fourteen-atom%20certificate%20attaining%20maximal%20cancellation%20width.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25143096

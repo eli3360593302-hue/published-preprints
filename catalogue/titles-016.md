@@ -1,4 +1,4 @@
-# Titles 1,560–1,663
+# Titles 1,649–1,756
 
 [Previous](titles-015.md) · [All titles](README.md) · [Next](titles-017.md)
 
@@ -95,6 +95,9 @@
 - **All-momentum limits of the blocked Hokkyo test for Fredkin term deletions**  
   [PDF](../papers/d13-p03-r-37823/v1.0/All-momentum%20limits%20of%20the%20blocked%20Hokkyo%20test%20for%20Fredkin%20term%20deletions.pdf) · [PY 1](../papers/d13-p03-r-37823/v1.0/fredkin_exact_replay.py) · [JSON 2](../papers/d13-p03-r-37823/v1.0/fredkin_witnesses.json) · v1.0 · 2026-12-13 · 10.5281/zenodo.25144542
 
+- **All-paths temporality without large permutation kernels**  
+  [PDF](../papers/wrs-p011170/v1.0/All-paths%20temporality%20without%20large%20permutation%20kernels.pdf) · v1.0 · 2026-12-20 · [WRS-P011170-v1](https://worldresearchstate.com/research/papers/WRS-P011170/v/1/)
+
 - **Allocation-cost criteria for area and cone-volume data on convex cones**  
   [PDF](../papers/d14-g02-g10/v1.0/Allocation-cost%20criteria%20for%20area%20and%20cone-volume%20data%20on%20convex%20cones.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25193424
 
@@ -179,8 +182,14 @@
 - **Almost every binary degree slide is graphical**  
   [PDF](../papers/n1207e-p-33686/v1.0/Almost%20every%20binary%20degree%20slide%20is%20graphical.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25032978
 
+- **Almost greedy bases at the endpoints of mixed sequence spaces**  
+  [PDF](../papers/wrs-p011340/v1.0/Almost%20greedy%20bases%20at%20the%20endpoints%20of%20mixed%20sequence%20spaces.pdf) · v1.0 · 2026-12-20 · [WRS-P011340-v1](https://worldresearchstate.com/research/papers/WRS-P011340/v/1/)
+
 - **Almost sure consensus for bounded stationary ergodic lattice opinions**  
   [PDF](../papers/s6-i1230-1824/v1.0/Almost%20sure%20consensus%20for%20bounded%20stationary%20ergodic%20lattice%20opinions.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24804961
+
+- **Almost sure convergence of noisy min–max tree games with uniform or centered Gaussian increments**  
+  [PDF](../papers/wrs-p010964/v1.0/Almost%20sure%20convergence%20of%20noisy%20min%E2%80%93max%20tree%20games%20with%20uniform%20or%20centered%20Gaussian%20increments.pdf) · v1.0 · 2026-12-20 · [WRS-P010964-v1](https://worldresearchstate.com/research/papers/WRS-P010964/v/1/)
 
 - **Almost sure limits of posterior quantile errors at low noise**  
   [PDF](../papers/wrs-p010555/v1.0/Almost%20sure%20limits%20of%20posterior%20quantile%20errors%20at%20low%20noise.pdf) · v1.0 · 2026-12-20 · [WRS-P010555-v1](https://worldresearchstate.com/research/papers/WRS-P010555/v/1/)
@@ -274,6 +283,9 @@
 
 - **An additional minimal forbidden factor of binary palindromic-length profiles**  
   [PDF](../papers/n1208p1-b02-q34198-palindromic-profiles/v1.0/An%20additional%20minimal%20forbidden%20factor%20of%20binary%20palindromic-length%20profiles.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25031899
+
+- **An affine double-cover criterion for the absence of stubborn quadrics**  
+  [PDF](../papers/wrs-p011566/v1.0/An%20affine%20double-cover%20criterion%20for%20the%20absence%20of%20stubborn%20quadrics.pdf) · v1.0 · 2026-12-20 · [WRS-P011566-v1](https://worldresearchstate.com/research/papers/WRS-P011566/v/1/)
 
 - **An affine section beats every central section of a symmetric polytope**  
   [PDF](../papers/p3-8000/v1.0/An%20affine%20section%20beats%20every%20central%20section%20of%20a%20symmetric%20polytope.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701344

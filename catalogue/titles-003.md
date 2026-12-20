@@ -1,4 +1,4 @@
-# Titles 208–308
+# Titles 218–323
 
 [Previous](titles-002.md) · [All titles](README.md) · [Next](titles-004.md)
 
@@ -49,6 +49,9 @@
 
 - **A critical continuum polymer from a deterministic point**  
   [PDF](../papers/wrs-p010381/v1.0/A%20critical%20continuum%20polymer%20from%20a%20deterministic%20point.pdf) · v1.0 · 2026-12-19 · [WRS-P010381-v1](https://worldresearchstate.com/research/papers/WRS-P010381/v/1/)
+
+- **A critical Maker–Breaker domination game with no critical first-move residual**  
+  [PDF](../papers/wrs-p011057/v1.0/A%20critical%20Maker%E2%80%93Breaker%20domination%20game%20with%20no%20critical%20first-move%20residual.pdf) · v1.0 · 2026-12-20 · [WRS-P011057-v1](https://worldresearchstate.com/research/papers/WRS-P011057/v/1/)
 
 - **A critical periodic orbit with strictly decreasing middle-zone time in a three-zone equation**  
   [PDF](../papers/n1212-p05-critical-three-zone-strict-negative-witness/v1.0/A%20critical%20periodic%20orbit%20with%20strictly%20decreasing%20middle-zone%20time%20in%20a%20three-zone%20equation.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25120237
@@ -116,6 +119,9 @@
 - **A decomposition criterion and universal orders for binary tripotents and square-zero matrices**  
   [PDF](../papers/a-decomposition-criterion-and-universal-orders-for-binary-tripotents-and-square-zero-m-39154103/v1.0/A%20decomposition%20criterion%20and%20universal%20orders%20for%20binary%20tripotents%20and%20square-zero%20matrices.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24872578
 
+- **A decrease in the probability of a lonely lattice walker**  
+  [PDF](../papers/wrs-p011192/v1.0/A%20decrease%20in%20the%20probability%20of%20a%20lonely%20lattice%20walker.pdf) · v1.0 · 2026-12-20 · [WRS-P011192-v1](https://worldresearchstate.com/research/papers/WRS-P011192/v/1/)
+
 - **A decreasing Latin-tableau count under non-bottom row growth**  
   [PDF](../papers/c3-9056/v1.0/A%20decreasing%20Latin-tableau%20count%20under%20non-bottom%20row%20growth.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700753
 
@@ -145,6 +151,12 @@
 
 - **A degree-free cubic bound for adjacency asymmetry at large odd girth**  
   [PDF](../papers/n1207-s-32129-degree-free-cubic-odd-girth/v1.0/A%20degree-free%20cubic%20bound%20for%20adjacency%20asymmetry%20at%20large%20odd%20girth.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25067735
+
+- **A degree-seven obstruction to quartic generation for squared Grassmannians**  
+  [PDF](../papers/wrs-p011379/v1.0/A%20degree-seven%20obstruction%20to%20quartic%20generation%20for%20squared%20Grassmannians.pdf) · v1.0 · 2026-12-20 · [WRS-P011379-v1](https://worldresearchstate.com/research/papers/WRS-P011379/v/1/)
+
+- **A degree-six criterion for Schur P-positivity of four-letter avoidance classes**  
+  [PDF](../papers/wrs-p011208/v1.0/A%20degree-six%20criterion%20for%20Schur%20P-positivity%20of%20four-letter%20avoidance%20classes.pdf) · v1.0 · 2026-12-20 · [WRS-P011208-v1](https://worldresearchstate.com/research/papers/WRS-P011208/v/1/)
 
 - **A degree-symmetry obstruction in ordinary m-Tamari intervals**  
   [PDF](../papers/c2-7160/v1.0/A%20degree-symmetry%20obstruction%20in%20ordinary%20m-Tamari%20intervals.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24668658
@@ -178,6 +190,9 @@
 
 - **A derived Boij–Söderberg pairing over a discrete valuation ring**  
   [PDF](../papers/d13-p05-an-39133/v1.0/A%20derived%20Boij%E2%80%93S%C3%B6derberg%20pairing%20over%20a%20discrete%20valuation%20ring.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25146196
+
+- **A derived pushforward for differences of matroid base polytopes**  
+  [PDF](../papers/wrs-p011454/v1.0/A%20derived%20pushforward%20for%20differences%20of%20matroid%20base%20polytopes.pdf) · v1.0 · 2026-12-20 · [WRS-P011454-v1](https://worldresearchstate.com/research/papers/WRS-P011454/v/1/)
 
 - **A descent-to-peak bijection for barred 321-avoiding permutations**  
   [PDF](../papers/n1208p1-b04-q35253-barred-321-bijection/v1.0/A%20descent-to-peak%20bijection%20for%20barred%20321-avoiding%20permutations.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25067451

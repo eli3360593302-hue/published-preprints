@@ -1,4 +1,4 @@
-# Titles 1,351–1,454
+# Titles 1,429–1,538
 
 [Previous](titles-013.md) · [All titles](README.md) · [Next](titles-015.md)
 
@@ -65,6 +65,9 @@
 - **A unique one-dimensional Gromov–Wasserstein optimizer that splits almost every source point**  
   [PDF](../papers/s6-r2-original-21986/v1.0/A%20unique%20one-dimensional%20Gromov%E2%80%93Wasserstein%20optimizer%20that%20splits%20almost%20every%20source%20point.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24767810
 
+- **A unique optimal depth bisection with unequal depths**  
+  [PDF](../papers/wrs-p011153/v1.0/A%20unique%20optimal%20depth%20bisection%20with%20unequal%20depths.pdf) · v1.0 · 2026-12-20 · [WRS-P011153-v1](https://worldresearchstate.com/research/papers/WRS-P011153/v/1/)
+
 - **A unique optimal resetting rate for a volumetric absorbing interval**  
   [PDF](../papers/n1206n2-p-volumetric-interval-optimum/v1.0/A%20unique%20optimal%20resetting%20rate%20for%20a%20volumetric%20absorbing%20interval.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24914387
 
@@ -128,8 +131,14 @@
 - **A variation-bounded Nullstellensatz for complex path signatures**  
   [PDF](../papers/wrs-p010590/v1.0/A%20variation-bounded%20Nullstellensatz%20for%20complex%20path%20signatures.pdf) · v1.0 · 2026-12-20 · [WRS-P010590-v1](https://worldresearchstate.com/research/papers/WRS-P010590/v/1/)
 
+- **A variational large-deviation principle for the speed of the Tree Builder Random Walk**  
+  [PDF](../papers/wrs-p010984/v1.0/A%20variational%20large-deviation%20principle%20for%20the%20speed%20of%20the%20Tree%20Builder%20Random%20Walk.pdf) · v1.0 · 2026-12-20 · [WRS-P010984-v1](https://worldresearchstate.com/research/papers/WRS-P010984/v/1/)
+
 - **A vertex charge obstruction to first inflation of the modified Mosseri–Sadoc tiles**  
   [PDF](../papers/a-vertex-charge-obstruction-to-first-inflation-of-the-modified-mosserisadoc-tiles-09dce04b/v1.0/A%20vertex%20charge%20obstruction%20to%20first%20inflation%20of%20the%20modified%20Mosseri%E2%80%93Sadoc%20tiles.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24859674
+
+- **A vertex deletion proof of the partial permutohedron recurrence**  
+  [PDF](../papers/wrs-p011613/v1.0/A%20vertex%20deletion%20proof%20of%20the%20partial%20permutohedron%20recurrence.pdf) · v1.0 · 2026-12-20 · [WRS-P011613-v1](https://worldresearchstate.com/research/papers/WRS-P011613/v/1/)
 
 - **A vertex-and-edge label model for the all-one Thron fraction**  
   [PDF](../papers/c3-7670/v1.0/A%20vertex-and-edge%20label%20model%20for%20the%20all-one%20Thron%20fraction.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700531
@@ -143,11 +152,17 @@
 - **A weakly mixing, nonmixing shift on a continuum with uncountably many cut points**  
   [PDF](../papers/abc-p-19824/v1.0/A%20weakly%20mixing%2C%20nonmixing%20shift%20on%20a%20continuum%20with%20uncountably%20many%20cut%20points.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24793718
 
+- **A weighted core test for constant general position under restricted orientations**  
+  [PDF](../papers/wrs-p011258/v1.0/A%20weighted%20core%20test%20for%20constant%20general%20position%20under%20restricted%20orientations.pdf) · v1.0 · 2026-12-20 · [WRS-P011258-v1](https://worldresearchstate.com/research/papers/WRS-P011258/v/1/)
+
 - **A weighted harmonic valuation beyond the proposed bound**  
   [PDF](../papers/g2-6867/v1.0/A%20weighted%20harmonic%20valuation%20beyond%20the%20proposed%20bound.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24670151
 
 - **A weighted Jacobi fluctuation theorem for fermionic entanglement entropy**  
   [PDF](../papers/q3-9140/v1.0/A%20weighted%20Jacobi%20fluctuation%20theorem%20for%20fermionic%20entanglement%20entropy.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24702112
+
+- **A weighted Majorana expansion for operator entanglement and circuit simulation**  
+  [PDF](../papers/wrs-p011624/v1.0/A%20weighted%20Majorana%20expansion%20for%20operator%20entanglement%20and%20circuit%20simulation.pdf) · v1.0 · 2026-12-20 · [WRS-P011624-v1](https://worldresearchstate.com/research/papers/WRS-P011624/v/1/)
 
 - **A weighted matching identity for divisibility in triangular Hitomezashi patterns**  
   [PDF](../papers/d14-g02-g04/v1.0/A%20weighted%20matching%20identity%20for%20divisibility%20in%20triangular%20Hitomezashi%20patterns.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25193406
@@ -181,6 +196,9 @@
 
 - **A word of zero cost and infinite zero-dimension**  
   [PDF](../papers/d13-p01-w-011/v1.0/A%20word%20of%20zero%20cost%20and%20infinite%20zero-dimension.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25143380
+
+- **A zero Bernoulli basin threshold inside the cooperative survival gap**  
+  [PDF](../papers/wrs-p010932/v1.0/A%20zero%20Bernoulli%20basin%20threshold%20inside%20the%20cooperative%20survival%20gap.pdf) · v1.0 · 2026-12-20 · [WRS-P010932-v1](https://worldresearchstate.com/research/papers/WRS-P010932/v/1/)
 
 - **A zero-area metric Jordan curve with no finite-area isometric disk filling**  
   [PDF](../papers/s6-r2-original-1933/v1.0/A%20zero-area%20metric%20Jordan%20curve%20with%20no%20finite-area%20isometric%20disk%20filling.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24766710

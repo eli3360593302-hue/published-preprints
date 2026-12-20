@@ -1,4 +1,4 @@
-# Titles 933–1,034
+# Titles 981–1,092
 
 [Previous](titles-009.md) · [All titles](README.md) · [Next](titles-011.md)
 
@@ -22,6 +22,9 @@
 
 - **A relative prefix criterion for J+zL and a counterexample with componentwise linear quotients**  
   [PDF](../papers/p05-mixed-degree-linear-quotients/v1.0/A%20relative%20prefix%20criterion%20for%20J%2BzL%20and%20a%20counterexample%20with%20componentwise%20linear%20quotients.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25127651
+
+- **A reverse-complement law for lucky parking sets**  
+  [PDF](../papers/wrs-p011626/v1.0/A%20reverse-complement%20law%20for%20lucky%20parking%20sets.pdf) · v1.0 · 2026-12-20 · [WRS-P011626-v1](https://worldresearchstate.com/research/papers/WRS-P011626/v/1/)
 
 - **A robust separable face of the convex fermionic Gaussian set**  
   [PDF](../papers/wrs-p010654/v1.0/A%20robust%20separable%20face%20of%20the%20convex%20fermionic%20Gaussian%20set.pdf) · v1.0 · 2026-12-20 · [WRS-P010654-v1](https://worldresearchstate.com/research/papers/WRS-P010654/v/1/)
@@ -119,14 +122,23 @@
 - **A scalar obstruction to universal uniqueness of positive definite alternative-mean barycenters**  
   [PDF](../papers/d13-p03-m-38936/v1.0/A%20scalar%20obstruction%20to%20universal%20uniqueness%20of%20positive%20definite%20alternative-mean%20barycenters.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25145993
 
+- **A scalar renewal equation for two weighted consecutive-triple classes**  
+  [PDF](../papers/wrs-p011032/v1.0/A%20scalar%20renewal%20equation%20for%20two%20weighted%20consecutive-triple%20classes.pdf) · v1.0 · 2026-12-20 · [WRS-P011032-v1](https://worldresearchstate.com/research/papers/WRS-P011032/v/1/)
+
 - **A Schubert-union obstruction to equivariant squarefree product generation**  
   [PDF](../papers/n1212-p03-equivariant-schubert-product-obstruction/v1.0/A%20Schubert-union%20obstruction%20to%20equivariant%20squarefree%20product%20generation.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25119405
 
 - **A Schur-positive claw-free graph with an unsaturated Newton polytope**  
   [PDF](../papers/n1207e-p-33708/v1.0/A%20Schur-positive%20claw-free%20graph%20with%20an%20unsaturated%20Newton%20polytope.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033011
 
+- **A secant billiard for polygonal approximation in symmetric difference**  
+  [PDF](../papers/wrs-p010935/v1.0/A%20secant%20billiard%20for%20polygonal%20approximation%20in%20symmetric%20difference.pdf) · v1.0 · 2026-12-20 · [WRS-P010935-v1](https://worldresearchstate.com/research/papers/WRS-P010935/v/1/)
+
 - **A second family of palindromes in consecutive bases at every odd length of at least three**  
   [PDF](../papers/n1212-p05-consecutive-base-all-odd-palindromes/v1.0/A%20second%20family%20of%20palindromes%20in%20consecutive%20bases%20at%20every%20odd%20length%20of%20at%20least%20three.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25117766
+
+- **A second interval of probability generating functions in a Koenigs family**  
+  [PDF](../papers/wrs-p011063/v1.0/A%20second%20interval%20of%20probability%20generating%20functions%20in%20a%20Koenigs%20family.pdf) · v1.0 · 2026-12-20 · [WRS-P011063-v1](https://worldresearchstate.com/research/papers/WRS-P011063/v/1/)
 
 - **A Second-Harmonic Evaluation from an Even Ramanujan-Series Deformation**  
   [PDF](../papers/a-second-harmonic-evaluation-from-an-even-ramanujan-series-deformation-acdfa478/v1.0/A%20Second-Harmonic%20Evaluation%20from%20an%20Even%20Ramanujan-Series%20Deformation.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24870984
@@ -136,6 +148,9 @@
 
 - **A second-moment criterion for high-dimensional worm percolation**  
   [PDF](../papers/n1512-40448/v1.0/A%20second-moment%20criterion%20for%20high-dimensional%20worm%20percolation.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25251321
+
+- **A second-moment threshold for complete local convergence in additive random graphs**  
+  [PDF](../papers/wrs-p011043/v1.0/A%20second-moment%20threshold%20for%20complete%20local%20convergence%20in%20additive%20random%20graphs.pdf) · v1.0 · 2026-12-20 · [WRS-P011043-v1](https://worldresearchstate.com/research/papers/WRS-P011043/v/1/)
 
 - **A second-order mean expansion for the diameter of a uniform square sample**  
   [PDF](../papers/d13-p04-g-37890/v1.0/A%20second-order%20mean%20expansion%20for%20the%20diameter%20of%20a%20uniform%20square%20sample.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25146097
@@ -160,6 +175,9 @@
 
 - **A seven-vertex counterexample to a Laplacian eigenvector-extension claim**  
   [PDF](../papers/o386-b02-nonarticulation-eigenvector/v1.0/A%20seven-vertex%20counterexample%20to%20a%20Laplacian%20eigenvector-extension%20claim.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033193
+
+- **A shared adaptive retirement mesh for Gittins indices on infinite state spaces**  
+  [PDF](../papers/wrs-p011640/v1.0/A%20shared%20adaptive%20retirement%20mesh%20for%20Gittins%20indices%20on%20infinite%20state%20spaces.pdf) · v1.0 · 2026-12-20 · [WRS-P011640-v1](https://worldresearchstate.com/research/papers/WRS-P011640/v/1/)
 
 - **A shared endpoint separates Slepian persistence from Gaussian moving averages**  
   [PDF](../papers/late-39614/v1.0/A%20shared%20endpoint%20separates%20Slepian%20persistence%20from%20Gaussian%20moving%20averages.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25225193
@@ -188,8 +206,14 @@
 - **A sharp bound for the sum of gcds of consecutive divisors**  
   [PDF](../papers/n1512-40689/v1.0/A%20sharp%20bound%20for%20the%20sum%20of%20gcds%20of%20consecutive%20divisors.pdf) · v1.0 · 2026-12-16 · 10.5281/zenodo.25259129
 
+- **A sharp bound for tie-breaking effects in selfish subtraction games**  
+  [PDF](../papers/wrs-p010946/v1.0/A%20sharp%20bound%20for%20tie-breaking%20effects%20in%20selfish%20subtraction%20games.pdf) · v1.0 · 2026-12-20 · [WRS-P010946-v1](https://worldresearchstate.com/research/papers/WRS-P010946/v/1/)
+
 - **A sharp classical-capacity ceiling for depolarizing quantum switches**  
   [PDF](../papers/n1208p1-c211-q34626-depolarizing-switch-capacity/v1.0/A%20sharp%20classical-capacity%20ceiling%20for%20depolarizing%20quantum%20switches.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25035325
+
+- **A sharp coefficient inequality for the balanced three-letter ballot-word period**  
+  [PDF](../papers/wrs-p011335/v1.0/A%20sharp%20coefficient%20inequality%20for%20the%20balanced%20three-letter%20ballot-word%20period.pdf) · v1.0 · 2026-12-20 · [WRS-P011335-v1](https://worldresearchstate.com/research/papers/WRS-P011335/v/1/)
 
 - **A sharp collapse ceiling ensures attainment of a convex spectral functional**  
   [PDF](../papers/n1207-s-32374-convex-spectral-functional-attainment/v1.0/A%20sharp%20collapse%20ceiling%20ensures%20attainment%20of%20a%20convex%20spectral%20functional.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25029822
@@ -217,6 +241,9 @@
 
 - **A sharp covering bound for the secant depth defect of a forest**  
   [PDF](../papers/n1207e-p-33865/v1.0/A%20sharp%20covering%20bound%20for%20the%20secant%20depth%20defect%20of%20a%20forest.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25042646
+
+- **A sharp cubic weight bound for normal approximation of iterated inner functions**  
+  [PDF](../papers/wrs-p010974/v1.0/A%20sharp%20cubic%20weight%20bound%20for%20normal%20approximation%20of%20iterated%20inner%20functions.pdf) · v1.0 · 2026-12-20 · [WRS-P010974-v1](https://worldresearchstate.com/research/papers/WRS-P010974/v/1/)
 
 - **A sharp degree–radius bound for rational proper maps of spherical annuli**  
   [PDF](../papers/s6-spherical-annulus-degree-radius/v1.0/A%20sharp%20degree%E2%80%93radius%20bound%20for%20rational%20proper%20maps%20of%20spherical%20annuli.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24767073
@@ -274,6 +301,9 @@
 
 - **A sharp Gromov–Hausdorff plateau for the chord circle**  
   [PDF](../papers/n1206n3-r-chord-circle-plateau/v1.0/A%20sharp%20Gromov%E2%80%93Hausdorff%20plateau%20for%20the%20chord%20circle.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24914938
+
+- **A sharp growth test for stationary product moments in catalytic networks**  
+  [PDF](../papers/wrs-p011261/v1.0/A%20sharp%20growth%20test%20for%20stationary%20product%20moments%20in%20catalytic%20networks.pdf) · v1.0 · 2026-12-20 · [WRS-P011261-v1](https://worldresearchstate.com/research/papers/WRS-P011261/v/1/)
 
 - **A sharp half guarantee for the best of two single-threshold inspection orders**  
   [PDF](../papers/n1207e-p-33501/v1.0/A%20sharp%20half%20guarantee%20for%20the%20best%20of%20two%20single-threshold%20inspection%20orders.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25034567

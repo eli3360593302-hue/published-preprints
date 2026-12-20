@@ -1,4 +1,4 @@
-# Titles 106–207
+# Titles 112–217
 
 [Previous](titles-001.md) · [All titles](README.md) · [Next](titles-003.md)
 
@@ -91,6 +91,9 @@
 
 - **A common-input flag lift from entropy violations to capacity superadditivity**  
   [PDF](../papers/n1207-q-33032-commuting-entropy-capacity-lift/v1.0/A%20common-input%20flag%20lift%20from%20entropy%20violations%20to%20capacity%20superadditivity.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25027242
+
+- **A common-noise Martin representation for stationary solutions of the linear multiplicative stochastic heat equation**  
+  [PDF](../papers/wrs-p011387/v1.0/A%20common-noise%20Martin%20representation%20for%20stationary%20solutions%20of%20the%20linear%20multiplicative%20stochastic%20heat%20equation.pdf) · v1.0 · 2026-12-20 · [WRS-P011387-v1](https://worldresearchstate.com/research/papers/WRS-P011387/v/1/)
 
 - **A commuting-or-quaternionic dichotomy for dephased block Hadamard matrices**  
   [PDF](../papers/n03-26830/v1.0/A%20commuting-or-quaternionic%20dichotomy%20for%20dephased%20block%20Hadamard%20matrices.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24699472
@@ -203,6 +206,9 @@
 - **A connected six-point counterexample to Striker’s relaxed toggle-group conjecture**  
   [PDF](../papers/s6-i1230-28462/v1.0/A%20connected%20six-point%20counterexample%20to%20Striker%E2%80%99s%20relaxed%20toggle-group%20conjecture.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24766335
 
+- **A connected weak image beyond all chains of regular matroid subdivisions**  
+  [PDF](../papers/wrs-p011472/v1.0/A%20connected%20weak%20image%20beyond%20all%20chains%20of%20regular%20matroid%20subdivisions.pdf) · v1.0 · 2026-12-20 · [WRS-P011472-v1](https://worldresearchstate.com/research/papers/WRS-P011472/v/1/)
+
 - **A constant expected boundary after deleting all circles touching a random cell**  
   [PDF](../papers/n1208p1-c211-q35041-great-circle-deletion/v1.0/A%20constant%20expected%20boundary%20after%20deleting%20all%20circles%20touching%20a%20random%20cell.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25066372
 
@@ -244,6 +250,9 @@
 
 - **A continuum of Alt–Caffarelli–Friedman blow-up slopes with a fixed oriented normal**  
   [PDF](../papers/abc-p-2844/v1.0/A%20continuum%20of%20Alt%E2%80%93Caffarelli%E2%80%93Friedman%20blow-up%20slopes%20with%20a%20fixed%20oriented%20normal.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24797583
+
+- **A continuum of ignition fronts with identical incoming phase**  
+  [PDF](../papers/wrs-p011495/v1.0/A%20continuum%20of%20ignition%20fronts%20with%20identical%20incoming%20phase.pdf) · v1.0 · 2026-12-20 · [WRS-P011495-v1](https://worldresearchstate.com/research/papers/WRS-P011495/v/1/)
 
 - **A contour estimate for microscopic root matching in Gaussian matrix polynomials**  
   [PDF](../papers/n1212-gaussian-pencil-contour-matching/v1.0/A%20contour%20estimate%20for%20microscopic%20root%20matching%20in%20Gaussian%20matrix%20polynomials.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25126252
@@ -292,6 +301,9 @@
 
 - **A countability classification for the printed thermal energy**  
   [PDF](../papers/n1207-p-33152-thermal-degeneracy/v1.0/A%20countability%20classification%20for%20the%20printed%20thermal%20energy.pdf) · v1.0 · 2026-12-09 · 10.5281/zenodo.25025276
+
+- **A countable test for stochastic dominance under common independent noise**  
+  [PDF](../papers/wrs-p011330/v1.0/A%20countable%20test%20for%20stochastic%20dominance%20under%20common%20independent%20noise.pdf) · v1.0 · 2026-12-20 · [WRS-P011330-v1](https://worldresearchstate.com/research/papers/WRS-P011330/v/1/)
 
 - **A countable two-dimensional SFT cover for Törmä’s Example 1 with no computable gap bound**  
   [PDF](../papers/n1204b6-dyn-countable-sft-uncomputable-gaps/v1.0/A%20countable%20two-dimensional%20SFT%20cover%20for%20T%C3%B6rm%C3%A4%E2%80%99s%20Example%201%20with%20no%20computable%20gap%20bound.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25029864

@@ -1,4 +1,4 @@
-# Titles 830–932
+# Titles 877–980
 
 [Previous](titles-008.md) · [All titles](README.md) · [Next](titles-010.md)
 
@@ -142,6 +142,9 @@
 
 - **A quadratic count for a nonnesting three-pattern class**  
   [PDF](../papers/c3-7503/v1.0/A%20quadratic%20count%20for%20a%20nonnesting%20three-pattern%20class.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700479
+
+- **A quadratic excedance statistic with a non-Gaussian limit on long cycles**  
+  [PDF](../papers/wrs-p011507/v1.0/A%20quadratic%20excedance%20statistic%20with%20a%20non-Gaussian%20limit%20on%20long%20cycles.pdf) · v1.0 · 2026-12-20 · [WRS-P011507-v1](https://worldresearchstate.com/research/papers/WRS-P011507/v/1/)
 
 - **A quadratic for part descents in 123-word-avoiding ordered set partitions**  
   [PDF](../papers/a-quadratic-for-part-descents-in-123-word-avoiding-ordered-set-partitions-10a2f2a0/v1.0/A%20quadratic%20for%20part%20descents%20in%20123-word-avoiding%20ordered%20set%20partitions.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24859682

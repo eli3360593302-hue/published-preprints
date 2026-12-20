@@ -1,4 +1,4 @@
-# Titles 1–105
+# Titles 1–111
 
 [All titles](README.md) · [Next](titles-002.md)
 
@@ -44,6 +44,9 @@
 - **A Bernoulli correction for the quartic-binomial congruence**  
   [PDF](../papers/s6-b2-rp-9513/v1.0/A%20Bernoulli%20correction%20for%20the%20quartic-binomial%20congruence.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24795230
 
+- **A beta integral for the Bouin–Henderson front delay**  
+  [PDF](../papers/wrs-p011317/v1.0/A%20beta%20integral%20for%20the%20Bouin%E2%80%93Henderson%20front%20delay.pdf) · v1.0 · 2026-12-20 · [WRS-P011317-v1](https://worldresearchstate.com/research/papers/WRS-P011317/v/1/)
+
 - **A beta-filter cancellation for a reciprocal binomial Catalan series**  
   [PDF](../papers/p3-9529/v1.0/A%20beta-filter%20cancellation%20for%20a%20reciprocal%20binomial%20Catalan%20series.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701850
 
@@ -85,6 +88,9 @@
 
 - **A Bohr gap does not bound the cost of exact terminal error cancellation**  
   [PDF](../papers/terminal-pec-bohr-gap-counterexample/v1.0/A%20Bohr%20gap%20does%20not%20bound%20the%20cost%20of%20exact%20terminal%20error%20cancellation.pdf) · v1.0 · 2026-12-08 · 10.5281/zenodo.24981980
+
+- **A boundary criterion for equality in zero forcing plus connected domination**  
+  [PDF](../papers/wrs-p011259/v1.0/A%20boundary%20criterion%20for%20equality%20in%20zero%20forcing%20plus%20connected%20domination.pdf) · v1.0 · 2026-12-20 · [WRS-P011259-v1](https://worldresearchstate.com/research/papers/WRS-P011259/v/1/)
 
 - **A boundary determinant for descents and inverse descents of vexillary permutations**  
   [PDF](../papers/c3-7630/v1.0/A%20boundary%20determinant%20for%20descents%20and%20inverse%20descents%20of%20vexillary%20permutations.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700518
@@ -134,6 +140,9 @@
 - **A bowtie counterexample and growth bounds for a least-signless connectivity ratio**  
   [PDF](../papers/n1207-s-33206-algebraic-ratio/v1.0/A%20bowtie%20counterexample%20and%20growth%20bounds%20for%20a%20least-signless%20connectivity%20ratio.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25032908
 
+- **A branch criterion for Laplacian domination equality in trees**  
+  [PDF](../papers/wrs-p010965/v1.0/A%20branch%20criterion%20for%20Laplacian%20domination%20equality%20in%20trees.pdf) · v1.0 · 2026-12-20 · [WRS-P010965-v1](https://worldresearchstate.com/research/papers/WRS-P010965/v/1/)
+
 - **A branch-group Schreier graph with a continuum of ends**  
   [PDF](../papers/d14-g02-m14/v1.0/A%20branch-group%20Schreier%20graph%20with%20a%20continuum%20of%20ends.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25182997
 
@@ -142,6 +151,9 @@
 
 - **A Brouwer counterexample with no clique-neighborhood minimum cut**  
   [PDF](../papers/a-brouwer-counterexample-with-no-clique-neighborhood-minimum-cut-778978da/v1.0/A%20Brouwer%20counterexample%20with%20no%20clique-neighborhood%20minimum%20cut.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24858667
+
+- **A Brownian bridge law for oscillatory mode localization on disordered rings**  
+  [PDF](../papers/wrs-p011275/v1.0/A%20Brownian%20bridge%20law%20for%20oscillatory%20mode%20localization%20on%20disordered%20rings.pdf) · v1.0 · 2026-12-20 · [WRS-P011275-v1](https://worldresearchstate.com/research/papers/WRS-P011275/v/1/)
 
 - **A Brownian path realisation of Kummer–gamma independence on trees**  
   [PDF](../papers/d15-n261214-g02-b39933/v1.0/A%20Brownian%20path%20realisation%20of%20Kummer%E2%80%93gamma%20independence%20on%20trees.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25216339
@@ -251,11 +263,17 @@
 - **A chord-or-disjoint dichotomy for stationary laws of kernel mixtures**  
   [PDF](../papers/n1207-p-32014-stationary-mixture-chord-dichotomy/v1.0/A%20chord-or-disjoint%20dichotomy%20for%20stationary%20laws%20of%20kernel%20mixtures.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25038454
 
+- **A chordal graph with reflection length three and book partition number five**  
+  [PDF](../papers/wrs-p010986/v1.0/A%20chordal%20graph%20with%20reflection%20length%20three%20and%20book%20partition%20number%20five.pdf) · v1.0 · 2026-12-20 · [WRS-P010986-v1](https://worldresearchstate.com/research/papers/WRS-P010986/v/1/)
+
 - **A chromatic-root radius from maximum local edge connectivity**  
   [PDF](../papers/abc-p-6212/v1.0/A%20chromatic-root%20radius%20from%20maximum%20local%20edge%20connectivity.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24775594
 
 - **A circular Gaussian construction exceeds the proposed Besov growth order**  
   [PDF](../papers/n1208p2-b07-gaussian-translate-besov-obstruction/v1.0/A%20circular%20Gaussian%20construction%20exceeds%20the%20proposed%20Besov%20growth%20order.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25040747
+
+- **A circular-arc sweep for liar’s vertex-edge domination**  
+  [PDF](../papers/wrs-p011331/v1.0/A%20circular-arc%20sweep%20for%20liar%E2%80%99s%20vertex-edge%20domination.pdf) · v1.0 · 2026-12-20 · [WRS-P011331-v1](https://worldresearchstate.com/research/papers/WRS-P011331/v/1/)
 
 - **A classical avoidance model for the equal-weight k-Fibonacci recurrence**  
   [PDF](../papers/n1208p2-b07-regular-word-equal-fibonacci/v1.0/A%20classical%20avoidance%20model%20for%20the%20equal-weight%20k-Fibonacci%20recurrence.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25035904

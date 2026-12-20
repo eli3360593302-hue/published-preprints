@@ -1,4 +1,4 @@
-# Titles 1,246–1,350
+# Titles 1,320–1,428
 
 [Previous](titles-012.md) · [All titles](README.md) · [Next](titles-014.md)
 
@@ -101,6 +101,9 @@
 - **A tighter certified interval for worst-case waiting at half load**  
   [PDF](../papers/n1212-half-load-queue-bracket/v1.0/A%20tighter%20certified%20interval%20for%20worst-case%20waiting%20at%20half%20load.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25116278
 
+- **A tilted local law for ancestral diversity in equal branching**  
+  [PDF](../papers/wrs-p011186/v1.0/A%20tilted%20local%20law%20for%20ancestral%20diversity%20in%20equal%20branching.pdf) · v1.0 · 2026-12-20 · [WRS-P011186-v1](https://worldresearchstate.com/research/papers/WRS-P011186/v/1/)
+
 - **A time tightness obstruction for critical lattice KPZ heights**  
   [PDF](../papers/wrs-p010405/v1.0/A%20time%20tightness%20obstruction%20for%20critical%20lattice%20KPZ%20heights.pdf) · v1.0 · 2026-12-19 · [WRS-P010405-v1](https://worldresearchstate.com/research/papers/WRS-P010405/v/1/)
 
@@ -109,6 +112,9 @@
 
 - **A Tracy–Widom correction to long-run subsequence density**  
   [PDF](../papers/p01-long-up-run-density/v1.0/A%20Tracy%E2%80%93Widom%20correction%20to%20long-run%20subsequence%20density.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25119877
+
+- **A trail splice for saturating circulant graphs**  
+  [PDF](../papers/wrs-p011448/v1.0/A%20trail%20splice%20for%20saturating%20circulant%20graphs.pdf) · v1.0 · 2026-12-20 · [WRS-P011448-v1](https://worldresearchstate.com/research/papers/WRS-P011448/v/1/)
 
 - **A transitive modular contextuality arrangement in dimension seven**  
   [PDF](../papers/n1206n3-q-prime-transitive-contexts/v1.0/A%20transitive%20modular%20contextuality%20arrangement%20in%20dimension%20seven.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24914860
@@ -194,6 +200,9 @@
 - **A two-qubit entropy-gain obstruction and the exact marginal correction**  
   [PDF](../papers/n1208-p3-entropy-gain-explicit-obstruction-and-replacement/v1.0/A%20two-qubit%20entropy-gain%20obstruction%20and%20the%20exact%20marginal%20correction.pdf) · v1.0 · 2026-12-09 · 10.5281/zenodo.25025995
 
+- **A two-regime counterexample to reflected tests for periodic dividend barriers**  
+  [PDF](../papers/wrs-p010943/v1.0/A%20two-regime%20counterexample%20to%20reflected%20tests%20for%20periodic%20dividend%20barriers.pdf) · v1.0 · 2026-12-20 · [WRS-P010943-v1](https://worldresearchstate.com/research/papers/WRS-P010943/v/1/)
+
 - **A two-rule Hilbert calculus for weak inquisitive predicate logic**  
   [PDF](../papers/d14-g02-t21/v1.0/A%20two-rule%20Hilbert%20calculus%20for%20weak%20inquisitive%20predicate%20logic.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25183496
 
@@ -238,6 +247,9 @@
 
 - **A uniform classical pattern pair for Shi-tableau avoidance counts**  
   [PDF](../papers/n1208p2-b07-shi-uniform-classical-pair/v1.0/A%20uniform%20classical%20pattern%20pair%20for%20Shi-tableau%20avoidance%20counts.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25040424
+
+- **A uniform coefficient bound for Bell polynomials without compact saddle ranges**  
+  [PDF](../papers/wrs-p011099/v1.0/A%20uniform%20coefficient%20bound%20for%20Bell%20polynomials%20without%20compact%20saddle%20ranges.pdf) · v1.0 · 2026-12-20 · [WRS-P011099-v1](https://worldresearchstate.com/research/papers/WRS-P011099/v/1/)
 
 - **A uniform counterexample to a relative Katz-centrality comparison**  
   [PDF](../papers/n1207e-p-32913/v1.0/A%20uniform%20counterexample%20to%20a%20relative%20Katz-centrality%20comparison.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25040208

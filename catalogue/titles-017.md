@@ -1,4 +1,4 @@
-# Titles 1,664–1,765
+# Titles 1,757–1,859
 
 [Previous](titles-016.md) · [All titles](README.md) · [Next](titles-018.md)
 
@@ -79,6 +79,9 @@
 
 - **An atom-join obstruction for two-sided higher Nakayama lattices**  
   [PDF](../papers/s6-i1230-28584/v1.0/An%20atom-join%20obstruction%20for%20two-sided%20higher%20Nakayama%20lattices.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24801812
+
+- **An atomic critical cactus outside the proposed Maker–Breaker domination class**  
+  [PDF](../papers/wrs-p010994/v1.0/An%20atomic%20critical%20cactus%20outside%20the%20proposed%20Maker%E2%80%93Breaker%20domination%20class.pdf) · v1.0 · 2026-12-20 · [WRS-P010994-v1](https://worldresearchstate.com/research/papers/WRS-P010994/v/1/)
 
 - **An atomless geodesic space whose unique median is not deepest**  
   [PDF](../papers/o386-b02-metric-depth-atomless/v1.0/An%20atomless%20geodesic%20space%20whose%20unique%20median%20is%20not%20deepest.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033191

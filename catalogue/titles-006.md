@@ -1,4 +1,4 @@
-# Titles 509–616
+# Titles 534–649
 
 [Previous](titles-005.md) · [All titles](README.md) · [Next](titles-007.md)
 
@@ -67,6 +67,9 @@
 
 - **A gamma Bernoulli coding of the exponential Brownian Pitman map**  
   [PDF](../papers/d15-g04-b29/v1.0/A%20gamma%20Bernoulli%20coding%20of%20the%20exponential%20Brownian%20Pitman%20map.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25210567
+
+- **A gap in the copy numbers of multiplicative stabilizer monotones**  
+  [PDF](../papers/wrs-p011558/v1.0/A%20gap%20in%20the%20copy%20numbers%20of%20multiplicative%20stabilizer%20monotones.pdf) · v1.0 · 2026-12-20 · [WRS-P011558-v1](https://worldresearchstate.com/research/papers/WRS-P011558/v/1/)
 
 - **A gauge-matched counterexample to the second Griffiths inequality**  
   [PDF](../papers/p3-7927/v1.0/A%20gauge-matched%20counterexample%20to%20the%20second%20Griffiths%20inequality.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701316
@@ -140,8 +143,14 @@
 - **A half-chain decoder saturates reset-age information**  
   [PDF](../papers/p2-4356/v1.0/A%20half-chain%20decoder%20saturates%20reset-age%20information.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24670398
 
+- **A half-open cubical dissection for skew-shape order polynomials**  
+  [PDF](../papers/wrs-p011644/v1.0/A%20half-open%20cubical%20dissection%20for%20skew-shape%20order%20polynomials.pdf) · v1.0 · 2026-12-20 · [WRS-P011644-v1](https://worldresearchstate.com/research/papers/WRS-P011644/v/1/)
+
 - **A half-order fixed-time error bound for deterministic Lie and Strang splitting of the Coulomb ground state**  
   [PDF](../papers/n1204b7-qs-coulomb-fixed-time-splitting/v1.0/A%20half-order%20fixed-time%20error%20bound%20for%20deterministic%20Lie%20and%20Strang%20splitting%20of%20the%20Coulomb%20ground%20state.pdf) · v1.0 · 2026-12-08 · 10.5281/zenodo.24959004 · earlier version
+
+- **A half-step Fourier representation of the Hankel symmetrised Rayleigh pair**  
+  [PDF](../papers/wrs-p010999/v1.0/A%20half-step%20Fourier%20representation%20of%20the%20Hankel%20symmetrised%20Rayleigh%20pair.pdf) · v1.0 · 2026-12-20 · [WRS-P010999-v1](https://worldresearchstate.com/research/papers/WRS-P010999/v/1/)
 
 - **A Hall permutation selects a good pair at every eligible vertex**  
   [PDF](../papers/s6-i1230-original-28843/v1.0/A%20Hall%20permutation%20selects%20a%20good%20pair%20at%20every%20eligible%20vertex.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24766589
@@ -224,8 +233,14 @@
 - **A (k+1)L upper bound for mixed linear-reciprocal Rado numbers at fixed k**  
   [PDF](../papers/n1204b5-ser-fixed-arity-mixed-rado/v1.0/A%20%28k%2B1%29L%20upper%20bound%20for%20mixed%20linear-reciprocal%20Rado%20numbers%20at%20fixed%20k.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25029514
 
+- **A joint winding and affinity bound for periodic diffusions**  
+  [PDF](../papers/wrs-p011220/v1.0/A%20joint%20winding%20and%20affinity%20bound%20for%20periodic%20diffusions.pdf) · v1.0 · 2026-12-20 · [WRS-P011220-v1](https://worldresearchstate.com/research/papers/WRS-P011220/v/1/)
+
 - **A label-preserving bijection for circular large descents**  
   [PDF](../papers/n1212-p03-37248/v1.0/A%20label-preserving%20bijection%20for%20circular%20large%20descents.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25125884
+
+- **A labelled star construction for equality in the induced-star domination bound**  
+  [PDF](../papers/wrs-p010930/v1.0/A%20labelled%20star%20construction%20for%20equality%20in%20the%20induced-star%20domination%20bound.pdf) · v1.0 · 2026-12-20 · [WRS-P010930-v1](https://worldresearchstate.com/research/papers/WRS-P010930/v/1/)
 
 - **A lacunary obstruction to fixed-degree central limit theorems in sparse graphex processes**  
   [PDF](../papers/n1207-p-11769-lacunary-graphex/v1.0/A%20lacunary%20obstruction%20to%20fixed-degree%20central%20limit%20theorems%20in%20sparse%20graphex%20processes.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25038278
@@ -266,6 +281,9 @@
 - **A length-five Toeplitz obstruction to factors of constant speedups**  
   [PDF](../papers/n01-m-03642/v1.0/A%20length-five%20Toeplitz%20obstruction%20to%20factors%20of%20constant%20speedups.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24699005
 
+- **A length-only bound on changes of leader in Litt's game**  
+  [PDF](../papers/wrs-p011438/v1.0/A%20length-only%20bound%20on%20changes%20of%20leader%20in%20Litt%27s%20game.pdf) · v1.0 · 2026-12-20 · [WRS-P011438-v1](https://worldresearchstate.com/research/papers/WRS-P011438/v/1/)
+
 - **A levelwise norm bound for Brownian signature projections**  
   [PDF](../papers/wrs-p010677/v1.0/A%20levelwise%20norm%20bound%20for%20Brownian%20signature%20projections.pdf) · v1.0 · 2026-12-20 · [WRS-P010677-v1](https://worldresearchstate.com/research/papers/WRS-P010677/v/1/)
 
@@ -293,8 +311,14 @@
 - **A linear excess bound for critical Property O hypergraphs**  
   [PDF](../papers/n1212-p03-36871/v1.0/A%20linear%20excess%20bound%20for%20critical%20Property%20O%20hypergraphs.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25125623
 
+- **A linear excess over a proposed packing domination bound for trees**  
+  [PDF](../papers/wrs-p010983/v1.0/A%20linear%20excess%20over%20a%20proposed%20packing%20domination%20bound%20for%20trees.pdf) · v1.0 · 2026-12-20 · [WRS-P010983-v1](https://worldresearchstate.com/research/papers/WRS-P010983/v/1/)
+
 - **A linear gain in the edge count of square clusters on the symmetric moment curve**  
   [PDF](../papers/n1208p1-c211-q35093-four-cluster-orbits-candidate/v1.0/A%20linear%20gain%20in%20the%20edge%20count%20of%20square%20clusters%20on%20the%20symmetric%20moment%20curve.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25224477
+
+- **A linear improvement for identifying open codes in four-cycle-free graphs at fixed maximum degree**  
+  [PDF](../papers/wrs-p011078/v1.0/A%20linear%20improvement%20for%20identifying%20open%20codes%20in%20four-cycle-free%20graphs%20at%20fixed%20maximum%20degree.pdf) · v1.0 · 2026-12-20 · [WRS-P011078-v1](https://worldresearchstate.com/research/papers/WRS-P011078/v/1/)
 
 - **A linear lower bound for the largest product overlap of complex tensors**  
   [PDF](../papers/abc-p-2774/v1.0/A%20linear%20lower%20bound%20for%20the%20largest%20product%20overlap%20of%20complex%20tensors.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24776300

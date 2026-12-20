@@ -1,4 +1,4 @@
-# Titles 1,035–1,140
+# Titles 1,093–1,207
 
 [Previous](titles-010.md) · [All titles](README.md) · [Next](titles-012.md)
 
@@ -23,6 +23,9 @@
 - **A sharp one-line cutoff and compressed enumeration for rooted 321-avoiding cycles**  
   [PDF](../papers/a-sharp-one-line-cutoff-and-compressed-enumeration-for-rooted-321-avoiding-cycles-b01e9852/v1.0/A%20sharp%20one-line%20cutoff%20and%20compressed%20enumeration%20for%20rooted%20321-avoiding%20cycles.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24859320
 
+- **A sharp one-seventh bound for odd independent sets in outerplanar graphs**  
+  [PDF](../papers/wrs-p010961/v1.0/A%20sharp%20one-seventh%20bound%20for%20odd%20independent%20sets%20in%20outerplanar%20graphs.pdf) · v1.0 · 2026-12-20 · [WRS-P010961-v1](https://worldresearchstate.com/research/papers/WRS-P010961/v/1/)
+
 - **A sharp overlap bound for quantum channel blocks**  
   [PDF](../papers/q2-0671/v1.0/A%20sharp%20overlap%20bound%20for%20quantum%20channel%20blocks.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24666360
 
@@ -41,6 +44,9 @@
 - **A sharp Schmidt-amplitude threshold separates finite and limiting full nonlocality**  
   [PDF](../papers/n1206n2-q-pure-full-nonlocality/v1.0/A%20sharp%20Schmidt-amplitude%20threshold%20separates%20finite%20and%20limiting%20full%20nonlocality.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24914769
 
+- **A sharp shear formula for weakly compact perturbations of the identity**  
+  [PDF](../papers/wrs-p011247/v1.0/A%20sharp%20shear%20formula%20for%20weakly%20compact%20perturbations%20of%20the%20identity.pdf) · v1.0 · 2026-12-20 · [WRS-P011247-v1](https://worldresearchstate.com/research/papers/WRS-P011247/v/1/)
+
 - **A sharp sign interval for the even Robin Green trace on a reactive segment**  
   [PDF](../papers/n1512-40627/v1.0/A%20sharp%20sign%20interval%20for%20the%20even%20Robin%20Green%20trace%20on%20a%20reactive%20segment.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25253709
 
@@ -49,6 +55,9 @@
 
 - **A sharp support threshold for one-dimensional cubic bistable fractional diffusion**  
   [PDF](../papers/abc-p-3343/v1.0/A%20sharp%20support%20threshold%20for%20one-dimensional%20cubic%20bistable%20fractional%20diffusion.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24803505
+
+- **A sharp time derivative bound for discrete Schrödinger heat flow on the line**  
+  [PDF](../papers/wrs-p011528/v1.0/A%20sharp%20time%20derivative%20bound%20for%20discrete%20Schr%C3%B6dinger%20heat%20flow%20on%20the%20line.pdf) · v1.0 · 2026-12-20 · [WRS-P011528-v1](https://worldresearchstate.com/research/papers/WRS-P011528/v/1/)
 
 - **A sharp torsion budget for signed-permutation torus mapping tori**  
   [PDF](../papers/n1212-signed-torus-torsion-budget/v1.0/A%20sharp%20torsion%20budget%20for%20signed-permutation%20torus%20mapping%20tori.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25130448
@@ -65,6 +74,9 @@
 - **A sharp two-point bound for the polar budget frontier of every cograph**  
   [PDF](../papers/wrs-p010724/v1.0/A%20sharp%20two-point%20bound%20for%20the%20polar%20budget%20frontier%20of%20every%20cograph.pdf) · v1.0 · 2026-12-20 · [WRS-P010724-v1](https://worldresearchstate.com/research/papers/WRS-P010724/v/1/)
 
+- **A sharp two-sector tradeoff for eight qubits**  
+  [PDF](../papers/wrs-p011202/v1.0/A%20sharp%20two-sector%20tradeoff%20for%20eight%20qubits.pdf) · v1.0 · 2026-12-20 · [WRS-P011202-v1](https://worldresearchstate.com/research/papers/WRS-P011202/v/1/)
+
 - **A sharp uniform quadratic Talenti deficit for planar Robin torsion**  
   [PDF](../papers/a3-8730/v1.0/A%20sharp%20uniform%20quadratic%20Talenti%20deficit%20for%20planar%20Robin%20torsion.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700313
 
@@ -73,6 +85,9 @@
 
 - **A sharp world-boundary for Craig interpolation in inquisitive predicate logic**  
   [PDF](../papers/d15-g04-l03/v1.0/A%20sharp%20world-boundary%20for%20Craig%20interpolation%20in%20inquisitive%20predicate%20logic.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25215875
+
+- **A sharp zero-free disc and dense roots for general position polynomials**  
+  [PDF](../papers/wrs-p011305/v1.0/A%20sharp%20zero-free%20disc%20and%20dense%20roots%20for%20general%20position%20polynomials.pdf) · v1.0 · 2026-12-20 · [WRS-P011305-v1](https://worldresearchstate.com/research/papers/WRS-P011305/v/1/)
 
 - **A sharp-rate intrinsic Brownian maximum bound before exit**  
   [PDF](../papers/n1208p1-c211-q35353-intrinsic-brownian-maximum/v1.0/A%20sharp-rate%20intrinsic%20Brownian%20maximum%20bound%20before%20exit.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25040571
@@ -98,6 +113,9 @@
 - **A short-cycle criterion for bootstrap percolation with a triangle factor**  
   [PDF](../papers/n1208p2-b06-direct-triangle-bootstrap/v1.0/A%20short-cycle%20criterion%20for%20bootstrap%20percolation%20with%20a%20triangle%20factor.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25035227
 
+- **A short-cycle transfer for determinants of sums of Ewens permutations**  
+  [PDF](../papers/wrs-p011527/v1.0/A%20short-cycle%20transfer%20for%20determinants%20of%20sums%20of%20Ewens%20permutations.pdf) · v1.0 · 2026-12-20 · [WRS-P011527-v1](https://worldresearchstate.com/research/papers/WRS-P011527/v/1/)
+
 - **A shortest irreducible double transformation within an ME class**  
   [PDF](../papers/d13-p01-w-031/v1.0/A%20shortest%20irreducible%20double%20transformation%20within%20an%20ME%20class.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25141337
 
@@ -106,6 +124,9 @@
 
 - **A shrinking response pole rules out uniform exponential local bounds for stationary modular-Hamiltonian coefficients**  
   [PDF](../papers/o386-b01-modular-pole/v1.0/A%20shrinking%20response%20pole%20rules%20out%20uniform%20exponential%20local%20bounds%20for%20stationary%20modular-Hamiltonian%20coefficients.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033343
+
+- **A Sidon criterion for Dirichlet rigidity in random mass sharing**  
+  [PDF](../papers/wrs-p011347/v1.0/A%20Sidon%20criterion%20for%20Dirichlet%20rigidity%20in%20random%20mass%20sharing.pdf) · v1.0 · 2026-12-20 · [WRS-P011347-v1](https://worldresearchstate.com/research/papers/WRS-P011347/v/1/)
 
 - **A sign change on totally positive matrices for a nonsmooth Kazhdan–Lusztig immanant**  
   [PDF](../papers/abc-p-29155/v1.0/A%20sign%20change%20on%20totally%20positive%20matrices%20for%20a%20nonsmooth%20Kazhdan%E2%80%93Lusztig%20immanant.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24776535
@@ -185,6 +206,9 @@
 - **A simultaneous normal form for restricted Fishburn permutations**  
   [PDF](../papers/c2-4092/v1.0/A%20simultaneous%20normal%20form%20for%20restricted%20Fishburn%20permutations.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24668363
 
+- **A single bilinear dictionary detects universal weak greedy convergence**  
+  [PDF](../papers/wrs-p011590/v1.0/A%20single%20bilinear%20dictionary%20detects%20universal%20weak%20greedy%20convergence.pdf) · v1.0 · 2026-12-20 · [WRS-P011590-v1](https://worldresearchstate.com/research/papers/WRS-P011590/v/1/)
+
 - **A single boundary deformation avoids any positive Neumann energy**  
   [PDF](../papers/n1206b3-as-neumann-energy-avoidance/v1.0/A%20single%20boundary%20deformation%20avoids%20any%20positive%20Neumann%20energy.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24909544
 
@@ -208,6 +232,9 @@
 
 - **A single observation rule destroys DA forward closure**  
   [PDF](../papers/s6-b2-rp-27932/v1.0/A%20single%20observation%20rule%20destroys%20DA%20forward%20closure.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24795307
+
+- **A single orbit test for invariantisation of path varieties**  
+  [PDF](../papers/wrs-p011629/v1.0/A%20single%20orbit%20test%20for%20invariantisation%20of%20path%20varieties.pdf) · v1.0 · 2026-12-20 · [WRS-P011629-v1](https://worldresearchstate.com/research/papers/WRS-P011629/v/1/)
 
 - **A Single Peierls Threshold in the Three-Periodic Honeycomb Hückel Model**  
   [PDF](../papers/n1204b7-qs-honeycomb-peierls-single-transition/v1.0/A%20Single%20Peierls%20Threshold%20in%20the%20Three-Periodic%20Honeycomb%20H%C3%BCckel%20Model.pdf) · v1.0 · 2026-12-08 · 10.5281/zenodo.24959008

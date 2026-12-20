@@ -1,4 +1,4 @@
-# Titles 309–408
+# Titles 324–429
 
 [Previous](titles-003.md) · [All titles](README.md) · [Next](titles-005.md)
 
@@ -38,6 +38,9 @@
 - **A direct plane-tree bijection for anchored cycle 213 avoidance**  
   [PDF](../papers/s6-b2-rp-28033/v1.0/A%20direct%20plane-tree%20bijection%20for%20anchored%20cycle%20213%20avoidance.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24807209
 
+- **A direct proof of the coloured circuit description for two matroids**  
+  [PDF](../papers/wrs-p011429/v1.0/A%20direct%20proof%20of%20the%20coloured%20circuit%20description%20for%20two%20matroids.pdf) · v1.0 · 2026-12-20 · [WRS-P011429-v1](https://worldresearchstate.com/research/papers/WRS-P011429/v/1/)
+
 - **A direct q-hypergeometric planar network for the minors of Zeng’s Narayana interpolation**  
   [PDF](../papers/n1204b5-ser-direct-q-narayana-network/v1.0/A%20direct%20q-hypergeometric%20planar%20network%20for%20the%20minors%20of%20Zeng%E2%80%99s%20Narayana%20interpolation.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25037367
 
@@ -52,6 +55,9 @@
 
 - **A direct shifted bijection from two PDVP bans to two-stack-sortable permutations with one 123**  
   [PDF](../papers/a-direct-shifted-bijection-from-two-pdvp-bans-to-two-stack-sortable-permutations-with-769d3c66/v1.0/A%20direct%20shifted%20bijection%20from%20two%20PDVP%20bans%20to%20two-stack-sortable%20permutations%20with%20one%20123.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24859246
+
+- **A direct subset transfer for balanced interval moments**  
+  [PDF](../papers/wrs-p011555/v1.0/A%20direct%20subset%20transfer%20for%20balanced%20interval%20moments.pdf) · v1.0 · 2026-12-20 · [WRS-P011555-v1](https://worldresearchstate.com/research/papers/WRS-P011555/v/1/)
 
 - **A direct trace proof of the known square–pentagon bias interval**  
   [PDF](../papers/n1206b2-cb-c4-c5-bias-alternative/v1.0/A%20direct%20trace%20proof%20of%20the%20known%20square%E2%80%93pentagon%20bias%20interval.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24909722
@@ -71,6 +77,12 @@
 - **A Dirichlet-convolution identity for the N=1-star vacuum count**  
   [PDF](../papers/p3-9629/v1.0/A%20Dirichlet-convolution%20identity%20for%20the%20N%3D1-star%20vacuum%20count.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701882
 
+- **A disconnected weak Hopf double with a vanishing Davies gap**  
+  [PDF](../papers/wrs-p011661/v1.0/A%20disconnected%20weak%20Hopf%20double%20with%20a%20vanishing%20Davies%20gap.pdf) · v1.0 · 2026-12-20 · [WRS-P011661-v1](https://worldresearchstate.com/research/papers/WRS-P011661/v/1/)
+
+- **A discontinuous relative entropy comparison at zero matrix conditional information**  
+  [PDF](../papers/wrs-p011662/v1.0/A%20discontinuous%20relative%20entropy%20comparison%20at%20zero%20matrix%20conditional%20information.pdf) · v1.0 · 2026-12-20 · [WRS-P011662-v1](https://worldresearchstate.com/research/papers/WRS-P011662/v/1/)
+
 - **A disorder-measurable torus limit for uniform monomer–dimer weights**  
   [PDF](../papers/a-disorder-measurable-torus-limit-for-uniform-monomerdimer-weights-b632afd2/v1.0/A%20disorder-measurable%20torus%20limit%20for%20uniform%20monomer%E2%80%93dimer%20weights.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24859193
 
@@ -85,6 +97,9 @@
 
 - **A distance-uniform risk bound for locally postselected surface-code memory**  
   [PDF](../papers/n1208p2-b07-surface-accepted-risk-uniform-distance/v1.0/A%20distance-uniform%20risk%20bound%20for%20locally%20postselected%20surface-code%20memory.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25068006
+
+- **A divergent additive correction for the tangram avoidance alphabet**  
+  [PDF](../papers/wrs-p011098/v1.0/A%20divergent%20additive%20correction%20for%20the%20tangram%20avoidance%20alphabet.pdf) · v1.0 · 2026-12-20 · [WRS-P011098-v1](https://worldresearchstate.com/research/papers/WRS-P011098/v/1/)
 
 - **A diverging inclusion–exclusion defect for Euclidean magnitude**  
   [PDF](../papers/n1207-p-33321-excision-defect/v1.0/A%20diverging%20inclusion%E2%80%93exclusion%20defect%20for%20Euclidean%20magnitude.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033067
@@ -292,6 +307,9 @@
 
 - **A finite ququart correlation test beyond one classical bit**  
   [PDF](../papers/n1207e-p-33638/v1.0/A%20finite%20ququart%20correlation%20test%20beyond%20one%20classical%20bit.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033496
+
+- **A finite rank criterion for Cohen–Macaulay monomial images**  
+  [PDF](../papers/wrs-p011534/v1.0/A%20finite%20rank%20criterion%20for%20Cohen%E2%80%93Macaulay%20monomial%20images.pdf) · v1.0 · 2026-12-20 · [WRS-P011534-v1](https://worldresearchstate.com/research/papers/WRS-P011534/v/1/)
 
 - **A finite recursive criterion for dimension-controlled longest increasing subsequences**  
   [PDF](../papers/n1208-p3-recursive-permuton-lis-dimension/v1.0/A%20finite%20recursive%20criterion%20for%20dimension-controlled%20longest%20increasing%20subsequences.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25026920

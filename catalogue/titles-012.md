@@ -1,6 +1,9 @@
-# Titles 1,141–1,245
+# Titles 1,208–1,319
 
 [Previous](titles-011.md) · [All titles](README.md) · [Next](titles-013.md)
+
+- **A smooth equality case outside the twisted trinomial construction**  
+  [PDF](../papers/wrs-p011191/v1.0/A%20smooth%20equality%20case%20outside%20the%20twisted%20trinomial%20construction.pdf) · v1.0 · 2026-12-20 · [WRS-P011191-v1](https://worldresearchstate.com/research/papers/WRS-P011191/v/1/)
 
 - **A smooth periodic function with a countably infinite maximizing-radius range**  
   [PDF](../papers/n1207-p-33172-infinite-radii/v1.0/A%20smooth%20periodic%20function%20with%20a%20countably%20infinite%20maximizing-radius%20range.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033254
@@ -32,6 +35,9 @@
 - **A sparse two-factor model with no 2-delightful term order**  
   [PDF](../papers/s6-r5-original-27391/v1.0/A%20sparse%20two-factor%20model%20with%20no%202-delightful%20term%20order.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24796956
 
+- **A spatial derivative measure for Gaussian maxima in nonuniform logarithmic environments**  
+  [PDF](../papers/wrs-p011616/v1.0/A%20spatial%20derivative%20measure%20for%20Gaussian%20maxima%20in%20nonuniform%20logarithmic%20environments.pdf) · v1.0 · 2026-12-20 · [WRS-P011616-v1](https://worldresearchstate.com/research/papers/WRS-P011616/v/1/)
+
 - **A spectral curvature bound for generalized trace-inverse design**  
   [PDF](../papers/a-spectral-curvature-bound-for-generalized-trace-inverse-design-25c1dd63/v1.0/A%20spectral%20curvature%20bound%20for%20generalized%20trace-inverse%20design.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24871449
 
@@ -40,6 +46,9 @@
 
 - **A spectral-radius counterexample for the qubit entanglement-breaking index**  
   [PDF](../papers/n1208p2-b06-spectral-radius-eb-counterexample/v1.0/A%20spectral-radius%20counterexample%20for%20the%20qubit%20entanglement-breaking%20index.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25035246
+
+- **A speed-two front through a compact perturbation of KPP growth**  
+  [PDF](../papers/wrs-p011463/v1.0/A%20speed-two%20front%20through%20a%20compact%20perturbation%20of%20KPP%20growth.pdf) · v1.0 · 2026-12-20 · [WRS-P011463-v1](https://worldresearchstate.com/research/papers/WRS-P011463/v/1/)
 
 - **A spherical area bound for zero-overlap equivariant regions of tangent unit cylinders**  
   [PDF](../papers/n1204b6-og-cylinder-zero-overlap-enclosure/v1.0/A%20spherical%20area%20bound%20for%20zero-overlap%20equivariant%20regions%20of%20tangent%20unit%20cylinders.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25029191
@@ -76,6 +85,9 @@
 
 - **A square-root remainder for the maximal planar degree-two budget**  
   [PDF](../papers/n1208p1-c211-q34563-planar-degree-subdivision/v1.0/A%20square-root%20remainder%20for%20the%20maximal%20planar%20degree-two%20budget.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25035481
+
+- **A squarefree gap and a complete singleton hierarchy for weighted Pauli bounds**  
+  [PDF](../papers/wrs-p011408/v1.0/A%20squarefree%20gap%20and%20a%20complete%20singleton%20hierarchy%20for%20weighted%20Pauli%20bounds.pdf) · v1.0 · 2026-12-20 · [WRS-P011408-v1](https://worldresearchstate.com/research/papers/WRS-P011408/v/1/)
 
 - **A stable nonlinear opinion branch with reversed bias response**  
   [PDF](../papers/d13-p02g-opinion-bias/v1.0/A%20stable%20nonlinear%20opinion%20branch%20with%20reversed%20bias%20response.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25145347
@@ -164,6 +176,9 @@
 - **A strict distance-energy gap on the Reuleaux triangle**  
   [PDF](../papers/s6-i1230-original-28690/v1.0/A%20strict%20distance-energy%20gap%20on%20the%20Reuleaux%20triangle.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24798534
 
+- **A strict drop of the convex-combination Daugavet index under an ℓ₁ self-sum**  
+  [PDF](../papers/wrs-p011240/v1.0/A%20strict%20drop%20of%20the%20convex-combination%20Daugavet%20index%20under%20an%20%E2%84%93%E2%82%81%20self-sum.pdf) · v1.0 · 2026-12-20 · [WRS-P011240-v1](https://worldresearchstate.com/research/papers/WRS-P011240/v/1/)
+
 - **A strict entropy comparison for two forbidden six-by-six patterns**  
   [PDF](../papers/o386-b02-forbidden-pattern-entropy/v1.0/A%20strict%20entropy%20comparison%20for%20two%20forbidden%20six-by-six%20patterns.pdf) · v1.0 · 2026-12-09 · 10.5281/zenodo.25025494
 
@@ -185,6 +200,9 @@
 - **A strict first-mover loss in one-card poker with arbitrary reraises**  
   [PDF](../papers/d13-p03-m-38055/v1.0/A%20strict%20first-mover%20loss%20in%20one-card%20poker%20with%20arbitrary%20reraises.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25145402
 
+- **A strict first-player win on hosts of arbitrarily large clique number**  
+  [PDF](../papers/wrs-p011026/v1.0/A%20strict%20first-player%20win%20on%20hosts%20of%20arbitrarily%20large%20clique%20number.pdf) · v1.0 · 2026-12-20 · [WRS-P011026-v1](https://worldresearchstate.com/research/papers/WRS-P011026/v/1/)
+
 - **A strict fixed-cut Helstrom gap for the Conlon mixed-qubit pair**  
   [PDF](../papers/n1206b2-th-all-copy-helstrom-gap/v1.0/A%20strict%20fixed-cut%20Helstrom%20gap%20for%20the%20Conlon%20mixed-qubit%20pair.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25027308
 
@@ -193,6 +211,9 @@
 
 - **A strict gap between preordering and quadratic-module constants**  
   [PDF](../papers/s6-r2-original-23764/v1.0/A%20strict%20gap%20between%20preordering%20and%20quadratic-module%20constants.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24800669
+
+- **A strict gap between vertex and total packing chromatic numbers**  
+  [PDF](../papers/wrs-p010977/v1.0/A%20strict%20gap%20between%20vertex%20and%20total%20packing%20chromatic%20numbers.pdf) · v1.0 · 2026-12-20 · [WRS-P010977-v1](https://worldresearchstate.com/research/papers/WRS-P010977/v/1/)
 
 - **A strict hierarchy of iterated tense completeness in one modality**  
   [PDF](../papers/d13-p05-a02-39148/v1.0/A%20strict%20hierarchy%20of%20iterated%20tense%20completeness%20in%20one%20modality.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25143102

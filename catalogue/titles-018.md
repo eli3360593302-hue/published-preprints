@@ -1,4 +1,4 @@
-# Titles 1,766–1,866
+# Titles 1,860–1,962
 
 [Previous](titles-017.md) · [All titles](README.md) · [Next](titles-019.md)
 
@@ -259,6 +259,12 @@
 
 - **An exposed associative-hull point that splits among general copulas**  
   [PDF](../papers/n1208-p3-associative-copula-hull-exposed-point/v1.0/An%20exposed%20associative-hull%20point%20that%20splits%20among%20general%20copulas.pdf) · v1.0 · 2026-12-09 · 10.5281/zenodo.25025860
+
+- **An exposed diametral point that loses its convex combination property in the bidual**  
+  [PDF](../papers/wrs-p011194/v1.0/An%20exposed%20diametral%20point%20that%20loses%20its%20convex%20combination%20property%20in%20the%20bidual.pdf) · v1.0 · 2026-12-20 · [WRS-P011194-v1](https://worldresearchstate.com/research/papers/WRS-P011194/v/1/)
+
+- **An exposed ternary octic with sums of squares at all large odd powers**  
+  [PDF](../papers/wrs-p011583/v1.0/An%20exposed%20ternary%20octic%20with%20sums%20of%20squares%20at%20all%20large%20odd%20powers.pdf) · v1.0 · 2026-12-20 · [WRS-P011583-v1](https://worldresearchstate.com/research/papers/WRS-P011583/v/1/)
 
 - **An extension-resistant obstruction to the multimarginal Minty converse**  
   [PDF](../papers/p3-3111/v1.0/An%20extension-resistant%20obstruction%20to%20the%20multimarginal%20Minty%20converse.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701079

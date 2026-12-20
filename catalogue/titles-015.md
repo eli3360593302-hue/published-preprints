@@ -1,4 +1,4 @@
-# Titles 1,455–1,559
+# Titles 1,539–1,648
 
 [Previous](titles-014.md) · [All titles](README.md) · [Next](titles-016.md)
 
@@ -128,6 +128,9 @@
 - **Affine inversion differences for every finite forbidden set containing 1324**  
   [PDF](../papers/n1207-s-32278-affine-inversion-diagonals/v1.0/Affine%20inversion%20differences%20for%20every%20finite%20forbidden%20set%20containing%201324.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25067332
 
+- **Affine Karpelevič bounds near equilibrium and their correction**  
+  [PDF](../papers/wrs-p011164/v1.0/Affine%20Karpelevi%C4%8D%20bounds%20near%20equilibrium%20and%20their%20correction.pdf) · v1.0 · 2026-12-20 · [WRS-P011164-v1](https://worldresearchstate.com/research/papers/WRS-P011164/v/1/)
+
 - **Affine rigidity and singular systems in equal-perimeter floorplans**  
   [PDF](../papers/n1208p2-b07-equal-perimeter-floorplan-rigidity/v1.0/Affine%20rigidity%20and%20singular%20systems%20in%20equal-perimeter%20floorplans.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25067809
 
@@ -169,6 +172,9 @@
 
 - **Algebraic and physical uniqueness in the Shcherbina–Tirozzi model**  
   [PDF](../papers/n1207e-p-33654/v1.0/Algebraic%20and%20physical%20uniqueness%20in%20the%20Shcherbina%E2%80%93Tirozzi%20model.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25037130
+
+- **Algebraic and transcendental values of lower max-plus joint spectral radii**  
+  [PDF](../papers/wrs-p011411/v1.0/Algebraic%20and%20transcendental%20values%20of%20lower%20max-plus%20joint%20spectral%20radii.pdf) · v1.0 · 2026-12-20 · [WRS-P011411-v1](https://worldresearchstate.com/research/papers/WRS-P011411/v/1/)
 
 - **Algebraic connectivity from eccentricity counts: a quadratic bound and balanced minimizers**  
   [PDF](../papers/n1212-p02-37080-eccentricity-fiedler-cut-minimum/v1.0/Algebraic%20connectivity%20from%20eccentricity%20counts%20-%20a%20quadratic%20bound%20and%20balanced%20minimizers.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25123330
@@ -217,6 +223,9 @@
 
 - **All convex polyhedra with six-sided admissible shadows**  
   [PDF](../papers/o386-b01-equiprojective-six/v1.0/All%20convex%20polyhedra%20with%20six-sided%20admissible%20shadows.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25034239
+
+- **All cycle maximisers without a six-vertex path and the edge extremal residues**  
+  [PDF](../papers/wrs-p011193/v1.0/All%20cycle%20maximisers%20without%20a%20six-vertex%20path%20and%20the%20edge%20extremal%20residues.pdf) · v1.0 · 2026-12-20 · [WRS-P011193-v1](https://worldresearchstate.com/research/papers/WRS-P011193/v/1/)
 
 - **All discounts in the binary link-sampling conjecture**  
   [PDF](../papers/a0217-40710/v1.0/All%20discounts%20in%20the%20binary%20link-sampling%20conjecture.pdf) · v1.0 · 2026-12-18 · 10.5281/zenodo.25363273
@@ -269,6 +278,9 @@
 - **All fixed-deficit diagonal asymptotics of Hardinian arrays**  
   [PDF](../papers/c3-7946/v1.0/All%20fixed-deficit%20diagonal%20asymptotics%20of%20Hardinian%20arrays.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700585
 
+- **All generalised signless Laplacian cospectral pairs among threshold graphs**  
+  [PDF](../papers/wrs-p011362/v1.0/All%20generalised%20signless%20Laplacian%20cospectral%20pairs%20among%20threshold%20graphs.pdf) · v1.0 · 2026-12-20 · [WRS-P011362-v1](https://worldresearchstate.com/research/papers/WRS-P011362/v/1/)
+
 - **All graded exact derivations of the quiver box product**  
   [PDF](../papers/n1207-r-33343-nonlocal-quiver-derivations/v1.0/All%20graded%20exact%20derivations%20of%20the%20quiver%20box%20product.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25029258
 
@@ -283,6 +295,9 @@
 
 - **All minimal forbidden partial cube-minors of daisy cubes**  
   [PDF](../papers/n1207-s-32001-daisy-forbidden-minors/v1.0/All%20minimal%20forbidden%20partial%20cube-minors%20of%20daisy%20cubes.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25029473
+
+- **All minimisers of the equal-weights Colless index**  
+  [PDF](../papers/wrs-p011231/v1.0/All%20minimisers%20of%20the%20equal-weights%20Colless%20index.pdf) · v1.0 · 2026-12-20 · [WRS-P011231-v1](https://worldresearchstate.com/research/papers/WRS-P011231/v/1/)
 
 - **All minimizer transitions of the σ-Brjuno function**  
   [PDF](../papers/p3-8754/v1.0/All%20minimizer%20transitions%20of%20the%20%CF%83-Brjuno%20function.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701544
