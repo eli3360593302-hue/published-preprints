@@ -1,4 +1,4 @@
-# Titles 711–812
+# Titles 718–820
 
 [Previous](titles-007.md) · [All titles](README.md) · [Next](titles-009.md)
 
@@ -250,6 +250,9 @@
 
 - **A polyhedral Banach norm with Cantor extreme points and nonattaining Bochner tensors**  
   [PDF](../papers/s6-b2-polyhedral-cantor-tensors/v1.0/A%20polyhedral%20Banach%20norm%20with%20Cantor%20extreme%20points%20and%20nonattaining%20Bochner%20tensors.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24802964
+
+- **A polynomial algorithm for spanning even trees in interval graphs**  
+  [PDF](../papers/wrs-p010650/v1.0/A%20polynomial%20algorithm%20for%20spanning%20even%20trees%20in%20interval%20graphs.pdf) · v1.0 · 2026-12-20 · [WRS-P010650-v1](https://worldresearchstate.com/research/papers/WRS-P010650/v/1/)
 
 - **A polynomial gain from feedback in a finite award menu**  
   [PDF](../papers/n1212-award-feedback-prefactor/v1.0/A%20polynomial%20gain%20from%20feedback%20in%20a%20finite%20award%20menu.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25119159

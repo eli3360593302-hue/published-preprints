@@ -1,4 +1,4 @@
-# Titles 1,420–1,520
+# Titles 1,434–1,536
 
 [Previous](titles-014.md) · [All titles](README.md) · [Next](titles-016.md)
 
@@ -116,6 +116,9 @@
 - **Affine equality seeds and the cost of interleaved closure**  
   [PDF](../papers/n1212-affine-equality-seed-complexity/v1.0/Affine%20equality%20seeds%20and%20the%20cost%20of%20interleaved%20closure.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25120641
 
+- **Affine feasibility for coloured face numbers of balanced simplicial polytopes**  
+  [PDF](../papers/wrs-p010544/v1.0/Affine%20feasibility%20for%20coloured%20face%20numbers%20of%20balanced%20simplicial%20polytopes.pdf) · v1.0 · 2026-12-20 · [WRS-P010544-v1](https://worldresearchstate.com/research/papers/WRS-P010544/v/1/)
+
 - **Affine inversion differences for every finite forbidden set containing 1324**  
   [PDF](../papers/n1207-s-32278-affine-inversion-diagonals/v1.0/Affine%20inversion%20differences%20for%20every%20finite%20forbidden%20set%20containing%201324.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25067332
 
@@ -193,6 +196,9 @@
 
 - **Algorithms for logical readings and the boundary created by background axioms**  
   [PDF](../papers/n1207-q-32695-scope-reading-algorithms/v1.0/Algorithms%20for%20logical%20readings%20and%20the%20boundary%20created%20by%20background%20axioms.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25027624
+
+- **All adapted Wasserstein barycentres and a backward test for uniqueness**  
+  [PDF](../papers/wrs-p010531/v1.0/All%20adapted%20Wasserstein%20barycentres%20and%20a%20backward%20test%20for%20uniqueness.pdf) · v1.0 · 2026-12-20 · [WRS-P010531-v1](https://worldresearchstate.com/research/papers/WRS-P010531/v/1/)
 
 - **All affine-Galois orbits of minimal vanishing sets in μ105**  
   [PDF](../papers/s6-b2-rp-27726/v1.0/All%20affine-Galois%20orbits%20of%20minimal%20vanishing%20sets%20in%20%CE%BC105.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24807942

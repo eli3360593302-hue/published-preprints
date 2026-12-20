@@ -1,4 +1,4 @@
-# Titles 609–710
+# Titles 614–717
 
 [Previous](titles-006.md) · [All titles](README.md) · [Next](titles-008.md)
 
@@ -22,6 +22,9 @@
 
 - **A local Kendall--Blackwell renewal criterion when the index can vanish**  
   [PDF](../papers/n1212-p03-kendall-vanishing-index/v1.0/A%20local%20Kendall--Blackwell%20renewal%20criterion%20when%20the%20index%20can%20vanish.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25123861
+
+- **A local replacement test for equality of packing and Grundy packing numbers**  
+  [PDF](../papers/wrs-p010534/v1.0/A%20local%20replacement%20test%20for%20equality%20of%20packing%20and%20Grundy%20packing%20numbers.pdf) · v1.0 · 2026-12-20 · [WRS-P010534-v1](https://worldresearchstate.com/research/papers/WRS-P010534/v/1/)
 
 - **A local row involution decouples determinant sign from Bernoulli cokernels**  
   [PDF](../papers/c3-8813/v1.0/A%20local%20row%20involution%20decouples%20determinant%20sign%20from%20Bernoulli%20cokernels.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700679
@@ -214,6 +217,9 @@
 
 - **A modular Stanley sequence eventually strictly below the classical one**  
   [PDF](../papers/s6-i1230-original-28414/v1.0/A%20modular%20Stanley%20sequence%20eventually%20strictly%20below%20the%20classical%20one.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24765792
+
+- **A module complex for signed elementary positivity on the partition lattice**  
+  [PDF](../papers/wrs-p010540/v1.0/A%20module%20complex%20for%20signed%20elementary%20positivity%20on%20the%20partition%20lattice.pdf) · v1.0 · 2026-12-20 · [WRS-P010540-v1](https://worldresearchstate.com/research/papers/WRS-P010540/v/1/)
 
 - **A monadic sentence with sharp continuum-sized countermodels**  
   [PDF](../papers/d14-g02-t23/v1.0/A%20monadic%20sentence%20with%20sharp%20continuum-sized%20countermodels.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25183506

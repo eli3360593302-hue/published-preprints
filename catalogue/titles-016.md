@@ -1,4 +1,4 @@
-# Titles 1,521–1,620
+# Titles 1,537–1,638
 
 [Previous](titles-015.md) · [All titles](README.md) · [Next](titles-017.md)
 
@@ -179,6 +179,9 @@
 - **Almost sure consensus for bounded stationary ergodic lattice opinions**  
   [PDF](../papers/s6-i1230-1824/v1.0/Almost%20sure%20consensus%20for%20bounded%20stationary%20ergodic%20lattice%20opinions.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24804961
 
+- **Almost sure limits of posterior quantile errors at low noise**  
+  [PDF](../papers/wrs-p010555/v1.0/Almost%20sure%20limits%20of%20posterior%20quantile%20errors%20at%20low%20noise.pdf) · v1.0 · 2026-12-20 · [WRS-P010555-v1](https://worldresearchstate.com/research/papers/WRS-P010555/v/1/)
+
 - **Almost sure resistance endpoints on one critical binary series-parallel tree**  
   [PDF](../papers/n1212-p03-35670/v1.0/Almost%20sure%20resistance%20endpoints%20on%20one%20critical%20binary%20series-parallel%20tree.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25124338
 
@@ -271,6 +274,9 @@
 
 - **An algebraic enumeration of 201-avoiding ascent sequences**  
   [PDF](../papers/c2-699/v1.0/An%20algebraic%20enumeration%20of%20201-avoiding%20ascent%20sequences.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24668628
+
+- **An algebraic formula for the spectral gap of the Moran model with selection at birth**  
+  [PDF](../papers/wrs-p010533/v1.0/An%20algebraic%20formula%20for%20the%20spectral%20gap%20of%20the%20Moran%20model%20with%20selection%20at%20birth.pdf) · v1.0 · 2026-12-20 · [WRS-P010533-v1](https://worldresearchstate.com/research/papers/WRS-P010533/v/1/)
 
 - **An Algebraic Generating Function for Circular Vertical-Strip Diagrams**  
   [PDF](../papers/s6-r5-original-27100/v1.0/An%20Algebraic%20Generating%20Function%20for%20Circular%20Vertical-Strip%20Diagrams.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24797080

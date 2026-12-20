@@ -2,13 +2,15 @@
 
 Zixuan He · University of Glasgow
 
-Browse by title or [download the searchable CSV](index.csv). This catalogue lists 10,530 works and 10,708 versions mirrored here. Find the full [WRS Research archive](https://worldresearchstate.com/research/) online. Each file link opens a copy in this repository. The listed Zenodo identifiers are historical references and may no longer resolve.
+Browse by title or [download the searchable CSV](index.csv). This catalogue lists 10,651 works and 10,829 versions mirrored here. Find the full [WRS Research archive](https://worldresearchstate.com/research/) online. Each file link opens a copy in this repository. The listed Zenodo identifiers are historical references and may no longer resolve.
 
 [Research problems and answers](../problems/README.md)
 
-[Latest WRS release](https://worldresearchstate.com/research/papers/WRS-P010530/v/1/) · [Nearly orthogonal states at first passage under identical homodyne current laws](../papers/wrs-p010530/v1.0/Nearly%20orthogonal%20states%20at%20first%20passage%20under%20identical%20homodyne%20current%20laws.pdf) · 2026-12-19
+[Earlier WRS release](https://worldresearchstate.com/research/papers/WRS-P010530/v/1/) · [Nearly orthogonal states at first passage under identical homodyne current laws](../papers/wrs-p010530/v1.0/Nearly%20orthogonal%20states%20at%20first%20passage%20under%20identical%20homodyne%20current%20laws.pdf) · 2026-12-19
 
 [235 preprints first published on 19 December 2026](2026-12-19-235.md)
+
+[121 preprints first published on 20 December 2026](2026-12-20-121.md)
 
 ## Titles
 

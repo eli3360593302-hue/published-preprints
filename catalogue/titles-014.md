@@ -1,4 +1,4 @@
-# Titles 1,318–1,419
+# Titles 1,331–1,433
 
 [Previous](titles-013.md) · [All titles](README.md) · [Next](titles-015.md)
 
@@ -124,6 +124,9 @@
 
 - **A variance obstruction at square-root omission scale for semipermutation polynomials**  
   [PDF](../papers/n1207-s-33026-semipermutation-variance-obstruction/v1.0/A%20variance%20obstruction%20at%20square-root%20omission%20scale%20for%20semipermutation%20polynomials.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25058577
+
+- **A variation-bounded Nullstellensatz for complex path signatures**  
+  [PDF](../papers/wrs-p010590/v1.0/A%20variation-bounded%20Nullstellensatz%20for%20complex%20path%20signatures.pdf) · v1.0 · 2026-12-20 · [WRS-P010590-v1](https://worldresearchstate.com/research/papers/WRS-P010590/v/1/)
 
 - **A vertex charge obstruction to first inflation of the modified Mosseri–Sadoc tiles**  
   [PDF](../papers/a-vertex-charge-obstruction-to-first-inflation-of-the-modified-mosserisadoc-tiles-09dce04b/v1.0/A%20vertex%20charge%20obstruction%20to%20first%20inflation%20of%20the%20modified%20Mosseri%E2%80%93Sadoc%20tiles.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24859674

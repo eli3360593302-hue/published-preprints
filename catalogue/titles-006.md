@@ -1,9 +1,15 @@
-# Titles 507–608
+# Titles 508–613
 
 [Previous](titles-005.md) · [All titles](README.md) · [Next](titles-007.md)
 
+- **A fourth-power temporal information law at fixed Gaussian monitoring strength**  
+  [PDF](../papers/wrs-p010559/v1.0/A%20fourth-power%20temporal%20information%20law%20at%20fixed%20Gaussian%20monitoring%20strength.pdf) · v1.0 · 2026-12-20 · [WRS-P010559-v1](https://worldresearchstate.com/research/papers/WRS-P010559/v/1/)
+
 - **A fractional commutator admits symbol-dependent weighting for every symbol**  
   [PDF](../papers/s6-i1230-28404/v1.0/A%20fractional%20commutator%20admits%20symbol-dependent%20weighting%20for%20every%20symbol.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24804324
+
+- **A fractional domination gap for universal strong-product factors**  
+  [PDF](../papers/wrs-p010566/v1.0/A%20fractional%20domination%20gap%20for%20universal%20strong-product%20factors.pdf) · v1.0 · 2026-12-20 · [WRS-P010566-v1](https://worldresearchstate.com/research/papers/WRS-P010566/v/1/)
 
 - **A fractional endpoint singularity in the hard-wall quantum walk**  
   [PDF](../papers/n1207e-p-33440/v1.0/A%20fractional%20endpoint%20singularity%20in%20the%20hard-wall%20quantum%20walk.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25036607
@@ -260,11 +266,17 @@
 - **A light-neighbor threshold of 17 for planar graphs of minimum degree at least three**  
   [PDF](../papers/a-light-neighbor-threshold-of-17-for-planar-graphs-of-minimum-degree-at-least-three-ca620bb0/v1.0/A%20light-neighbor%20threshold%20of%2017%20for%20planar%20graphs%20of%20minimum%20degree%20at%20least%20three.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24858776
 
+- **A light-traffic penalty for a rank exception to multiserver Gittins scheduling**  
+  [PDF](../papers/wrs-p010635/v1.0/A%20light-traffic%20penalty%20for%20a%20rank%20exception%20to%20multiserver%20Gittins%20scheduling.pdf) · v1.0 · 2026-12-20 · [WRS-P010635-v1](https://worldresearchstate.com/research/papers/WRS-P010635/v/1/)
+
 - **A linear approximation-ratio counterexample for Siriaisa v0.0.9**  
   [PDF](../papers/n1212-p03-36856/v1.0/A%20linear%20approximation-ratio%20counterexample%20for%20Siriaisa%20v0.0.9.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25125851
 
 - **A linear bijection from 012-avoiding inversion sequences to Boolean permutations**  
   [PDF](../papers/a-linear-bijection-from-012-avoiding-inversion-sequences-to-boolean-permutations-26d48bba/v1.0/A%20linear%20bijection%20from%20012-avoiding%20inversion%20sequences%20to%20Boolean%20permutations.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24871019
+
+- **A linear cut-vertex gap for mobile general position**  
+  [PDF](../papers/wrs-p010571/v1.0/A%20linear%20cut-vertex%20gap%20for%20mobile%20general%20position.pdf) · v1.0 · 2026-12-20 · [WRS-P010571-v1](https://worldresearchstate.com/research/papers/WRS-P010571/v/1/)
 
 - **A linear deficit is necessary for universal equi-square reconfiguration**  
   [PDF](../papers/d13-p02g-equi-square-reconfiguration/v1.0/A%20linear%20deficit%20is%20necessary%20for%20universal%20equi-square%20reconfiguration.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25144515

@@ -1,4 +1,4 @@
-# Titles 1,115–1,214
+# Titles 1,123–1,225
 
 [Previous](titles-011.md) · [All titles](README.md) · [Next](titles-013.md)
 
@@ -22,6 +22,9 @@
 
 - **A spanning nonnormal lattice hull of a five-dimensional ellipsoid**  
   [PDF](../papers/n1207-s-30303-spanning-ellipsoid-hole/v1.0/A%20spanning%20nonnormal%20lattice%20hull%20of%20a%20five-dimensional%20ellipsoid.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033150
+
+- **A sparse logical witness for pairing domination**  
+  [PDF](../papers/wrs-p010570/v1.0/A%20sparse%20logical%20witness%20for%20pairing%20domination.pdf) · v1.0 · 2026-12-20 · [WRS-P010570-v1](https://worldresearchstate.com/research/papers/WRS-P010570/v/1/)
 
 - **A sparse two-factor model with no 2-delightful term order**  
   [PDF](../papers/s6-r5-original-27391/v1.0/A%20sparse%20two-factor%20model%20with%20no%202-delightful%20term%20order.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24796956
@@ -100,6 +103,9 @@
 
 - **A stationary process between the oldest and richest surviving vertices**  
   [PDF](../papers/d15-g05-p-39975/v1.0/A%20stationary%20process%20between%20the%20oldest%20and%20richest%20surviving%20vertices.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25216093
+
+- **A stationary random fixed point of the Voronoi centroid update**  
+  [PDF](../papers/wrs-p010621/v1.0/A%20stationary%20random%20fixed%20point%20of%20the%20Voronoi%20centroid%20update.pdf) · v1.0 · 2026-12-20 · [WRS-P010621-v1](https://worldresearchstate.com/research/papers/WRS-P010621/v/1/)
 
 - **A stationary renewal counterexample to the Strong 2R conjecture for Hegselmann–Krause dynamics**  
   [PDF](../papers/a-stationary-renewal-counterexample-to-the-strong-2r-conjecture-for-hegselmannkrause-d-e8b82560/v1.0/A%20stationary%20renewal%20counterexample%20to%20the%20Strong%202R%20conjecture%20for%20Hegselmann%E2%80%93Krause%20dynamics.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24859770
@@ -184,6 +190,9 @@
 
 - **A strict hierarchy of iterated tense completeness in one modality**  
   [PDF](../papers/d13-p05-a02-39148/v1.0/A%20strict%20hierarchy%20of%20iterated%20tense%20completeness%20in%20one%20modality.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25143102
+
+- **A strict improvement of the five-quarters bound for lower broadcast independence**  
+  [PDF](../papers/wrs-p010586/v1.0/A%20strict%20improvement%20of%20the%20five-quarters%20bound%20for%20lower%20broadcast%20independence.pdf) · v1.0 · 2026-12-20 · [WRS-P010586-v1](https://worldresearchstate.com/research/papers/WRS-P010586/v/1/)
 
 - **A strict improvement of the one-sided Wetzel chord trim**  
   [PDF](../papers/n1208p2-b07-strict-wetzel-chord-trim/v1.0/A%20strict%20improvement%20of%20the%20one-sided%20Wetzel%20chord%20trim.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25067345

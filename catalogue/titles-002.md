@@ -1,4 +1,4 @@
-# Titles 105–205
+# Titles 105–206
 
 [Previous](titles-001.md) · [All titles](README.md) · [Next](titles-003.md)
 
@@ -277,6 +277,9 @@
 
 - **A corrected circular sum for cyclic sieving on circulant sets**  
   [PDF](../papers/n1212-circular-sum-cyclic-sieving/v1.0/A%20corrected%20circular%20sum%20for%20cyclic%20sieving%20on%20circulant%20sets.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25121645
+
+- **A corrected factorial law for the generalised full wiring recurrence**  
+  [PDF](../papers/wrs-p010536/v1.0/A%20corrected%20factorial%20law%20for%20the%20generalised%20full%20wiring%20recurrence.pdf) · v1.0 · 2026-12-20 · [WRS-P010536-v1](https://worldresearchstate.com/research/papers/WRS-P010536/v/1/)
 
 - **A corrected recurrence and generating function for A395454**  
   [PDF](../papers/s6-bnd-a395454-recurrence/v1.0/A%20corrected%20recurrence%20and%20generating%20function%20for%20A395454.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24765987

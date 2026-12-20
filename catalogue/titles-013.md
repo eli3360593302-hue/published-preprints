@@ -1,4 +1,4 @@
-# Titles 1,215–1,317
+# Titles 1,226–1,330
 
 [Previous](titles-012.md) · [All titles](README.md) · [Next](titles-014.md)
 
@@ -242,6 +242,9 @@
 - **A uniform counterexample to a relative Katz-centrality comparison**  
   [PDF](../papers/n1207e-p-32913/v1.0/A%20uniform%20counterexample%20to%20a%20relative%20Katz-centrality%20comparison.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25040208
 
+- **A uniform covering threshold for spherical perturbations of a regular simplex**  
+  [PDF](../papers/wrs-p010609/v1.0/A%20uniform%20covering%20threshold%20for%20spherical%20perturbations%20of%20a%20regular%20simplex.pdf) · v1.0 · 2026-12-20 · [WRS-P010609-v1](https://worldresearchstate.com/research/papers/WRS-P010609/v/1/)
+
 - **A uniform degree cap for the collective distance of full character sectors**  
   [PDF](../papers/n1206n1-r-uniform-sector-distance/v1.0/A%20uniform%20degree%20cap%20for%20the%20collective%20distance%20of%20full%20character%20sectors.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24914913
 
@@ -289,6 +292,9 @@
 
 - **A uniform lower bound for the heft of restricted disjoint covers**  
   [PDF](../papers/n1207-p-32176-irdcs-low-heft/v1.0/A%20uniform%20lower%20bound%20for%20the%20heft%20of%20restricted%20disjoint%20covers.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25068794
+
+- **A uniform outer radius for Fisher–KPP propagation from arbitrary sets**  
+  [PDF](../papers/wrs-p010582/v1.0/A%20uniform%20outer%20radius%20for%20Fisher%E2%80%93KPP%20propagation%20from%20arbitrary%20sets.pdf) · v1.0 · 2026-12-20 · [WRS-P010582-v1](https://worldresearchstate.com/research/papers/WRS-P010582/v/1/)
 
 - **A uniform path-and-rotation proof of skew-tableau root evaluations**  
   [PDF](../papers/n1207-s-32881-skew-tableaux-rotation-proof/v1.0/A%20uniform%20path-and-rotation%20proof%20of%20skew-tableau%20root%20evaluations.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25030640
