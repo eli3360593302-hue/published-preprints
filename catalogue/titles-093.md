@@ -1,4 +1,4 @@
-# Titles 9,830–9,929
+# Titles 9,834–9,933
 
 [Previous](titles-092.md) · [All titles](README.md) · [Next](titles-094.md)
 

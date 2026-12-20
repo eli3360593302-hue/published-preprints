@@ -1,4 +1,4 @@
-# Titles 1,867–2,528
+# Titles 1,867–2,532
 
 [Previous](titles-018.md) · [All titles](README.md) · [Next](titles-020.md)
 
@@ -347,6 +347,9 @@
 - **Cauchy drift corrections and strict logarithmic Sobolev improvement**  
   [PDF](../papers/wrs-p010488/v1.0/Cauchy%20drift%20corrections%20and%20strict%20logarithmic%20Sobolev%20improvement.pdf) · v1.0 · 2026-12-19 · [WRS-P010488-v1](https://worldresearchstate.com/research/papers/WRS-P010488/v/1/)
 
+- **Central modes of coherent path lengths on random spherical polytopes**  
+  [PDF](../papers/wrs-p010925/v1.0/Central%20modes%20of%20coherent%20path%20lengths%20on%20random%20spherical%20polytopes.pdf) · v1.0 · 2026-12-20 · [WRS-P010925-v1](https://worldresearchstate.com/research/papers/WRS-P010925/v/1/)
+
 - **Chow lines and secants under projection distance**  
   [PDF](../papers/wrs-p010618/v1.0/Chow%20lines%20and%20secants%20under%20projection%20distance.pdf) · v1.0 · 2026-12-20 · [WRS-P010618-v1](https://worldresearchstate.com/research/papers/WRS-P010618/v/1/)
 
@@ -394,6 +397,9 @@
 
 - **Conditional dimension and coordinate choice in empirical copula rates**  
   [PDF](../papers/wrs-p010520/v1.0/Conditional%20dimension%20and%20coordinate%20choice%20in%20empirical%20copula%20rates.pdf) · v1.0 · 2026-12-19 · [WRS-P010520-v1](https://worldresearchstate.com/research/papers/WRS-P010520/v/1/)
+
+- **Conditional occupation and the square-root transition on homogeneous trees**  
+  [PDF](../papers/wrs-p010926/v1.0/Conditional%20occupation%20and%20the%20square-root%20transition%20on%20homogeneous%20trees.pdf) · v1.0 · 2026-12-20 · [WRS-P010926-v1](https://worldresearchstate.com/research/papers/WRS-P010926/v/1/)
 
 - **Conditional projection errors for slow variables without direct noise**  
   [PDF](../papers/wrs-p010472/v1.0/Conditional%20projection%20errors%20for%20slow%20variables%20without%20direct%20noise.pdf) · v1.0 · 2026-12-19 · [WRS-P010472-v1](https://worldresearchstate.com/research/papers/WRS-P010472/v/1/)
@@ -469,6 +475,12 @@
 
 - **Critical fluctuations of edge counts in symmetric edge polytopes and their triangulations**  
   [PDF](../papers/wrs-p010595/v1.0/Critical%20fluctuations%20of%20edge%20counts%20in%20symmetric%20edge%20polytopes%20and%20their%20triangulations.pdf) · v1.0 · 2026-12-20 · [WRS-P010595-v1](https://worldresearchstate.com/research/papers/WRS-P010595/v/1/)
+
+- **Critical population laws on regular trees and lifetimes on random regular graphs**  
+  [PDF](../papers/wrs-p010927/v1.0/Critical%20population%20laws%20on%20regular%20trees%20and%20lifetimes%20on%20random%20regular%20graphs.pdf) · v1.0 · 2026-12-20 · [WRS-P010927-v1](https://worldresearchstate.com/research/papers/WRS-P010927/v/1/)
+
+- **Critical regularity and segment tests for two-colour percolation on regular trees**  
+  [PDF](../papers/wrs-p010924/v1.0/Critical%20regularity%20and%20segment%20tests%20for%20two-colour%20percolation%20on%20regular%20trees.pdf) · v1.0 · 2026-12-20 · [WRS-P010924-v1](https://worldresearchstate.com/research/papers/WRS-P010924/v/1/)
 
 - **Critical winning probabilities and periodic laws in hybrid minimax games**  
   [PDF](../papers/wrs-p010588/v1.0/Critical%20winning%20probabilities%20and%20periodic%20laws%20in%20hybrid%20minimax%20games.pdf) · v1.0 · 2026-12-20 · [WRS-P010588-v1](https://worldresearchstate.com/research/papers/WRS-P010588/v/1/)
