@@ -1,4 +1,4 @@
-# Titles 1,860–1,962
+# Titles 1,869–1,971
 
 [Previous](titles-017.md) · [All titles](README.md) · [Next](titles-019.md)
 

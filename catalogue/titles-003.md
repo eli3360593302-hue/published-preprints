@@ -1,4 +1,4 @@
-# Titles 218–323
+# Titles 219–325
 
 [Previous](titles-002.md) · [All titles](README.md) · [Next](titles-004.md)
 
@@ -49,6 +49,9 @@
 
 - **A critical continuum polymer from a deterministic point**  
   [PDF](../papers/wrs-p010381/v1.0/A%20critical%20continuum%20polymer%20from%20a%20deterministic%20point.pdf) · v1.0 · 2026-12-19 · [WRS-P010381-v1](https://worldresearchstate.com/research/papers/WRS-P010381/v/1/)
+
+- **A critical height exponent for depth-weighted random trees**  
+  [PDF](../papers/wrs-p011719/v1.0/A%20critical%20height%20exponent%20for%20depth-weighted%20random%20trees.pdf) · v1.0 · 2026-12-20 · [WRS-P011719-v1](https://worldresearchstate.com/research/papers/WRS-P011719/v/1/)
 
 - **A critical Maker–Breaker domination game with no critical first-move residual**  
   [PDF](../papers/wrs-p011057/v1.0/A%20critical%20Maker%E2%80%93Breaker%20domination%20game%20with%20no%20critical%20first-move%20residual.pdf) · v1.0 · 2026-12-20 · [WRS-P011057-v1](https://worldresearchstate.com/research/papers/WRS-P011057/v/1/)

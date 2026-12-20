@@ -1,4 +1,4 @@
-# Titles 1,320–1,428
+# Titles 1,325–1,434
 
 [Previous](titles-012.md) · [All titles](README.md) · [Next](titles-014.md)
 
@@ -55,6 +55,9 @@
 
 - **A three-dimensional black noise from the critical stochastic heat flow**  
   [PDF](../papers/wrs-p010317/v1.0/A%20three-dimensional%20black%20noise%20from%20the%20critical%20stochastic%20heat%20flow.pdf) · v1.0 · 2026-12-19 · [WRS-P010317-v1](https://worldresearchstate.com/research/papers/WRS-P010317/v/1/)
+
+- **A three-dimensional controllable pair with switch counts of order inverse time**  
+  [PDF](../papers/wrs-p011702/v1.0/A%20three-dimensional%20controllable%20pair%20with%20switch%20counts%20of%20order%20inverse%20time.pdf) · v1.0 · 2026-12-20 · [WRS-P011702-v1](https://worldresearchstate.com/research/papers/WRS-P011702/v/1/)
 
 - **A three-eigenvalue graph beyond both valency-class star-complement searches**  
   [PDF](../papers/n1207-s-32227-three-eigenvalue-star-complement/v1.0/A%20three-eigenvalue%20graph%20beyond%20both%20valency-class%20star-complement%20searches.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033189

@@ -1,4 +1,4 @@
-# Titles 1,649–1,756
+# Titles 1,657–1,765
 
 [Previous](titles-015.md) · [All titles](README.md) · [Next](titles-017.md)
 
@@ -97,6 +97,9 @@
 
 - **All-paths temporality without large permutation kernels**  
   [PDF](../papers/wrs-p011170/v1.0/All-paths%20temporality%20without%20large%20permutation%20kernels.pdf) · v1.0 · 2026-12-20 · [WRS-P011170-v1](https://worldresearchstate.com/research/papers/WRS-P011170/v/1/)
+
+- **All-state mortality for integer translations and affine pieces in one and two dimensions**  
+  [PDF](../papers/wrs-p011746/v1.0/All-state%20mortality%20for%20integer%20translations%20and%20affine%20pieces%20in%20one%20and%20two%20dimensions.pdf) · v1.0 · 2026-12-20 · [WRS-P011746-v1](https://worldresearchstate.com/research/papers/WRS-P011746/v/1/)
 
 - **Allocation-cost criteria for area and cone-volume data on convex cones**  
   [PDF](../papers/d14-g02-g10/v1.0/Allocation-cost%20criteria%20for%20area%20and%20cone-volume%20data%20on%20convex%20cones.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25193424

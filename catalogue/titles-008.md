@@ -1,4 +1,4 @@
-# Titles 764–876
+# Titles 766–879
 
 [Previous](titles-007.md) · [All titles](README.md) · [Next](titles-009.md)
 
@@ -241,6 +241,9 @@
 
 - **A pointwise plane tiling by pairwise noncongruent acute golden triangles**  
   [PDF](../papers/n1207-s-32074-proper-acute-golden-tiling/v1.0/A%20pointwise%20plane%20tiling%20by%20pairwise%20noncongruent%20acute%20golden%20triangles.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25058840
+
+- **A pointwise test for unclosed higher-rank numerical ranges under unitary dilation**  
+  [PDF](../papers/wrs-p011674/v1.0/A%20pointwise%20test%20for%20unclosed%20higher-rank%20numerical%20ranges%20under%20unitary%20dilation.pdf) · v1.0 · 2026-12-20 · [WRS-P011674-v1](https://worldresearchstate.com/research/papers/WRS-P011674/v/1/)
 
 - **A Poisson criterion for common edges of two uniform spanning trees**  
   [PDF](../papers/wrs-p011148/v1.0/A%20Poisson%20criterion%20for%20common%20edges%20of%20two%20uniform%20spanning%20trees.pdf) · v1.0 · 2026-12-20 · [WRS-P011148-v1](https://worldresearchstate.com/research/papers/WRS-P011148/v/1/)

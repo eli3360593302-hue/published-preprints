@@ -1,4 +1,4 @@
-# Titles 1,429–1,538
+# Titles 1,435–1,545
 
 [Previous](titles-013.md) · [All titles](README.md) · [Next](titles-015.md)
 
@@ -13,6 +13,9 @@
 
 - **A uniform strict gap for domain k-positive cb norms**  
   [PDF](../papers/d13-p03-m-39006/v1.0/A%20uniform%20strict%20gap%20for%20domain%20k-positive%20cb%20norms.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25143235
+
+- **A uniform test for additive powers in the Tribonacci word**  
+  [PDF](../papers/wrs-p011675/v1.0/A%20uniform%20test%20for%20additive%20powers%20in%20the%20Tribonacci%20word.pdf) · v1.0 · 2026-12-20 · [WRS-P011675-v1](https://worldresearchstate.com/research/papers/WRS-P011675/v/1/)
 
 - **A uniform transfer gap does not imply the slab third law**  
   [PDF](../papers/d13-p03-r-37762/v1.0/A%20uniform%20transfer%20gap%20does%20not%20imply%20the%20slab%20third%20law.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25143241

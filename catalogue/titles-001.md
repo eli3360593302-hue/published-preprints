@@ -1,4 +1,4 @@
-# Titles 1–111
+# Titles 1–112
 
 [All titles](README.md) · [Next](titles-002.md)
 
@@ -292,6 +292,9 @@
 
 - **A clipped profile for exact 2413 packing in 321-avoiding permutations**  
   [PDF](../papers/n1207-q-32444-oriented-2413-profile/v1.0/A%20clipped%20profile%20for%20exact%202413%20packing%20in%20321-avoiding%20permutations.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25030573
+
+- **A clique threshold for four robots in mobile general position**  
+  [PDF](../papers/wrs-p011670/v1.0/A%20clique%20threshold%20for%20four%20robots%20in%20mobile%20general%20position.pdf) · v1.0 · 2026-12-20 · [WRS-P011670-v1](https://worldresearchstate.com/research/papers/WRS-P011670/v/1/)
 
 - **A closed determinant obstruction for a three-qutrit state family**  
   [PDF](../papers/n1212-p03-qutrit-hull-closed-obstruction/v1.0/A%20closed%20determinant%20obstruction%20for%20a%20three-qutrit%20state%20family.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25119419

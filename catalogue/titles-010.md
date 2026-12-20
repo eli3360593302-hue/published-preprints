@@ -1,4 +1,4 @@
-# Titles 981–1,092
+# Titles 984–1,096
 
 [Previous](titles-009.md) · [All titles](README.md) · [Next](titles-011.md)
 
@@ -175,6 +175,9 @@
 
 - **A seven-vertex counterexample to a Laplacian eigenvector-extension claim**  
   [PDF](../papers/o386-b02-nonarticulation-eigenvector/v1.0/A%20seven-vertex%20counterexample%20to%20a%20Laplacian%20eigenvector-extension%20claim.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033193
+
+- **A shape-preserving bijection between the two types of André permutations**  
+  [PDF](../papers/wrs-p011672/v1.0/A%20shape-preserving%20bijection%20between%20the%20two%20types%20of%20Andr%C3%A9%20permutations.pdf) · v1.0 · 2026-12-20 · [WRS-P011672-v1](https://worldresearchstate.com/research/papers/WRS-P011672/v/1/)
 
 - **A shared adaptive retirement mesh for Gittins indices on infinite state spaces**  
   [PDF](../papers/wrs-p011640/v1.0/A%20shared%20adaptive%20retirement%20mesh%20for%20Gittins%20indices%20on%20infinite%20state%20spaces.pdf) · v1.0 · 2026-12-20 · [WRS-P011640-v1](https://worldresearchstate.com/research/papers/WRS-P011640/v/1/)

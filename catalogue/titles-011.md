@@ -1,4 +1,4 @@
-# Titles 1,093–1,207
+# Titles 1,097–1,212
 
 [Previous](titles-010.md) · [All titles](README.md) · [Next](titles-012.md)
 
@@ -34,6 +34,9 @@
 
 - **A sharp purity-product bound for the second Nichols–Wootters entropy**  
   [PDF](../papers/d13-p03-q-35104/v1.0/A%20sharp%20purity-product%20bound%20for%20the%20second%20Nichols%E2%80%93Wootters%20entropy.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25143239
+
+- **A sharp real-part bound for five-step rejected moves**  
+  [PDF](../papers/wrs-p011715/v1.0/A%20sharp%20real-part%20bound%20for%20five-step%20rejected%20moves.pdf) · v1.0 · 2026-12-20 · [WRS-P011715-v1](https://worldresearchstate.com/research/papers/WRS-P011715/v/1/)
 
 - **A sharp rotation-family obstruction to permanental Hua inequalities**  
   [PDF](../papers/d13-p05-r-38966-hua-permanent/v1.0/A%20sharp%20rotation-family%20obstruction%20to%20permanental%20Hua%20inequalities.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25142687

@@ -1,4 +1,4 @@
-# Titles 1,539–1,648
+# Titles 1,546–1,656
 
 [Previous](titles-014.md) · [All titles](README.md) · [Next](titles-016.md)
 
@@ -70,6 +70,9 @@
 
 - **Adjacent Steiner general-position numbers have no universal order**  
   [PDF](../papers/g2-7118/v1.0/Adjacent%20Steiner%20general-position%20numbers%20have%20no%20universal%20order.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24670186
+
+- **Adjacent swaps in temporal interval graphs and their algorithmic limits**  
+  [PDF](../papers/wrs-p011726/v1.0/Adjacent%20swaps%20in%20temporal%20interval%20graphs%20and%20their%20algorithmic%20limits.pdf) · v1.0 · 2026-12-20 · [WRS-P011726-v1](https://worldresearchstate.com/research/papers/WRS-P011726/v/1/)
 
 - **Adjacent typical ranks and algebraic boundaries of real binary forms**  
   [PDF](../papers/wrs-p010704/v1.0/Adjacent%20typical%20ranks%20and%20algebraic%20boundaries%20of%20real%20binary%20forms.pdf) · v1.0 · 2026-12-20 · [WRS-P010704-v1](https://worldresearchstate.com/research/papers/WRS-P010704/v/1/)
