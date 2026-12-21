@@ -1,4 +1,4 @@
-# Titles 219–325
+# Titles 220–327
 
 [Previous](titles-002.md) · [All titles](README.md) · [Next](titles-004.md)
 
@@ -232,6 +232,9 @@
 
 - **A different ideal Voronoi law on the hyperbolic product and the planar α-ensemble limit**  
   [PDF](../papers/n1207e-p-33792/v1.0/A%20different%20ideal%20Voronoi%20law%20on%20the%20hyperbolic%20product%20and%20the%20planar%20%CE%B1-ensemble%20limit.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25034183
+
+- **A differential relation for last-letter Eulerian polynomials**  
+  [PDF](../papers/wrs-p011940/v1.0/A%20differential%20relation%20for%20last-letter%20Eulerian%20polynomials.pdf) · v1.0 · 2026-12-21 · [WRS-P011940-v1](https://worldresearchstate.com/research/papers/WRS-P011940/v/1/)
 
 - **A diffusion limit for the full local contact graph of finite particle paths**  
   [PDF](../papers/n1208-p3-lattice-brownian-contact-graph/v1.0/A%20diffusion%20limit%20for%20the%20full%20local%20contact%20graph%20of%20finite%20particle%20paths.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25026720

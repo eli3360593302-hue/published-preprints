@@ -1,4 +1,4 @@
-# Titles 6,370–6,469
+# Titles 6,618–6,717
 
 [Previous](titles-049.md) · [All titles](README.md) · [Next](titles-051.md)
 
@@ -39,7 +39,7 @@
   [PDF](../papers/n1212-p02-36456-forced-analytic-remainder/v1.0/Forced%20analytic%20remainders%20in%20square-root%20decompositions%20-%20Bevan%20and%20Cond%C3%A9%27s%20Conjecture%2014.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25122436
 
 - **Forced lucky cars and exact parking outcomes**  
-  [PDF](../papers/c2-5783/v1.0/Forced%20lucky%20cars%20and%20exact%20parking%20outcomes.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24668495
+  [PDF](../papers/c2-5783/v1.0/Forced%20lucky%20cars%20and%20exact%20parking%20outcomes.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24668495 · earlier version
 
 - **Ford tree motions from consistent systems of surviving chronological forks**  
   [PDF](../papers/d15-g03-a-tree-ford-forks/v1.0/Ford%20tree%20motions%20from%20consistent%20systems%20of%20surviving%20chronological%20forks.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25216018

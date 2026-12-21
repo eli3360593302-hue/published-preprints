@@ -1,4 +1,4 @@
-# Titles 4,470–4,569
+# Titles 4,718–4,817
 
 [Previous](titles-030.md) · [All titles](README.md) · [Next](titles-032.md)
 
@@ -279,7 +279,7 @@
   [PDF](../papers/n1208p2-b06-diagonal-cube-sections/v1.0/Diagonal-preserving%20sections%20of%20a%20cube%20-%20the%20fixed-dimension%20growth%20rate.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25066260
 
 - **Diameter and degree of largest common uniform-attachment subtrees**  
-  [PDF](../papers/n1212-p04-ua-common-subtree-geometry/v1.0/Diameter%20and%20degree%20of%20largest%20common%20uniform-attachment%20subtrees.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25126166
+  [PDF](../papers/n1212-p04-ua-common-subtree-geometry/v1.0/Diameter%20and%20degree%20of%20largest%20common%20uniform-attachment%20subtrees.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25126166 · earlier version
 
 - **Diameter and Hamilton cycles of the wiggly flip graph**  
   [PDF](../papers/s6-i1230-28689/v1.0/Diameter%20and%20Hamilton%20cycles%20of%20the%20wiggly%20flip%20graph.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24807776

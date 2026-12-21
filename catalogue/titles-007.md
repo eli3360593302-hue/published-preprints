@@ -1,4 +1,4 @@
-# Titles 652–765
+# Titles 658–772
 
 [Previous](titles-006.md) · [All titles](README.md) · [Next](titles-008.md)
 
@@ -13,6 +13,9 @@
 
 - **A local corner obstructs D-finiteness for a repeated staircase boundary**  
   [PDF](../papers/c3-7683/v1.0/A%20local%20corner%20obstructs%20D-finiteness%20for%20a%20repeated%20staircase%20boundary.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700547
+
+- **A local derivative test for the supremum of copulas with a prescribed curvilinear section**  
+  [PDF](../papers/wrs-p011793/v1.0/A%20local%20derivative%20test%20for%20the%20supremum%20of%20copulas%20with%20a%20prescribed%20curvilinear%20section.pdf) · v1.0 · 2026-12-21 · [WRS-P011793-v1](https://worldresearchstate.com/research/papers/WRS-P011793/v/1/)
 
 - **A local equality criterion for the tensor product bound for the noncommutative minimum**  
   [PDF](../papers/a-local-equality-criterion-for-the-tensor-product-bound-for-the-noncommutative-minimum-0d802cf0/v1.0/A%20local%20equality%20criterion%20for%20the%20tensor%20product%20bound%20for%20the%20noncommutative%20minimum.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24859266

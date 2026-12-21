@@ -1,4 +1,4 @@
-# Titles 1–112
+# Titles 1–113
 
 [All titles](README.md) · [Next](titles-002.md)
 
@@ -22,6 +22,9 @@
 
 - **A 56-approximation for intrinsic geodesic-diameter covers of simple polygons**  
   [PDF](../papers/d14-g02-g22/v1.0/A%2056-approximation%20for%20intrinsic%20geodesic-diameter%20covers%20of%20simple%20polygons.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25193172
+
+- **A backlog threshold for preemption at a decode checkpoint**  
+  [PDF](../papers/wrs-p011989/v1.0/A%20backlog%20threshold%20for%20preemption%20at%20a%20decode%20checkpoint.pdf) · v1.0 · 2026-12-21 · [WRS-P011989-v1](https://worldresearchstate.com/research/papers/WRS-P011989/v/1/)
 
 - **A balanced semidefinite criterion for ordered spacetime correlations**  
   [PDF](../papers/n1212-p03-balanced-spacetime-causal-feasibility/v1.0/A%20balanced%20semidefinite%20criterion%20for%20ordered%20spacetime%20correlations.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25123911

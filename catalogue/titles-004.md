@@ -1,4 +1,4 @@
-# Titles 326–431
+# Titles 328–435
 
 [Previous](titles-003.md) · [All titles](README.md) · [Next](titles-005.md)
 
@@ -152,6 +152,9 @@
 - **A factor-two comparison of edit couplings for invariant processes**  
   [PDF](../papers/n1212-p02-36246-edit-factor-two/v1.0/A%20factor-two%20comparison%20of%20edit%20couplings%20for%20invariant%20processes.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25120795
 
+- **A failure of the escape zero–one law for a loop-contracting walk**  
+  [PDF](../papers/wrs-p011786/v1.0/A%20failure%20of%20the%20escape%20zero%E2%80%93one%20law%20for%20a%20loop-contracting%20walk.pdf) · v1.0 · 2026-12-21 · [WRS-P011786-v1](https://worldresearchstate.com/research/papers/WRS-P011786/v/1/)
+
 - **A faithful periodic cyclic action with an expansive commutant**  
   [PDF](../papers/n1207-p-32317-periodic-expansive-commutant/v1.0/A%20faithful%20periodic%20cyclic%20action%20with%20an%20expansive%20commutant.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25038648
 
@@ -172,6 +175,9 @@
 
 - **A faster wireless evacuation protocol for two disoriented agents**  
   [PDF](../papers/d13-p02r-wireless-evacuation/v1.0/A%20faster%20wireless%20evacuation%20protocol%20for%20two%20disoriented%20agents.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25143224
+
+- **A feasibility threshold for finite control limits from replicated count histories**  
+  [PDF](../papers/wrs-p011923/v1.0/A%20feasibility%20threshold%20for%20finite%20control%20limits%20from%20replicated%20count%20histories.pdf) · v1.0 · 2026-12-21 · [WRS-P011923-v1](https://worldresearchstate.com/research/papers/WRS-P011923/v/1/)
 
 - **A feasible matrix enumerator at the twenty-four-qubit distance-ten boundary**  
   [PDF](../papers/q2-5408/v1.0/A%20feasible%20matrix%20enumerator%20at%20the%20twenty-four-qubit%20distance-ten%20boundary.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24670622

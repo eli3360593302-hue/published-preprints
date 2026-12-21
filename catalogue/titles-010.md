@@ -1,4 +1,4 @@
-# Titles 984–1,096
+# Titles 991–1,104
 
 [Previous](titles-009.md) · [All titles](README.md) · [Next](titles-011.md)
 
@@ -25,6 +25,9 @@
 
 - **A reverse-complement law for lucky parking sets**  
   [PDF](../papers/wrs-p011626/v1.0/A%20reverse-complement%20law%20for%20lucky%20parking%20sets.pdf) · v1.0 · 2026-12-20 · [WRS-P011626-v1](https://worldresearchstate.com/research/papers/WRS-P011626/v/1/)
+
+- **A reward reversal in a strategic feedback queue**  
+  [PDF](../papers/wrs-p011938/v1.0/A%20reward%20reversal%20in%20a%20strategic%20feedback%20queue.pdf) · v1.0 · 2026-12-21 · [WRS-P011938-v1](https://worldresearchstate.com/research/papers/WRS-P011938/v/1/) · [Supplement](../papers/wrs-p011938/v1.0/Reproduction-2f4937995fcc.zip)
 
 - **A robust separable face of the convex fermionic Gaussian set**  
   [PDF](../papers/wrs-p010654/v1.0/A%20robust%20separable%20face%20of%20the%20convex%20fermionic%20Gaussian%20set.pdf) · v1.0 · 2026-12-20 · [WRS-P010654-v1](https://worldresearchstate.com/research/papers/WRS-P010654/v/1/)

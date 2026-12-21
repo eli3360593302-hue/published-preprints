@@ -1,4 +1,4 @@
-# Titles 9,171–9,270
+# Titles 9,419–9,518
 
 [Previous](titles-077.md) · [All titles](README.md) · [Next](titles-079.md)
 
@@ -294,7 +294,7 @@
   [PDF](../papers/n1208p1-c211-q35094-product-dirichlet-ratios/v1.0/Sharp%20consecutive%20Dirichlet%20ratios%20on%20Cartesian%20products.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25034621
 
 - **Sharp consensus times under moment and bounded-support assumptions**  
-  [PDF](../papers/n1207-p-32195-moment-consensus/v1.0/Sharp%20consensus%20times%20under%20moment%20and%20bounded-support%20assumptions.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25038540
+  [PDF](../papers/n1207-p-32195-moment-consensus/v1.0/Sharp%20consensus%20times%20under%20moment%20and%20bounded-support%20assumptions.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25038540 · earlier version
 
 - **Sharp constant-noise dissipation bound and Ornstein–Uhlenbeck rigidity for a fixed time-asymmetric covariance**  
   [PDF](../papers/sharp-constant-noise-dissipation-bound-and-ornsteinuhlenbeck-rigidity-for-a-fixed-time-17d8cb5b/v1.0/Sharp%20constant-noise%20dissipation%20bound%20and%20Ornstein%E2%80%93Uhlenbeck%20rigidity%20for%20a%20fixed%20time-asymmetric%20covariance.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24859647

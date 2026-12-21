@@ -1,4 +1,4 @@
-# Titles 8,771–8,870
+# Titles 9,019–9,118
 
 [Previous](titles-073.md) · [All titles](README.md) · [Next](titles-075.md)
 
@@ -48,7 +48,7 @@
   [PDF](../papers/n1207-p-31893-arbitrary-weight-rem/v1.0/Rank%20profiles%20determine%20the%20free%20energy%20of%20arbitrarily%20weighted%20Gaussian%20REMs.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033129
 
 - **Rank tests at and away from a composite zero set**  
-  [PDF](../papers/a0217-40872/v1.0/Rank%20tests%20at%20and%20away%20from%20a%20composite%20zero%20set.pdf) · [ZIP 1](../papers/a0217-40872/v1.0/Reproduction-735f52885b62.zip) · v1.0 · 2026-12-18 · 10.5281/zenodo.25363189
+  [PDF](../papers/a0217-40872/v1.0/Rank%20tests%20at%20and%20away%20from%20a%20composite%20zero%20set.pdf) · [ZIP 1](../papers/a0217-40872/v1.0/Reproduction-735f52885b62.zip) · v1.0 · 2026-12-18 · 10.5281/zenodo.25363189 · earlier version
 
 - **Rank-independent factorial accuracy of a truncated quantum noise hierarchy**  
   [PDF](../papers/n01-o-5324/v1.0/Rank-independent%20factorial%20accuracy%20of%20a%20truncated%20quantum%20noise%20hierarchy.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24699373

@@ -1,4 +1,4 @@
-# Titles 1,657–1,765
+# Titles 1,675–1,786
 
 [Previous](titles-015.md) · [All titles](README.md) · [Next](titles-017.md)
 
@@ -49,6 +49,9 @@
 
 - **All two-qubit Clifford-stabilizer rays**  
   [PDF](../papers/n1207e-p-33901/v1.0/All%20two-qubit%20Clifford-stabilizer%20rays.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25038216
+
+- **All weighted medians of chordal graphs in subquadratic time on sparse inputs**  
+  [PDF](../papers/wrs-p011961/v1.0/All%20weighted%20medians%20of%20chordal%20graphs%20in%20subquadratic%20time%20on%20sparse%20inputs.pdf) · v1.0 · 2026-12-21 · [WRS-P011961-v1](https://worldresearchstate.com/research/papers/WRS-P011961/v/1/)
 
 - **All-chaos pointwise fluctuations when both past null traces vanish**  
   [PDF](../papers/n1207-q-33134-causal-null-trace-fluctuations/v1.0/All-chaos%20pointwise%20fluctuations%20when%20both%20past%20null%20traces%20vanish.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25027496
@@ -194,6 +197,9 @@
 - **Almost sure convergence of noisy min–max tree games with uniform or centered Gaussian increments**  
   [PDF](../papers/wrs-p010964/v1.0/Almost%20sure%20convergence%20of%20noisy%20min%E2%80%93max%20tree%20games%20with%20uniform%20or%20centered%20Gaussian%20increments.pdf) · v1.0 · 2026-12-20 · [WRS-P010964-v1](https://worldresearchstate.com/research/papers/WRS-P010964/v/1/)
 
+- **Almost sure failure of edge averaging with integrable iid opinions**  
+  [PDF](../papers/wrs-p011795/v1.0/Almost%20sure%20failure%20of%20edge%20averaging%20with%20integrable%20iid%20opinions.pdf) · v1.0 · 2026-12-21 · [WRS-P011795-v1](https://worldresearchstate.com/research/papers/WRS-P011795/v/1/)
+
 - **Almost sure limits of posterior quantile errors at low noise**  
   [PDF](../papers/wrs-p010555/v1.0/Almost%20sure%20limits%20of%20posterior%20quantile%20errors%20at%20low%20noise.pdf) · v1.0 · 2026-12-20 · [WRS-P010555-v1](https://worldresearchstate.com/research/papers/WRS-P010555/v/1/)
 
@@ -250,6 +256,9 @@
 
 - **Alternating kernels and parity in Bender–Knuth actions**  
   [PDF](../papers/d15-g03-b-bender-knuth-full-images/v1.0/Alternating%20kernels%20and%20parity%20in%20Bender%E2%80%93Knuth%20actions.pdf) · [ZIP 1](../papers/d15-g03-b-bender-knuth-full-images/v1.0/fence-action.zip) · v1.0 · 2026-12-14 · 10.5281/zenodo.25214823
+
+- **Alternating projections and certified multinomial variation tails**  
+  [PDF](../papers/wrs-p011859/v1.0/Alternating%20projections%20and%20certified%20multinomial%20variation%20tails.pdf) · v1.0 · 2026-12-21 · [WRS-P011859-v1](https://worldresearchstate.com/research/papers/WRS-P011859/v/1/) · [Supplement](../papers/wrs-p011859/v1.0/Reproduction-59aca0c12573.zip)
 
 - **Alternating-trace certificates for measurement-setting lower bounds**  
   [PDF](../papers/q2-4840/v1.0/Alternating-trace%20certificates%20for%20measurement-setting%20lower%20bounds.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24666588

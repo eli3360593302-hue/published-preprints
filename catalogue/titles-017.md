@@ -1,4 +1,4 @@
-# Titles 1,766–1,868
+# Titles 1,787–1,890
 
 [Previous](titles-016.md) · [All titles](README.md) · [Next](titles-018.md)
 
@@ -148,6 +148,9 @@
 
 - **An EL-shelling order in type B3 whose dual squares miss the full twist**  
   [PDF](../papers/s6-i1230-28859/v1.0/An%20EL-shelling%20order%20in%20type%20B3%20whose%20dual%20squares%20miss%20the%20full%20twist.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24807416
+
+- **An endpoint comparison for a sublinear preferential attachment series**  
+  [PDF](../papers/wrs-p011949/v1.0/An%20endpoint%20comparison%20for%20a%20sublinear%20preferential%20attachment%20series.pdf) · v1.0 · 2026-12-21 · [WRS-P011949-v1](https://worldresearchstate.com/research/papers/WRS-P011949/v/1/)
 
 - **An endpoint-cycle rule for interval-invariant descent distributions**  
   [PDF](../papers/p01-interval-descent-cycle-extension/v1.0/An%20endpoint-cycle%20rule%20for%20interval-invariant%20descent%20distributions.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25121309

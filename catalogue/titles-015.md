@@ -1,4 +1,4 @@
-# Titles 1,546–1,656
+# Titles 1,562–1,674
 
 [Previous](titles-014.md) · [All titles](README.md) · [Next](titles-016.md)
 
@@ -164,6 +164,9 @@
 - **Age under processor sharing with and without cancellation**  
   [PDF](../papers/n1512-40466/v1.0/Age%20under%20processor%20sharing%20with%20and%20without%20cancellation.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25258598
 
+- **Age-adjusted routing with multilevel service predictions**  
+  [PDF](../papers/wrs-p011971/v1.0/Age-adjusted%20routing%20with%20multilevel%20service%20predictions.pdf) · v1.0 · 2026-12-21 · [WRS-P011971-v1](https://worldresearchstate.com/research/papers/WRS-P011971/v/1/)
+
 - **Aging lowers the same-age CTRW bias-detection threshold**  
   [PDF](../papers/p2-5240/v1.0/Aging%20lowers%20the%20same-age%20CTRW%20bias-detection%20threshold.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24670502
 
@@ -223,6 +226,9 @@
 
 - **All centers of Horadam–Lucas cubes**  
   [PDF](../papers/n1206n3-r-horadam-center/v1.0/All%20centers%20of%20Horadam%E2%80%93Lucas%20cubes.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24914955
+
+- **All closed tuple demands on Kneser pairs**  
+  [PDF](../papers/wrs-p011900/v1.0/All%20closed%20tuple%20demands%20on%20Kneser%20pairs.pdf) · v1.0 · 2026-12-21 · [WRS-P011900-v1](https://worldresearchstate.com/research/papers/WRS-P011900/v/1/)
 
 - **All convex polyhedra with six-sided admissible shadows**  
   [PDF](../papers/o386-b01-equiprojective-six/v1.0/All%20convex%20polyhedra%20with%20six-sided%20admissible%20shadows.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25034239

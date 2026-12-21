@@ -1,4 +1,4 @@
-# Titles 1,097–1,212
+# Titles 1,105–1,222
 
 [Previous](titles-010.md) · [All titles](README.md) · [Next](titles-012.md)
 
@@ -16,6 +16,9 @@
 
 - **A sharp mixed-state entropy reduction for forbidden Fano dimensions**  
   [PDF](../papers/n1206n2-q-fano-entropy-gap/v1.0/A%20sharp%20mixed-state%20entropy%20reduction%20for%20forbidden%20Fano%20dimensions.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24914395
+
+- **A sharp moment threshold for signed-root distance correlation**  
+  [PDF](../papers/wrs-p011792/v1.0/A%20sharp%20moment%20threshold%20for%20signed-root%20distance%20correlation.pdf) · v1.0 · 2026-12-21 · [WRS-P011792-v1](https://worldresearchstate.com/research/papers/WRS-P011792/v/1/)
 
 - **A sharp multiplayer scale for the first elimination time in fair exchange games**  
   [PDF](../papers/d15-g04-p15/v1.0/A%20sharp%20multiplayer%20scale%20for%20the%20first%20elimination%20time%20in%20fair%20exchange%20games.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25211982
@@ -328,6 +331,9 @@
 
 - **A slow bond with a Brownian limit leaves no density interface in symmetric exclusion**  
   [PDF](../papers/n1212-ssep-moving-bond-heat/v1.0/A%20slow%20bond%20with%20a%20Brownian%20limit%20leaves%20no%20density%20interface%20in%20symmetric%20exclusion.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25129767
+
+- **A slow clock for majority dynamics on resampled assortative networks**  
+  [PDF](../papers/wrs-p011772/v1.0/A%20slow%20clock%20for%20majority%20dynamics%20on%20resampled%20assortative%20networks.pdf) · v1.0 · 2026-12-21 · [WRS-P011772-v1](https://worldresearchstate.com/research/papers/WRS-P011772/v/1/)
 
 - **A slower busy server reverses the optimal middle-server decision**  
   [PDF](../papers/a0217-40702/v1.0/A%20slower%20busy%20server%20reverses%20the%20optimal%20middle-server%20decision.pdf) · [ZIP 1](../papers/a0217-40702/v1.0/Reproduction-051021e80048.zip) · v1.0 · 2026-12-18 · 10.5281/zenodo.25363054

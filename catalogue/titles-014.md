@@ -1,4 +1,4 @@
-# Titles 1,435–1,545
+# Titles 1,447–1,561
 
 [Previous](titles-013.md) · [All titles](README.md) · [Next](titles-015.md)
 
@@ -9,7 +9,10 @@
   [PDF](../papers/d13-p01-a-38012/v1.0/A%20uniform%20spectral-gap%20estimate%20for%20the%20two-site%20Fleming%E2%80%93Viot%20chain.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25141101
 
 - **A uniform strict bound for long obstructed parking**  
-  [PDF](../papers/c2-6298/v1.0/A%20uniform%20strict%20bound%20for%20long%20obstructed%20parking.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24668536
+  [PDF](../papers/c2-6298/v1.1/A%20uniform%20strict%20bound%20for%20long%20obstructed%20parking.pdf) · v1.1 · 2026-12-21 · [WRS-P000419-v2](https://worldresearchstate.com/research/papers/WRS-P000419/v/2/) · [First edition, 2026-11-30](../papers/c2-6298/v1.0/A%20uniform%20strict%20bound%20for%20long%20obstructed%20parking.pdf)
+
+- **A uniform strict bound for long obstructed parking**  
+  [PDF](../papers/c2-6298/v1.0/A%20uniform%20strict%20bound%20for%20long%20obstructed%20parking.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24668536 · earlier version
 
 - **A uniform strict gap for domain k-positive cb norms**  
   [PDF](../papers/d13-p03-m-39006/v1.0/A%20uniform%20strict%20gap%20for%20domain%20k-positive%20cb%20norms.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25143235
@@ -121,6 +124,9 @@
 
 - **A vanishing criterion for every signed odd-length descent class**  
   [PDF](../papers/s6-b2-rp-27626/v1.0/A%20vanishing%20criterion%20for%20every%20signed%20odd-length%20descent%20class.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24806720
+
+- **A vanishing face cost criterion for extreme k-increasing quasi-copulas**  
+  [PDF](../papers/wrs-p011980/v1.0/A%20vanishing%20face%20cost%20criterion%20for%20extreme%20k-increasing%20quasi-copulas.pdf) · v1.0 · 2026-12-21 · [WRS-P011980-v1](https://worldresearchstate.com/research/papers/WRS-P011980/v/1/)
 
 - **A vanishing sliced Poincaré–Korn gap for one isotropic analytic law**  
   [PDF](../papers/wrs-p010394/v1.0/A%20vanishing%20sliced%20Poincar%C3%A9%E2%80%93Korn%20gap%20for%20one%20isotropic%20analytic%20law.pdf) · v1.0 · 2026-12-19 · [WRS-P010394-v1](https://worldresearchstate.com/research/papers/WRS-P010394/v/1/)
@@ -308,6 +314,9 @@
 - **Acyclicity at the penultimate level of affine higher Bruhat orders**  
   [PDF](../papers/d13-p02r-local-affine-penultimate/v1.0/Acyclicity%20at%20the%20penultimate%20level%20of%20affine%20higher%20Bruhat%20orders.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25146819
 
+- **Adaptive clocks defeat a proposed lower bound for infinity-mean consensus**  
+  [PDF](../papers/wrs-p011935/v1.0/Adaptive%20clocks%20defeat%20a%20proposed%20lower%20bound%20for%20infinity-mean%20consensus.pdf) · v1.0 · 2026-12-21 · [WRS-P011935-v1](https://worldresearchstate.com/research/papers/WRS-P011935/v/1/)
+
 - **Adaptive generalized alternating projections can lose the Friedrichs block**  
   [PDF](../papers/s6-r2-original-21694/v1.0/Adaptive%20generalized%20alternating%20projections%20can%20lose%20the%20Friedrichs%20block.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24766734
 
@@ -325,6 +334,9 @@
 
 - **Adaptive orthogonal-root orbits for the positive q-binomial expansion**  
   [PDF](../papers/p05-frst-adaptive-root-orbits/v1.0/Adaptive%20orthogonal-root%20orbits%20for%20the%20positive%20q-binomial%20expansion.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25131379
+
+- **Adaptive placements and spanning tree schedules in the burning game**  
+  [PDF](../papers/wrs-p011925/v1.0/Adaptive%20placements%20and%20spanning%20tree%20schedules%20in%20the%20burning%20game.pdf) · v1.0 · 2026-12-21 · [WRS-P011925-v1](https://worldresearchstate.com/research/papers/WRS-P011925/v/1/)
 
 - **Adaptive purification of fourteen IonQ-model Bell pairs at joint fidelity 0.999**  
   [PDF](../papers/s6-i1230-original-6668/v1.0/Adaptive%20purification%20of%20fourteen%20IonQ-model%20Bell%20pairs%20at%20joint%20fidelity%200.999.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24767148

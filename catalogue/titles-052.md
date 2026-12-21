@@ -1,4 +1,4 @@
-# Titles 6,570–6,669
+# Titles 6,818–6,917
 
 [Previous](titles-051.md) · [All titles](README.md) · [Next](titles-053.md)
 

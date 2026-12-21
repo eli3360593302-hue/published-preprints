@@ -1,4 +1,4 @@
-# Titles 536–651
+# Titles 540–657
 
 [Previous](titles-005.md) · [All titles](README.md) · [Next](titles-007.md)
 
@@ -85,6 +85,9 @@
 
 - **A geodesic metric space with a free space that is not weakly almost square**  
   [PDF](../papers/s6-b2-rp-2103/v1.0/A%20geodesic%20metric%20space%20with%20a%20free%20space%20that%20is%20not%20weakly%20almost%20square.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24765528
+
+- **A geometric Bennett bound for Markov-chain resolvents**  
+  [PDF](../papers/wrs-p011964/v1.0/A%20geometric%20Bennett%20bound%20for%20Markov-chain%20resolvents.pdf) · v1.0 · 2026-12-21 · [WRS-P011964-v1](https://worldresearchstate.com/research/papers/WRS-P011964/v/1/)
 
 - **A geometric tail obstruction to constant Chern scalar curvature**  
   [PDF](../papers/n1212-p02-36363-chern-yamabe-tail-obstruction/v1.0/A%20geometric%20tail%20obstruction%20to%20constant%20Chern%20scalar%20curvature.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25120807
@@ -256,6 +259,9 @@
 
 - **A lattice index changes the quotient sectors of two-planar gauging**  
   [PDF](../papers/n1208-p3-planar-gauging-lattice-index/v1.0/A%20lattice%20index%20changes%20the%20quotient%20sectors%20of%20two-planar%20gauging.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25030274
+
+- **A lattice local limit for four magic-square statistics**  
+  [PDF](../papers/wrs-p011820/v1.0/A%20lattice%20local%20limit%20for%20four%20magic-square%20statistics.pdf) · v1.0 · 2026-12-21 · [WRS-P011820-v1](https://worldresearchstate.com/research/papers/WRS-P011820/v/1/)
 
 - **A lattice tiling with no repeated lengths, angles or areas between tiles**  
   [PDF](../papers/n1208p2-b07-lattice-triangles-with-distinct-metrics/v1.0/A%20lattice%20tiling%20with%20no%20repeated%20lengths%2C%20angles%20or%20areas%20between%20tiles.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25067793

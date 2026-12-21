@@ -1,4 +1,4 @@
-# Titles 1,325–1,434
+# Titles 1,336–1,446
 
 [Previous](titles-012.md) · [All titles](README.md) · [Next](titles-014.md)
 
@@ -160,6 +160,9 @@
 
 - **A two-color radius bound disproves a forest deletion-growth conjecture**  
   [PDF](../papers/c3-7626/v1.0/A%20two-color%20radius%20bound%20disproves%20a%20forest%20deletion-growth%20conjecture.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700514
+
+- **A two-colour proof of the growth-scale comparison for branching processes in varying environments**  
+  [PDF](../papers/wrs-p011967/v1.0/A%20two-colour%20proof%20of%20the%20growth-scale%20comparison%20for%20branching%20processes%20in%20varying%20environments.pdf) · v1.0 · 2026-12-21 · [WRS-P011967-v1](https://worldresearchstate.com/research/papers/WRS-P011967/v/1/)
 
 - **A two-contact Bayesian thermometry advantage over classical inter-query control**  
   [PDF](../papers/n1206n3-r-bayesian-two-contact-advantage/v1.0/A%20two-contact%20Bayesian%20thermometry%20advantage%20over%20classical%20inter-query%20control.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24913171

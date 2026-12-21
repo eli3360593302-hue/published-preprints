@@ -1,4 +1,4 @@
-# Titles 9,971–10,070
+# Titles 10,219–10,318
 
 [Previous](titles-085.md) · [All titles](README.md) · [Next](titles-087.md)
 
@@ -219,7 +219,7 @@
   [PDF](../papers/n1212-p02-37580-shared-hub-degree-subadditivity/v1.0/Subadditivity%20of%20maximum%20induced%20weighted%20minimum%20degree%20via%20a%20common%20vertex.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25130760
 
 - **Subcritical entropy and posterior lists for Poisson correspondence**  
-  [PDF](../papers/d13-p05-r-38693-poisson-matching/v1.0/Subcritical%20entropy%20and%20posterior%20lists%20for%20Poisson%20correspondence.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25144623
+  [PDF](../papers/d13-p05-r-38693-poisson-matching/v1.0/Subcritical%20entropy%20and%20posterior%20lists%20for%20Poisson%20correspondence.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25144623 · earlier version
 
 - **Subcubic exact Gittins indices through the undiscounted endpoint**  
   [PDF](../papers/s6-b2-rp-21770/v1.0/Subcubic%20exact%20Gittins%20indices%20through%20the%20undiscounted%20endpoint.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24806473

@@ -1,4 +1,4 @@
-# Titles 11,771–11,870
+# Titles 12,019–12,118
 
 [Previous](titles-103.md) · [All titles](README.md) · [Next](titles-105.md)
 
@@ -177,7 +177,7 @@
   [PDF](../papers/n1208p1-c211-q35060-stationary-tilt/v1.0/When%20self-consistent%20stationary%20tilts%20are%20log-affine.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25034345
 
 - **When should a queue pay for predictions?**  
-  [PDF](../papers/n1512-40520/v1.0/When%20should%20a%20queue%20pay%20for%20predictions.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25253025
+  [PDF](../papers/n1512-40520/v1.0/When%20should%20a%20queue%20pay%20for%20predictions.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25253025 · earlier version
 
 - **When side counts bound a boundary-preserving polygon dissection**  
   [PDF](../papers/n1208p1-c211-q35297-boundary-dissection-piece-bounds/v1.0/When%20side%20counts%20bound%20a%20boundary-preserving%20polygon%20dissection.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25034404

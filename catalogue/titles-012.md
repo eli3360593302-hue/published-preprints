@@ -1,4 +1,4 @@
-# Titles 1,213–1,324
+# Titles 1,223–1,335
 
 [Previous](titles-011.md) · [All titles](README.md) · [Next](titles-013.md)
 
@@ -94,6 +94,9 @@
 
 - **A stable solid–vacuum interface for the affine soft-disc potential**  
   [PDF](../papers/p3-7944/v1.0/A%20stable%20solid%E2%80%93vacuum%20interface%20for%20the%20affine%20soft-disc%20potential.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701329
+
+- **A star obstruction to comparing consensus times from the same initial profile**  
+  [PDF](../papers/wrs-p011937/v1.0/A%20star%20obstruction%20to%20comparing%20consensus%20times%20from%20the%20same%20initial%20profile.pdf) · v1.0 · 2026-12-21 · [WRS-P011937-v1](https://worldresearchstate.com/research/papers/WRS-P011937/v/1/)
 
 - **A starlike domain with a non-starlike Cassinian ball**  
   [PDF](../papers/g2-4223/v1.0/A%20starlike%20domain%20with%20a%20non-starlike%20Cassinian%20ball.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24669758
