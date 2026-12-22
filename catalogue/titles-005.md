@@ -1,4 +1,4 @@
-# Titles 436–539
+# Titles 441–545
 
 [Previous](titles-004.md) · [All titles](README.md) · [Next](titles-006.md)
 
@@ -244,6 +244,9 @@
 
 - **A folded-normal obstruction to the random-signing nodal-surplus CLT**  
   [PDF](../papers/p3-8502/v1.0/A%20folded-normal%20obstruction%20to%20the%20random-signing%20nodal-surplus%20CLT.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701489
+
+- **A forbidden path value for equality in threshold-two burning**  
+  [PDF](../papers/wrs-p012158/v1.0/A%20forbidden%20path%20value%20for%20equality%20in%20threshold-two%20burning.pdf) · v1.0 · 2026-12-22 · [WRS-P012158-v1](https://worldresearchstate.com/research/papers/WRS-P012158/v/1/)
 
 - **A forest matching test for minimal kernel zero sets of hypertrees**  
   [PDF](../papers/wrs-p011502/v1.0/A%20forest%20matching%20test%20for%20minimal%20kernel%20zero%20sets%20of%20hypertrees.pdf) · v1.0 · 2026-12-20 · [WRS-P011502-v1](https://worldresearchstate.com/research/papers/WRS-P011502/v/1/)

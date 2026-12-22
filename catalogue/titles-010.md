@@ -1,4 +1,4 @@
-# Titles 991–1,104
+# Titles 1,001–1,116
 
 [Previous](titles-009.md) · [All titles](README.md) · [Next](titles-011.md)
 
@@ -173,8 +173,14 @@
 - **A service-frontier fluid limit with dependent service and patience**  
   [PDF](../papers/d15-n261214-g02-a40315/v1.0/A%20service-frontier%20fluid%20limit%20with%20dependent%20service%20and%20patience.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25216337
 
+- **A seven-approximation for liar vertex-edge domination on chordal bipartite graphs**  
+  [PDF](../papers/wrs-p012124/v1.0/A%20seven-approximation%20for%20liar%20vertex-edge%20domination%20on%20chordal%20bipartite%20graphs.pdf) · v1.0 · 2026-12-22 · [WRS-P012124-v1](https://worldresearchstate.com/research/papers/WRS-P012124/v/1/)
+
 - **A seven-cycle counterexample to same-corner grid equivalence**  
   [PDF](../papers/n1212-same-corner-cycle-counterexample/v1.0/A%20seven-cycle%20counterexample%20to%20same-corner%20grid%20equivalence.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25121685
+
+- **A seven-label pattern for domination on discrete Möbius bands**  
+  [PDF](../papers/wrs-p012174/v1.0/A%20seven-label%20pattern%20for%20domination%20on%20discrete%20M%C3%B6bius%20bands.pdf) · v1.0 · 2026-12-22 · [WRS-P012174-v1](https://worldresearchstate.com/research/papers/WRS-P012174/v/1/)
 
 - **A seven-vertex counterexample to a Laplacian eigenvector-extension claim**  
   [PDF](../papers/o386-b02-nonarticulation-eigenvector/v1.0/A%20seven-vertex%20counterexample%20to%20a%20Laplacian%20eigenvector-extension%20claim.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033193

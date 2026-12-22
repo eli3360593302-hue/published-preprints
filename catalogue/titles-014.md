@@ -1,4 +1,4 @@
-# Titles 1,447–1,561
+# Titles 1,467–1,583
 
 [Previous](titles-013.md) · [All titles](README.md) · [Next](titles-015.md)
 
@@ -152,6 +152,9 @@
 - **A vertex-and-edge label model for the all-one Thron fraction**  
   [PDF](../papers/c3-7670/v1.0/A%20vertex-and-edge%20label%20model%20for%20the%20all-one%20Thron%20fraction.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700531
 
+- **A vertex-transitive cubic graph with optimal rainbow domination and no regular action**  
+  [PDF](../papers/wrs-p012180/v1.0/A%20vertex-transitive%20cubic%20graph%20with%20optimal%20rainbow%20domination%20and%20no%20regular%20action.pdf) · v1.0 · 2026-12-22 · [WRS-P012180-v1](https://worldresearchstate.com/research/papers/WRS-P012180/v/1/) · [Supplement](../papers/wrs-p012180/v1.0/Reproduction-cac495807280.zip)
+
 - **A volume obstruction for detector-exact open-time localization**  
   [PDF](../papers/q2-6825/v1.0/A%20volume%20obstruction%20for%20detector-exact%20open-time%20localization.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24666666
 
@@ -160,6 +163,9 @@
 
 - **A weakly mixing, nonmixing shift on a continuum with uncountably many cut points**  
   [PDF](../papers/abc-p-19824/v1.0/A%20weakly%20mixing%2C%20nonmixing%20shift%20on%20a%20continuum%20with%20uncountably%20many%20cut%20points.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24793718
+
+- **A weight formula for decreasing subsequences in monotone Luce arrays**  
+  [PDF](../papers/wrs-p012132/v1.0/A%20weight%20formula%20for%20decreasing%20subsequences%20in%20monotone%20Luce%20arrays.pdf) · v1.0 · 2026-12-22 · [WRS-P012132-v1](https://worldresearchstate.com/research/papers/WRS-P012132/v/1/)
 
 - **A weighted core test for constant general position under restricted orientations**  
   [PDF](../papers/wrs-p011258/v1.0/A%20weighted%20core%20test%20for%20constant%20general%20position%20under%20restricted%20orientations.pdf) · v1.0 · 2026-12-20 · [WRS-P011258-v1](https://worldresearchstate.com/research/papers/WRS-P011258/v/1/)

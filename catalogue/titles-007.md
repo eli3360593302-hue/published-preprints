@@ -1,4 +1,4 @@
-# Titles 658–772
+# Titles 666–781
 
 [Previous](titles-006.md) · [All titles](README.md) · [Next](titles-008.md)
 
@@ -325,6 +325,9 @@
 
 - **A noisy-syndrome benchmark for the central qubit of a holographic QRM code**  
   [PDF](../papers/n1206b3-qc-holographic-qrm-syndrome/v1.0/A%20noisy-syndrome%20benchmark%20for%20the%20central%20qubit%20of%20a%20holographic%20QRM%20code.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24909667
+
+- **A non-Gaussian degree count mixture in preferential attachment**  
+  [PDF](../papers/wrs-p012176/v1.0/A%20non-Gaussian%20degree%20count%20mixture%20in%20preferential%20attachment.pdf) · v1.0 · 2026-12-22 · [WRS-P012176-v1](https://worldresearchstate.com/research/papers/WRS-P012176/v/1/)
 
 - **A nonabelian Wilson model with a uniform absolute doubling defect**  
   [PDF](../papers/d13-p03-r-37756/v1.0/A%20nonabelian%20Wilson%20model%20with%20a%20uniform%20absolute%20doubling%20defect.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25143553

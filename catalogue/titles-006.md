@@ -1,4 +1,4 @@
-# Titles 540–657
+# Titles 546–665
 
 [Previous](titles-005.md) · [All titles](README.md) · [Next](titles-007.md)
 
@@ -76,6 +76,9 @@
 
 - **A Gaussian limit for the complete critical-tree clade histogram**  
   [PDF](../papers/d15-g05-p-39950/v1.0/A%20Gaussian%20limit%20for%20the%20complete%20critical-tree%20clade%20histogram.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25212331
+
+- **A Gaussian limit with divergent normalized variances in an unbalanced urn**  
+  [PDF](../papers/wrs-p012051/v1.0/A%20Gaussian%20limit%20with%20divergent%20normalized%20variances%20in%20an%20unbalanced%20urn.pdf) · v1.0 · 2026-12-22 · [WRS-P012051-v1](https://worldresearchstate.com/research/papers/WRS-P012051/v/1/)
 
 - **A Gaussian-chaos profile for the random-to-random shuffle**  
   [PDF](../papers/d15-g05-p-39779/v1.0/A%20Gaussian-chaos%20profile%20for%20the%20random-to-random%20shuffle.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25211119
@@ -229,6 +232,9 @@
 
 - **A joint local limit and rare separation for two interacting elephants**  
   [PDF](../papers/d15-g04-b15/v1.0/A%20joint%20local%20limit%20and%20rare%20separation%20for%20two%20interacting%20elephants.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25210559
+
+- **A joint local limit theorem for Mallows heights at arbitrary interior points**  
+  [PDF](../papers/wrs-p012072/v1.0/A%20joint%20local%20limit%20theorem%20for%20Mallows%20heights%20at%20arbitrary%20interior%20points.pdf) · v1.0 · 2026-12-22 · [WRS-P012072-v1](https://worldresearchstate.com/research/papers/WRS-P012072/v/1/)
 
 - **A joint residue-population obstruction to scalar Marsden rings**  
   [PDF](../papers/o386-b03-marsden-conservation/v1.0/A%20joint%20residue-population%20obstruction%20to%20scalar%20Marsden%20rings.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033464

@@ -1,4 +1,4 @@
-# Titles 1,105–1,222
+# Titles 1,117–1,238
 
 [Previous](titles-010.md) · [All titles](README.md) · [Next](titles-012.md)
 
@@ -146,6 +146,9 @@
 - **A signed combinatorial proof of an S--T fraction identity**  
   [PDF](../papers/c2-5753/v1.0/A%20signed%20combinatorial%20proof%20of%20an%20S--T%20fraction%20identity.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24665850
 
+- **A signed cycle refinement of the positive fixed-position transform**  
+  [PDF](../papers/wrs-p012159/v1.0/A%20signed%20cycle%20refinement%20of%20the%20positive%20fixed-position%20transform.pdf) · v1.0 · 2026-12-22 · [WRS-P012159-v1](https://worldresearchstate.com/research/papers/WRS-P012159/v/1/) · [Supplement](../papers/wrs-p012159/v1.0/Reproduction-6ccd724a6645.zip)
+
 - **A signed nonlinear Landau inequality for variable magnetic fields**  
   [PDF](../papers/n1208-p3-variable-signed-nonlinear-landau-bound/v1.0/A%20signed%20nonlinear%20Landau%20inequality%20for%20variable%20magnetic%20fields.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25031883
 
@@ -212,6 +215,12 @@
 - **A simultaneous normal form for restricted Fishburn permutations**  
   [PDF](../papers/c2-4092/v1.0/A%20simultaneous%20normal%20form%20for%20restricted%20Fishburn%20permutations.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24668363
 
+- **A simultaneous reset word for finite group labelling games**  
+  [PDF](../papers/wrs-p012191/v1.0/A%20simultaneous%20reset%20word%20for%20finite%20group%20labelling%20games.pdf) · v1.0 · 2026-12-22 · [WRS-P012191-v1](https://worldresearchstate.com/research/papers/WRS-P012191/v/1/)
+
+- **A simultaneous threshold for liminal burning on binomial random graphs**  
+  [PDF](../papers/wrs-p012136/v1.0/A%20simultaneous%20threshold%20for%20liminal%20burning%20on%20binomial%20random%20graphs.pdf) · v1.0 · 2026-12-22 · [WRS-P012136-v1](https://worldresearchstate.com/research/papers/WRS-P012136/v/1/)
+
 - **A single bilinear dictionary detects universal weak greedy convergence**  
   [PDF](../papers/wrs-p011590/v1.0/A%20single%20bilinear%20dictionary%20detects%20universal%20weak%20greedy%20convergence.pdf) · v1.0 · 2026-12-20 · [WRS-P011590-v1](https://worldresearchstate.com/research/papers/WRS-P011590/v/1/)
 
@@ -253,6 +262,9 @@
 
 - **A single streaming pass for polyregular functions**  
   [PDF](../papers/wrs-p010759/v1.0/A%20single%20streaming%20pass%20for%20polyregular%20functions.pdf) · v1.0 · 2026-12-20 · [WRS-P010759-v1](https://worldresearchstate.com/research/papers/WRS-P010759/v/1/)
+
+- **A single test graph for closed neighborhood balance in direct products**  
+  [PDF](../papers/wrs-p012154/v1.0/A%20single%20test%20graph%20for%20closed%20neighborhood%20balance%20in%20direct%20products.pdf) · v1.0 · 2026-12-22 · [WRS-P012154-v1](https://worldresearchstate.com/research/papers/WRS-P012154/v/1/)
 
 - **A single tridiagonal chain for first-order triaxial surface splitting**  
   [PDF](../papers/o386-b02-triaxial-splitting/v1.0/A%20single%20tridiagonal%20chain%20for%20first-order%20triaxial%20surface%20splitting.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25027386

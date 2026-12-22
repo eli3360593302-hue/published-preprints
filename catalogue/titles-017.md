@@ -1,4 +1,4 @@
-# Titles 1,787–1,890
+# Titles 1,811–1,915
 
 [Previous](titles-016.md) · [All titles](README.md) · [Next](titles-018.md)
 
@@ -91,6 +91,9 @@
 
 - **An attained two-parameter bound for unequal log-concave density tails**  
   [PDF](../papers/n1207-p-31998-unequal-logconcave-density-tail/v1.0/An%20attained%20two-parameter%20bound%20for%20unequal%20log-concave%20density%20tails.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25038444
+
+- **An edge test for two-cycles and enumeration of their block trees**  
+  [PDF](../papers/wrs-p012041/v1.0/An%20edge%20test%20for%20two-cycles%20and%20enumeration%20of%20their%20block%20trees.pdf) · v1.0 · 2026-12-22 · [WRS-P012041-v1](https://worldresearchstate.com/research/papers/WRS-P012041/v/1/)
 
 - **An edge-critical trichotomy beyond the hub regime**  
   [PDF](../papers/d13-p04-d-38796/v1.0/An%20edge-critical%20trichotomy%20beyond%20the%20hub%20regime.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25147871

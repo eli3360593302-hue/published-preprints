@@ -1,4 +1,4 @@
-# Titles 328–435
+# Titles 331–440
 
 [Previous](titles-003.md) · [All titles](README.md) · [Next](titles-005.md)
 
@@ -83,6 +83,9 @@
 - **A discontinuous relative entropy comparison at zero matrix conditional information**  
   [PDF](../papers/wrs-p011662/v1.0/A%20discontinuous%20relative%20entropy%20comparison%20at%20zero%20matrix%20conditional%20information.pdf) · v1.0 · 2026-12-20 · [WRS-P011662-v1](https://worldresearchstate.com/research/papers/WRS-P011662/v/1/)
 
+- **A discrete energy formula for excursion offspring in labelled trees**  
+  [PDF](../papers/wrs-p012018/v1.0/A%20discrete%20energy%20formula%20for%20excursion%20offspring%20in%20labelled%20trees.pdf) · v1.0 · 2026-12-22 · [WRS-P012018-v1](https://worldresearchstate.com/research/papers/WRS-P012018/v/1/)
+
 - **A disorder-measurable torus limit for uniform monomer–dimer weights**  
   [PDF](../papers/a-disorder-measurable-torus-limit-for-uniform-monomerdimer-weights-b632afd2/v1.0/A%20disorder-measurable%20torus%20limit%20for%20uniform%20monomer%E2%80%93dimer%20weights.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24859193
 
@@ -115,6 +118,9 @@
 
 - **A double-broom counterexample to star maximality for trace-normalized distance signless Laplacian Rényi entropy**  
   [PDF](../papers/n1212-double-broom-finite-order-entropy/v1.0/A%20double-broom%20counterexample%20to%20star%20maximality%20for%20trace-normalized%20distance%20signless%20Laplacian%20R%C3%A9nyi%20entropy.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25125296
+
+- **A double-cover test for consensus and complete flips under majority dynamics**  
+  [PDF](../papers/wrs-p012032/v1.0/A%20double-cover%20test%20for%20consensus%20and%20complete%20flips%20under%20majority%20dynamics.pdf) · v1.0 · 2026-12-22 · [WRS-P012032-v1](https://worldresearchstate.com/research/papers/WRS-P012032/v/1/) · [Supplement](../papers/wrs-p012032/v1.0/Reproduction-beebfcb6f04f.zip)
 
 - **A drained-interval recurrence for weak ascent sequences**  
   [PDF](../papers/n1208p2-b06-weak-ascent-drained-interval/v1.0/A%20drained-interval%20recurrence%20for%20weak%20ascent%20sequences.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25035580

@@ -1,4 +1,4 @@
-# Titles 1,336–1,446
+# Titles 1,352–1,466
 
 [Previous](titles-012.md) · [All titles](README.md) · [Next](titles-014.md)
 
@@ -143,6 +143,12 @@
 - **A trivariate generating function for runs with repeated minima**  
   [PDF](../papers/n1212-p02-35910-flattened-kummer-egf/v1.0/A%20trivariate%20generating%20function%20for%20runs%20with%20repeated%20minima.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25119395
 
+- **A truncated fort test for the cycle bound in zero forcing**  
+  [PDF](../papers/wrs-p012195/v1.0/A%20truncated%20fort%20test%20for%20the%20cycle%20bound%20in%20zero%20forcing.pdf) · v1.0 · 2026-12-22 · [WRS-P012195-v1](https://worldresearchstate.com/research/papers/WRS-P012195/v/1/)
+
+- **A twelve-vertex recurrence for degree-monotone path saturation at order six**  
+  [PDF](../papers/wrs-p012020/v1.0/A%20twelve-vertex%20recurrence%20for%20degree-monotone%20path%20saturation%20at%20order%20six.pdf) · v1.0 · 2026-12-22 · [WRS-P012020-v1](https://worldresearchstate.com/research/papers/WRS-P012020/v/1/)
+
 - **A twenty-variable Abelian entropy vector outside the closed mixed-linear cone**  
   [PDF](../papers/d13-p02r-abelian-entropy/v1.0/A%20twenty-variable%20Abelian%20entropy%20vector%20outside%20the%20closed%20mixed-linear%20cone.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25144530
 
@@ -163,6 +169,9 @@
 
 - **A two-colour proof of the growth-scale comparison for branching processes in varying environments**  
   [PDF](../papers/wrs-p011967/v1.0/A%20two-colour%20proof%20of%20the%20growth-scale%20comparison%20for%20branching%20processes%20in%20varying%20environments.pdf) · v1.0 · 2026-12-21 · [WRS-P011967-v1](https://worldresearchstate.com/research/papers/WRS-P011967/v/1/)
+
+- **A two-colour sliding rule for anti-ribbon expansions**  
+  [PDF](../papers/wrs-p012145/v1.0/A%20two-colour%20sliding%20rule%20for%20anti-ribbon%20expansions.pdf) · v1.0 · 2026-12-22 · [WRS-P012145-v1](https://worldresearchstate.com/research/papers/WRS-P012145/v/1/)
 
 - **A two-contact Bayesian thermometry advantage over classical inter-query control**  
   [PDF](../papers/n1206n3-r-bayesian-two-contact-advantage/v1.0/A%20two-contact%20Bayesian%20thermometry%20advantage%20over%20classical%20inter-query%20control.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24913171
@@ -235,6 +244,9 @@
 
 - **A two-window obstruction to generalized-entropy realization**  
   [PDF](../papers/n1207-p-32526-two-window-obstruction/v1.0/A%20two-window%20obstruction%20to%20generalized-entropy%20realization.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25042717
+
+- **A two-wing strategy for the edge-distinguishing game**  
+  [PDF](../papers/wrs-p012110/v1.0/A%20two-wing%20strategy%20for%20the%20edge-distinguishing%20game.pdf) · v1.0 · 2026-12-22 · [WRS-P012110-v1](https://worldresearchstate.com/research/papers/WRS-P012110/v/1/)
 
 - **A type-zero multiplier sequence that increases complex zeros**  
   [PDF](../papers/p3-7272/v1.0/A%20type-zero%20multiplier%20sequence%20that%20increases%20complex%20zeros.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701139

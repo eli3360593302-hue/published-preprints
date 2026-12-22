@@ -1,4 +1,4 @@
-# Titles 220–327
+# Titles 222–330
 
 [Previous](titles-002.md) · [All titles](README.md) · [Next](titles-004.md)
 
@@ -166,6 +166,9 @@
 
 - **A degree-three integer hole in the 123-avoiding Birkhoff polytope**  
   [PDF](../papers/a-degree-three-integer-hole-in-the-123-avoiding-birkhoff-polytope-ecea6317/v1.0/A%20degree-three%20integer%20hole%20in%20the%20123-avoiding%20Birkhoff%20polytope.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24858571
+
+- **A deletion criterion for unimodality of hereditary graph counts**  
+  [PDF](../papers/wrs-p012005/v1.0/A%20deletion%20criterion%20for%20unimodality%20of%20hereditary%20graph%20counts.pdf) · v1.0 · 2026-12-22 · [WRS-P012005-v1](https://worldresearchstate.com/research/papers/WRS-P012005/v/1/)
 
 - **A dense constant-symmetry family outside the classical Penney classes**  
   [PDF](../papers/n1207-p-32455-outside-symmetry/v1.0/A%20dense%20constant-symmetry%20family%20outside%20the%20classical%20Penney%20classes.pdf) · v1.0 · 2026-12-09 · 10.5281/zenodo.25025459

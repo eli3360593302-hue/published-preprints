@@ -6,6 +6,8 @@
 
 Papers by Zixuan He. Use the file links here for access. Zenodo version DOIs identify the original records and may no longer resolve.
 
+[193 new preprints and 1 revised edition published on 22 December 2026](catalogue/2026-12-22-194.md)
+
 [238 new preprints and 10 revised editions published on 21 December 2026](catalogue/2026-12-21-248.md)
 
 [101 preprints first published on 20 December 2026](catalogue/2026-12-20-101.md)

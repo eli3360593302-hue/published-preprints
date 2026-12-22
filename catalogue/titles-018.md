@@ -1,4 +1,4 @@
-# Titles 1,891–1,993
+# Titles 1,916–2,020
 
 [Previous](titles-017.md) · [All titles](README.md) · [Next](titles-019.md)
 
@@ -55,6 +55,9 @@
 
 - **An exact rank gap on a connected qubit–qutrit tensor tree**  
   [PDF](../papers/n1207-q-32363-connected-uniform-tensor-gap/v1.0/An%20exact%20rank%20gap%20on%20a%20connected%20qubit%E2%80%93qutrit%20tensor%20tree.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25058965
+
+- **An exact rectangle recurrence for burning square grids**  
+  [PDF](../papers/wrs-p012157/v1.0/An%20exact%20rectangle%20recurrence%20for%20burning%20square%20grids.pdf) · v1.0 · 2026-12-22 · [WRS-P012157-v1](https://worldresearchstate.com/research/papers/WRS-P012157/v/1/)
 
 - **An exact return transform and critical crossover for a canyon point process**  
   [PDF](../papers/d15-n261214-g02-a40113/v1.0/An%20exact%20return%20transform%20and%20critical%20crossover%20for%20a%20canyon%20point%20process.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25209634
@@ -274,6 +277,9 @@
 
 - **An extinction criterion for fixation in neutral genealogies**  
   [PDF](../papers/d15-g05-p-39868/v1.0/An%20extinction%20criterion%20for%20fixation%20in%20neutral%20genealogies.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25211157
+
+- **An extra cop at every subdivision speed**  
+  [PDF](../papers/wrs-p012128/v1.0/An%20extra%20cop%20at%20every%20subdivision%20speed.pdf) · v1.0 · 2026-12-22 · [WRS-P012128-v1](https://worldresearchstate.com/research/papers/WRS-P012128/v/1/)
 
 - **An ideal realized by its own subsequential limit points**  
   [PDF](../papers/n1207-q-32344-ideal-self-realization/v1.0/An%20ideal%20realized%20by%20its%20own%20subsequential%20limit%20points.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25030558

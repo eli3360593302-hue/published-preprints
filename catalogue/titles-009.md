@@ -1,4 +1,4 @@
-# Titles 887–990
+# Titles 896–1,000
 
 [Previous](titles-008.md) · [All titles](README.md) · [Next](titles-010.md)
 
@@ -61,6 +61,9 @@
 
 - **A prefix criterion for forced wins in Peer Pressure**  
   [PDF](../papers/d15-g03-a-peer-pressure/v1.0/A%20prefix%20criterion%20for%20forced%20wins%20in%20Peer%20Pressure.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25211609
+
+- **A prefix statistic for burning butterfly trees**  
+  [PDF](../papers/wrs-p012070/v1.0/A%20prefix%20statistic%20for%20burning%20butterfly%20trees.pdf) · v1.0 · 2026-12-22 · [WRS-P012070-v1](https://worldresearchstate.com/research/papers/WRS-P012070/v/1/)
 
 - **A prefix-grid algorithm for bounded skew plane partitions with opposite row and column orders**  
   [PDF](../papers/mixed-skew-prefix/v1.0/A%20prefix-grid%20algorithm%20for%20bounded%20skew%20plane%20partitions%20with%20opposite%20row%20and%20column%20orders.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25223463

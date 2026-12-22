@@ -1,4 +1,4 @@
-# Titles 1,675–1,786
+# Titles 1,697–1,810
 
 [Previous](titles-015.md) · [All titles](README.md) · [Next](titles-017.md)
 
@@ -49,6 +49,9 @@
 
 - **All two-qubit Clifford-stabilizer rays**  
   [PDF](../papers/n1207e-p-33901/v1.0/All%20two-qubit%20Clifford-stabilizer%20rays.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25038216
+
+- **All variance orders and endpoint effects in constrained word counts**  
+  [PDF](../papers/wrs-p012190/v1.0/All%20variance%20orders%20and%20endpoint%20effects%20in%20constrained%20word%20counts.pdf) · v1.0 · 2026-12-22 · [WRS-P012190-v1](https://worldresearchstate.com/research/papers/WRS-P012190/v/1/)
 
 - **All weighted medians of chordal graphs in subquadratic time on sparse inputs**  
   [PDF](../papers/wrs-p011961/v1.0/All%20weighted%20medians%20of%20chordal%20graphs%20in%20subquadratic%20time%20on%20sparse%20inputs.pdf) · v1.0 · 2026-12-21 · [WRS-P011961-v1](https://worldresearchstate.com/research/papers/WRS-P011961/v/1/)
@@ -187,6 +190,9 @@
 
 - **Almost every binary degree slide is graphical**  
   [PDF](../papers/n1207e-p-33686/v1.0/Almost%20every%20binary%20degree%20slide%20is%20graphical.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25032978
+
+- **Almost every graph has a unimodal zero forcing polynomial**  
+  [PDF](../papers/wrs-p012003/v1.0/Almost%20every%20graph%20has%20a%20unimodal%20zero%20forcing%20polynomial.pdf) · v1.0 · 2026-12-22 · [WRS-P012003-v1](https://worldresearchstate.com/research/papers/WRS-P012003/v/1/)
 
 - **Almost greedy bases at the endpoints of mixed sequence spaces**  
   [PDF](../papers/wrs-p011340/v1.0/Almost%20greedy%20bases%20at%20the%20endpoints%20of%20mixed%20sequence%20spaces.pdf) · v1.0 · 2026-12-20 · [WRS-P011340-v1](https://worldresearchstate.com/research/papers/WRS-P011340/v/1/)

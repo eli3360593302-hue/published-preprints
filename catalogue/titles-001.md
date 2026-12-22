@@ -1,4 +1,4 @@
-# Titles 1–113
+# Titles 1–115
 
 [All titles](README.md) · [Next](titles-002.md)
 
@@ -28,6 +28,9 @@
 
 - **A balanced semidefinite criterion for ordered spacetime correlations**  
   [PDF](../papers/n1212-p03-balanced-spacetime-causal-feasibility/v1.0/A%20balanced%20semidefinite%20criterion%20for%20ordered%20spacetime%20correlations.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25123911
+
+- **A balanced-flow characterization of equality in the Laplacian domination bound**  
+  [PDF](../papers/wrs-p012045/v1.0/A%20balanced-flow%20characterization%20of%20equality%20in%20the%20Laplacian%20domination%20bound.pdf) · v1.0 · 2026-12-22 · [WRS-P012045-v1](https://worldresearchstate.com/research/papers/WRS-P012045/v/1/)
 
 - **A balanced-group formula for the two-coordinate queen metric**  
   [PDF](../papers/n1207-s-32780-two-coordinate-queen-metric/v1.0/A%20balanced-group%20formula%20for%20the%20two-coordinate%20queen%20metric.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25030612
@@ -79,6 +82,9 @@
 
 - **A binomial basis for simultaneous avoidance of partial shuffles and 321**  
   [PDF](../papers/n1512-40480/v1.0/A%20binomial%20basis%20for%20simultaneous%20avoidance%20of%20partial%20shuffles%20and%20321.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25258606
+
+- **A binomial determinant and strict layer changes for parking polytopes**  
+  [PDF](../papers/wrs-p012130/v1.0/A%20binomial%20determinant%20and%20strict%20layer%20changes%20for%20parking%20polytopes.pdf) · v1.0 · 2026-12-22 · [WRS-P012130-v1](https://worldresearchstate.com/research/papers/WRS-P012130/v/1/)
 
 - **A binomial polynomial for interval-closed sets of three-chain boxes**  
   [PDF](../papers/s6-i1230-28502/v1.0/A%20binomial%20polynomial%20for%20interval-closed%20sets%20of%20three-chain%20boxes.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24798724
