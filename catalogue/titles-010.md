@@ -1,4 +1,4 @@
-# Titles 1,001–1,116
+# Titles 1,014–1,132
 
 [Previous](titles-009.md) · [All titles](README.md) · [Next](titles-011.md)
 
@@ -98,6 +98,9 @@
 - **A saturating set of 43 Stokes eigenfunctions for every three-dimensional Lions box**  
   [PDF](../papers/abc-p-23549/v1.0/A%20saturating%20set%20of%2043%20Stokes%20eigenfunctions%20for%20every%20three-dimensional%20Lions%20box.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24797553
 
+- **A saturation threshold for the last characteristic number of a matrix space**  
+  [PDF](../papers/wrs-p012292/v1.0/A%20saturation%20threshold%20for%20the%20last%20characteristic%20number%20of%20a%20matrix%20space.pdf) · v1.0 · 2026-12-24 · [WRS-P012292-v1](https://worldresearchstate.com/research/papers/WRS-P012292/v/1/)
+
 - **A Sawin-word bijection for 321 avoidance in shallow permutations**  
   [PDF](../papers/a-sawin-word-bijection-for-321-avoidance-in-shallow-permutations-c65dfde9/v1.0/A%20Sawin-word%20bijection%20for%20321%20avoidance%20in%20shallow%20permutations.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24859277
 
@@ -170,6 +173,9 @@
 - **A service discontinuity in a finite geometric queueing network**  
   [PDF](../papers/n1207e-p-33565/v1.0/A%20service%20discontinuity%20in%20a%20finite%20geometric%20queueing%20network.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25032267
 
+- **A service spread can reduce mean delay with renewal gaps below exponential in convex order**  
+  [PDF](../papers/wrs-p012356/v1.0/A%20service%20spread%20can%20reduce%20mean%20delay%20with%20renewal%20gaps%20below%20exponential%20in%20convex%20order.pdf) · v1.0 · 2026-12-24 · [WRS-P012356-v1](https://worldresearchstate.com/research/papers/WRS-P012356/v/1/)
+
 - **A service-frontier fluid limit with dependent service and patience**  
   [PDF](../papers/d15-n261214-g02-a40315/v1.0/A%20service-frontier%20fluid%20limit%20with%20dependent%20service%20and%20patience.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25216337
 
@@ -184,6 +190,9 @@
 
 - **A seven-vertex counterexample to a Laplacian eigenvector-extension claim**  
   [PDF](../papers/o386-b02-nonarticulation-eigenvector/v1.0/A%20seven-vertex%20counterexample%20to%20a%20Laplacian%20eigenvector-extension%20claim.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033193
+
+- **A seven-vertex counterexample to multiplicativity of the Pauli beta parameter**  
+  [PDF](../papers/wrs-p012408/v1.0/A%20seven-vertex%20counterexample%20to%20multiplicativity%20of%20the%20Pauli%20beta%20parameter.pdf) · v1.0 · 2026-12-24 · [WRS-P012408-v1](https://worldresearchstate.com/research/papers/WRS-P012408/v/1/)
 
 - **A shape-preserving bijection between the two types of André permutations**  
   [PDF](../papers/wrs-p011672/v1.0/A%20shape-preserving%20bijection%20between%20the%20two%20types%20of%20Andr%C3%A9%20permutations.pdf) · v1.0 · 2026-12-20 · [WRS-P011672-v1](https://worldresearchstate.com/research/papers/WRS-P011672/v/1/)

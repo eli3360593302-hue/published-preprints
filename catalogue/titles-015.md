@@ -1,4 +1,4 @@
-# Titles 1,584–1,696
+# Titles 1,611–1,725
 
 [Previous](titles-014.md) · [All titles](README.md) · [Next](titles-016.md)
 
@@ -43,6 +43,9 @@
 
 - **Adjacency criteria and least periods for delta-coupled graph walks**  
   [PDF](../papers/n1207e-p-33757/v1.0/Adjacency%20criteria%20and%20least%20periods%20for%20delta-coupled%20graph%20walks.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25032279
+
+- **Adjacency energy separates sparse independent edges from recursive trees**  
+  [PDF](../papers/wrs-p012218/v1.0/Adjacency%20energy%20separates%20sparse%20independent%20edges%20from%20recursive%20trees.pdf) · v1.0 · 2026-12-24 · [WRS-P012218-v1](https://worldresearchstate.com/research/papers/WRS-P012218/v/1/) · [Supplement](../papers/wrs-p012218/v1.0/Reproduction-d5dcebec4d00.zip)
 
 - **Adjacency matrix factorisation with a prescribed singular left factor**  
   [PDF](../papers/n1512-40668/v1.0/Adjacency%20matrix%20factorisation%20with%20a%20prescribed%20singular%20left%20factor.pdf) · v1.0 · 2026-12-16 · 10.5281/zenodo.25259094
@@ -133,6 +136,9 @@
 
 - **Affine Karpelevič bounds near equilibrium and their correction**  
   [PDF](../papers/wrs-p011164/v1.0/Affine%20Karpelevi%C4%8D%20bounds%20near%20equilibrium%20and%20their%20correction.pdf) · v1.0 · 2026-12-20 · [WRS-P011164-v1](https://worldresearchstate.com/research/papers/WRS-P011164/v/1/)
+
+- **Affine preconditioning cannot make steepest edge fast from every start**  
+  [PDF](../papers/wrs-p012290/v1.0/Affine%20preconditioning%20cannot%20make%20steepest%20edge%20fast%20from%20every%20start.pdf) · v1.0 · 2026-12-24 · [WRS-P012290-v1](https://worldresearchstate.com/research/papers/WRS-P012290/v/1/)
 
 - **Affine rigidity and singular systems in equal-perimeter floorplans**  
   [PDF](../papers/n1208p2-b07-equal-perimeter-floorplan-rigidity/v1.0/Affine%20rigidity%20and%20singular%20systems%20in%20equal-perimeter%20floorplans.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25067809

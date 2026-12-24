@@ -1,4 +1,4 @@
-# Titles 1,239–1,351
+# Titles 1,256–1,371
 
 [Previous](titles-011.md) · [All titles](README.md) · [Next](titles-013.md)
 
@@ -107,6 +107,9 @@
 - **A static reversible policy gives a uniform stationary power boost**  
   [PDF](../papers/n1208p2-b07-static-reversible-stationary-power-boost/v1.0/A%20static%20reversible%20policy%20gives%20a%20uniform%20stationary%20power%20boost.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25034479
 
+- **A stationary count reversal across three fairness parameters**  
+  [PDF](../papers/wrs-p012339/v1.0/A%20stationary%20count%20reversal%20across%20three%20fairness%20parameters.pdf) · v1.0 · 2026-12-24 · [WRS-P012339-v1](https://worldresearchstate.com/research/papers/WRS-P012339/v/1/) · [Supplement](../papers/wrs-p012339/v1.0/Reproduction-9304f3e89dc2.zip)
+
 - **A stationary counterexample to a pairwise-selection extinction threshold**  
   [PDF](../papers/s6-b2-rp-19897/v1.0/A%20stationary%20counterexample%20to%20a%20pairwise-selection%20extinction%20threshold.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24806483
 
@@ -133,6 +136,9 @@
 
 - **A stepped WZ proof of a harmonic half-prime congruence at base −2²⁰**  
   [PDF](../papers/s6-r4-original-27249/v1.0/A%20stepped%20WZ%20proof%20of%20a%20harmonic%20half-prime%20congruence%20at%20base%20%E2%88%922%C2%B2%E2%81%B0.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24800503
+
+- **A stopped branching-tree limit without the extra martingale moment condition**  
+  [PDF](../papers/wrs-p012235/v1.0/A%20stopped%20branching-tree%20limit%20without%20the%20extra%20martingale%20moment%20condition.pdf) · v1.0 · 2026-12-24 · [WRS-P012235-v1](https://worldresearchstate.com/research/papers/WRS-P012235/v/1/)
 
 - **A strict approachability gap for binary singleton experiments in fixed-budget active hypothesis testing**  
   [PDF](../papers/n1204b7-approachability-strict-gap/v1.0/A%20strict%20approachability%20gap%20for%20binary%20singleton%20experiments%20in%20fixed-budget%20active%20hypothesis%20testing.pdf) · v1.0 · 2026-12-08 · 10.5281/zenodo.24958880
@@ -337,6 +343,9 @@
 
 - **A supercritical Bautin bifurcation in a quadratic five-reaction planar network**  
   [PDF](../papers/n01-m-19947/v1.0/A%20supercritical%20Bautin%20bifurcation%20in%20a%20quadratic%20five-reaction%20planar%20network.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24699017
+
+- **A supercritical singularity in mean survival for an irreducible kernel**  
+  [PDF](../papers/wrs-p012268/v1.0/A%20supercritical%20singularity%20in%20mean%20survival%20for%20an%20irreducible%20kernel.pdf) · v1.0 · 2026-12-24 · [WRS-P012268-v1](https://worldresearchstate.com/research/papers/WRS-P012268/v/1/)
 
 - **A superlogarithmic remainder for facet counts in a planar Poisson line tessellation**  
   [PDF](../papers/abc-p-29677/v1.0/A%20superlogarithmic%20remainder%20for%20facet%20counts%20in%20a%20planar%20Poisson%20line%20tessellation.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24802634

@@ -1,4 +1,4 @@
-# Titles 222–330
+# Titles 226–335
 
 [Previous](titles-002.md) · [All titles](README.md) · [Next](titles-004.md)
 
@@ -148,6 +148,9 @@
 
 - **A degree counterexample for Booth and Vraciu’s parity determinants**  
   [PDF](../papers/abc-p-28930/v1.0/A%20degree%20counterexample%20for%20Booth%20and%20Vraciu%E2%80%99s%20parity%20determinants.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24767225
+
+- **A degree threshold for minimizing skew energy on bipartite graphs**  
+  [PDF](../papers/wrs-p012421/v1.0/A%20degree%20threshold%20for%20minimizing%20skew%20energy%20on%20bipartite%20graphs.pdf) · v1.0 · 2026-12-24 · [WRS-P012421-v1](https://worldresearchstate.com/research/papers/WRS-P012421/v/1/)
 
 - **A degree-eleven counterexample to singleton finite-free root submodularity**  
   [PDF](../papers/n1207-p-30719-leake-ryder-singleton-counterexample/v1.0/A%20degree-eleven%20counterexample%20to%20singleton%20finite-free%20root%20submodularity.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25038304

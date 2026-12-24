@@ -1,4 +1,4 @@
-# Titles 896–1,000
+# Titles 906–1,013
 
 [Previous](titles-008.md) · [All titles](README.md) · [Next](titles-010.md)
 
@@ -107,6 +107,9 @@
 - **A projected gain orbit can converge weak-star and stay a fixed norm distance away**  
   [PDF](../papers/s6-r3-original-26945/v1.0/A%20projected%20gain%20orbit%20can%20converge%20weak-star%20and%20stay%20a%20fixed%20norm%20distance%20away.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24766856
 
+- **A projection criterion for simultaneous target reachability in pushdown broadcast networks**  
+  [PDF](../papers/wrs-p012420/v1.0/A%20projection%20criterion%20for%20simultaneous%20target%20reachability%20in%20pushdown%20broadcast%20networks.pdf) · v1.0 · 2026-12-24 · [WRS-P012420-v1](https://worldresearchstate.com/research/papers/WRS-P012420/v/1/)
+
 - **A projective plane and a circle as entire finite Clifford spectra**  
   [PDF](../papers/s6-r3-finite-clifford-topology/v1.0/A%20projective%20plane%20and%20a%20circle%20as%20entire%20finite%20Clifford%20spectra.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24808659
 
@@ -133,6 +136,9 @@
 
 - **A protected point-gap parity in physical closed-correlation Lindbladians**  
   [PDF](../papers/p3-9445/v1.0/A%20protected%20point-gap%20parity%20in%20physical%20closed-correlation%20Lindbladians.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701816
+
+- **A pure complex with nonunimodal lexicographic path lengths**  
+  [PDF](../papers/wrs-p012280/v1.0/A%20pure%20complex%20with%20nonunimodal%20lexicographic%20path%20lengths.pdf) · v1.0 · 2026-12-24 · [WRS-P012280-v1](https://worldresearchstate.com/research/papers/WRS-P012280/v/1/) · [Supplement](../papers/wrs-p012280/v1.0/Reproduction-21c94cccc51a.zip)
 
 - **A purely formal proof of de Bruijn’s Bernoulli identity for inverse series**  
   [PDF](../papers/n1204b5-ser-formal-bernoulli-inverse/v1.0/A%20purely%20formal%20proof%20of%20de%20Bruijn%E2%80%99s%20Bernoulli%20identity%20for%20inverse%20series.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25029518
@@ -223,6 +229,9 @@
 
 - **A rank test and saturating graphs for holographic entropy facets**  
   [PDF](../papers/a0217-40942/v1.0/A%20rank%20test%20and%20saturating%20graphs%20for%20holographic%20entropy%20facets.pdf) · v1.0 · 2026-12-18 · 10.5281/zenodo.25362962
+
+- **A rank threshold for typical-state tomography with local Pauli settings**  
+  [PDF](../papers/wrs-p012427/v1.0/A%20rank%20threshold%20for%20typical-state%20tomography%20with%20local%20Pauli%20settings.pdf) · v1.0 · 2026-12-24 · [WRS-P012427-v1](https://worldresearchstate.com/research/papers/WRS-P012427/v/1/)
 
 - **A rank-constrained formula and common-factor witnesses for finite-ancilla spectral radii**  
   [PDF](../papers/abc-p-29137/v1.0/A%20rank-constrained%20formula%20and%20common-factor%20witnesses%20for%20finite-ancilla%20spectral%20radii.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24767661

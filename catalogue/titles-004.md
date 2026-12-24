@@ -1,4 +1,4 @@
-# Titles 331–440
+# Titles 336–446
 
 [Previous](titles-003.md) · [All titles](README.md) · [Next](titles-005.md)
 
@@ -157,6 +157,9 @@
 
 - **A factor-two comparison of edit couplings for invariant processes**  
   [PDF](../papers/n1212-p02-36246-edit-factor-two/v1.0/A%20factor-two%20comparison%20of%20edit%20couplings%20for%20invariant%20processes.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25120795
+
+- **A failure of finite-stage setup-cost convexity with emergency orders**  
+  [PDF](../papers/wrs-p012346/v1.0/A%20failure%20of%20finite-stage%20setup-cost%20convexity%20with%20emergency%20orders.pdf) · v1.0 · 2026-12-24 · [WRS-P012346-v1](https://worldresearchstate.com/research/papers/WRS-P012346/v/1/) · [Supplement](../papers/wrs-p012346/v1.0/Reproduction-3716a488b4eb.zip)
 
 - **A failure of the escape zero–one law for a loop-contracting walk**  
   [PDF](../papers/wrs-p011786/v1.0/A%20failure%20of%20the%20escape%20zero%E2%80%93one%20law%20for%20a%20loop-contracting%20walk.pdf) · v1.0 · 2026-12-21 · [WRS-P011786-v1](https://worldresearchstate.com/research/papers/WRS-P011786/v/1/)

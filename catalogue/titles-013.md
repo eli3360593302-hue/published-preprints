@@ -1,4 +1,4 @@
-# Titles 1,352–1,466
+# Titles 1,372–1,488
 
 [Previous](titles-012.md) · [All titles](README.md) · [Next](titles-014.md)
 
@@ -119,6 +119,9 @@
 - **A trail splice for saturating circulant graphs**  
   [PDF](../papers/wrs-p011448/v1.0/A%20trail%20splice%20for%20saturating%20circulant%20graphs.pdf) · v1.0 · 2026-12-20 · [WRS-P011448-v1](https://worldresearchstate.com/research/papers/WRS-P011448/v/1/)
 
+- **A transfer formula for two-restricted optimal pebbling on rectangular grids**  
+  [PDF](../papers/wrs-p012241/v1.0/A%20transfer%20formula%20for%20two-restricted%20optimal%20pebbling%20on%20rectangular%20grids.pdf) · v1.0 · 2026-12-24 · [WRS-P012241-v1](https://worldresearchstate.com/research/papers/WRS-P012241/v/1/)
+
 - **A transitive modular contextuality arrangement in dimension seven**  
   [PDF](../papers/n1206n3-q-prime-transitive-contexts/v1.0/A%20transitive%20modular%20contextuality%20arrangement%20in%20dimension%20seven.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24914860
 
@@ -202,6 +205,9 @@
 
 - **A two-job discounted index fails under future Poisson arrivals**  
   [PDF](../papers/d15-n261214-g02-b40115/v1.0/A%20two-job%20discounted%20index%20fails%20under%20future%20Poisson%20arrivals.pdf) · [ZIP 1](../papers/d15-n261214-g02-b40115/v1.0/discounted-index.zip) · v1.0 · 2026-12-15 · 10.5281/zenodo.25216351
+
+- **A two-layer test for nonlocal metric dimension in hierarchical products**  
+  [PDF](../papers/wrs-p012274/v1.0/A%20two-layer%20test%20for%20nonlocal%20metric%20dimension%20in%20hierarchical%20products.pdf) · v1.0 · 2026-12-24 · [WRS-P012274-v1](https://worldresearchstate.com/research/papers/WRS-P012274/v/1/)
 
 - **A two-level realization theorem for lexicographic valued hyperfields**  
   [PDF](../papers/n1207e-p-33833/v1.0/A%20two-level%20realization%20theorem%20for%20lexicographic%20valued%20hyperfields.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25034196

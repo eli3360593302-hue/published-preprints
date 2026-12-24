@@ -1,4 +1,4 @@
-# Titles 666–781
+# Titles 673–791
 
 [Previous](titles-006.md) · [All titles](README.md) · [Next](titles-008.md)
 
@@ -32,11 +32,17 @@
 - **A local row involution decouples determinant sign from Bernoulli cokernels**  
   [PDF](../papers/c3-8813/v1.0/A%20local%20row%20involution%20decouples%20determinant%20sign%20from%20Bernoulli%20cokernels.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700679
 
+- **A local rule and the complexity of fractional zero forcing**  
+  [PDF](../papers/wrs-p012221/v1.0/A%20local%20rule%20and%20the%20complexity%20of%20fractional%20zero%20forcing.pdf) · v1.0 · 2026-12-24 · [WRS-P012221-v1](https://worldresearchstate.com/research/papers/WRS-P012221/v/1/)
+
 - **A local set-partition characterization of the Wiener process**  
   [PDF](../papers/d15-d14-094357-g01-b02-19/v1.0/A%20local%20set-partition%20characterization%20of%20the%20Wiener%20process.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25211005
 
 - **A local test for general position beyond the clique number in strongly regular graphs**  
   [PDF](../papers/wrs-p011370/v1.0/A%20local%20test%20for%20general%20position%20beyond%20the%20clique%20number%20in%20strongly%20regular%20graphs.pdf) · v1.0 · 2026-12-20 · [WRS-P011370-v1](https://worldresearchstate.com/research/papers/WRS-P011370/v/1/)
+
+- **A locally Coxeter Cayley graph with no convex Coxeter embedding**  
+  [PDF](../papers/wrs-p012317/v1.0/A%20locally%20Coxeter%20Cayley%20graph%20with%20no%20convex%20Coxeter%20embedding.pdf) · v1.0 · 2026-12-24 · [WRS-P012317-v1](https://worldresearchstate.com/research/papers/WRS-P012317/v/1/)
 
 - **A locally finitely presentable category with FP ACC and without global ACC**  
   [PDF](../papers/s6-r5-original-27028/v1.0/A%20locally%20finitely%20presentable%20category%20with%20FP%20ACC%20and%20without%20global%20ACC.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24766044
@@ -58,6 +64,9 @@
 
 - **A logarithmic boundary for binary subsequence densities**  
   [PDF](../papers/n1207-p-33235-feasibility/v1.0/A%20logarithmic%20boundary%20for%20binary%20subsequence%20densities.pdf) · v1.0 · 2026-12-09 · 10.5281/zenodo.25025294
+
+- **A logarithmic distance criterion for countably branching split trees**  
+  [PDF](../papers/wrs-p012236/v1.0/A%20logarithmic%20distance%20criterion%20for%20countably%20branching%20split%20trees.pdf) · v1.0 · 2026-12-24 · [WRS-P012236-v1](https://worldresearchstate.com/research/papers/WRS-P012236/v/1/)
 
 - **A logarithmic exception in weak-field exterior Neumann eigenvalues**  
   [PDF](../papers/n1205b1-bs-neumann-log/v1.0/A%20logarithmic%20exception%20in%20weak-field%20exterior%20Neumann%20eigenvalues.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25027699

@@ -1,4 +1,4 @@
-# Titles 1–115
+# Titles 1–118
 
 [All titles](README.md) · [Next](titles-002.md)
 
@@ -56,6 +56,9 @@
 - **A beta-filter cancellation for a reciprocal binomial Catalan series**  
   [PDF](../papers/p3-9529/v1.0/A%20beta-filter%20cancellation%20for%20a%20reciprocal%20binomial%20Catalan%20series.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701850
 
+- **A better lower bound for cop pebbling on large grids**  
+  [PDF](../papers/wrs-p012264/v1.0/A%20better%20lower%20bound%20for%20cop%20pebbling%20on%20large%20grids.pdf) · v1.0 · 2026-12-24 · [WRS-P012264-v1](https://worldresearchstate.com/research/papers/WRS-P012264/v/1/)
+
 - **A Betti-graded graph bijection for the Chan--Robbins--Yuen face identity**  
   [PDF](../papers/n1212-p02-35728-cry-betti-bijection/v1.0/A%20Betti-graded%20graph%20bijection%20for%20the%20Chan--Robbins--Yuen%20face%20identity.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25127420
 
@@ -73,6 +76,9 @@
 
 - **A bijective encoding that collapses optimal state complexity**  
   [PDF](../papers/n1207-q-32996-computable-encoding-collapse/v1.0/A%20bijective%20encoding%20that%20collapses%20optimal%20state%20complexity.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25027240
+
+- **A binary five-polytope with nonunimodal coherent path counts**  
+  [PDF](../papers/wrs-p012279/v1.0/A%20binary%20five-polytope%20with%20nonunimodal%20coherent%20path%20counts.pdf) · v1.0 · 2026-12-24 · [WRS-P012279-v1](https://worldresearchstate.com/research/papers/WRS-P012279/v/1/) · [Supplement](../papers/wrs-p012279/v1.0/Reproduction-fb9639e5fd56.zip)
 
 - **A binary order-sixteen upcycle with one wildcard per window**  
   [PDF](../papers/o386-b03-order16-upcycle/v1.0/A%20binary%20order-sixteen%20upcycle%20with%20one%20wildcard%20per%20window.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25041153
@@ -319,6 +325,9 @@
 
 - **A coconnected counterexample to the double-star maximum for Laplacian average mixing**  
   [PDF](../papers/p3-9061/v1.0/A%20coconnected%20counterexample%20to%20the%20double-star%20maximum%20for%20Laplacian%20average%20mixing.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701695
+
+- **A coefficient correction for a stationary path invariant**  
+  [PDF](../papers/wrs-p012315/v1.0/A%20coefficient%20correction%20for%20a%20stationary%20path%20invariant.pdf) · v1.0 · 2026-12-24 · [WRS-P012315-v1](https://worldresearchstate.com/research/papers/WRS-P012315/v/1/) · [Supplement](../papers/wrs-p012315/v1.0/Reproduction-dbde4154e7db.zip)
 
 - **A coefficient proof of the one-third exponent for BCK(1) terms**  
   [PDF](../papers/wrs-p010424/v1.0/A%20coefficient%20proof%20of%20the%20one-third%20exponent%20for%20BCK%281%29%20terms.pdf) · v1.0 · 2026-12-19 · [WRS-P010424-v1](https://worldresearchstate.com/research/papers/WRS-P010424/v/1/)

@@ -1,4 +1,4 @@
-# Titles 441–545
+# Titles 447–552
 
 [Previous](titles-004.md) · [All titles](README.md) · [Next](titles-006.md)
 
@@ -10,6 +10,9 @@
 
 - **A finite spin source leaves the Gaussian convex hull at first order**  
   [PDF](../papers/n1207-q-32738-cubic-finite-source-nongaussian/v1.0/A%20finite%20spin%20source%20leaves%20the%20Gaussian%20convex%20hull%20at%20first%20order.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033175
+
+- **A finite vertex test for likelihood degree under clique substitution**  
+  [PDF](../papers/wrs-p012293/v1.0/A%20finite%20vertex%20test%20for%20likelihood%20degree%20under%20clique%20substitution.pdf) · v1.0 · 2026-12-24 · [WRS-P012293-v1](https://worldresearchstate.com/research/papers/WRS-P012293/v/1/)
 
 - **A finite Wilf test for two-letter restrictions on coloured cycles**  
   [PDF](../papers/n1212-p02-37228-colored-cycle-wilf-cutoff/v1.0/A%20finite%20Wilf%20test%20for%20two-letter%20restrictions%20on%20coloured%20cycles.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25120649

@@ -1,4 +1,4 @@
-# Titles 1,467–1,583
+# Titles 1,489–1,610
 
 [Previous](titles-013.md) · [All titles](README.md) · [Next](titles-015.md)
 
@@ -58,6 +58,9 @@
 
 - **A unique emerging peak in the negatively weighted radial energy**  
   [PDF](../papers/o386-b02-radial-energy-peak/v1.0/A%20unique%20emerging%20peak%20in%20the%20negatively%20weighted%20radial%20energy.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25027366
+
+- **A unique equilibrium in the two-choice supermarket game**  
+  [PDF](../papers/wrs-p012354/v1.0/A%20unique%20equilibrium%20in%20the%20two-choice%20supermarket%20game.pdf) · v1.0 · 2026-12-24 · [WRS-P012354-v1](https://worldresearchstate.com/research/papers/WRS-P012354/v/1/)
 
 - **A unique finite-energy clock for thermal-loss sensing with dead time**  
   [PDF](../papers/n1206n3-r-thermal-loss-clock/v1.0/A%20unique%20finite-energy%20clock%20for%20thermal-loss%20sensing%20with%20dead%20time.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24914348
@@ -130,6 +133,9 @@
 
 - **A vanishing sliced Poincaré–Korn gap for one isotropic analytic law**  
   [PDF](../papers/wrs-p010394/v1.0/A%20vanishing%20sliced%20Poincar%C3%A9%E2%80%93Korn%20gap%20for%20one%20isotropic%20analytic%20law.pdf) · v1.0 · 2026-12-19 · [WRS-P010394-v1](https://worldresearchstate.com/research/papers/WRS-P010394/v/1/)
+
+- **A variable obstruction to linear Pfaffians for reciprocal ternary quartics**  
+  [PDF](../papers/wrs-p012295/v1.0/A%20variable%20obstruction%20to%20linear%20Pfaffians%20for%20reciprocal%20ternary%20quartics.pdf) · v1.0 · 2026-12-24 · [WRS-P012295-v1](https://worldresearchstate.com/research/papers/WRS-P012295/v/1/) · [Supplement](../papers/wrs-p012295/v1.0/Reproduction-5cd1bfdb6f16.zip)
 
 - **A variable-coefficient resonance Weyl law on weighted-unbalanced quantum graphs**  
   [PDF](../papers/p3-5051/v1.0/A%20variable-coefficient%20resonance%20Weyl%20law%20on%20weighted-unbalanced%20quantum%20graphs.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701110
@@ -290,6 +296,9 @@
 - **Active cells and left-to-right minima of 132-sortable permutations**  
   [PDF](../papers/wrs-p010710/v1.0/Active%20cells%20and%20left-to-right%20minima%20of%20132-sortable%20permutations.pdf) · v1.0 · 2026-12-20 · [WRS-P010710-v1](https://worldresearchstate.com/research/papers/WRS-P010710/v/1/)
 
+- **Active Cholesky cells and conditional sampling near projected statistics**  
+  [PDF](../papers/wrs-p012299/v1.0/Active%20Cholesky%20cells%20and%20conditional%20sampling%20near%20projected%20statistics.pdf) · v1.0 · 2026-12-24 · [WRS-P012299-v1](https://worldresearchstate.com/research/papers/WRS-P012299/v/1/)
+
 - **Active gaps and exact Fishburn refinements**  
   [PDF](../papers/c2-4111/v1.0/Active%20gaps%20and%20exact%20Fishburn%20refinements.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24665811
 
@@ -323,6 +332,9 @@
 - **Adaptive clocks defeat a proposed lower bound for infinity-mean consensus**  
   [PDF](../papers/wrs-p011935/v1.0/Adaptive%20clocks%20defeat%20a%20proposed%20lower%20bound%20for%20infinity-mean%20consensus.pdf) · v1.0 · 2026-12-21 · [WRS-P011935-v1](https://worldresearchstate.com/research/papers/WRS-P011935/v/1/)
 
+- **Adaptive concentration radii and the cost of choosing one center**  
+  [PDF](../papers/wrs-p012369/v1.0/Adaptive%20concentration%20radii%20and%20the%20cost%20of%20choosing%20one%20center.pdf) · v1.0 · 2026-12-24 · [WRS-P012369-v1](https://worldresearchstate.com/research/papers/WRS-P012369/v/1/)
+
 - **Adaptive generalized alternating projections can lose the Friedrichs block**  
   [PDF](../papers/s6-r2-original-21694/v1.0/Adaptive%20generalized%20alternating%20projections%20can%20lose%20the%20Friedrichs%20block.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24766734
 
@@ -337,6 +349,9 @@
 
 - **Adaptive measurement speed limits and a repaired cone uniform sampler**  
   [PDF](../papers/p3-9083/v1.0/Adaptive%20measurement%20speed%20limits%20and%20a%20repaired%20cone%20uniform%20sampler.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701702
+
+- **Adaptive neighbourhoods for projected Gaussian sufficient statistics**  
+  [PDF](../papers/wrs-p012324/v1.0/Adaptive%20neighbourhoods%20for%20projected%20Gaussian%20sufficient%20statistics.pdf) · v1.0 · 2026-12-24 · [WRS-P012324-v1](https://worldresearchstate.com/research/papers/WRS-P012324/v/1/)
 
 - **Adaptive orthogonal-root orbits for the positive q-binomial expansion**  
   [PDF](../papers/p05-frst-adaptive-root-orbits/v1.0/Adaptive%20orthogonal-root%20orbits%20for%20the%20positive%20q-binomial%20expansion.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25131379

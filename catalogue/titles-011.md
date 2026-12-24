@@ -1,4 +1,4 @@
-# Titles 1,117–1,238
+# Titles 1,133–1,255
 
 [Previous](titles-010.md) · [All titles](README.md) · [Next](titles-012.md)
 
@@ -82,6 +82,9 @@
 
 - **A sharp two-sector tradeoff for eight qubits**  
   [PDF](../papers/wrs-p011202/v1.0/A%20sharp%20two-sector%20tradeoff%20for%20eight%20qubits.pdf) · v1.0 · 2026-12-20 · [WRS-P011202-v1](https://worldresearchstate.com/research/papers/WRS-P011202/v/1/)
+
+- **A sharp two-thirds bound for cop pebbling on connected graphs**  
+  [PDF](../papers/wrs-p012261/v1.0/A%20sharp%20two-thirds%20bound%20for%20cop%20pebbling%20on%20connected%20graphs.pdf) · v1.0 · 2026-12-24 · [WRS-P012261-v1](https://worldresearchstate.com/research/papers/WRS-P012261/v/1/)
 
 - **A sharp uniform quadratic Talenti deficit for planar Robin torsion**  
   [PDF](../papers/a3-8730/v1.0/A%20sharp%20uniform%20quadratic%20Talenti%20deficit%20for%20planar%20Robin%20torsion.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700313

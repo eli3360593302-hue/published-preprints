@@ -1,4 +1,4 @@
-# Titles 116–221
+# Titles 119–225
 
 [Previous](titles-001.md) · [All titles](README.md) · [Next](titles-003.md)
 
@@ -199,6 +199,9 @@
 
 - **A connected domination polynomial with five independent quadratic fields**  
   [PDF](../papers/n1207-s-32387-connected-rank-five-galois/v1.0/A%20connected%20domination%20polynomial%20with%20five%20independent%20quadratic%20fields.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25029824
+
+- **A connected graph in which exactly three arbitrary sensors suffice**  
+  [PDF](../papers/wrs-p012217/v1.0/A%20connected%20graph%20in%20which%20exactly%20three%20arbitrary%20sensors%20suffice.pdf) · v1.0 · 2026-12-24 · [WRS-P012217-v1](https://worldresearchstate.com/research/papers/WRS-P012217/v/1/)
 
 - **A connected graph whose domination polynomial has full Galois group A4**  
   [PDF](../papers/abc-p-29154/v1.0/A%20connected%20graph%20whose%20domination%20polynomial%20has%20full%20Galois%20group%20A4.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24776884

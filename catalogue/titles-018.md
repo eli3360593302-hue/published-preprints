@@ -1,4 +1,4 @@
-# Titles 1,916–2,020
+# Titles 1,945–2,050
 
 [Previous](titles-017.md) · [All titles](README.md) · [Next](titles-019.md)
 
@@ -265,6 +265,9 @@
 
 - **An exposed diametral point that loses its convex combination property in the bidual**  
   [PDF](../papers/wrs-p011194/v1.0/An%20exposed%20diametral%20point%20that%20loses%20its%20convex%20combination%20property%20in%20the%20bidual.pdf) · v1.0 · 2026-12-20 · [WRS-P011194-v1](https://worldresearchstate.com/research/papers/WRS-P011194/v/1/)
+
+- **An exposed forest for two domination games on cographs**  
+  [PDF](../papers/wrs-p012208/v1.0/An%20exposed%20forest%20for%20two%20domination%20games%20on%20cographs.pdf) · v1.0 · 2026-12-24 · [WRS-P012208-v1](https://worldresearchstate.com/research/papers/WRS-P012208/v/1/)
 
 - **An exposed ternary octic with sums of squares at all large odd powers**  
   [PDF](../papers/wrs-p011583/v1.0/An%20exposed%20ternary%20octic%20with%20sums%20of%20squares%20at%20all%20large%20odd%20powers.pdf) · v1.0 · 2026-12-20 · [WRS-P011583-v1](https://worldresearchstate.com/research/papers/WRS-P011583/v/1/)
