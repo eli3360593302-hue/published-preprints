@@ -1,4 +1,4 @@
-# Titles 1,945–2,050
+# Titles 1,946–2,052
 
 [Previous](titles-017.md) · [All titles](README.md) · [Next](titles-019.md)
 
@@ -253,6 +253,9 @@
 
 - **An exponential converse for adaptive communication over the quantum-limited amplifier with a public photon-number cap**  
   [PDF](../papers/o386-b01-amplifier-hard-cap/v1.0/An%20exponential%20converse%20for%20adaptive%20communication%20over%20the%20quantum-limited%20amplifier%20with%20a%20public%20photon-number%20cap.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033038
+
+- **An exponential gap between semantic and syntactic safety in future temporal logic**  
+  [PDF](../papers/wrs-p012434/v1.0/An%20exponential%20gap%20between%20semantic%20and%20syntactic%20safety%20in%20future%20temporal%20logic.pdf) · v1.0 · 2026-12-25 · [WRS-P012434-v1](https://worldresearchstate.com/research/papers/WRS-P012434/v/1/)
 
 - **An exponential lower bound for conditional information in an XX Gibbs chain**  
   [PDF](../papers/n01-o-22929/v1.0/An%20exponential%20lower%20bound%20for%20conditional%20information%20in%20an%20XX%20Gibbs%20chain.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24699273

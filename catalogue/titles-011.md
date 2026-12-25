@@ -1,4 +1,4 @@
-# Titles 1,133–1,255
+# Titles 1,133–1,256
 
 [Previous](titles-010.md) · [All titles](README.md) · [Next](titles-012.md)
 
@@ -223,6 +223,9 @@
 
 - **A simultaneous threshold for liminal burning on binomial random graphs**  
   [PDF](../papers/wrs-p012136/v1.0/A%20simultaneous%20threshold%20for%20liminal%20burning%20on%20binomial%20random%20graphs.pdf) · v1.0 · 2026-12-22 · [WRS-P012136-v1](https://worldresearchstate.com/research/papers/WRS-P012136/v/1/)
+
+- **A sine formula for perturbed central binomial sums**  
+  [PDF](../papers/wrs-p012447/v1.0/A%20sine%20formula%20for%20perturbed%20central%20binomial%20sums.pdf) · v1.0 · 2026-12-15 · [WRS-P012447-v1](https://worldresearchstate.com/research/papers/WRS-P012447/v/1/)
 
 - **A single bilinear dictionary detects universal weak greedy convergence**  
   [PDF](../papers/wrs-p011590/v1.0/A%20single%20bilinear%20dictionary%20detects%20universal%20weak%20greedy%20convergence.pdf) · v1.0 · 2026-12-20 · [WRS-P011590-v1](https://worldresearchstate.com/research/papers/WRS-P011590/v/1/)
