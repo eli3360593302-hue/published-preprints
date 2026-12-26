@@ -2,7 +2,7 @@
 
 Zixuan He · University of Glasgow
 
-Browse by title or [download the searchable CSV](index.csv). This catalogue lists 12,510 works and 12,700 versions mirrored here. Find the full [WRS Research archive](https://worldresearchstate.com/research/) online. Each file link opens a copy in this repository. The listed Zenodo identifiers are historical references and may no longer resolve.
+Browse by title or [download the searchable CSV](index.csv). This catalogue lists 12,572 works and 12,762 versions mirrored here. Find the full [WRS Research archive](https://worldresearchstate.com/research/) online. Each file link opens a copy in this repository. The listed Zenodo identifiers are historical references and may no longer resolve.
 
 [Research problems and answers](../problems/README.md)
 
@@ -31,6 +31,8 @@ Browse by title or [download the searchable CSV](index.csv). This catalogue list
 [14 new preprints, 1 revised edition and 5 restored preprints · 25 December 2026](2026-12-25-20.md)
 
 [63 new preprints · 26 December 2026](2026-12-26-63.md)
+
+[62 new preprints · 26 December 2026](2026-12-26-62.md)
 
 ## Titles
 

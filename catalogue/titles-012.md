@@ -1,4 +1,4 @@
-# Titles 1,258–1,374
+# Titles 1,262–1,379
 
 [Previous](titles-011.md) · [All titles](README.md) · [Next](titles-013.md)
 
@@ -262,6 +262,9 @@
 
 - **A strict separable-measurement gap for injective product-state labels**  
   [PDF](../papers/q3-7226/v1.0/A%20strict%20separable-measurement%20gap%20for%20injective%20product-state%20labels.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701992
+
+- **A strict spread order for Brownian occupation times with rescaled endpoints**  
+  [PDF](../papers/wrs-p012557/v1.0/A%20strict%20spread%20order%20for%20Brownian%20occupation%20times%20with%20rescaled%20endpoints.pdf) · v1.0 · 2026-12-26 · [WRS-P012557-v1](https://worldresearchstate.com/research/papers/WRS-P012557/v/1/)
 
 - **A strict squared-error improvement for prescribed-rank tree tensor networks with three or more vertices**  
   [PDF](../papers/n1204b6-og-tree-tensor-strict-approximation/v1.0/A%20strict%20squared-error%20improvement%20for%20prescribed-rank%20tree%20tensor%20networks%20with%20three%20or%20more%20vertices.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25029290

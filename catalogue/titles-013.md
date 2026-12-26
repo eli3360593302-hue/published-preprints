@@ -1,4 +1,4 @@
-# Titles 1,375–1,491
+# Titles 1,380–1,498
 
 [Previous](titles-012.md) · [All titles](README.md) · [Next](titles-014.md)
 
@@ -50,6 +50,9 @@
 - **A third independent first integral and polygonal limit sets for the fourth-order max recurrence**  
   [PDF](../papers/s6-r2-max-recurrence-inv-omega/v1.0/A%20third%20independent%20first%20integral%20and%20polygonal%20limit%20sets%20for%20the%20fourth-order%20max%20recurrence.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24808673
 
+- **A thirty-degree sector for second hook immanantal roots**  
+  [PDF](../papers/wrs-p012566/v1.0/A%20thirty-degree%20sector%20for%20second%20hook%20immanantal%20roots.pdf) · v1.0 · 2026-12-26 · [WRS-P012566-v1](https://worldresearchstate.com/research/papers/WRS-P012566/v/1/)
+
 - **A three-colour necklace requiring six cuts during once-per-bead exchanges**  
   [PDF](../papers/n1208-p3-necklace-once-flipped-cut-counterexample/v1.0/A%20three-colour%20necklace%20requiring%20six%20cuts%20during%20once-per-bead%20exchanges.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25030418
 
@@ -61,6 +64,9 @@
 
 - **A three-eigenvalue graph beyond both valency-class star-complement searches**  
   [PDF](../papers/n1207-s-32227-three-eigenvalue-star-complement/v1.0/A%20three-eigenvalue%20graph%20beyond%20both%20valency-class%20star-complement%20searches.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033189
+
+- **A three-label obstruction to a mixture representation of stable Poisson-Kingman partitions**  
+  [PDF](../papers/wrs-p012560/v1.0/A%20three-label%20obstruction%20to%20a%20mixture%20representation%20of%20stable%20Poisson-Kingman%20partitions.pdf) · v1.0 · 2026-12-26 · [WRS-P012560-v1](https://worldresearchstate.com/research/papers/WRS-P012560/v/1/)
 
 - **A three-mode counterexample to both average dwell-time converses**  
   [PDF](../papers/s6-r2-original-21548/v1.0/A%20three-mode%20counterexample%20to%20both%20average%20dwell-time%20converses.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24766728

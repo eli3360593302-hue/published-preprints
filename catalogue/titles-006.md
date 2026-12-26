@@ -1,4 +1,4 @@
-# Titles 553–672
+# Titles 553–673
 
 [Previous](titles-005.md) · [All titles](README.md) · [Next](titles-007.md)
 
@@ -148,6 +148,9 @@
 
 - **A half-chain decoder saturates reset-age information**  
   [PDF](../papers/p2-4356/v1.0/A%20half-chain%20decoder%20saturates%20reset-age%20information.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24670398
+
+- **A half-factor inequality for decreasing lists and its exact weight criterion**  
+  [PDF](../papers/wrs-p012518/v1.0/A%20half-factor%20inequality%20for%20decreasing%20lists%20and%20its%20exact%20weight%20criterion.pdf) · v1.0 · 2026-12-26 · [WRS-P012518-v1](https://worldresearchstate.com/research/papers/WRS-P012518/v/1/)
 
 - **A half-open cubical dissection for skew-shape order polynomials**  
   [PDF](../papers/wrs-p011644/v1.0/A%20half-open%20cubical%20dissection%20for%20skew-shape%20order%20polynomials.pdf) · v1.0 · 2026-12-20 · [WRS-P011644-v1](https://worldresearchstate.com/research/papers/WRS-P011644/v/1/)

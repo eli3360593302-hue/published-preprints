@@ -1,4 +1,4 @@
-# Titles 1,134–1,257
+# Titles 1,137–1,261
 
 [Previous](titles-010.md) · [All titles](README.md) · [Next](titles-012.md)
 
@@ -28,6 +28,9 @@
 
 - **A sharp one-seventh bound for odd independent sets in outerplanar graphs**  
   [PDF](../papers/wrs-p010961/v1.0/A%20sharp%20one-seventh%20bound%20for%20odd%20independent%20sets%20in%20outerplanar%20graphs.pdf) · v1.0 · 2026-12-20 · [WRS-P010961-v1](https://worldresearchstate.com/research/papers/WRS-P010961/v/1/)
+
+- **A sharp one-third guarantee for fair online hiring by comparisons**  
+  [PDF](../papers/wrs-p012542/v1.0/A%20sharp%20one-third%20guarantee%20for%20fair%20online%20hiring%20by%20comparisons.pdf) · v1.0 · 2026-12-26 · [WRS-P012542-v1](https://worldresearchstate.com/research/papers/WRS-P012542/v/1/)
 
 - **A sharp overlap bound for quantum channel blocks**  
   [PDF](../papers/q2-0671/v1.0/A%20sharp%20overlap%20bound%20for%20quantum%20channel%20blocks.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24666360

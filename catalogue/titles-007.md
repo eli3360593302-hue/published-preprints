@@ -1,4 +1,4 @@
-# Titles 673–792
+# Titles 674–794
 
 [Previous](titles-006.md) · [All titles](README.md) · [Next](titles-008.md)
 
@@ -340,6 +340,9 @@
 
 - **A non-Gaussian degree count mixture in preferential attachment**  
   [PDF](../papers/wrs-p012176/v1.0/A%20non-Gaussian%20degree%20count%20mixture%20in%20preferential%20attachment.pdf) · v1.0 · 2026-12-22 · [WRS-P012176-v1](https://worldresearchstate.com/research/papers/WRS-P012176/v/1/)
+
+- **A non-Gaussian random walk with all moments finite and Gaussian mean distance at every integer time**  
+  [PDF](../papers/wrs-p012555/v1.0/A%20non-Gaussian%20random%20walk%20with%20all%20moments%20finite%20and%20Gaussian%20mean%20distance%20at%20every%20integer%20time.pdf) · v1.0 · 2026-12-26 · [WRS-P012555-v1](https://worldresearchstate.com/research/papers/WRS-P012555/v/1/)
 
 - **A nonabelian Wilson model with a uniform absolute doubling defect**  
   [PDF](../papers/d13-p03-r-37756/v1.0/A%20nonabelian%20Wilson%20model%20with%20a%20uniform%20absolute%20doubling%20defect.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25143553

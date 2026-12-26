@@ -1,4 +1,4 @@
-# Titles 907–1,014
+# Titles 909–1,017
 
 [Previous](titles-008.md) · [All titles](README.md) · [Next](titles-010.md)
 
@@ -217,6 +217,9 @@
 
 - **A qutrit saturates the coherent Ornstein–Uhlenbeck envelope with active Lie algebra su(3)**  
   [PDF](../papers/n1212-qutrit-coherent-envelope-su3/v1.0/A%20qutrit%20saturates%20the%20coherent%20Ornstein%E2%80%93Uhlenbeck%20envelope%20with%20active%20Lie%20algebra%20su%283%29.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25130442
+
+- **A radial criterion for fourth moments under random orthogonal recombination**  
+  [PDF](../papers/wrs-p012524/v1.0/A%20radial%20criterion%20for%20fourth%20moments%20under%20random%20orthogonal%20recombination.pdf) · v1.0 · 2026-12-26 · [WRS-P012524-v1](https://worldresearchstate.com/research/papers/WRS-P012524/v/1/)
 
 - **A Randić index bound for fractional matchings and adjacency rank**  
   [PDF](../papers/n1212-p02-36293-fractional-matching-spectral-budget/v1.0/A%20Randi%C4%87%20index%20bound%20for%20fractional%20matchings%20and%20adjacency%20rank.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25120450
