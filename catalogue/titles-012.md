@@ -1,4 +1,4 @@
-# Titles 1,257–1,372
+# Titles 1,258–1,374
 
 [Previous](titles-011.md) · [All titles](README.md) · [Next](titles-013.md)
 
@@ -40,6 +40,9 @@
 
 - **A spectral curvature bound for generalized trace-inverse design**  
   [PDF](../papers/a-spectral-curvature-bound-for-generalized-trace-inverse-design-25c1dd63/v1.0/A%20spectral%20curvature%20bound%20for%20generalized%20trace-inverse%20design.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24871449
+
+- **A spectral gap criterion for mean expansions in nonlattice branching processes**  
+  [PDF](../papers/wrs-p012460/v1.0/A%20spectral%20gap%20criterion%20for%20mean%20expansions%20in%20nonlattice%20branching%20processes.pdf) · v1.0 · 2026-12-26 · [WRS-P012460-v1](https://worldresearchstate.com/research/papers/WRS-P012460/v/1/)
 
 - **A spectrally negative counterexample to the logarithmic moment conjecture for stable-spine branching random walks**  
   [PDF](../papers/n1204b7-brw-stable-log-moment-counterexample/v1.0/A%20spectrally%20negative%20counterexample%20to%20the%20logarithmic%20moment%20conjecture%20for%20stable-spine%20branching%20random%20walks.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25031965

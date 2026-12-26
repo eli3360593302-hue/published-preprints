@@ -1,4 +1,4 @@
-# Titles 673–791
+# Titles 673–792
 
 [Previous](titles-006.md) · [All titles](README.md) · [Next](titles-008.md)
 
@@ -37,6 +37,9 @@
 
 - **A local set-partition characterization of the Wiener process**  
   [PDF](../papers/d15-d14-094357-g01-b02-19/v1.0/A%20local%20set-partition%20characterization%20of%20the%20Wiener%20process.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25211005
+
+- **A local test for full coverage by disjoint dominating and 2-dominating sets**  
+  [PDF](../papers/wrs-p012500/v1.0/A%20local%20test%20for%20full%20coverage%20by%20disjoint%20dominating%20and%202-dominating%20sets.pdf) · v1.0 · 2026-12-26 · [WRS-P012500-v1](https://worldresearchstate.com/research/papers/WRS-P012500/v/1/)
 
 - **A local test for general position beyond the clique number in strongly regular graphs**  
   [PDF](../papers/wrs-p011370/v1.0/A%20local%20test%20for%20general%20position%20beyond%20the%20clique%20number%20in%20strongly%20regular%20graphs.pdf) · v1.0 · 2026-12-20 · [WRS-P011370-v1](https://worldresearchstate.com/research/papers/WRS-P011370/v/1/)

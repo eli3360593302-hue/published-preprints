@@ -1,4 +1,4 @@
-# Titles 1,490–1,611
+# Titles 1,492–1,614
 
 [Previous](titles-013.md) · [All titles](README.md) · [Next](titles-015.md)
 
@@ -256,6 +256,9 @@
 
 - **Absolute Airy inversion for Bessel-bridge areas at all endpoints**  
   [PDF](../papers/d13-p01-a-39016/v1.0/Absolute%20Airy%20inversion%20for%20Bessel-bridge%20areas%20at%20all%20endpoints.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25145779
+
+- **Absolute continuity and support of distances in the continuum minimum spanning tree**  
+  [PDF](../papers/wrs-p012507/v1.0/Absolute%20continuity%20and%20support%20of%20distances%20in%20the%20continuum%20minimum%20spanning%20tree.pdf) · v1.0 · 2026-12-26 · [WRS-P012507-v1](https://worldresearchstate.com/research/papers/WRS-P012507/v/1/)
 
 - **Absolute Fourier convergence for the classical Peano curve**  
   [PDF](../papers/d13-p05-an-38119/v1.0/Absolute%20Fourier%20convergence%20for%20the%20classical%20Peano%20curve.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25143110
