@@ -14,6 +14,6 @@ Dirichlet exterior conditions, zero potential; badly approximable ratio: |ℓ_t/
 
 The linked earlier article supplies the citable result. This entry adds no new resolution.
 
-Earlier paper · [Exact Schrödinger control in every positive time on a repeated-length X graph](https://doi.org/10.5281/zenodo.24699127)
+Earlier paper · [Exact Schrödinger control in every positive time on a repeated-length X graph](https://worldresearchstate.com/research/papers/WRS-P000812/v/1/) · WRS-P000812-v1 · [PDF on GitHub](https://github.com/eli3360593302-hue/published-preprints/blob/main/papers/n01-m-21560/v1.0/Exact%20Schr%C3%B6dinger%20control%20in%20every%20positive%20time%20on%20a%20repeated-length%20X%20graph.pdf)
 
 [Browse topics](../README.md)

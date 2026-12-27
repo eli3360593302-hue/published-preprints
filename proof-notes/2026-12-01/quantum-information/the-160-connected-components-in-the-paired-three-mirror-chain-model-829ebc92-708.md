@@ -20,7 +20,7 @@ Franck–Drogoul arXiv:2505.09621v1 §5 and conclusion. The exact paired on–of
 
 **Scope.** Franck–Drogoul arXiv:2505.09621v1 §5 and conclusion. The exact paired on–off axis chain model includes both focal signs, the focal and Petzval equations, nonzero curvatures, non-obscuration, non-grazing, and the axial symmetry used for the GOFFA enumeration.
 
-[Original, §5 and conclusion](https://arxiv.org/pdf/2505.09621v1#page=23). [Focal/Petzval equations and axis-only results](https://arxiv.org/pdf/2412.11546v2#page=18). [Off-axis-only classification](https://arxiv.org/pdf/2501.04748v1#page=10). Search on 2026-12-01 covered the exact wording, quantity and synonyms, author lists, the cited arXiv papers and their successors, GitHub, GitLab, Lean and Zenodo. The two cited classifications treat the separate factors. Figure 8 of the source samples the 160 names. The missing upper bound is whether each paired name has one component. We prove this and nonemptiness directly.
+[Original, §5 and conclusion](https://arxiv.org/pdf/2505.09621v1#page=23). [Focal/Petzval equations and axis-only results](https://arxiv.org/pdf/2412.11546v2#page=18). [Off-axis-only classification](https://arxiv.org/pdf/2501.04748v1#page=10). Search on 2026-12-01 covered the exact wording, quantity and synonyms, author lists, the cited arXiv papers and their successors, GitHub, GitLab, Lean and a research repository. The two cited classifications treat the separate factors. Figure 8 of the source samples the 160 names. The missing upper bound is whether each paired name has one component. We prove this and nonemptiness directly.
 
 ## 1. The original pairing
 

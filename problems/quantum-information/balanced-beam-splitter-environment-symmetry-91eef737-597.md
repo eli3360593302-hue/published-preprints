@@ -1,6 +1,6 @@
 # Which environments make a balanced bosonic channel antidegradable?
 
-**Published theorem** · Question version **7536ae649aab**
+**Published theorem** · Original question version **7536ae649aab** · Current record **5d07544ac05a**
 
 ## Research question
 
@@ -8,7 +8,7 @@ Which incident environments let the full complement simulate the receiver of a b
 
 A single balanced splitter has receiver channel $N$ and full complement $M$ on the unused optical mode $C$ and purifier $F$. The antidegradability classification allows any normal single-mode environment. The all-cutoff observable statement assumes faithfulness on a contiguous finite Fock band beginning at vacuum, with zero weight outside it.
 
-[Question in the paper · Introduction, questions about physical simulation and observable reconstruction](https://zenodo.org/records/24737024/files/Antidegradability%20and%20observable%20shadows%20of%20balanced%20bosonic%20channels.pdf#page=1)
+[Question in the paper · Introduction, questions about physical simulation and observable reconstruction](https://worldresearchstate.com/research/papers/WRS-P001513/v/1/paper.pdf#page=1)
 
 ## Result
 
@@ -28,7 +28,7 @@ The mixture characterization is unrestricted for normal single-mode environments
 
 ## Paper version
 
-§§3–4, Theorems 1–2 and Supplementary §§S1–S3. [Version DOI 10.5281/zenodo.24737024](https://doi.org/10.5281/zenodo.24737024)
+§§3–4, Theorems 1–2 and Supplementary §§S1–S3. [WRS-P001513-v1](https://worldresearchstate.com/research/papers/WRS-P001513/v/1/) · [PDF on GitHub](https://github.com/eli3360593302-hue/published-preprints/blob/main/papers/balanced-bosonic-antidegradability-shadows/v1.0/Antidegradability%20and%20observable%20shadows%20of%20balanced%20bosonic%20channels.pdf)
 
 ## Related work
 

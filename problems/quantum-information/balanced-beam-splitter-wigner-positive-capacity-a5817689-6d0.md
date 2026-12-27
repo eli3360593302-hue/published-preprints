@@ -1,6 +1,6 @@
 # Can a strictly Wigner-positive environment enable quantum communication at balance?
 
-**Published theorem** · Question version **c5b561e512d4**
+**Published theorem** · Original question version **c5b561e512d4** · Current record **ca4027dbdfab**
 
 ## Research question
 
@@ -8,7 +8,7 @@ Can a fixed environment with a strictly positive Wigner function give positive u
 
 The incident environment is prepared independently and identically at each use and is inaccessible to the receiver. The mean input photon budget is imposed per use. Strict Wigner positivity is pointwise at every finite phase-space point.
 
-[Question in the paper · Introduction, question about the incident environment](https://zenodo.org/records/24737020/files/Quantum%20communication%20through%20a%20balanced%20beam%20splitter%20with%20strictly%20Wigner-positive%20environments.pdf#page=1)
+[Question in the paper · Introduction, question about the incident environment](https://worldresearchstate.com/research/papers/WRS-P001511/v/1/paper.pdf#page=1)
 
 ## Result
 
@@ -28,9 +28,9 @@ The rates are achievable lower bounds for two different fixed channels. The nece
 
 ## Paper version
 
-**v1.1.** Sections 2 and 3 and Appendices A–D contain the minimal-resource witness and the binary coherent-state classification. Sections 4 and 5 and Appendices E–F add loss-prepared environments and the fixed-phase response. [Version DOI 10.5281/zenodo.24848358](https://doi.org/10.5281/zenodo.24848358)
+**v1.1.** Sections 2 and 3 and Appendices A–D contain the minimal-resource witness and the binary coherent-state classification. Sections 4 and 5 and Appendices E–F add loss-prepared environments and the fixed-phase response. [WRS-P001511-v2](https://worldresearchstate.com/research/papers/WRS-P001511/v/2/) · [PDF on GitHub](https://github.com/eli3360593302-hue/published-preprints/blob/main/papers/balanced-beam-splitter/v1.1/Quantum%20communication%20through%20a%20balanced%20beam%20splitter%20with%20strictly%20Wigner-positive%20environments.pdf)
 
-**v1.0.** §§3–6, Theorems 1–3 and the positive Glauber–Sudarshan example. [Version DOI 10.5281/zenodo.24737020](https://doi.org/10.5281/zenodo.24737020)
+**v1.0.** §§3–6, Theorems 1–3 and the positive Glauber–Sudarshan example. [WRS-P001511-v1](https://worldresearchstate.com/research/papers/WRS-P001511/v/1/) · [PDF on GitHub](https://github.com/eli3360593302-hue/published-preprints/blob/main/papers/wigner-positive-balanced-capacity/v1.0/Quantum%20communication%20through%20a%20balanced%20beam%20splitter%20with%20strictly%20Wigner-positive%20environments.pdf)
 
 ## Related work
 

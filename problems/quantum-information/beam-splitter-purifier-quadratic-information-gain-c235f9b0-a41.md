@@ -1,6 +1,6 @@
 # Can the purifier’s information gain vanish quadratically at low energy?
 
-**Published theorem** · Question version **d02a1f4c0449**
+**Published theorem** · Original question version **d02a1f4c0449** · Current record **0d09b211fcfe**
 
 ## Research question
 
@@ -8,7 +8,7 @@ Can the conditional gain from adjoining the purifier grow quadratically while in
 
 Use one balanced splitter and the faithful vacuum–one-photon environment with diagonal $(3/4,1/4)$ and real coherence $1/10$. The reference is trivial. Fix any finite $K\ge3$ and any positive upper bound on each signal letter's mean photon number.
 
-[Question in the paper · §4, question about the scale of the strictly positive information gain](https://zenodo.org/records/24737028/files/Information%20carried%20by%20the%20environmental%20purifier%20in%20bosonic%20beam-splitter%20channels.pdf#page=3)
+[Question in the paper · §4, question about the scale of the strictly positive information gain](https://worldresearchstate.com/research/papers/WRS-P001514/v/1/paper.pdf#page=3)
 
 ## Result
 
@@ -27,6 +27,6 @@ The family rules out a uniform lower bound $I(U:F\mid C)\ge c I(U:A)^r$ for fixe
 
 ## Paper version
 
-§4, Theorem 3, with the analytic expansion and support proof in Appendix B and the supplement. [Version DOI 10.5281/zenodo.24737028](https://doi.org/10.5281/zenodo.24737028)
+§4, Theorem 3, with the analytic expansion and support proof in Appendix B and the supplement. [WRS-P001514-v1](https://worldresearchstate.com/research/papers/WRS-P001514/v/1/) · [PDF on GitHub](https://github.com/eli3360593302-hue/published-preprints/blob/main/papers/bosonic-environmental-purifier-information/v1.0/Information%20carried%20by%20the%20environmental%20purifier%20in%20bosonic%20beam-splitter%20channels.pdf)
 
 [Browse topics](../README.md)

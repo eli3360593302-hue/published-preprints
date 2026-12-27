@@ -4,7 +4,7 @@ Browse original questions, exact results and the conditions under which they hol
 
 [Full proof notes for the 1 December 2026 results](../proof-notes/2026-12-01/README.md)
 
-The cards report the scope of each mathematical result and the review it has received. Version DOIs are shown where a citable paper is available. A card records its own evidence status.
+The cards report the scope of each mathematical result and the review it has received. Published results link to the corresponding WRS version and GitHub PDF. A card records its own evidence status.
 
 | Area | Cards |
 | --- | ---: |
@@ -15,6 +15,6 @@ The cards report the scope of each mathematical result and the review it has rec
 | [Number theory and arithmetic](arithmetic/README.md) | 113 |
 | [Lattice paths, posets and combinatorial dynamics](paths-and-posets/README.md) | 71 |
 
-[Download the CSV](index.csv) · [Machine-readable question cards](cards.jsonl) · [WRS cards with question versions and paper DOIs](wrs-question-cards.jsonl)
+[Download the CSV](index.csv) · [Machine-readable question cards](cards.jsonl) · [WRS question versions and publication links](wrs-question-cards.jsonl)
 
-The 1 December batch records results through 14:44 UTC. Later additions carry the version DOI of their published paper.
+The 1 December batch records results through 14:44 UTC.

@@ -1,6 +1,6 @@
 # Can a balanced bosonic channel have zero capacities beyond the antidegradability cutoff?
 
-**Published theorem** · Question version **2256f141cf76**
+**Published theorem** · Original question version **2256f141cf76** · Current record **c9625bf89fb9**
 
 ## Research question
 
@@ -8,7 +8,7 @@ Can a single fixed environment make physical simulation of the receiver impossib
 
 Use a 50:50 splitter with incident environment $\sigma=\left(\begin{smallmatrix}3/4&1/10\\1/10&1/4\end{smallmatrix}\right)$ on vacuum and one photon. Each signal input is supported on $A_K=\operatorname{span}\{|0\rangle,\ldots,|K\rangle\}$. Write $E=CF$ for the full complement and $B$ for the receiver.
 
-[Question in the paper · §5, fixed two-level environment and optical separation](https://zenodo.org/records/24737024/files/Antidegradability%20and%20observable%20shadows%20of%20balanced%20bosonic%20channels.pdf#page=4)
+[Question in the paper · §5, fixed two-level environment and optical separation](https://worldresearchstate.com/research/papers/WRS-P001513/v/1/paper.pdf#page=4)
 
 ## Result
 
@@ -27,7 +27,7 @@ The channel and the per-use support restriction are fixed. The certificate gives
 
 ## Paper version
 
-§5, Theorem 3, with exact feasibility and contraction checks in Supplementary §§S4–S5. [Version DOI 10.5281/zenodo.24737024](https://doi.org/10.5281/zenodo.24737024)
+§5, Theorem 3, with exact feasibility and contraction checks in Supplementary §§S4–S5. [WRS-P001513-v1](https://worldresearchstate.com/research/papers/WRS-P001513/v/1/) · [PDF on GitHub](https://github.com/eli3360593302-hue/published-preprints/blob/main/papers/balanced-bosonic-antidegradability-shadows/v1.0/Antidegradability%20and%20observable%20shadows%20of%20balanced%20bosonic%20channels.pdf)
 
 ## Related work
 

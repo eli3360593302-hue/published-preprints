@@ -1,6 +1,6 @@
 # When does the environmental purifier add no conditional information?
 
-**Published theorem** · Question version **500f0ce7b57b**
+**Published theorem** · Original question version **500f0ce7b57b** · Current record **c6e7ab93a248**
 
 ## Research question
 
@@ -8,7 +8,7 @@ For pairwise bosonic beam splitters, when does access to the purifier of the inc
 
 The fixed incident environment is independent of the finite quantum message $U$, reference $R$ and signal $A$. The signal and environment have finite rectangular Fock supports, the environment has at least two levels per mode, every transmissivity is strictly between zero and one, and every physical output layer is retained.
 
-[Question in the paper · Introduction, question about the purifier's conditional information gain](https://zenodo.org/records/24737028/files/Information%20carried%20by%20the%20environmental%20purifier%20in%20bosonic%20beam-splitter%20channels.pdf#page=1)
+[Question in the paper · Introduction, question about the purifier's conditional information gain](https://worldresearchstate.com/research/papers/WRS-P001514/v/1/paper.pdf#page=1)
 
 ## Result
 
@@ -26,7 +26,7 @@ The general multimode statement requires a faithful average reference–signal s
 
 ## Paper version
 
-§3, Theorems 1–2, with proofs in Appendix A. [Version DOI 10.5281/zenodo.24737028](https://doi.org/10.5281/zenodo.24737028)
+§3, Theorems 1–2, with proofs in Appendix A. [WRS-P001514-v1](https://worldresearchstate.com/research/papers/WRS-P001514/v/1/) · [PDF on GitHub](https://github.com/eli3360593302-hue/published-preprints/blob/main/papers/bosonic-environmental-purifier-information/v1.0/Information%20carried%20by%20the%20environmental%20purifier%20in%20bosonic%20beam-splitter%20channels.pdf)
 
 ## Related work
 
