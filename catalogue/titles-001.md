@@ -1,4 +1,4 @@
-# Titles 1–118
+# Titles 1–120
 
 [All titles](README.md) · [Next](titles-002.md)
 
@@ -98,6 +98,9 @@
 - **A block intersection obstruction to uniform harmonic centrality**  
   [PDF](../papers/wrs-p010491/v1.0/A%20block%20intersection%20obstruction%20to%20uniform%20harmonic%20centrality.pdf) · v1.0 · 2026-12-19 · [WRS-P010491-v1](https://worldresearchstate.com/research/papers/WRS-P010491/v/1/)
 
+- **A block statistic for free rotation orbits of multiset words**  
+  [PDF](../papers/wrs-p012639/v1.0/A%20block%20statistic%20for%20free%20rotation%20orbits%20of%20multiset%20words.pdf) · v1.0 · 2026-12-27 · [WRS-P012639-v1](https://worldresearchstate.com/research/papers/WRS-P012639/v/1/)
+
 - **A block-preserving bijection for joint descents and recoils in two avoidance classes**  
   [PDF](../papers/d13-p01-c-040/v1.0/A%20block-preserving%20bijection%20for%20joint%20descents%20and%20recoils%20in%20two%20avoidance%20classes.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25147439
 
@@ -163,6 +166,9 @@
 
 - **A branching inequality for online cube avoidance and exact prefix lower bounds**  
   [PDF](../papers/wrs-p010306/v1.0/A%20branching%20inequality%20for%20online%20cube%20avoidance%20and%20exact%20prefix%20lower%20bounds.pdf) · v1.0 · 2026-12-19 · [WRS-P010306-v1](https://worldresearchstate.com/research/papers/WRS-P010306/v/1/)
+
+- **A bridge that increases the total domination quotient of a forest**  
+  [PDF](../papers/wrs-p012899/v1.0/A%20bridge%20that%20increases%20the%20total%20domination%20quotient%20of%20a%20forest.pdf) · v1.0 · 2026-12-27 · [WRS-P012899-v1](https://worldresearchstate.com/research/papers/WRS-P012899/v/1/)
 
 - **A Brouwer counterexample with no clique-neighborhood minimum cut**  
   [PDF](../papers/a-brouwer-counterexample-with-no-clique-neighborhood-minimum-cut-778978da/v1.0/A%20Brouwer%20counterexample%20with%20no%20clique-neighborhood%20minimum%20cut.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24858667

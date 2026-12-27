@@ -1,4 +1,4 @@
-# Titles 226–335
+# Titles 234–349
 
 [Previous](titles-002.md) · [All titles](README.md) · [Next](titles-004.md)
 
@@ -85,6 +85,9 @@
 
 - **A cubic pump-power law with arbitrary common quantum probes at fixed loss**  
   [PDF](../papers/d13-p03-r-38978/v1.0/A%20cubic%20pump-power%20law%20with%20arbitrary%20common%20quantum%20probes%20at%20fixed%20loss.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25147804
+
+- **A cubic trace bound for mixed discriminants**  
+  [PDF](../papers/wrs-p012973/v1.0/A%20cubic%20trace%20bound%20for%20mixed%20discriminants.pdf) · v1.0 · 2026-12-27 · [WRS-P012973-v1](https://worldresearchstate.com/research/papers/WRS-P012973/v/1/)
 
 - **A cubic whose second critical stem first appears in generation two**  
   [PDF](../papers/s6-r2-original-27127/v1.0/A%20cubic%20whose%20second%20critical%20stem%20first%20appears%20in%20generation%20two.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24805608
@@ -188,6 +191,9 @@
 - **A density criterion for equilibrium dislocation response**  
   [PDF](../papers/zenodo-23741079/record-23741080/A_density_criterion_for_equilibrium_dislocation_response.pdf) · v1.0 · 2026-10-28 · 10.5281/zenodo.23741080
 
+- **A density expansion and exact tails for a family of Riccati Laplace transforms**  
+  [PDF](../papers/wrs-p012589/v1.0/A%20density%20expansion%20and%20exact%20tails%20for%20a%20family%20of%20Riccati%20Laplace%20transforms.pdf) · v1.0 · 2026-12-27 · [WRS-P012589-v1](https://worldresearchstate.com/research/papers/WRS-P012589/v/1/)
+
 - **A density whose interval concentration has a singular component**  
   [PDF](../papers/n1208p1-c211-q35245-concentration-nonac/v1.0/A%20density%20whose%20interval%20concentration%20has%20a%20singular%20component.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25040561
 
@@ -224,6 +230,9 @@
 - **A deterministic rational construction of equal-ball finite horizons**  
   [PDF](../papers/n1212-p05-equal-ball-finite-horizon/v1.0/A%20deterministic%20rational%20construction%20of%20equal-ball%20finite%20horizons.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25119337
 
+- **A deterministic shift in the fluctuations of a Sinkhorn-rescaled Poisson table**  
+  [PDF](../papers/wrs-p012584/v1.0/A%20deterministic%20shift%20in%20the%20fluctuations%20of%20a%20Sinkhorn-rescaled%20Poisson%20table.pdf) · v1.0 · 2026-12-27 · [WRS-P012584-v1](https://worldresearchstate.com/research/papers/WRS-P012584/v/1/)
+
 - **A deterministic spectral hull for disordered translation-covariant Lindblad operators**  
   [PDF](../papers/p2-3920/v1.0/A%20deterministic%20spectral%20hull%20for%20disordered%20translation-covariant%20Lindblad%20operators.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24670336
 
@@ -233,8 +242,14 @@
 - **A diagonal obstruction to unit-noise simultaneous autoregressive representations**  
   [PDF](../papers/a3-11042/v1.0/A%20diagonal%20obstruction%20to%20unit-noise%20simultaneous%20autoregressive%20representations.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700177
 
+- **A diagonal rank criterion for minimizing bideterministic weighted automata**  
+  [PDF](../papers/wrs-p013142/v1.0/A%20diagonal%20rank%20criterion%20for%20minimizing%20bideterministic%20weighted%20automata.pdf) · v1.0 · 2026-12-27 · [WRS-P013142-v1](https://worldresearchstate.com/research/papers/WRS-P013142/v/1/)
+
 - **A diagonal recurrence for noncrossing Chow polynomials**  
   [PDF](../papers/c2-6018/v1.0/A%20diagonal%20recurrence%20for%20noncrossing%20Chow%20polynomials.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24668509
+
+- **A diagonal sum of squares for the type B Bruhat completion**  
+  [PDF](../papers/wrs-p013232/v1.0/A%20diagonal%20sum%20of%20squares%20for%20the%20type%20B%20Bruhat%20completion.pdf) · v1.0 · 2026-12-27 · [WRS-P013232-v1](https://worldresearchstate.com/research/papers/WRS-P013232/v/1/)
 
 - **A different ideal Voronoi law on the hyperbolic product and the planar α-ensemble limit**  
   [PDF](../papers/n1207e-p-33792/v1.0/A%20different%20ideal%20Voronoi%20law%20on%20the%20hyperbolic%20product%20and%20the%20planar%20%CE%B1-ensemble%20limit.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25034183
@@ -253,6 +268,9 @@
 
 - **A digit sum formula for every integer shift**  
   [PDF](../papers/n1212-p02-35850-all-shift-digit-meanders/v1.0/A%20digit%20sum%20formula%20for%20every%20integer%20shift.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25119299
+
+- **A dimension transition in radial concentration about the mean**  
+  [PDF](../papers/wrs-p013229/v1.0/A%20dimension%20transition%20in%20radial%20concentration%20about%20the%20mean.pdf) · v1.0 · 2026-12-27 · [WRS-P013229-v1](https://worldresearchstate.com/research/papers/WRS-P013229/v/1/)
 
 - **A dimension-dependent bound for log-supermodular α-permanents**  
   [PDF](../papers/n1206b3-ad-alpha-permanent-dimension-threshold/v1.0/A%20dimension-dependent%20bound%20for%20log-supermodular%20%CE%B1-permanents.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25027672

@@ -1,4 +1,4 @@
-# Titles 336–446
+# Titles 350–463
 
 [Previous](titles-003.md) · [All titles](README.md) · [Next](titles-005.md)
 
@@ -100,6 +100,9 @@
 
 - **A distance-uniform risk bound for locally postselected surface-code memory**  
   [PDF](../papers/n1208p2-b07-surface-accepted-risk-uniform-distance/v1.0/A%20distance-uniform%20risk%20bound%20for%20locally%20postselected%20surface-code%20memory.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25068006
+
+- **A distributional test for convexity in squared utilisation**  
+  [PDF](../papers/wrs-p013176/v1.0/A%20distributional%20test%20for%20convexity%20in%20squared%20utilisation.pdf) · v1.0 · 2026-12-27 · [WRS-P013176-v1](https://worldresearchstate.com/research/papers/WRS-P013176/v/1/)
 
 - **A divergent additive correction for the tangram avoidance alphabet**  
   [PDF](../papers/wrs-p011098/v1.0/A%20divergent%20additive%20correction%20for%20the%20tangram%20avoidance%20alphabet.pdf) · v1.0 · 2026-12-20 · [WRS-P011098-v1](https://worldresearchstate.com/research/papers/WRS-P011098/v/1/)
@@ -233,6 +236,9 @@
 - **A finite coefficient formula for binary increment-and-halving multiplicities**  
   [PDF](../papers/n1212-p02-35788-binary-halving-coefficients/v1.0/A%20finite%20coefficient%20formula%20for%20binary%20increment-and-halving%20multiplicities.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25117787
 
+- **A finite construction of total Roman domination edge-critical trees**  
+  [PDF](../papers/wrs-p012737/v1.0/A%20finite%20construction%20of%20total%20Roman%20domination%20edge-critical%20trees.pdf) · v1.0 · 2026-12-27 · [WRS-P012737-v1](https://worldresearchstate.com/research/papers/WRS-P012737/v/1/)
+
 - **A finite coverage certificate for Gaussian weights fitted on calibration covariates**  
   [PDF](../papers/a0217-40910/v1.0/A%20finite%20coverage%20certificate%20for%20Gaussian%20weights%20fitted%20on%20calibration%20covariates.pdf) · v1.0 · 2026-12-18 · 10.5281/zenodo.25363084
 
@@ -274,6 +280,9 @@
 
 - **A finite formula for the internal nodes seen from a sampled recursive-tree leaf**  
   [PDF](../papers/d15-g03-a-tree-sampled-leaf/v1.0/A%20finite%20formula%20for%20the%20internal%20nodes%20seen%20from%20a%20sampled%20recursive-tree%20leaf.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25209856
+
+- **A finite grammar for Roman edge stability and bondage on trees**  
+  [PDF](../papers/wrs-p012917/v1.0/A%20finite%20grammar%20for%20Roman%20edge%20stability%20and%20bondage%20on%20trees.pdf) · v1.0 · 2026-12-27 · [WRS-P012917-v1](https://worldresearchstate.com/research/papers/WRS-P012917/v/1/)
 
 - **A finite integer rule for cyclic quasisymmetric coinvariants**  
   [PDF](../papers/n1207-p-32329-cyclic-qsym-hilbert/v1.0/A%20finite%20integer%20rule%20for%20cyclic%20quasisymmetric%20coinvariants.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25027593

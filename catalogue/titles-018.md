@@ -1,4 +1,4 @@
-# Titles 1,956–2,062
+# Titles 2,043–2,150
 
 [Previous](titles-017.md) · [All titles](README.md) · [Next](titles-019.md)
 
@@ -217,6 +217,9 @@
 
 - **An explicit quantum channel with reversibility index \[1,2\]**  
   [PDF](../papers/n1207-p-33328-reversibility-index-12/v1.0/An%20explicit%20quantum%20channel%20with%20reversibility%20index%20%5B1%2C2%5D.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25065788
+
+- **An explicit range of regular pentagon counterexamples to the Popoviciu area bound**  
+  [PDF](../papers/wrs-p012625/v1.0/An%20explicit%20range%20of%20regular%20pentagon%20counterexamples%20to%20the%20Popoviciu%20area%20bound.pdf) · v1.0 · 2026-12-27 · [WRS-P012625-v1](https://worldresearchstate.com/research/papers/WRS-P012625/v/1/)
 
 - **An explicit rational certificate for a physical Wigner-positive non-SOS state**  
   [PDF](../papers/n1208p1-b05-q35446-explicit-physical-non-sos-wigner/v1.0/An%20explicit%20rational%20certificate%20for%20a%20physical%20Wigner-positive%20non-SOS%20state.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25035682

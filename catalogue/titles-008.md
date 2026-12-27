@@ -1,4 +1,4 @@
-# Titles 795–908
+# Titles 830–946
 
 [Previous](titles-007.md) · [All titles](README.md) · [Next](titles-009.md)
 
@@ -83,6 +83,9 @@
 - **A nonuniform radial integral test for null recurrence under arbitrary switching rates**  
   [PDF](../papers/s6-r5-original-27444/v1.0/A%20nonuniform%20radial%20integral%20test%20for%20null%20recurrence%20under%20arbitrary%20switching%20rates.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24796812
 
+- **A nonvanishing remainder for Gaussian walks in a round cone**  
+  [PDF](../papers/wrs-p012704/v1.0/A%20nonvanishing%20remainder%20for%20Gaussian%20walks%20in%20a%20round%20cone.pdf) · v1.0 · 2026-12-27 · [WRS-P012704-v1](https://worldresearchstate.com/research/papers/WRS-P012704/v/1/)
+
 - **A nonzero fifth-order discrepancy in the Alexandrov–Bendriss generating function**  
   [PDF](../papers/s6-r5-original-9895/v1.0/A%20nonzero%20fifth-order%20discrepancy%20in%20the%20Alexandrov%E2%80%93Bendriss%20generating%20function.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24767062
 
@@ -124,6 +127,9 @@
 
 - **A one-sided Ky Fan commutator bound near the square-zero matrix unit**  
   [PDF](../papers/a-one-sided-ky-fan-commutator-bound-near-the-square-zero-matrix-unit-56e15f49/v1.0/A%20one-sided%20Ky%20Fan%20commutator%20bound%20near%20the%20square-zero%20matrix%20unit.pdf) · v1.0 · 2026-12-05 · 10.5281/zenodo.24859659
+
+- **A one-third threshold for coalescence under strong renewal failure**  
+  [PDF](../papers/wrs-p012901/v1.0/A%20one-third%20threshold%20for%20coalescence%20under%20strong%20renewal%20failure.pdf) · v1.0 · 2026-12-27 · [WRS-P012901-v1](https://worldresearchstate.com/research/papers/WRS-P012901/v/1/)
 
 - **A one-variable obstruction to finite models for tense natural-number powers**  
   [PDF](../papers/d14-g02-t06/v1.0/A%20one-variable%20obstruction%20to%20finite%20models%20for%20tense%20natural-number%20powers.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25183216
@@ -298,6 +304,9 @@
 
 - **A polynomial reduction from list guessing to single guessing on digraphs**  
   [PDF](../papers/d15-d14-094357-g01-hat-03/v1.0/A%20polynomial%20reduction%20from%20list%20guessing%20to%20single%20guessing%20on%20digraphs.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25209089
+
+- **A polynomial separation for independent pure-state classical shadows**  
+  [PDF](../papers/wrs-p013286/v1.0/A%20polynomial%20separation%20for%20independent%20pure-state%20classical%20shadows.pdf) · v1.0 · 2026-12-27 · [WRS-P013286-v1](https://worldresearchstate.com/research/papers/WRS-P013286/v/1/)
 
 - **A polynomial state recurrence for distant increasing patterns**  
   [PDF](../papers/p01-distant-increasing-state-recurrence/v1.0/A%20polynomial%20state%20recurrence%20for%20distant%20increasing%20patterns.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25119455

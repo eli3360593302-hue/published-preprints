@@ -1,4 +1,4 @@
-# Titles 909–1,017
+# Titles 947–1,056
 
 [Previous](titles-008.md) · [All titles](README.md) · [Next](titles-010.md)
 
@@ -319,6 +319,9 @@
 
 - **A rectangular tableau requiring multiplicity in cancellation certificates**  
   [PDF](../papers/p01-tableau-squarefree-cancellation/v1.0/A%20rectangular%20tableau%20requiring%20multiplicity%20in%20cancellation%20certificates.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25119341
+
+- **A reflected Langevin representation of guided binary assortment proposals**  
+  [PDF](../papers/wrs-p013157/v1.0/A%20reflected%20Langevin%20representation%20of%20guided%20binary%20assortment%20proposals.pdf) · v1.0 · 2026-12-27 · [WRS-P013157-v1](https://worldresearchstate.com/research/papers/WRS-P013157/v/1/)
 
 - **A reflection stabilizer state outside every Pauli stabilizer orbit**  
   [PDF](../papers/q2-6524/v1.0/A%20reflection%20stabilizer%20state%20outside%20every%20Pauli%20stabilizer%20orbit.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24666659

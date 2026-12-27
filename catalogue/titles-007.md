@@ -1,4 +1,4 @@
-# Titles 674–794
+# Titles 705–829
 
 [Previous](titles-006.md) · [All titles](README.md) · [Next](titles-008.md)
 
@@ -10,6 +10,9 @@
 
 - **A local certificate for two degree bounds on the second signless eigenvalue**  
   [PDF](../papers/n1207-s-32796-local-q2-certificate/v1.0/A%20local%20certificate%20for%20two%20degree%20bounds%20on%20the%20second%20signless%20eigenvalue.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25030617
+
+- **A local characterization of coalition deficits in trees**  
+  [PDF](../papers/wrs-p013000/v1.0/A%20local%20characterization%20of%20coalition%20deficits%20in%20trees.pdf) · v1.0 · 2026-12-27 · [WRS-P013000-v1](https://worldresearchstate.com/research/papers/WRS-P013000/v/1/)
 
 - **A local corner obstructs D-finiteness for a repeated staircase boundary**  
   [PDF](../papers/c3-7683/v1.0/A%20local%20corner%20obstructs%20D-finiteness%20for%20a%20repeated%20staircase%20boundary.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700547
@@ -43,6 +46,9 @@
 
 - **A local test for general position beyond the clique number in strongly regular graphs**  
   [PDF](../papers/wrs-p011370/v1.0/A%20local%20test%20for%20general%20position%20beyond%20the%20clique%20number%20in%20strongly%20regular%20graphs.pdf) · v1.0 · 2026-12-20 · [WRS-P011370-v1](https://worldresearchstate.com/research/papers/WRS-P011370/v/1/)
+
+- **A local test for upper broadcast equality on trees**  
+  [PDF](../papers/wrs-p012842/v1.0/A%20local%20test%20for%20upper%20broadcast%20equality%20on%20trees.pdf) · v1.0 · 2026-12-27 · [WRS-P012842-v1](https://worldresearchstate.com/research/papers/WRS-P012842/v/1/)
 
 - **A locally Coxeter Cayley graph with no convex Coxeter embedding**  
   [PDF](../papers/wrs-p012317/v1.0/A%20locally%20Coxeter%20Cayley%20graph%20with%20no%20convex%20Coxeter%20embedding.pdf) · v1.0 · 2026-12-24 · [WRS-P012317-v1](https://worldresearchstate.com/research/papers/WRS-P012317/v/1/)
@@ -194,6 +200,9 @@
 - **A mesh test for layered decreasing paths and the two incidence trees of a 132-avoider**  
   [PDF](../papers/wrs-p010814/v1.0/A%20mesh%20test%20for%20layered%20decreasing%20paths%20and%20the%20two%20incidence%20trees%20of%20a%20132-avoider.pdf) · v1.0 · 2026-12-20 · [WRS-P010814-v1](https://worldresearchstate.com/research/papers/WRS-P010814/v/1/)
 
+- **A midpoint criterion for local multiset dimension two**  
+  [PDF](../papers/wrs-p013006/v1.0/A%20midpoint%20criterion%20for%20local%20multiset%20dimension%20two.pdf) · v1.0 · 2026-12-27 · [WRS-P013006-v1](https://worldresearchstate.com/research/papers/WRS-P013006/v/1/)
+
 - **A minimal counterexample for the position of the maximum in two-stack sorting**  
   [PDF](../papers/n1212-p02-37213-two-stack-max-position/v1.0/A%20minimal%20counterexample%20for%20the%20position%20of%20the%20maximum%20in%20two-stack%20sorting.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25120647
 
@@ -322,6 +331,9 @@
 
 - **A negatively curved counterexample to the attractor-hull conjecture**  
   [PDF](../papers/s6-r5-original-21551/v1.0/A%20negatively%20curved%20counterexample%20to%20the%20attractor-hull%20conjecture.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24797213
+
+- **A neighbourhood rank criterion for weak cop wins**  
+  [PDF](../papers/wrs-p012961/v1.0/A%20neighbourhood%20rank%20criterion%20for%20weak%20cop%20wins.pdf) · v1.0 · 2026-12-27 · [WRS-P012961-v1](https://worldresearchstate.com/research/papers/WRS-P012961/v/1/)
 
 - **A nested metered-parking rule by leftward survivor relocation**  
   [PDF](../papers/c3-8240/v1.0/A%20nested%20metered-parking%20rule%20by%20leftward%20survivor%20relocation.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700617

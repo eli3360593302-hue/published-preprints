@@ -1,4 +1,4 @@
-# Titles 1,737–1,850
+# Titles 1,818–1,933
 
 [Previous](titles-015.md) · [All titles](README.md) · [Next](titles-017.md)
 
@@ -209,6 +209,9 @@
 - **Almost sure limits of posterior quantile errors at low noise**  
   [PDF](../papers/wrs-p010555/v1.0/Almost%20sure%20limits%20of%20posterior%20quantile%20errors%20at%20low%20noise.pdf) · v1.0 · 2026-12-20 · [WRS-P010555-v1](https://worldresearchstate.com/research/papers/WRS-P010555/v/1/)
 
+- **Almost sure local uniform convergence of coupled Galton–Watson processes**  
+  [PDF](../papers/wrs-p012831/v1.0/Almost%20sure%20local%20uniform%20convergence%20of%20coupled%20Galton%E2%80%93Watson%20processes.pdf) · v1.0 · 2026-12-27 · [WRS-P012831-v1](https://worldresearchstate.com/research/papers/WRS-P012831/v/1/)
+
 - **Almost sure resistance endpoints on one critical binary series-parallel tree**  
   [PDF](../papers/n1212-p03-35670/v1.0/Almost%20sure%20resistance%20endpoints%20on%20one%20critical%20binary%20series-parallel%20tree.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25124338
 
@@ -280,6 +283,9 @@
 
 - **Ambient sum closure for quantum instruments**  
   [PDF](../papers/q2-0688/v1.0/Ambient%20sum%20closure%20for%20quantum%20instruments.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24666379
+
+- **Ambiguity and deterministic separation for register automata**  
+  [PDF](../papers/wrs-p013268/v1.0/Ambiguity%20and%20deterministic%20separation%20for%20register%20automata.pdf) · v1.0 · 2026-12-27 · [WRS-P013268-v1](https://worldresearchstate.com/research/papers/WRS-P013268/v/1/)
 
 - **Amplification of reversed averages under convex inclusion**  
   [PDF](../papers/wrs-p010895/v1.0/Amplification%20of%20reversed%20averages%20under%20convex%20inclusion.pdf) · v1.0 · 2026-12-20 · [WRS-P010895-v1](https://worldresearchstate.com/research/papers/WRS-P010895/v/1/)

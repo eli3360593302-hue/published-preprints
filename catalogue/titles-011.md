@@ -1,4 +1,4 @@
-# Titles 1,137–1,261
+# Titles 1,184–1,317
 
 [Previous](titles-010.md) · [All titles](README.md) · [Next](titles-012.md)
 
@@ -7,6 +7,9 @@
 
 - **A sharp lower bound on the entropy-polytope convex roof from one GHZ fidelity**  
   [PDF](../papers/abc-p-29621/v1.0/A%20sharp%20lower%20bound%20on%20the%20entropy-polytope%20convex%20roof%20from%20one%20GHZ%20fidelity.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24802538
+
+- **A sharp matching test for equality in paired domination**  
+  [PDF](../papers/wrs-p012739/v1.0/A%20sharp%20matching%20test%20for%20equality%20in%20paired%20domination.pdf) · v1.0 · 2026-12-27 · [WRS-P012739-v1](https://worldresearchstate.com/research/papers/WRS-P012739/v/1/)
 
 - **A sharp matrix-ball maximum and the Gaussian limit of full Haar-unitary permanents**  
   [PDF](../papers/p3-8418/v1.0/A%20sharp%20matrix-ball%20maximum%20and%20the%20Gaussian%20limit%20of%20full%20Haar-unitary%20permanents.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701448
@@ -53,6 +56,9 @@
 - **A sharp Schmidt-amplitude threshold separates finite and limiting full nonlocality**  
   [PDF](../papers/n1206n2-q-pure-full-nonlocality/v1.0/A%20sharp%20Schmidt-amplitude%20threshold%20separates%20finite%20and%20limiting%20full%20nonlocality.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24914769
 
+- **A sharp separator formula for connected power domination**  
+  [PDF](../papers/wrs-p012759/v1.0/A%20sharp%20separator%20formula%20for%20connected%20power%20domination.pdf) · v1.0 · 2026-12-27 · [WRS-P012759-v1](https://worldresearchstate.com/research/papers/WRS-P012759/v/1/)
+
 - **A sharp shear formula for weakly compact perturbations of the identity**  
   [PDF](../papers/wrs-p011247/v1.0/A%20sharp%20shear%20formula%20for%20weakly%20compact%20perturbations%20of%20the%20identity.pdf) · v1.0 · 2026-12-20 · [WRS-P011247-v1](https://worldresearchstate.com/research/papers/WRS-P011247/v/1/)
 
@@ -64,6 +70,9 @@
 
 - **A sharp support threshold for one-dimensional cubic bistable fractional diffusion**  
   [PDF](../papers/abc-p-3343/v1.0/A%20sharp%20support%20threshold%20for%20one-dimensional%20cubic%20bistable%20fractional%20diffusion.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24803505
+
+- **A sharp threshold for reconstruction from the order of first occurrence**  
+  [PDF](../papers/wrs-p013077/v1.0/A%20sharp%20threshold%20for%20reconstruction%20from%20the%20order%20of%20first%20occurrence.pdf) · v1.0 · 2026-12-27 · [WRS-P013077-v1](https://worldresearchstate.com/research/papers/WRS-P013077/v/1/)
 
 - **A sharp time derivative bound for discrete Schrödinger heat flow on the line**  
   [PDF](../papers/wrs-p011528/v1.0/A%20sharp%20time%20derivative%20bound%20for%20discrete%20Schr%C3%B6dinger%20heat%20flow%20on%20the%20line.pdf) · v1.0 · 2026-12-20 · [WRS-P011528-v1](https://worldresearchstate.com/research/papers/WRS-P011528/v/1/)
@@ -88,6 +97,9 @@
 
 - **A sharp two-thirds bound for cop pebbling on connected graphs**  
   [PDF](../papers/wrs-p012261/v1.0/A%20sharp%20two-thirds%20bound%20for%20cop%20pebbling%20on%20connected%20graphs.pdf) · v1.0 · 2026-12-24 · [WRS-P012261-v1](https://worldresearchstate.com/research/papers/WRS-P012261/v/1/)
+
+- **A sharp uniform bound for minimum-cost stopping under a quantile growth condition**  
+  [PDF](../papers/wrs-p013029/v1.0/A%20sharp%20uniform%20bound%20for%20minimum-cost%20stopping%20under%20a%20quantile%20growth%20condition.pdf) · v1.0 · 2026-12-27 · [WRS-P013029-v1](https://worldresearchstate.com/research/papers/WRS-P013029/v/1/)
 
 - **A sharp uniform quadratic Talenti deficit for planar Robin torsion**  
   [PDF](../papers/a3-8730/v1.0/A%20sharp%20uniform%20quadratic%20Talenti%20deficit%20for%20planar%20Robin%20torsion.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700313
@@ -142,6 +154,9 @@
 
 - **A sign change on totally positive matrices for a nonsmooth Kazhdan–Lusztig immanant**  
   [PDF](../papers/abc-p-29155/v1.0/A%20sign%20change%20on%20totally%20positive%20matrices%20for%20a%20nonsmooth%20Kazhdan%E2%80%93Lusztig%20immanant.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24776535
+
+- **A sign obstruction to the discrete hot spots comparison**  
+  [PDF](../papers/wrs-p012882/v1.0/A%20sign%20obstruction%20to%20the%20discrete%20hot%20spots%20comparison.pdf) · v1.0 · 2026-12-27 · [WRS-P012882-v1](https://worldresearchstate.com/research/papers/WRS-P012882/v/1/)
 
 - **A signed Abel criterion for the constant mean term of a fringe functional**  
   [PDF](../papers/d14-g1-a02-08/v1.0/A%20signed%20Abel%20criterion%20for%20the%20constant%20mean%20term%20of%20a%20fringe%20functional.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25182431
@@ -215,6 +230,9 @@
 - **A simplicial polytope with nonunimodal coherent path counts**  
   [PDF](../papers/wrs-p010712/v1.0/A%20simplicial%20polytope%20with%20nonunimodal%20coherent%20path%20counts.pdf) · v1.0 · 2026-12-20 · [WRS-P010712-v1](https://worldresearchstate.com/research/papers/WRS-P010712/v/1/)
 
+- **A simultaneous cusp bound for mixed-weight quasimodular forms**  
+  [PDF](../papers/wrs-p012721/v1.0/A%20simultaneous%20cusp%20bound%20for%20mixed-weight%20quasimodular%20forms.pdf) · v1.0 · 2026-12-27 · [WRS-P012721-v1](https://worldresearchstate.com/research/papers/WRS-P012721/v/1/)
+
 - **A simultaneous integer transfer for distance signless spectra and coronals of threshold graphs**  
   [PDF](../papers/n1207-s-32493-threshold-integer-spectral-coronal-transfer/v1.0/A%20simultaneous%20integer%20transfer%20for%20distance%20signless%20spectra%20and%20coronals%20of%20threshold%20graphs.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25058949
 
@@ -238,6 +256,9 @@
 
 - **A single correction of the NEW-tableau partition bijection**  
   [PDF](../papers/n1208p2-b07-new-partition-one-swap/v1.0/A%20single%20correction%20of%20the%20NEW-tableau%20partition%20bijection.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25035889
+
+- **A single curvature transition at each reflected Chebyshev endpoint**  
+  [PDF](../papers/wrs-p012789/v1.0/A%20single%20curvature%20transition%20at%20each%20reflected%20Chebyshev%20endpoint.pdf) · v1.0 · 2026-12-27 · [WRS-P012789-v1](https://worldresearchstate.com/research/papers/WRS-P012789/v/1/)
 
 - **A single erasure-rate defect separates Markov length from conditional-information amplitude**  
   [PDF](../papers/d13-p03-r-38158/v1.0/A%20single%20erasure-rate%20defect%20separates%20Markov%20length%20from%20conditional-information%20amplitude.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25146039
@@ -325,6 +346,12 @@
 
 - **A six-state obstruction to exact five-state binary equilibrium compression**  
   [PDF](../papers/abc-p-29123/v1.0/A%20six-state%20obstruction%20to%20exact%20five-state%20binary%20equilibrium%20compression.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24799163
+
+- **A six-vertex Eulerian graph with negative density on a Gram matrix**  
+  [PDF](../papers/wrs-p012955/v1.0/A%20six-vertex%20Eulerian%20graph%20with%20negative%20density%20on%20a%20Gram%20matrix.pdf) · v1.0 · 2026-12-27 · [WRS-P012955-v1](https://worldresearchstate.com/research/papers/WRS-P012955/v/1/)
+
+- **A six-vertex separation in eternal colouring games**  
+  [PDF](../papers/wrs-p012993/v1.0/A%20six-vertex%20separation%20in%20eternal%20colouring%20games.pdf) · v1.0 · 2026-12-27 · [WRS-P012993-v1](https://worldresearchstate.com/research/papers/WRS-P012993/v/1/)
 
 - **A sixth-iterate failure of the Laguerre inequalities inside ℒ𝒫⁺**  
   [PDF](../papers/p3-7299/v1.0/A%20sixth-iterate%20failure%20of%20the%20Laguerre%20inequalities%20inside%20%E2%84%92%F0%9D%92%AB%E2%81%BA.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701146

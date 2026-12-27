@@ -1,6 +1,9 @@
-# Titles 1,622–1,736
+# Titles 1,694–1,817
 
 [Previous](titles-014.md) · [All titles](README.md) · [Next](titles-016.md)
+
+- **Adaptive stopping with a variance bound on the maximum**  
+  [PDF](../papers/wrs-p012821/v1.0/Adaptive%20stopping%20with%20a%20variance%20bound%20on%20the%20maximum.pdf) · v1.0 · 2026-12-27 · [WRS-P012821-v1](https://worldresearchstate.com/research/papers/WRS-P012821/v/1/)
 
 - **Adding edges can reduce a hypergraph characteristic-coefficient threshold**  
   [PDF](../papers/n1206n1-p-hypergraph-threshold-drop/v1.0/Adding%20edges%20can%20reduce%20a%20hypergraph%20characteristic-coefficient%20threshold.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24913260
@@ -65,6 +68,9 @@
 - **Adjacent ideal levels of three disjoint chains**  
   [PDF](../papers/c2-6930/v1.0/Adjacent%20ideal%20levels%20of%20three%20disjoint%20chains.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24668616
 
+- **Adjacent rank gaps and the monotone fraction in the secretary problem**  
+  [PDF](../papers/wrs-p012613/v1.0/Adjacent%20rank%20gaps%20and%20the%20monotone%20fraction%20in%20the%20secretary%20problem.pdf) · v1.0 · 2026-12-27 · [WRS-P012613-v1](https://worldresearchstate.com/research/papers/WRS-P012613/v/1/)
+
 - **Adjacent rays and half-index arithmetic of the Legendre--Apéry array**  
   [PDF](../papers/g2-4990/v1.0/Adjacent%20rays%20and%20half-index%20arithmetic%20of%20the%20Legendre--Ap%C3%A9ry%20array.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24670011
 
@@ -101,6 +107,12 @@
 - **Admissibility and real-time zero-freeness of the analytic cubic Battle–Lemarié wavelet**  
   [PDF](../papers/abc-p-29539/v1.0/Admissibility%20and%20real-time%20zero-freeness%20of%20the%20analytic%20cubic%20Battle%E2%80%93Lemari%C3%A9%20wavelet.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24802454
 
+- **Admissibility at a prime arity and exact linear-time evaluation of the grid-harmonic p-merger**  
+  [PDF](../papers/wrs-p013028/v1.0/Admissibility%20at%20a%20prime%20arity%20and%20exact%20linear-time%20evaluation%20of%20the%20grid-harmonic%20p-merger.pdf) · v1.0 · 2026-12-27 · [WRS-P013028-v1](https://worldresearchstate.com/research/papers/WRS-P013028/v/1/)
+
+- **Admissibility of ZD-rand under iid power comparisons**  
+  [PDF](../papers/wrs-p012838/v1.0/Admissibility%20of%20ZD-rand%20under%20iid%20power%20comparisons.pdf) · v1.0 · 2026-12-27 · [WRS-P012838-v1](https://worldresearchstate.com/research/papers/WRS-P012838/v/1/)
+
 - **Admissibility, focal invertibility and critical spectra of exact normal returns**  
   [PDF](../papers/d13-p05-r-38440-normal-forward/v1.0/Admissibility%2C%20focal%20invertibility%20and%20critical%20spectra%20of%20exact%20normal%20returns.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25143742
 
@@ -112,6 +124,9 @@
 
 - **Admission by job count and admission by workload**  
   [PDF](../papers/n1512-40505/v1.0/Admission%20by%20job%20count%20and%20admission%20by%20workload.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25258115
+
+- **Adversarial resolution and state costs of history-deterministic Büchi automata**  
+  [PDF](../papers/wrs-p013262/v1.0/Adversarial%20resolution%20and%20state%20costs%20of%20history-deterministic%20B%C3%BCchi%20automata.pdf) · v1.0 · 2026-12-27 · [WRS-P013262-v1](https://worldresearchstate.com/research/papers/WRS-P013262/v/1/)
 
 - **Adversarial thresholds on the hypercube**  
   [PDF](../papers/n1206n2-p-cube-adversarial-thresholds/v1.0/Adversarial%20thresholds%20on%20the%20hypercube.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24914184
@@ -136,6 +151,9 @@
 
 - **Affine Karpelevič bounds near equilibrium and their correction**  
   [PDF](../papers/wrs-p011164/v1.0/Affine%20Karpelevi%C4%8D%20bounds%20near%20equilibrium%20and%20their%20correction.pdf) · v1.0 · 2026-12-20 · [WRS-P011164-v1](https://worldresearchstate.com/research/papers/WRS-P011164/v/1/)
+
+- **Affine posterior medians for count observations and their moment thresholds**  
+  [PDF](../papers/wrs-p012590/v1.0/Affine%20posterior%20medians%20for%20count%20observations%20and%20their%20moment%20thresholds.pdf) · v1.0 · 2026-12-27 · [WRS-P012590-v1](https://worldresearchstate.com/research/papers/WRS-P012590/v/1/)
 
 - **Affine preconditioning cannot make steepest edge fast from every start**  
   [PDF](../papers/wrs-p012290/v1.0/Affine%20preconditioning%20cannot%20make%20steepest%20edge%20fast%20from%20every%20start.pdf) · v1.0 · 2026-12-24 · [WRS-P012290-v1](https://worldresearchstate.com/research/papers/WRS-P012290/v/1/)
@@ -173,8 +191,14 @@
 - **Age-adjusted routing with multilevel service predictions**  
   [PDF](../papers/wrs-p011971/v1.0/Age-adjusted%20routing%20with%20multilevel%20service%20predictions.pdf) · v1.0 · 2026-12-21 · [WRS-P011971-v1](https://worldresearchstate.com/research/papers/WRS-P011971/v/1/)
 
+- **Age-dependent admission under compulsory own-size acceptance**  
+  [PDF](../papers/wrs-p013302/v1.0/Age-dependent%20admission%20under%20compulsory%20own-size%20acceptance.pdf) · v1.0 · 2026-12-27 · [WRS-P013302-v1](https://worldresearchstate.com/research/papers/WRS-P013302/v/1/)
+
 - **Aging lowers the same-age CTRW bias-detection threshold**  
   [PDF](../papers/p2-5240/v1.0/Aging%20lowers%20the%20same-age%20CTRW%20bias-detection%20threshold.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24670502
+
+- **Airy resolvent minors and the large-time covariance of the Airy process**  
+  [PDF](../papers/wrs-p012950/v1.0/Airy%20resolvent%20minors%20and%20the%20large-time%20covariance%20of%20the%20Airy%20process.pdf) · v1.0 · 2026-12-27 · [WRS-P012950-v1](https://worldresearchstate.com/research/papers/WRS-P012950/v/1/)
 
 - **Aldous tree excursions and independent graft dynamics along a Brownian skeleton**  
   [PDF](../papers/d15-g03-a-tree-excursions-grafting/v1.0/Aldous%20tree%20excursions%20and%20independent%20graft%20dynamics%20along%20a%20Brownian%20skeleton.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25209840
@@ -304,6 +328,9 @@
 
 - **All lengths and exact counts of weak-order universal cycles**  
   [PDF](../papers/s6-b2-rp-28071/v1.0/All%20lengths%20and%20exact%20counts%20of%20weak-order%20universal%20cycles.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24806664
+
+- **All limits of normalised Ehrhart distributions in fixed dimension**  
+  [PDF](../papers/wrs-p012815/v1.0/All%20limits%20of%20normalised%20Ehrhart%20distributions%20in%20fixed%20dimension.pdf) · v1.0 · 2026-12-27 · [WRS-P012815-v1](https://worldresearchstate.com/research/papers/WRS-P012815/v/1/)
 
 - **All maximum-degree deletion choices can miss two-domination**  
   [PDF](../papers/g2-800/v1.0/All%20maximum-degree%20deletion%20choices%20can%20miss%20two-domination.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24670212

@@ -1,6 +1,9 @@
-# Titles 1,262–1,379
+# Titles 1,318–1,439
 
 [Previous](titles-011.md) · [All titles](README.md) · [Next](titles-013.md)
+
+- **A smooth convex counterexample to a final-round bound for fair turn orders**  
+  [PDF](../papers/wrs-p012703/v1.0/A%20smooth%20convex%20counterexample%20to%20a%20final-round%20bound%20for%20fair%20turn%20orders.pdf) · v1.0 · 2026-12-27 · [WRS-P012703-v1](https://worldresearchstate.com/research/papers/WRS-P012703/v/1/)
 
 - **A smooth equality case outside the twisted trinomial construction**  
   [PDF](../papers/wrs-p011191/v1.0/A%20smooth%20equality%20case%20outside%20the%20twisted%20trinomial%20construction.pdf) · v1.0 · 2026-12-20 · [WRS-P011191-v1](https://worldresearchstate.com/research/papers/WRS-P011191/v/1/)
@@ -230,11 +233,17 @@
 - **A strict hierarchy of iterated tense completeness in one modality**  
   [PDF](../papers/d13-p05-a02-39148/v1.0/A%20strict%20hierarchy%20of%20iterated%20tense%20completeness%20in%20one%20modality.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25143102
 
+- **A strict improvement for fluid greedy in stocking with ranked preferences**  
+  [PDF](../papers/wrs-p013348/v1.0/A%20strict%20improvement%20for%20fluid%20greedy%20in%20stocking%20with%20ranked%20preferences.pdf) · v1.0 · 2026-12-27 · [WRS-P013348-v1](https://worldresearchstate.com/research/papers/WRS-P013348/v/1/)
+
 - **A strict improvement of the five-quarters bound for lower broadcast independence**  
   [PDF](../papers/wrs-p010586/v1.0/A%20strict%20improvement%20of%20the%20five-quarters%20bound%20for%20lower%20broadcast%20independence.pdf) · v1.0 · 2026-12-20 · [WRS-P010586-v1](https://worldresearchstate.com/research/papers/WRS-P010586/v/1/)
 
 - **A strict improvement of the one-sided Wetzel chord trim**  
   [PDF](../papers/n1208p2-b07-strict-wetzel-chord-trim/v1.0/A%20strict%20improvement%20of%20the%20one-sided%20Wetzel%20chord%20trim.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25067345
+
+- **A strict improvement on one third for convex midrange crossings**  
+  [PDF](../papers/wrs-p012944/v1.0/A%20strict%20improvement%20on%20one%20third%20for%20convex%20midrange%20crossings.pdf) · v1.0 · 2026-12-27 · [WRS-P012944-v1](https://worldresearchstate.com/research/papers/WRS-P012944/v/1/)
 
 - **A strict information-rate gap for bounded coherent memory in unflagged phase sensing**  
   [PDF](../papers/n1206n1-q-bounded-coherent-memory/v1.0/A%20strict%20information-rate%20gap%20for%20bounded%20coherent%20memory%20in%20unflagged%20phase%20sensing.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24913075
@@ -301,6 +310,9 @@
 
 - **A stronger instability bound from two metric modes on the eight-torus**  
   [PDF](../papers/n1208p1-c211-b34358-missing-pinned-parent/v1.0/A%20stronger%20instability%20bound%20from%20two%20metric%20modes%20on%20the%20eight-torus.pdf) · [ZIP 1](../papers/n1208p1-c211-b34358-missing-pinned-parent/v1.0/Two-mode%20metric%20block%20checks.zip) · v1.0 · 2026-12-15 · 10.5281/zenodo.25225201
+
+- **A stronger open-packing bound for total Roman domination in direct products**  
+  [PDF](../papers/wrs-p012865/v1.0/A%20stronger%20open-packing%20bound%20for%20total%20Roman%20domination%20in%20direct%20products.pdf) · v1.0 · 2026-12-27 · [WRS-P012865-v1](https://worldresearchstate.com/research/papers/WRS-P012865/v/1/)
 
 - **A strongly complete labelled calculus for first-order evidence knowledge**  
   [PDF](../papers/d14-g02-l18/v1.0/A%20strongly%20complete%20labelled%20calculus%20for%20first-order%20evidence%20knowledge.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25192045

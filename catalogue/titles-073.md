@@ -1,4 +1,4 @@
-# Titles 9,491–9,590
+# Titles 10,272–10,371
 
 [Previous](titles-072.md) · [All titles](README.md) · [Next](titles-074.md)
 
@@ -171,7 +171,7 @@
   [PDF](../papers/n1212-p05-renyi-critical-stability-branch/v1.0/Quartic%20R%C3%A9nyi%20stability%20at%20order%203-5%20and%20the%20local%20truncated-exponential%20branch%20under%20log-concavity.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25129375
 
 - **Quartic stability of the Gaussian lower bound for exponential sums**  
-  [PDF](../papers/d13-p04-p-38052/v1.0/Quartic%20stability%20of%20the%20Gaussian%20lower%20bound%20for%20exponential%20sums.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25147907
+  [PDF](../papers/d13-p04-p-38052/v1.0/Quartic%20stability%20of%20the%20Gaussian%20lower%20bound%20for%20exponential%20sums.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25147907 · earlier version
 
 - **Quartic stability on both sides of Gaussian Khintchine comparison**  
   [PDF](../papers/p3-1787/v1.0/Quartic%20stability%20on%20both%20sides%20of%20Gaussian%20Khintchine%20comparison.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701033

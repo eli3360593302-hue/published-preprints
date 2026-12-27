@@ -1,4 +1,4 @@
-# Titles 1,499–1,621
+# Titles 1,559–1,693
 
 [Previous](titles-013.md) · [All titles](README.md) · [Next](titles-015.md)
 
@@ -37,6 +37,9 @@
 
 - **A uniformly accurate finite-bath family through infinite temperature**  
   [PDF](../papers/n1206n2-r-thermal-uniform-ladder/v1.0/A%20uniformly%20accurate%20finite-bath%20family%20through%20infinite%20temperature.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24914287
+
+- **A uniformly convergent formula for the rendezvous number of an ellipse**  
+  [PDF](../papers/wrs-p012799/v1.0/A%20uniformly%20convergent%20formula%20for%20the%20rendezvous%20number%20of%20an%20ellipse.pdf) · v1.0 · 2026-12-27 · [WRS-P012799-v1](https://worldresearchstate.com/research/papers/WRS-P012799/v/1/)
 
 - **A uniformly distributed set can have a logarithmically sparse binary reciprocal**  
   [PDF](../papers/n1206n1-p-dyadic-uniform-reciprocal/v1.0/A%20uniformly%20distributed%20set%20can%20have%20a%20logarithmically%20sparse%20binary%20reciprocal.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24913043
@@ -197,6 +200,12 @@
 - **A weight-preserving staircase swap for two Gaussian determinants**  
   [PDF](../papers/n1212-p05-gaussian-determinant-staircases/v1.0/A%20weight-preserving%20staircase%20swap%20for%20two%20Gaussian%20determinants.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25121281
 
+- **A weighted reorder rule for crossing deliveries with a fixed ordering cost**  
+  [PDF](../papers/wrs-p013153/v1.0/A%20weighted%20reorder%20rule%20for%20crossing%20deliveries%20with%20a%20fixed%20ordering%20cost.pdf) · v1.0 · 2026-12-27 · [WRS-P013153-v1](https://worldresearchstate.com/research/papers/WRS-P013153/v/1/)
+
+- **A weighted sandwich theorem for ample sets in Cartesian products**  
+  [PDF](../papers/wrs-p013281/v1.0/A%20weighted%20sandwich%20theorem%20for%20ample%20sets%20in%20Cartesian%20products.pdf) · v1.0 · 2026-12-27 · [WRS-P013281-v1](https://worldresearchstate.com/research/papers/WRS-P013281/v/1/)
+
 - **A Wick-budget proof of the full Burgers–KdV vanishing relations**  
   [PDF](../papers/p3-8517/v1.0/A%20Wick-budget%20proof%20of%20the%20full%20Burgers%E2%80%93KdV%20vanishing%20relations.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24702250
 
@@ -257,11 +266,20 @@
 - **Absolute Airy inversion for Bessel-bridge areas at all endpoints**  
   [PDF](../papers/d13-p01-a-39016/v1.0/Absolute%20Airy%20inversion%20for%20Bessel-bridge%20areas%20at%20all%20endpoints.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25145779
 
+- **Absolute and relative gaps for perishable inventory under LIFO**  
+  [PDF](../papers/wrs-p013066/v1.0/Absolute%20and%20relative%20gaps%20for%20perishable%20inventory%20under%20LIFO.pdf) · v1.0 · 2026-12-27 · [WRS-P013066-v1](https://worldresearchstate.com/research/papers/WRS-P013066/v/1/)
+
 - **Absolute continuity and support of distances in the continuum minimum spanning tree**  
   [PDF](../papers/wrs-p012507/v1.0/Absolute%20continuity%20and%20support%20of%20distances%20in%20the%20continuum%20minimum%20spanning%20tree.pdf) · v1.0 · 2026-12-26 · [WRS-P012507-v1](https://worldresearchstate.com/research/papers/WRS-P012507/v/1/)
 
 - **Absolute Fourier convergence for the classical Peano curve**  
   [PDF](../papers/d13-p05-an-38119/v1.0/Absolute%20Fourier%20convergence%20for%20the%20classical%20Peano%20curve.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25143110
+
+- **Absolute order and reflection subgroups of Coxeter prefixes**  
+  [PDF](../papers/wrs-p013062/v1.0/Absolute%20order%20and%20reflection%20subgroups%20of%20Coxeter%20prefixes.pdf) · v1.0 · 2026-12-27 · [WRS-P013062-v1](https://worldresearchstate.com/research/papers/WRS-P013062/v/1/)
+
+- **Absolute summability and local stochasticity for signed truncated polynomial weights**  
+  [PDF](../papers/wrs-p013198/v1.0/Absolute%20summability%20and%20local%20stochasticity%20for%20signed%20truncated%20polynomial%20weights.pdf) · v1.0 · 2026-12-27 · [WRS-P013198-v1](https://worldresearchstate.com/research/papers/WRS-P013198/v/1/)
 
 - **Absolute-error sample complexity of Pauli-ball discrepancy**  
   [PDF](../papers/q3-8989/v1.0/Absolute-error%20sample%20complexity%20of%20Pauli-ball%20discrepancy.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24702096
@@ -283,6 +301,15 @@
 
 - **Accelerated-flow convergence to an unattained dual projection**  
   [PDF](../papers/n01-m-21754/v1.0/Accelerated-flow%20convergence%20to%20an%20unattained%20dual%20projection.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24699133
+
+- **Acceptance probabilities in compact network revenue programs**  
+  [PDF](../papers/wrs-p013203/v1.0/Acceptance%20probabilities%20in%20compact%20network%20revenue%20programs.pdf) · v1.0 · 2026-12-27 · [WRS-P013203-v1](https://worldresearchstate.com/research/papers/WRS-P013203/v/1/)
+
+- **Accurate domination in family and partition coronas**  
+  [PDF](../papers/wrs-p012942/v1.0/Accurate%20domination%20in%20family%20and%20partition%20coronas.pdf) · v1.0 · 2026-12-27 · [WRS-P012942-v1](https://worldresearchstate.com/research/papers/WRS-P012942/v/1/)
+
+- **Action and occupancy coverage in offline control with forward KL regularization**  
+  [PDF](../papers/wrs-p013145/v1.0/Action%20and%20occupancy%20coverage%20in%20offline%20control%20with%20forward%20KL%20regularization.pdf) · v1.0 · 2026-12-27 · [WRS-P013145-v1](https://worldresearchstate.com/research/papers/WRS-P013145/v/1/)
 
 - **Action-time transitions and the true mean exit under empirical feedback**  
   [PDF](../papers/p3-8997/v1.0/Action-time%20transitions%20and%20the%20true%20mean%20exit%20under%20empirical%20feedback.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701658
@@ -338,11 +365,17 @@
 - **Adaptive concentration radii and the cost of choosing one center**  
   [PDF](../papers/wrs-p012369/v1.0/Adaptive%20concentration%20radii%20and%20the%20cost%20of%20choosing%20one%20center.pdf) · v1.0 · 2026-12-24 · [WRS-P012369-v1](https://worldresearchstate.com/research/papers/WRS-P012369/v/1/)
 
+- **Adaptive estimation and principal directions for random quantile functions**  
+  [PDF](../papers/wrs-p013103/v1.0/Adaptive%20estimation%20and%20principal%20directions%20for%20random%20quantile%20functions.pdf) · v1.0 · 2026-12-27 · [WRS-P013103-v1](https://worldresearchstate.com/research/papers/WRS-P013103/v/1/)
+
 - **Adaptive generalized alternating projections can lose the Friedrichs block**  
   [PDF](../papers/s6-r2-original-21694/v1.0/Adaptive%20generalized%20alternating%20projections%20can%20lose%20the%20Friedrichs%20block.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24766734
 
 - **Adaptive intersection queries under size and adjacency restrictions**  
   [PDF](../papers/n1208p1-b05-q34700-adaptive-count-queries/v1.0/Adaptive%20intersection%20queries%20under%20size%20and%20adjacency%20restrictions.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25066416
+
+- **Adaptive localization in polarity graphs and transversal designs**  
+  [PDF](../papers/wrs-p012919/v1.0/Adaptive%20localization%20in%20polarity%20graphs%20and%20transversal%20designs.pdf) · v1.0 · 2026-12-27 · [WRS-P012919-v1](https://worldresearchstate.com/research/papers/WRS-P012919/v/1/)
 
 - **Adaptive log loss under smooth contexts and misspecified labels**  
   [PDF](../papers/a0217-40974/v1.0/Adaptive%20log%20loss%20under%20smooth%20contexts%20and%20misspecified%20labels.pdf) · v1.0 · 2026-12-18 · 10.5281/zenodo.25363017
@@ -361,6 +394,9 @@
 
 - **Adaptive placements and spanning tree schedules in the burning game**  
   [PDF](../papers/wrs-p011925/v1.0/Adaptive%20placements%20and%20spanning%20tree%20schedules%20in%20the%20burning%20game.pdf) · v1.0 · 2026-12-21 · [WRS-P011925-v1](https://worldresearchstate.com/research/papers/WRS-P011925/v/1/)
+
+- **Adaptive pointwise estimation and Wasserstein recovery in smooth binomial mixtures**  
+  [PDF](../papers/wrs-p013090/v1.0/Adaptive%20pointwise%20estimation%20and%20Wasserstein%20recovery%20in%20smooth%20binomial%20mixtures.pdf) · v1.0 · 2026-12-27 · [WRS-P013090-v1](https://worldresearchstate.com/research/papers/WRS-P013090/v/1/)
 
 - **Adaptive purification of fourteen IonQ-model Bell pairs at joint fidelity 0.999**  
   [PDF](../papers/s6-i1230-original-6668/v1.0/Adaptive%20purification%20of%20fourteen%20IonQ-model%20Bell%20pairs%20at%20joint%20fidelity%200.999.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24767148

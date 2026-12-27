@@ -1,4 +1,4 @@
-# Titles 553–673
+# Titles 575–704
 
 [Previous](titles-005.md) · [All titles](README.md) · [Next](titles-007.md)
 
@@ -59,6 +59,9 @@
 - **A full-tableau tally extension of weighted Catalan numbers**  
   [PDF](../papers/n1212-full-tally-weighted-catalan/v1.0/A%20full-tableau%20tally%20extension%20of%20weighted%20Catalan%20numbers.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25122474
 
+- **A fully polynomial approximation scheme for constrained assortments under the perception-adjusted Luce model**  
+  [PDF](../papers/wrs-p013173/v1.0/A%20fully%20polynomial%20approximation%20scheme%20for%20constrained%20assortments%20under%20the%20perception-adjusted%20Luce%20model.pdf) · v1.0 · 2026-12-27 · [WRS-P013173-v1](https://worldresearchstate.com/research/papers/WRS-P013173/v/1/)
+
 - **A fully translation-invariant colorful Motzkin ground state on odd rings**  
   [PDF](../papers/s6-i1230-original-6862/v1.0/A%20fully%20translation-invariant%20colorful%20Motzkin%20ground%20state%20on%20odd%20rings.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24798560
 
@@ -67,6 +70,9 @@
 
 - **A gamma Bernoulli coding of the exponential Brownian Pitman map**  
   [PDF](../papers/d15-g04-b29/v1.0/A%20gamma%20Bernoulli%20coding%20of%20the%20exponential%20Brownian%20Pitman%20map.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25210567
+
+- **A Gamma bound and a stability estimate for random-order permanent row factors**  
+  [PDF](../papers/wrs-p012974/v1.0/A%20Gamma%20bound%20and%20a%20stability%20estimate%20for%20random-order%20permanent%20row%20factors.pdf) · v1.0 · 2026-12-27 · [WRS-P012974-v1](https://worldresearchstate.com/research/papers/WRS-P012974/v/1/)
 
 - **A gap in the copy numbers of multiplicative stabilizer monotones**  
   [PDF](../papers/wrs-p011558/v1.0/A%20gap%20in%20the%20copy%20numbers%20of%20multiplicative%20stabilizer%20monotones.pdf) · v1.0 · 2026-12-20 · [WRS-P011558-v1](https://worldresearchstate.com/research/papers/WRS-P011558/v/1/)
@@ -79,6 +85,9 @@
 
 - **A Gaussian limit with divergent normalized variances in an unbalanced urn**  
   [PDF](../papers/wrs-p012051/v1.0/A%20Gaussian%20limit%20with%20divergent%20normalized%20variances%20in%20an%20unbalanced%20urn.pdf) · v1.0 · 2026-12-22 · [WRS-P012051-v1](https://worldresearchstate.com/research/papers/WRS-P012051/v/1/)
+
+- **A Gaussian lottery and the order of observation under symmetric noise**  
+  [PDF](../papers/wrs-p012593/v1.0/A%20Gaussian%20lottery%20and%20the%20order%20of%20observation%20under%20symmetric%20noise.pdf) · v1.0 · 2026-12-27 · [WRS-P012593-v1](https://worldresearchstate.com/research/papers/WRS-P012593/v/1/)
 
 - **A Gaussian-chaos profile for the random-to-random shuffle**  
   [PDF](../papers/d15-g05-p-39779/v1.0/A%20Gaussian-chaos%20profile%20for%20the%20random-to-random%20shuffle.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25211119
@@ -134,6 +143,9 @@
 - **A Gram obstruction to a proposed five-value graph spectrum**  
   [PDF](../papers/q2-1200/v1.0/A%20Gram%20obstruction%20to%20a%20proposed%20five-value%20graph%20spectrum.pdf) · v1.0 · 2026-11-30 · 10.5281/zenodo.24666514
 
+- **A graph in which every edge deletion lowers the mean size of a dominating set**  
+  [PDF](../papers/wrs-p012655/v1.0/A%20graph%20in%20which%20every%20edge%20deletion%20lowers%20the%20mean%20size%20of%20a%20dominating%20set.pdf) · v1.0 · 2026-12-27 · [WRS-P012655-v1](https://worldresearchstate.com/research/papers/WRS-P012655/v/1/)
+
 - **A graph-preserving branch and sharp return probability in maximal-paid contact**  
   [PDF](../papers/p3-7583/v1.0/A%20graph-preserving%20branch%20and%20sharp%20return%20probability%20in%20maximal-paid%20contact.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701268
 
@@ -169,6 +181,9 @@
 
 - **A hand proof of the tight Desargues obstruction at order 30**  
   [PDF](../papers/s6-i1230-original-28281/v1.0/A%20hand%20proof%20of%20the%20tight%20Desargues%20obstruction%20at%20order%2030.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24765786
+
+- **A harmonic mixture of sample ranks for dependent stopping**  
+  [PDF](../papers/wrs-p013299/v1.0/A%20harmonic%20mixture%20of%20sample%20ranks%20for%20dependent%20stopping.pdf) · v1.0 · 2026-12-27 · [WRS-P013299-v1](https://worldresearchstate.com/research/papers/WRS-P013299/v/1/)
 
 - **A harmonic-trap variance obstruction to q-Wiener representations of nonlinear diffusion**  
   [PDF](../papers/s6-b2-rp-27663/v1.0/A%20harmonic-trap%20variance%20obstruction%20to%20q-Wiener%20representations%20of%20nonlinear%20diffusion.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24805487
@@ -266,6 +281,9 @@
 - **A Landau bound for Dehornoy class with abelian permutation groups**  
   [PDF](../papers/n03-22277/v1.0/A%20Landau%20bound%20for%20Dehornoy%20class%20with%20abelian%20permutation%20groups.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24699533
 
+- **A largest common domain for the Laurent germs of q-real numbers**  
+  [PDF](../papers/wrs-p012889/v1.0/A%20largest%20common%20domain%20for%20the%20Laurent%20germs%20of%20q-real%20numbers.pdf) · v1.0 · 2026-12-27 · [WRS-P012889-v1](https://worldresearchstate.com/research/papers/WRS-P012889/v/1/)
+
 - **A lattice index changes the quotient sectors of two-planar gauging**  
   [PDF](../papers/n1208-p3-planar-gauging-lattice-index/v1.0/A%20lattice%20index%20changes%20the%20quotient%20sectors%20of%20two-planar%20gauging.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25030274
 
@@ -283,6 +301,9 @@
 
 - **A leaf sink gives linear sandpile mixing without cutoff on stars**  
   [PDF](../papers/n1208p2-b07-leaf-sink-sandpile-linear-mixing/v1.0/A%20leaf%20sink%20gives%20linear%20sandpile%20mixing%20without%20cutoff%20on%20stars.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25034371
+
+- **A leaf witness against zero-one laws for preferential attachment with two draws**  
+  [PDF](../papers/wrs-p012582/v1.0/A%20leaf%20witness%20against%20zero-one%20laws%20for%20preferential%20attachment%20with%20two%20draws.pdf) · v1.0 · 2026-12-27 · [WRS-P012582-v1](https://worldresearchstate.com/research/papers/WRS-P012582/v/1/)
 
 - **A learnable finite gap between revision depth and expected revisions**  
   [PDF](../papers/n1207-q-32834-learnable-revision-depth-gap/v1.0/A%20learnable%20finite%20gap%20between%20revision%20depth%20and%20expected%20revisions.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25030396
@@ -307,6 +328,9 @@
 
 - **A light-traffic penalty for a rank exception to multiserver Gittins scheduling**  
   [PDF](../papers/wrs-p010635/v1.0/A%20light-traffic%20penalty%20for%20a%20rank%20exception%20to%20multiserver%20Gittins%20scheduling.pdf) · v1.0 · 2026-12-20 · [WRS-P010635-v1](https://worldresearchstate.com/research/papers/WRS-P010635/v/1/)
+
+- **A limit root with separate fundamental and cover witnesses**  
+  [PDF](../papers/wrs-p013321/v1.0/A%20limit%20root%20with%20separate%20fundamental%20and%20cover%20witnesses.pdf) · v1.0 · 2026-12-27 · [WRS-P013321-v1](https://worldresearchstate.com/research/papers/WRS-P013321/v/1/)
 
 - **A linear approximation-ratio counterexample for Siriaisa v0.0.9**  
   [PDF](../papers/n1212-p03-36856/v1.0/A%20linear%20approximation-ratio%20counterexample%20for%20Siriaisa%20v0.0.9.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25125851
@@ -346,6 +370,9 @@
 
 - **A linear prefactor for planar translation tiles**  
   [PDF](../papers/a-translation-tile-prefactor/v1.0/A%20linear%20prefactor%20for%20planar%20translation%20tiles.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25039247
+
+- **A linear test for total coalition number two with multiple domination**  
+  [PDF](../papers/wrs-p012705/v1.0/A%20linear%20test%20for%20total%20coalition%20number%20two%20with%20multiple%20domination.pdf) · v1.0 · 2026-12-27 · [WRS-P012705-v1](https://worldresearchstate.com/research/papers/WRS-P012705/v/1/)
 
 - **A linear threshold recurrence for the bivariate Entringer polynomials**  
   [PDF](../papers/s6-i1230-28868/v1.0/A%20linear%20threshold%20recurrence%20for%20the%20bivariate%20Entringer%20polynomials.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24767159

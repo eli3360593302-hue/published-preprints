@@ -2,7 +2,7 @@
 
 Zixuan He · University of Glasgow
 
-Browse by title or [download the searchable CSV](index.csv). This catalogue lists 12,572 works and 12,762 versions mirrored here. Find the full [WRS Research archive](https://worldresearchstate.com/research/) online. Each file link opens a copy in this repository. The listed Zenodo identifiers are historical references and may no longer resolve.
+Browse by title or [download the searchable CSV](index.csv). This catalogue lists 13,350 works and 13,543 versions mirrored here. Find the full [WRS Research archive](https://worldresearchstate.com/research/) online. Each file link opens a copy in this repository. The listed Zenodo identifiers are historical references and may no longer resolve.
 
 [Research problems and answers](../problems/README.md)
 
@@ -34,6 +34,8 @@ Browse by title or [download the searchable CSV](index.csv). This catalogue list
 
 [62 new preprints · 26 December 2026](2026-12-26-62.md)
 
+[778 new preprints and 3 revised editions · 27 December 2026](2026-12-27-781.md)
+
 ## Titles
 
 - [001 · A 15-vertex counterexample to the diameter-five cros… – A coherent representation-register receiver for arbi…](titles-001.md)
@@ -47,10 +49,10 @@ Browse by title or [download the searchable CSV](index.csv). This catalogue list
 - [009 · A positive periodic gap invisible to every finite le… – A regional dual obstruction for local generators in …](titles-009.md)
 - [010 · A regular interval-Presburger language outside polyn… – A sharp lower bound for log-concave densities at the…](titles-010.md)
 - [011 · A sharp lower bound for two self-powers and two cros… – A small-extension test for additive preferences on b…](titles-011.md)
-- [012 · A smooth equality case outside the twisted trinomial… – A superlogarithmic remainder for facet counts in a p…](titles-012.md)
+- [012 · A smooth convex counterexample to a final-round boun… – A superlogarithmic remainder for facet counts in a p…](titles-012.md)
 - [013 · A superquadratic edge cost for combinatorial-Laplaci… – A uniform reticulation saving for three rooted phylo…](titles-013.md)
 - [014 · A uniform same-taper exterior sampling bound for the… – Adaptive reuse strictly improves next-readout entang…](titles-014.md)
-- [015 · Adding edges can reduce a hypergraph characteristic-… – All orthogonal minimizers of the absolute-product sp…](titles-015.md)
+- [015 · Adaptive stopping with a variance bound on the maxim… – All orthogonal minimizers of the absolute-product sp…](titles-015.md)
 - [016 · All peak positions of the Pinn-related recursion on … – An all-width torsion gain and strong-field bound sta…](titles-016.md)
 - [017 · An alternative single-crossing proof for alternating… – An exact kite counterexample for the signless-connec…](titles-017.md)
 - [018 · An exact KMP counterexample to the proposed odd-gap … – An infinite open quantum walk without a return decay…](titles-018.md)

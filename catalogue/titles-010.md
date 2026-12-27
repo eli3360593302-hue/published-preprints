@@ -1,4 +1,4 @@
-# Titles 1,018–1,136
+# Titles 1,057–1,183
 
 [Previous](titles-009.md) · [All titles](README.md) · [Next](titles-011.md)
 
@@ -20,8 +20,14 @@
 - **A relative asymptotic from nearly full cycles for symmetric-group cyclic-subgroup counts**  
   [PDF](../papers/d13-p01-r-023/v1.0/A%20relative%20asymptotic%20from%20nearly%20full%20cycles%20for%20symmetric-group%20cyclic-subgroup%20counts.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25141958
 
+- **A relative local law for Schur sampling through eigenvalue collisions**  
+  [PDF](../papers/wrs-p013282/v1.0/A%20relative%20local%20law%20for%20Schur%20sampling%20through%20eigenvalue%20collisions.pdf) · v1.0 · 2026-12-27 · [WRS-P013282-v1](https://worldresearchstate.com/research/papers/WRS-P013282/v/1/)
+
 - **A relative prefix criterion for J+zL and a counterexample with componentwise linear quotients**  
   [PDF](../papers/p05-mixed-degree-linear-quotients/v1.0/A%20relative%20prefix%20criterion%20for%20J%2BzL%20and%20a%20counterexample%20with%20componentwise%20linear%20quotients.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25127651
+
+- **A reversal in the optimal replacement policy under delayed reset**  
+  [PDF](../papers/wrs-p013178/v1.0/A%20reversal%20in%20the%20optimal%20replacement%20policy%20under%20delayed%20reset.pdf) · v1.0 · 2026-12-27 · [WRS-P013178-v1](https://worldresearchstate.com/research/papers/WRS-P013178/v/1/)
 
 - **A reverse-complement law for lucky parking sets**  
   [PDF](../papers/wrs-p011626/v1.0/A%20reverse-complement%20law%20for%20lucky%20parking%20sets.pdf) · v1.0 · 2026-12-20 · [WRS-P011626-v1](https://worldresearchstate.com/research/papers/WRS-P011626/v/1/)
@@ -113,6 +119,9 @@
 - **A scalar counterexample to the all-delay PLIAG rate**  
   [PDF](../papers/s6-r2-original-23387/v1.0/A%20scalar%20counterexample%20to%20the%20all-delay%20PLIAG%20rate.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24795842
 
+- **A scalar criterion for local stochastic realisation of weighted automata**  
+  [PDF](../papers/wrs-p013253/v1.0/A%20scalar%20criterion%20for%20local%20stochastic%20realisation%20of%20weighted%20automata.pdf) · v1.0 · 2026-12-27 · [WRS-P013253-v1](https://worldresearchstate.com/research/papers/WRS-P013253/v/1/)
+
 - **A scalar criterion for optimality of the complemented-XOR Sierpiński law**  
   [PDF](../papers/abc-p-29186/v1.0/A%20scalar%20criterion%20for%20optimality%20of%20the%20complemented-XOR%20Sierpi%C5%84ski%20law.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24799236
 
@@ -130,6 +139,9 @@
 
 - **A scalar renewal equation for two weighted consecutive-triple classes**  
   [PDF](../papers/wrs-p011032/v1.0/A%20scalar%20renewal%20equation%20for%20two%20weighted%20consecutive-triple%20classes.pdf) · v1.0 · 2026-12-20 · [WRS-P011032-v1](https://worldresearchstate.com/research/papers/WRS-P011032/v/1/)
+
+- **A Schatten lower bound for positive sums and the two-summand Lee constant**  
+  [PDF](../papers/wrs-p012953/v1.0/A%20Schatten%20lower%20bound%20for%20positive%20sums%20and%20the%20two-summand%20Lee%20constant.pdf) · v1.0 · 2026-12-27 · [WRS-P012953-v1](https://worldresearchstate.com/research/papers/WRS-P012953/v/1/)
 
 - **A Schubert-union obstruction to equivariant squarefree product generation**  
   [PDF](../papers/n1212-p03-equivariant-schubert-product-obstruction/v1.0/A%20Schubert-union%20obstruction%20to%20equivariant%20squarefree%20product%20generation.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25119405
@@ -157,6 +169,9 @@
 
 - **A second-moment threshold for complete local convergence in additive random graphs**  
   [PDF](../papers/wrs-p011043/v1.0/A%20second-moment%20threshold%20for%20complete%20local%20convergence%20in%20additive%20random%20graphs.pdf) · v1.0 · 2026-12-20 · [WRS-P011043-v1](https://worldresearchstate.com/research/papers/WRS-P011043/v/1/)
+
+- **A second-order gap between localization and metric dimension in random graphs**  
+  [PDF](../papers/wrs-p012674/v1.0/A%20second-order%20gap%20between%20localization%20and%20metric%20dimension%20in%20random%20graphs.pdf) · v1.0 · 2026-12-27 · [WRS-P012674-v1](https://worldresearchstate.com/research/papers/WRS-P012674/v/1/)
 
 - **A second-order mean expansion for the diameter of a uniform square sample**  
   [PDF](../papers/d13-p04-g-37890/v1.0/A%20second-order%20mean%20expansion%20for%20the%20diameter%20of%20a%20uniform%20square%20sample.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25146097
@@ -284,6 +299,9 @@
 - **A sharp directed-chain criterion for greedy RLGL energy descent**  
   [PDF](../papers/d15-g04-p32/v1.0/A%20sharp%20directed-chain%20criterion%20for%20greedy%20RLGL%20energy%20descent.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25211090
 
+- **A sharp doubling inequality for extremal quasimodular forms of depth two**  
+  [PDF](../papers/wrs-p013013/v1.0/A%20sharp%20doubling%20inequality%20for%20extremal%20quasimodular%20forms%20of%20depth%20two.pdf) · v1.0 · 2026-12-27 · [WRS-P013013-v1](https://worldresearchstate.com/research/papers/WRS-P013013/v/1/)
+
 - **A sharp entropic octopus inequality**  
   [PDF](../papers/d13-p04-d-38805/v1.0/A%20sharp%20entropic%20octopus%20inequality.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25146064
 
@@ -320,6 +338,9 @@
 - **A sharp global deadline-resetting cutoff and the failure of Gaussian budget invariance**  
   [PDF](../papers/p3-8889/v1.0/A%20sharp%20global%20deadline-resetting%20cutoff%20and%20the%20failure%20of%20Gaussian%20budget%20invariance.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701595
 
+- **A sharp gradient bound for state-dependent rates in an unbounded queue**  
+  [PDF](../papers/wrs-p013231/v1.0/A%20sharp%20gradient%20bound%20for%20state-dependent%20rates%20in%20an%20unbounded%20queue.pdf) · v1.0 · 2026-12-27 · [WRS-P013231-v1](https://worldresearchstate.com/research/papers/WRS-P013231/v/1/)
+
 - **A sharp Gromov–Hausdorff plateau for the chord circle**  
   [PDF](../papers/n1206n3-r-chord-circle-plateau/v1.0/A%20sharp%20Gromov%E2%80%93Hausdorff%20plateau%20for%20the%20chord%20circle.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24914938
 
@@ -337,6 +358,9 @@
 
 - **A sharp half-power threshold for rank collapse in a projector iteration**  
   [PDF](../papers/n1208p2-b07-projector-iteration-rank-collapse-threshold/v1.0/A%20sharp%20half-power%20threshold%20for%20rank%20collapse%20in%20a%20projector%20iteration.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25065767
+
+- **A sharp half-revenue guarantee for assortments with rank cutoffs**  
+  [PDF](../papers/wrs-p013187/v1.0/A%20sharp%20half-revenue%20guarantee%20for%20assortments%20with%20rank%20cutoffs.pdf) · v1.0 · 2026-12-27 · [WRS-P013187-v1](https://worldresearchstate.com/research/papers/WRS-P013187/v/1/)
 
 - **A sharp heavy-traffic lower bound for squared response time**  
   [PDF](../papers/d15-n261214-g02-b40317/v1.0/A%20sharp%20heavy-traffic%20lower%20bound%20for%20squared%20response%20time.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25215531

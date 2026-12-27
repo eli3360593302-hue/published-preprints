@@ -1,4 +1,4 @@
-# Titles 119–225
+# Titles 121–233
 
 [Previous](titles-001.md) · [All titles](README.md) · [Next](titles-003.md)
 
@@ -38,6 +38,9 @@
 - **A common anisotropy mean does not determine the range**  
   [PDF](../papers/n1207-p-32273-range-counterexample/v1.0/A%20common%20anisotropy%20mean%20does%20not%20determine%20the%20range.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25066597
 
+- **A common assortment for a fixed number of Mallows segments**  
+  [PDF](../papers/wrs-p013233/v1.0/A%20common%20assortment%20for%20a%20fixed%20number%20of%20Mallows%20segments.pdf) · v1.0 · 2026-12-27 · [WRS-P013233-v1](https://worldresearchstate.com/research/papers/WRS-P013233/v/1/)
+
 - **A common binding onset for one and three excitations in a bright emitter model**  
   [PDF](../papers/o386-b01-three-emitter-threshold/v1.0/A%20common%20binding%20onset%20for%20one%20and%20three%20excitations%20in%20a%20bright%20emitter%20model.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25027771
 
@@ -65,11 +68,17 @@
 - **A Common Lattice Scaling Limit and a Short-Distance Logarithm for Two Ising Boundary Correlators**  
   [PDF](../papers/abc-p-21328/v1.0/A%20Common%20Lattice%20Scaling%20Limit%20and%20a%20Short-Distance%20Logarithm%20for%20Two%20Ising%20Boundary%20Correlators.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24793963
 
+- **A common markup bound for robust pricing and assortment choice under generalised extreme value models**  
+  [PDF](../papers/wrs-p013120/v1.0/A%20common%20markup%20bound%20for%20robust%20pricing%20and%20assortment%20choice%20under%20generalised%20extreme%20value%20models.pdf) · v1.0 · 2026-12-27 · [WRS-P013120-v1](https://worldresearchstate.com/research/papers/WRS-P013120/v/1/)
+
 - **A common optimal homodyne measurement for passive Gaussian multiparameter sensing**  
   [PDF](../papers/n1207e-p-33711/v1.0/A%20common%20optimal%20homodyne%20measurement%20for%20passive%20Gaussian%20multiparameter%20sensing.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25035791
 
 - **A common Perron vector gives convergence of the switched self-appraisal dynamics**  
   [PDF](../papers/s6-r2-original-21877/v1.0/A%20common%20Perron%20vector%20gives%20convergence%20of%20the%20switched%20self-appraisal%20dynamics.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24800548
+
+- **A common pole of two proposed q-hook enumerators**  
+  [PDF](../papers/wrs-p012766/v1.0/A%20common%20pole%20of%20two%20proposed%20q-hook%20enumerators.pdf) · v1.0 · 2026-12-27 · [WRS-P012766-v1](https://worldresearchstate.com/research/papers/WRS-P012766/v/1/)
 
 - **A common radius for even Johnson perturbations in coupon collection**  
   [PDF](../papers/n1212-coupon-even-uniform-radius/v1.0/A%20common%20radius%20for%20even%20Johnson%20perturbations%20in%20coupon%20collection.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25119312
@@ -296,14 +305,23 @@
 - **A corrected recurrence and generating function for A395454**  
   [PDF](../papers/s6-bnd-a395454-recurrence/v1.0/A%20corrected%20recurrence%20and%20generating%20function%20for%20A395454.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24765987
 
+- **A corrected seventh-order equation for the Sine process at β = 2/3**  
+  [PDF](../papers/wrs-p012996/v1.0/A%20corrected%20seventh-order%20equation%20for%20the%20Sine%20process%20at%20%CE%B2%20%3D%202-3.pdf) · v1.0 · 2026-12-27 · [WRS-P012996-v1](https://worldresearchstate.com/research/papers/WRS-P012996/v/1/)
+
 - **A corrected triangle count for every level of planar hypertriangulation**  
   [PDF](../papers/o386-b01-hypertriangles/v1.0/A%20corrected%20triangle%20count%20for%20every%20level%20of%20planar%20hypertriangulation.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033322
 
 - **A correction to the Macdonald time operators in the DIM Fock module**  
   [PDF](../papers/abc-p-21036/v1.0/A%20correction%20to%20the%20Macdonald%20time%20operators%20in%20the%20DIM%20Fock%20module.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24800719
 
+- **A correlation-gap obstruction to Gaussian approximation on rectangles**  
+  [PDF](../papers/wrs-p012822/v1.0/A%20correlation-gap%20obstruction%20to%20Gaussian%20approximation%20on%20rectangles.pdf) · v1.0 · 2026-12-27 · [WRS-P012822-v1](https://worldresearchstate.com/research/papers/WRS-P012822/v/1/)
+
 - **A countability classification for the printed thermal energy**  
   [PDF](../papers/n1207-p-33152-thermal-degeneracy/v1.0/A%20countability%20classification%20for%20the%20printed%20thermal%20energy.pdf) · v1.0 · 2026-12-09 · 10.5281/zenodo.25025276
+
+- **A countable criterion for Brownian survival profiles in Schlicht domains**  
+  [PDF](../papers/wrs-p012767/v1.0/A%20countable%20criterion%20for%20Brownian%20survival%20profiles%20in%20Schlicht%20domains.pdf) · v1.0 · 2026-12-27 · [WRS-P012767-v1](https://worldresearchstate.com/research/papers/WRS-P012767/v/1/)
 
 - **A countable test for stochastic dominance under common independent noise**  
   [PDF](../papers/wrs-p011330/v1.0/A%20countable%20test%20for%20stochastic%20dominance%20under%20common%20independent%20noise.pdf) · v1.0 · 2026-12-20 · [WRS-P011330-v1](https://worldresearchstate.com/research/papers/WRS-P011330/v/1/)

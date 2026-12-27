@@ -1,4 +1,4 @@
-# Titles 1,851–1,955
+# Titles 1,934–2,042
 
 [Previous](titles-016.md) · [All titles](README.md) · [Next](titles-018.md)
 
@@ -68,6 +68,9 @@
 - **An associative monotone-table counterexample to the path-MST numerator conjecture**  
   [PDF](../papers/c3-8249/v1.0/An%20associative%20monotone-table%20counterexample%20to%20the%20path-MST%20numerator%20conjecture.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24700625
 
+- **An asymmetric resistance-regular graph with two vertex degrees**  
+  [PDF](../papers/wrs-p013329/v1.0/An%20asymmetric%20resistance-regular%20graph%20with%20two%20vertex%20degrees.pdf) · v1.0 · 2026-12-27 · [WRS-P013329-v1](https://worldresearchstate.com/research/papers/WRS-P013329/v/1/)
+
 - **An asymptotic collective local advantage in Bell-diagonal state estimation**  
   [PDF](../papers/n1207-q-32690-collective-bell-estimation-advantage/v1.0/An%20asymptotic%20collective%20local%20advantage%20in%20Bell-diagonal%20state%20estimation.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033170
 
@@ -91,6 +94,9 @@
 
 - **An attained two-parameter bound for unequal log-concave density tails**  
   [PDF](../papers/n1207-p-31998-unequal-logconcave-density-tail/v1.0/An%20attained%20two-parameter%20bound%20for%20unequal%20log-concave%20density%20tails.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25038444
+
+- **An automaton monoid whose group of fractions is not residually finite**  
+  [PDF](../papers/wrs-p013179/v1.0/An%20automaton%20monoid%20whose%20group%20of%20fractions%20is%20not%20residually%20finite.pdf) · v1.0 · 2026-12-27 · [WRS-P013179-v1](https://worldresearchstate.com/research/papers/WRS-P013179/v/1/)
 
 - **An edge test for two-cycles and enumeration of their block trees**  
   [PDF](../papers/wrs-p012041/v1.0/An%20edge%20test%20for%20two-cycles%20and%20enumeration%20of%20their%20block%20trees.pdf) · v1.0 · 2026-12-22 · [WRS-P012041-v1](https://worldresearchstate.com/research/papers/WRS-P012041/v/1/)
@@ -152,8 +158,14 @@
 - **An EL-shelling order in type B3 whose dual squares miss the full twist**  
   [PDF](../papers/s6-i1230-28859/v1.0/An%20EL-shelling%20order%20in%20type%20B3%20whose%20dual%20squares%20miss%20the%20full%20twist.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24807416
 
+- **An elliptic multiplier for inversion sequences**  
+  [PDF](../papers/wrs-p013326/v1.0/An%20elliptic%20multiplier%20for%20inversion%20sequences.pdf) · v1.0 · 2026-12-27 · [WRS-P013326-v1](https://worldresearchstate.com/research/papers/WRS-P013326/v/1/)
+
 - **An endpoint comparison for a sublinear preferential attachment series**  
   [PDF](../papers/wrs-p011949/v1.0/An%20endpoint%20comparison%20for%20a%20sublinear%20preferential%20attachment%20series.pdf) · v1.0 · 2026-12-21 · [WRS-P011949-v1](https://worldresearchstate.com/research/papers/WRS-P011949/v/1/)
+
+- **An endpoint obstruction for radius sequences on four times the radius plus one symbols**  
+  [PDF](../papers/wrs-p012667/v1.0/An%20endpoint%20obstruction%20for%20radius%20sequences%20on%20four%20times%20the%20radius%20plus%20one%20symbols.pdf) · v1.0 · 2026-12-27 · [WRS-P012667-v1](https://worldresearchstate.com/research/papers/WRS-P012667/v/1/)
 
 - **An endpoint-cycle rule for interval-invariant descent distributions**  
   [PDF](../papers/p01-interval-descent-cycle-extension/v1.0/An%20endpoint-cycle%20rule%20for%20interval-invariant%20descent%20distributions.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25121309

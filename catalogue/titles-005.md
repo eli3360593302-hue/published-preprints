@@ -1,4 +1,4 @@
-# Titles 447–552
+# Titles 464–574
 
 [Previous](titles-004.md) · [All titles](README.md) · [Next](titles-006.md)
 
@@ -10,6 +10,9 @@
 
 - **A finite spin source leaves the Gaussian convex hull at first order**  
   [PDF](../papers/n1207-q-32738-cubic-finite-source-nongaussian/v1.0/A%20finite%20spin%20source%20leaves%20the%20Gaussian%20convex%20hull%20at%20first%20order.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033175
+
+- **A finite test for balance at every width in permutation overlap graphs**  
+  [PDF](../papers/wrs-p012978/v1.0/A%20finite%20test%20for%20balance%20at%20every%20width%20in%20permutation%20overlap%20graphs.pdf) · v1.0 · 2026-12-27 · [WRS-P012978-v1](https://worldresearchstate.com/research/papers/WRS-P012978/v/1/)
 
 - **A finite vertex test for likelihood degree under clique substitution**  
   [PDF](../papers/wrs-p012293/v1.0/A%20finite%20vertex%20test%20for%20likelihood%20degree%20under%20clique%20substitution.pdf) · v1.0 · 2026-12-24 · [WRS-P012293-v1](https://worldresearchstate.com/research/papers/WRS-P012293/v/1/)
@@ -119,6 +122,9 @@
 - **A first-passage determinant for suffix-weighted k-Catalan paths**  
   [PDF](../papers/s6-r3-original-27072/v1.0/A%20first-passage%20determinant%20for%20suffix-weighted%20k-Catalan%20paths.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24796982
 
+- **A first-place quota weakens worst-case committee stability**  
+  [PDF](../papers/wrs-p012598/v1.0/A%20first-place%20quota%20weakens%20worst-case%20committee%20stability.pdf) · v1.0 · 2026-12-27 · [WRS-P012598-v1](https://worldresearchstate.com/research/papers/WRS-P012598/v/1/)
+
 - **A first-rectangle obstruction to word Wilf equivalence after direct sum**  
   [PDF](../papers/d13-p01-c-034/v1.0/A%20first-rectangle%20obstruction%20to%20word%20Wilf%20equivalence%20after%20direct%20sum.pdf) · [PY 1](../papers/d13-p01-c-034/v1.0/rectangle_counts.py) · v1.0 · 2026-12-13 · 10.5281/zenodo.25145823
 
@@ -185,6 +191,9 @@
 - **A fixed optical gate with a conserved mode and efficient vacuum-only sampling**  
   [PDF](../papers/n1207-s-32178-fixed-optics-vacuum-compiler/v1.0/A%20fixed%20optical%20gate%20with%20a%20conserved%20mode%20and%20efficient%20vacuum-only%20sampling.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25058878
 
+- **A fixed Parseval frame with vanishing Carleson defect and no Carleson dual**  
+  [PDF](../papers/wrs-p012863/v1.0/A%20fixed%20Parseval%20frame%20with%20vanishing%20Carleson%20defect%20and%20no%20Carleson%20dual.pdf) · v1.0 · 2026-12-27 · [WRS-P012863-v1](https://worldresearchstate.com/research/papers/WRS-P012863/v/1/)
+
 - **A fixed permutation can delay two-endpoint exit beyond the identity**  
   [PDF](../papers/n1208p1-c211-q34544-permuted-walk-exit/v1.0/A%20fixed%20permutation%20can%20delay%20two-endpoint%20exit%20beyond%20the%20identity.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25035728
 
@@ -245,11 +254,17 @@
 - **A fixed-width Thouless formula with Dirichlet boundary control**  
   [PDF](../papers/abc-p-5023/v1.0/A%20fixed-width%20Thouless%20formula%20with%20Dirichlet%20boundary%20control.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24803570
 
+- **A floor parity formula for the sign of Sun's triangular product**  
+  [PDF](../papers/wrs-p013136/v1.0/A%20floor%20parity%20formula%20for%20the%20sign%20of%20Sun%27s%20triangular%20product.pdf) · v1.0 · 2026-12-27 · [WRS-P013136-v1](https://worldresearchstate.com/research/papers/WRS-P013136/v/1/)
+
 - **A folded-normal obstruction to the random-signing nodal-surplus CLT**  
   [PDF](../papers/p3-8502/v1.0/A%20folded-normal%20obstruction%20to%20the%20random-signing%20nodal-surplus%20CLT.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701489
 
 - **A forbidden path value for equality in threshold-two burning**  
   [PDF](../papers/wrs-p012158/v1.0/A%20forbidden%20path%20value%20for%20equality%20in%20threshold-two%20burning.pdf) · v1.0 · 2026-12-22 · [WRS-P012158-v1](https://worldresearchstate.com/research/papers/WRS-P012158/v/1/)
+
+- **A forest criterion for perfect Italian domination at the order of a graph**  
+  [PDF](../papers/wrs-p012908/v1.0/A%20forest%20criterion%20for%20perfect%20Italian%20domination%20at%20the%20order%20of%20a%20graph.pdf) · v1.0 · 2026-12-27 · [WRS-P012908-v1](https://worldresearchstate.com/research/papers/WRS-P012908/v/1/)
 
 - **A forest matching test for minimal kernel zero sets of hypertrees**  
   [PDF](../papers/wrs-p011502/v1.0/A%20forest%20matching%20test%20for%20minimal%20kernel%20zero%20sets%20of%20hypertrees.pdf) · v1.0 · 2026-12-20 · [WRS-P011502-v1](https://worldresearchstate.com/research/papers/WRS-P011502/v/1/)

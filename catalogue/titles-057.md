@@ -1,4 +1,4 @@
-# Titles 7,890–7,989
+# Titles 8,671–8,770
 
 [Previous](titles-056.md) · [All titles](README.md) · [Next](titles-058.md)
 
@@ -162,7 +162,7 @@
   [PDF](../papers/d13-p02r-powered-perspective-convexity/v1.0/Joint%20trace%20convexity%20of%20powered%20operator%20perspectives.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25147620
 
 - **Joint validity and sharp stopping budgets for combined tests**  
-  [PDF](../papers/a0217-40828/v1.0/Joint%20validity%20and%20sharp%20stopping%20budgets%20for%20combined%20tests.pdf) · [ZIP 1](../papers/a0217-40828/v1.0/Reproduction-f71c987d7bb9.zip) · v1.0 · 2026-12-18 · 10.5281/zenodo.25363112
+  [PDF](../papers/a0217-40828/v1.0/Joint%20validity%20and%20sharp%20stopping%20budgets%20for%20combined%20tests.pdf) · [ZIP 1](../papers/a0217-40828/v1.0/Reproduction-f71c987d7bb9.zip) · v1.0 · 2026-12-18 · 10.5281/zenodo.25363112 · earlier version
 
 - **Joint visit fields for conditioned plane trees**  
   [PDF](../papers/n1512-40654/v1.0/Joint%20visit%20fields%20for%20conditioned%20plane%20trees.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25254255
