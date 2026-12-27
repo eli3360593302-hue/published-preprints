@@ -1,4 +1,4 @@
-# Titles 350–463
+# Titles 352–466
 
 [Previous](titles-003.md) · [All titles](README.md) · [Next](titles-005.md)
 
@@ -280,6 +280,9 @@
 
 - **A finite formula for the internal nodes seen from a sampled recursive-tree leaf**  
   [PDF](../papers/d15-g03-a-tree-sampled-leaf/v1.0/A%20finite%20formula%20for%20the%20internal%20nodes%20seen%20from%20a%20sampled%20recursive-tree%20leaf.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25209856
+
+- **A finite grammar for Roman domination stability on unicyclic graphs**  
+  [PDF](../papers/wrs-p013480/v1.0/A%20finite%20grammar%20for%20Roman%20domination%20stability%20on%20unicyclic%20graphs.pdf) · v1.0 · 2026-12-27 · [WRS-P013480-v1](https://worldresearchstate.com/research/papers/WRS-P013480/v/1/)
 
 - **A finite grammar for Roman edge stability and bondage on trees**  
   [PDF](../papers/wrs-p012917/v1.0/A%20finite%20grammar%20for%20Roman%20edge%20stability%20and%20bondage%20on%20trees.pdf) · v1.0 · 2026-12-27 · [WRS-P012917-v1](https://worldresearchstate.com/research/papers/WRS-P012917/v/1/)

@@ -1,4 +1,4 @@
-# Titles 1,440–1,558
+# Titles 1,448–1,569
 
 [Previous](titles-012.md) · [All titles](README.md) · [Next](titles-014.md)
 
@@ -116,6 +116,9 @@
 - **A time tightness obstruction for critical lattice KPZ heights**  
   [PDF](../papers/wrs-p010405/v1.0/A%20time%20tightness%20obstruction%20for%20critical%20lattice%20KPZ%20heights.pdf) · v1.0 · 2026-12-19 · [WRS-P010405-v1](https://worldresearchstate.com/research/papers/WRS-P010405/v/1/)
 
+- **A total variation gap in ZFC with atomless input laws**  
+  [PDF](../papers/wrs-p013417/v1.0/A%20total%20variation%20gap%20in%20ZFC%20with%20atomless%20input%20laws.pdf) · v1.0 · 2026-12-27 · [WRS-P013417-v1](https://worldresearchstate.com/research/papers/WRS-P013417/v/1/)
+
 - **A total-product minor for mixed rectangular coenergy**  
   [PDF](../papers/d15-g03-b-mixed-rectangle-coenergy-minor/v1.0/A%20total-product%20minor%20for%20mixed%20rectangular%20coenergy.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25210493
 
@@ -136,6 +139,9 @@
 
 - **A transmission log-trace identity for infinitely many open Floquet channels**  
   [PDF](../papers/n1212-p03-all-open-floquet-trace/v1.0/A%20transmission%20log-trace%20identity%20for%20infinitely%20many%20open%20Floquet%20channels.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25124328
+
+- **A transversal criterion for matching graphs of propagation time one**  
+  [PDF](../papers/wrs-p013525/v1.0/A%20transversal%20criterion%20for%20matching%20graphs%20of%20propagation%20time%20one.pdf) · v1.0 · 2026-12-27 · [WRS-P013525-v1](https://worldresearchstate.com/research/papers/WRS-P013525/v/1/)
 
 - **A transverse measurement error floor under bounded qubit feedback**  
   [PDF](../papers/n1206b3-qc-bounded-feedback-floor/v1.0/A%20transverse%20measurement%20error%20floor%20under%20bounded%20qubit%20feedback.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24909641
@@ -304,6 +310,9 @@
 
 - **A uniform fixed-index central limit theorem for GOE nodal counts**  
   [PDF](../papers/p3-8447/v1.0/A%20uniform%20fixed-index%20central%20limit%20theorem%20for%20GOE%20nodal%20counts.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701456
+
+- **A uniform gap below one third for power domination in complementary graphs**  
+  [PDF](../papers/wrs-p013391/v1.0/A%20uniform%20gap%20below%20one%20third%20for%20power%20domination%20in%20complementary%20graphs.pdf) · v1.0 · 2026-12-27 · [WRS-P013391-v1](https://worldresearchstate.com/research/papers/WRS-P013391/v/1/)
 
 - **A uniform half-lattice local limit for balanced dice margins**  
   [PDF](../papers/n1207-p-33303-dice-local-limit/v1.0/A%20uniform%20half-lattice%20local%20limit%20for%20balanced%20dice%20margins.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25068355

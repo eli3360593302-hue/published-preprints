@@ -1,4 +1,4 @@
-# Titles 1,057–1,183
+# Titles 1,061–1,189
 
 [Previous](titles-009.md) · [All titles](README.md) · [Next](titles-011.md)
 
@@ -25,6 +25,9 @@
 
 - **A relative prefix criterion for J+zL and a counterexample with componentwise linear quotients**  
   [PDF](../papers/p05-mixed-degree-linear-quotients/v1.0/A%20relative%20prefix%20criterion%20for%20J%2BzL%20and%20a%20counterexample%20with%20componentwise%20linear%20quotients.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25127651
+
+- **A restoration criterion for two domination numbers of lexicographic products**  
+  [PDF](../papers/wrs-p013372/v1.0/A%20restoration%20criterion%20for%20two%20domination%20numbers%20of%20lexicographic%20products.pdf) · v1.0 · 2026-12-27 · [WRS-P013372-v1](https://worldresearchstate.com/research/papers/WRS-P013372/v/1/)
 
 - **A reversal in the optimal replacement policy under delayed reset**  
   [PDF](../papers/wrs-p013178/v1.0/A%20reversal%20in%20the%20optimal%20replacement%20policy%20under%20delayed%20reset.pdf) · v1.0 · 2026-12-27 · [WRS-P013178-v1](https://worldresearchstate.com/research/papers/WRS-P013178/v/1/)
@@ -286,6 +289,9 @@
 
 - **A sharp diagonal envelope for two-shear products and high-order alternating subsequence densities**  
   [PDF](../papers/n1212-p02-36678-alternating-sharp-constants/v1.0/A%20sharp%20diagonal%20envelope%20for%20two-shear%20products%20and%20high-order%20alternating%20subsequence%20densities.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25122224
+
+- **A sharp digit bound for the prime-base binomial support transform**  
+  [PDF](../papers/wrs-p013489/v1.0/A%20sharp%20digit%20bound%20for%20the%20prime-base%20binomial%20support%20transform.pdf) · v1.0 · 2026-12-27 · [WRS-P013489-v1](https://worldresearchstate.com/research/papers/WRS-P013489/v/1/)
 
 - **A sharp dimension and interaction width bound for Gibbs marginals**  
   [PDF](../papers/o386-b01-sharp-gibbs-floor/v1.0/A%20sharp%20dimension%20and%20interaction%20width%20bound%20for%20Gibbs%20marginals.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25027852

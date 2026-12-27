@@ -1,4 +1,4 @@
-# Titles 7,771–7,870
+# Titles 7,956–8,055
 
 [Previous](titles-047.md) · [All titles](README.md) · [Next](titles-049.md)
 

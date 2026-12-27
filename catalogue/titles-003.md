@@ -1,4 +1,4 @@
-# Titles 234–349
+# Titles 235–351
 
 [Previous](titles-002.md) · [All titles](README.md) · [Next](titles-004.md)
 
@@ -223,6 +223,9 @@
 
 - **A deterministic clock and Gaussian fluctuations for inverse de-preferential attachment**  
   [PDF](../papers/d15-d14-094357-g01-growth-01/v1.0/A%20deterministic%20clock%20and%20Gaussian%20fluctuations%20for%20inverse%20de-preferential%20attachment.pdf) · v1.0 · 2026-12-14 · 10.5281/zenodo.25209045
+
+- **A deterministic criterion for vanishing heat-trace variance**  
+  [PDF](../papers/wrs-p013479/v1.0/A%20deterministic%20criterion%20for%20vanishing%20heat-trace%20variance.pdf) · v1.0 · 2026-12-27 · [WRS-P013479-v1](https://worldresearchstate.com/research/papers/WRS-P013479/v/1/)
 
 - **A deterministic peak-value bijection for run sorting**  
   [PDF](../papers/d13-p03-m-38413/v1.0/A%20deterministic%20peak-value%20bijection%20for%20run%20sorting.pdf) · v1.0 · 2026-12-13 · 10.5281/zenodo.25145422

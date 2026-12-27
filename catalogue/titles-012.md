@@ -1,4 +1,4 @@
-# Titles 1,318–1,439
+# Titles 1,325–1,447
 
 [Previous](titles-011.md) · [All titles](README.md) · [Next](titles-013.md)
 
@@ -304,6 +304,9 @@
 
 - **A strictly positive Gaussian kernel semigroup with vanishing Cesàro means and unbounded instantaneous norms**  
   [PDF](../papers/o386-b01-gaussian-cesaro/v1.0/A%20strictly%20positive%20Gaussian%20kernel%20semigroup%20with%20vanishing%20Ces%C3%A0ro%20means%20and%20unbounded%20instantaneous%20norms.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25033308
+
+- **A strong dual for unbounded GROW via partition entropy and tail sums**  
+  [PDF](../papers/wrs-p013410/v1.0/A%20strong%20dual%20for%20unbounded%20GROW%20via%20partition%20entropy%20and%20tail%20sums.pdf) · v1.0 · 2026-12-27 · [WRS-P013410-v1](https://worldresearchstate.com/research/papers/WRS-P013410/v/1/)
 
 - **A strong law and nondegenerate Gaussian fluctuations for hyperbolic Brownian hull perimeter**  
   [PDF](../papers/s6-b2-rp-27864/v1.0/A%20strong%20law%20and%20nondegenerate%20Gaussian%20fluctuations%20for%20hyperbolic%20Brownian%20hull%20perimeter.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24805519

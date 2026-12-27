@@ -1,4 +1,4 @@
-# Titles 1,694–1,817
+# Titles 1,706–1,831
 
 [Previous](titles-014.md) · [All titles](README.md) · [Next](titles-016.md)
 
@@ -110,6 +110,9 @@
 - **Admissibility at a prime arity and exact linear-time evaluation of the grid-harmonic p-merger**  
   [PDF](../papers/wrs-p013028/v1.0/Admissibility%20at%20a%20prime%20arity%20and%20exact%20linear-time%20evaluation%20of%20the%20grid-harmonic%20p-merger.pdf) · v1.0 · 2026-12-27 · [WRS-P013028-v1](https://worldresearchstate.com/research/papers/WRS-P013028/v/1/)
 
+- **Admissibility of the exponential e-process under atomless sub-Gaussian laws**  
+  [PDF](../papers/wrs-p013485/v1.0/Admissibility%20of%20the%20exponential%20e-process%20under%20atomless%20sub-Gaussian%20laws.pdf) · v1.0 · 2026-12-27 · [WRS-P013485-v1](https://worldresearchstate.com/research/papers/WRS-P013485/v/1/)
+
 - **Admissibility of ZD-rand under iid power comparisons**  
   [PDF](../papers/wrs-p012838/v1.0/Admissibility%20of%20ZD-rand%20under%20iid%20power%20comparisons.pdf) · v1.0 · 2026-12-27 · [WRS-P012838-v1](https://worldresearchstate.com/research/papers/WRS-P012838/v/1/)
 
@@ -124,6 +127,9 @@
 
 - **Admission by job count and admission by workload**  
   [PDF](../papers/n1512-40505/v1.0/Admission%20by%20job%20count%20and%20admission%20by%20workload.pdf) · v1.0 · 2026-12-15 · 10.5281/zenodo.25258115
+
+- **Admission control and workload path order under endogenous routing**  
+  [PDF](../papers/wrs-p013407/v1.0/Admission%20control%20and%20workload%20path%20order%20under%20endogenous%20routing.pdf) · v1.0 · 2026-12-27 · [WRS-P013407-v1](https://worldresearchstate.com/research/papers/WRS-P013407/v/1/)
 
 - **Adversarial resolution and state costs of history-deterministic Büchi automata**  
   [PDF](../papers/wrs-p013262/v1.0/Adversarial%20resolution%20and%20state%20costs%20of%20history-deterministic%20B%C3%BCchi%20automata.pdf) · v1.0 · 2026-12-27 · [WRS-P013262-v1](https://worldresearchstate.com/research/papers/WRS-P013262/v/1/)

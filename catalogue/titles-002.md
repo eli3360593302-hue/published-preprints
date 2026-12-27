@@ -1,4 +1,4 @@
-# Titles 121–233
+# Titles 121–234
 
 [Previous](titles-001.md) · [All titles](README.md) · [Next](titles-003.md)
 
@@ -259,6 +259,9 @@
 
 - **A continuous Polish realisation of reversible density-array limits**  
   [PDF](../papers/n1212-polish-feller-density-realization/v1.0/A%20continuous%20Polish%20realisation%20of%20reversible%20density-array%20limits.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25126192
+
+- **A continuous proof of independence for Airy and sine spectral weights**  
+  [PDF](../papers/wrs-p013371/v1.0/A%20continuous%20proof%20of%20independence%20for%20Airy%20and%20sine%20spectral%20weights.pdf) · v1.0 · 2026-12-27 · [WRS-P013371-v1](https://worldresearchstate.com/research/papers/WRS-P013371/v/1/)
 
 - **A continuum of Alt–Caffarelli–Friedman blow-up slopes with a fixed oriented normal**  
   [PDF](../papers/abc-p-2844/v1.0/A%20continuum%20of%20Alt%E2%80%93Caffarelli%E2%80%93Friedman%20blow-up%20slopes%20with%20a%20fixed%20oriented%20normal.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24797583

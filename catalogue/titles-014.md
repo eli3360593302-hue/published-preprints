@@ -1,4 +1,4 @@
-# Titles 1,559–1,693
+# Titles 1,570–1,705
 
 [Previous](titles-013.md) · [All titles](README.md) · [Next](titles-015.md)
 
@@ -169,6 +169,9 @@
 
 - **A volume-mode transition in mixed Steklov spectra on shrinking boundary patches**  
   [PDF](../papers/n1205b1-bs-small-patch/v1.0/A%20volume-mode%20transition%20in%20mixed%20Steklov%20spectra%20on%20shrinking%20boundary%20patches.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25027047
+
+- **A weak universe with no weakening Left end**  
+  [PDF](../papers/wrs-p013433/v1.0/A%20weak%20universe%20with%20no%20weakening%20Left%20end.pdf) · v1.0 · 2026-12-27 · [WRS-P013433-v1](https://worldresearchstate.com/research/papers/WRS-P013433/v/1/)
 
 - **A weakly mixing, nonmixing shift on a continuum with uncountably many cut points**  
   [PDF](../papers/abc-p-19824/v1.0/A%20weakly%20mixing%2C%20nonmixing%20shift%20on%20a%20continuum%20with%20uncountably%20many%20cut%20points.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24793718

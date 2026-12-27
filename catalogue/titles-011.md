@@ -1,4 +1,4 @@
-# Titles 1,184–1,317
+# Titles 1,190–1,324
 
 [Previous](titles-010.md) · [All titles](README.md) · [Next](titles-012.md)
 
@@ -286,6 +286,9 @@
 
 - **A single positive trace-class probe detects integrability on LCA phase spaces**  
   [PDF](../papers/p3-7681/v1.0/A%20single%20positive%20trace-class%20probe%20detects%20integrability%20on%20LCA%20phase%20spaces.pdf) · v1.0 · 2026-12-01 · 10.5281/zenodo.24701296
+
+- **A single sequence of stopped measures characterises divergent anytime log regret**  
+  [PDF](../papers/wrs-p013412/v1.0/A%20single%20sequence%20of%20stopped%20measures%20characterises%20divergent%20anytime%20log%20regret.pdf) · v1.0 · 2026-12-27 · [WRS-P013412-v1](https://worldresearchstate.com/research/papers/WRS-P013412/v/1/)
 
 - **A single sign change in the fractional-Poisson order derivative**  
   [PDF](../papers/s6-b2-rp-27713/v1.0/A%20single%20sign%20change%20in%20the%20fractional-Poisson%20order%20derivative.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24805495

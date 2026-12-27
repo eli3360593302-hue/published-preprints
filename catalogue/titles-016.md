@@ -1,4 +1,4 @@
-# Titles 1,818–1,933
+# Titles 1,832–1,949
 
 [Previous](titles-015.md) · [All titles](README.md) · [Next](titles-017.md)
 
@@ -212,6 +212,9 @@
 - **Almost sure local uniform convergence of coupled Galton–Watson processes**  
   [PDF](../papers/wrs-p012831/v1.0/Almost%20sure%20local%20uniform%20convergence%20of%20coupled%20Galton%E2%80%93Watson%20processes.pdf) · v1.0 · 2026-12-27 · [WRS-P012831-v1](https://worldresearchstate.com/research/papers/WRS-P012831/v/1/)
 
+- **Almost sure log optimality of empirical growth bets with a stake cap**  
+  [PDF](../papers/wrs-p013424/v1.0/Almost%20sure%20log%20optimality%20of%20empirical%20growth%20bets%20with%20a%20stake%20cap.pdf) · v1.0 · 2026-12-27 · [WRS-P013424-v1](https://worldresearchstate.com/research/papers/WRS-P013424/v/1/)
+
 - **Almost sure resistance endpoints on one critical binary series-parallel tree**  
   [PDF](../papers/n1212-p03-35670/v1.0/Almost%20sure%20resistance%20endpoints%20on%20one%20critical%20binary%20series-parallel%20tree.pdf) · v1.0 · 2026-12-12 · 10.5281/zenodo.25124338
 
@@ -256,6 +259,9 @@
 
 - **Alphabet-uniform continuity at the axes of the fixed-source Ingleton boundary**  
   [PDF](../papers/n1206n1-q-ingleton-axis-continuity/v1.0/Alphabet-uniform%20continuity%20at%20the%20axes%20of%20the%20fixed-source%20Ingleton%20boundary.pdf) · v1.0 · 2026-12-07 · 10.5281/zenodo.24913268
+
+- **Alternating and ordinary burning on Cartesian strips**  
+  [PDF](../papers/wrs-p013462/v1.0/Alternating%20and%20ordinary%20burning%20on%20Cartesian%20strips.pdf) · v1.0 · 2026-12-27 · [WRS-P013462-v1](https://worldresearchstate.com/research/papers/WRS-P013462/v/1/)
 
 - **Alternating extreme extensions can produce a genuine universal cycle**  
   [PDF](../papers/s6-r5-original-27365/v1.0/Alternating%20extreme%20extensions%20can%20produce%20a%20genuine%20universal%20cycle.pdf) · v1.0 · 2026-12-03 · 10.5281/zenodo.24767044 · earlier version

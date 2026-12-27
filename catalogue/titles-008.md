@@ -1,4 +1,4 @@
-# Titles 830–946
+# Titles 833–950
 
 [Previous](titles-007.md) · [All titles](README.md) · [Next](titles-009.md)
 
@@ -184,6 +184,9 @@
 
 - **A pentagonal sphere with no dodecahedral set filling**  
   [PDF](../papers/s6-b2-rp-2680/v1.0/A%20pentagonal%20sphere%20with%20no%20dodecahedral%20set%20filling.pdf) · v1.0 · 2026-12-04 · 10.5281/zenodo.24810124
+
+- **A period-independent gap in the coordination bound for planar Ising models**  
+  [PDF](../papers/wrs-p013460/v1.0/A%20period-independent%20gap%20in%20the%20coordination%20bound%20for%20planar%20Ising%20models.pdf) · v1.0 · 2026-12-27 · [WRS-P013460-v1](https://worldresearchstate.com/research/papers/WRS-P013460/v/1/)
 
 - **A periodic cancellation mechanism for excess zero density in a Pólya frequency shift space**  
   [PDF](../papers/n1208-p3-periodic-pf-zero-density/v1.0/A%20periodic%20cancellation%20mechanism%20for%20excess%20zero%20density%20in%20a%20P%C3%B3lya%20frequency%20shift%20space.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25063807
