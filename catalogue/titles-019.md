@@ -1,4 +1,4 @@
-# Titles 2,167–5,155
+# Titles 2,167–5,157
 
 [Previous](titles-018.md) · [All titles](README.md) · [Next](titles-020.md)
 
@@ -73,6 +73,9 @@
 
 - **An intrinsic prefix test for two tree-tableau bijections**  
   [PDF](../papers/n1208p2-b07-tree-tableau-prefix-cutoff/v1.0/An%20intrinsic%20prefix%20test%20for%20two%20tree-tableau%20bijections.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25031949
+
+- **An intrinsic proof of dimension reduction for stochastic Airy spectra**  
+  [PDF](../papers/wrs-p013537/v1.0/An%20intrinsic%20proof%20of%20dimension%20reduction%20for%20stochastic%20Airy%20spectra.pdf) · v1.0 · 2026-12-27 · [WRS-P013537-v1](https://worldresearchstate.com/research/papers/WRS-P013537/v/1/)
 
 - **An intrinsic tangent-number superclass of cycle-alternating permutations**  
   [PDF](../papers/n1208p1-c211-q35179-tangent-superclass/v1.0/An%20intrinsic%20tangent-number%20superclass%20of%20cycle-alternating%20permutations.pdf) · v1.0 · 2026-12-10 · 10.5281/zenodo.25034398
@@ -2203,6 +2206,9 @@
 
 - **Equality tests for ordinary, outer, dual and total general position**  
   [PDF](../papers/wrs-p011287/v1.0/Equality%20tests%20for%20ordinary%2C%20outer%2C%20dual%20and%20total%20general%20position.pdf) · v1.0 · 2026-12-20 · [WRS-P011287-v1](https://worldresearchstate.com/research/papers/WRS-P011287/v/1/)
+
+- **Equality, contraction and an upper analogue for the sub-k-domination number**  
+  [PDF](../papers/wrs-p013536/v1.0/Equality%2C%20contraction%20and%20an%20upper%20analogue%20for%20the%20sub-k-domination%20number.pdf) · v1.0 · 2026-12-27 · [WRS-P013536-v1](https://worldresearchstate.com/research/papers/WRS-P013536/v/1/)
 
 - **Equalizing conditional service times by finite-rate transfers**  
   [PDF](../papers/wrs-p011942/v1.0/Equalizing%20conditional%20service%20times%20by%20finite-rate%20transfers.pdf) · v1.0 · 2026-12-21 · [WRS-P011942-v1](https://worldresearchstate.com/research/papers/WRS-P011942/v/1/)
