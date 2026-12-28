@@ -14,6 +14,9 @@
 - **Equal-speed pursuit on products of cycles with a large common divisor**  
   [PDF](../papers/wrs-p013723/v1.0/Equal-speed%20pursuit%20on%20products%20of%20cycles%20with%20a%20large%20common%20divisor.pdf) · v1.0 · 2026-12-28 · [WRS-P013723-v1](https://worldresearchstate.com/research/papers/WRS-P013723/v/1/)
 
+- **Even powers at the Jacobi hard edge with a proportional second exponent**  
+  [PDF](../papers/wrs-p013746/v1.0/Even%20powers%20at%20the%20Jacobi%20hard%20edge%20with%20a%20proportional%20second%20exponent.pdf) · v1.0 · 2026-12-28 · [WRS-P013746-v1](https://worldresearchstate.com/research/papers/WRS-P013746/v/1/)
+
 - **Even stopping thresholds for the semi-best random walk problem**  
   [PDF](../papers/wrs-p013681/v1.0/Even%20stopping%20thresholds%20for%20the%20semi-best%20random%20walk%20problem.pdf) · v1.0 · 2026-12-28 · [WRS-P013681-v1](https://worldresearchstate.com/research/papers/WRS-P013681/v/1/)
 
