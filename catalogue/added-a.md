@@ -26,6 +26,9 @@
 - **A descent–excedance bijection for quasi-Stirling permutations**  
   [PDF](../papers/wrs-p013745/v1.0/A%20descent%E2%80%93excedance%20bijection%20for%20quasi-Stirling%20permutations.pdf) · v1.0 · 2026-12-28 · [WRS-P013745-v1](https://worldresearchstate.com/research/papers/WRS-P013745/v/1/)
 
+- **A finite blocking bound for overflow between server groups at critical load**  
+  [PDF](../papers/wrs-p013747/v1.0/A%20finite%20blocking%20bound%20for%20overflow%20between%20server%20groups%20at%20critical%20load.pdf) · v1.0 · 2026-12-28 · [WRS-P013747-v1](https://worldresearchstate.com/research/papers/WRS-P013747/v/1/)
+
 - **A fluid guarantee for sparse fractional requests under conditional load bounds**  
   [PDF](../papers/wrs-p013569/v1.0/A%20fluid%20guarantee%20for%20sparse%20fractional%20requests%20under%20conditional%20load%20bounds.pdf) · v1.0 · 2026-12-28 · [WRS-P013569-v1](https://worldresearchstate.com/research/papers/WRS-P013569/v/1/)
 
@@ -46,6 +49,9 @@
 
 - **A persistent giant and changing degree leaders under uniform deletion**  
   [PDF](../papers/wrs-p013590/v1.0/A%20persistent%20giant%20and%20changing%20degree%20leaders%20under%20uniform%20deletion.pdf) · v1.0 · 2026-12-28 · [WRS-P013590-v1](https://worldresearchstate.com/research/papers/WRS-P013590/v/1/)
+
+- **A persistent reversal of Benson’s cluster-variance comparison**  
+  [PDF](../papers/wrs-p013748/v1.0/A%20persistent%20reversal%20of%20Benson%E2%80%99s%20cluster-variance%20comparison.pdf) · v1.0 · 2026-12-28 · [WRS-P013748-v1](https://worldresearchstate.com/research/papers/WRS-P013748/v/1/)
 
 - **A positive moment series for Riesz equilibrium on an annulus**  
   [PDF](../papers/wrs-p013615/v1.0/A%20positive%20moment%20series%20for%20Riesz%20equilibrium%20on%20an%20annulus.pdf) · v1.0 · 2026-12-28 · [WRS-P013615-v1](https://worldresearchstate.com/research/papers/WRS-P013615/v/1/)

@@ -83,6 +83,9 @@
 - **Substitution rules for single and simultaneous eternal domination**  
   [PDF](../papers/wrs-p013593/v1.0/Substitution%20rules%20for%20single%20and%20simultaneous%20eternal%20domination.pdf) · v1.0 · 2026-12-28 · [WRS-P013593-v1](https://worldresearchstate.com/research/papers/WRS-P013593/v/1/)
 
+- **Sufficiency and Neyman factorization for a fixed majorizing measure**  
+  [PDF](../papers/wrs-p013749/v1.0/Sufficiency%20and%20Neyman%20factorization%20for%20a%20fixed%20majorizing%20measure.pdf) · v1.0 · 2026-12-28 · [WRS-P013749-v1](https://worldresearchstate.com/research/papers/WRS-P013749/v/1/)
+
 - **Suitable orders on the positive roots of H3 and H4**  
   [PDF](../papers/wrs-p013714/v1.0/Suitable%20orders%20on%20the%20positive%20roots%20of%20H3%20and%20H4.pdf) · v1.0 · 2026-12-28 · [WRS-P013714-v1](https://worldresearchstate.com/research/papers/WRS-P013714/v/1/)
 
