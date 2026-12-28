@@ -5,6 +5,9 @@
 - **Capacity decisions for diagnostic and treatment queues with general service times or parallel providers**  
   [PDF](../papers/wrs-p013711/v1.0/Capacity%20decisions%20for%20diagnostic%20and%20treatment%20queues%20with%20general%20service%20times%20or%20parallel%20providers.pdf) · v1.0 · 2026-12-28 · [WRS-P013711-v1](https://worldresearchstate.com/research/papers/WRS-P013711/v/1/)
 
+- **Chromatic rigidity and strict comparisons of Harary polynomials**  
+  [PDF](../papers/wrs-p013738/v1.0/Chromatic%20rigidity%20and%20strict%20comparisons%20of%20Harary%20polynomials.pdf) · v1.0 · 2026-12-28 · [WRS-P013738-v1](https://worldresearchstate.com/research/papers/WRS-P013738/v/1/)
+
 - **Clusters and entropy in random sequential covering of the integer line**  
   [PDF](../papers/wrs-p013653/v1.0/Clusters%20and%20entropy%20in%20random%20sequential%20covering%20of%20the%20integer%20line.pdf) · v1.0 · 2026-12-28 · [WRS-P013653-v1](https://worldresearchstate.com/research/papers/WRS-P013653/v/1/)
 
@@ -37,6 +40,9 @@
 
 - **Counting maximal independent sets in triangle-free graphs by domination and linear recovery**  
   [PDF](../papers/wrs-p013618/v1.0/Counting%20maximal%20independent%20sets%20in%20triangle-free%20graphs%20by%20domination%20and%20linear%20recovery.pdf) · v1.0 · 2026-12-28 · [WRS-P013618-v1](https://worldresearchstate.com/research/papers/WRS-P013618/v/1/)
+
+- **Counting missing outputs of majority and minority dynamics on trees**  
+  [PDF](../papers/wrs-p013739/v1.0/Counting%20missing%20outputs%20of%20majority%20and%20minority%20dynamics%20on%20trees.pdf) · v1.0 · 2026-12-28 · [WRS-P013739-v1](https://worldresearchstate.com/research/papers/WRS-P013739/v/1/)
 
 - **Counting ordinary and parabolic Kazhdan-Lusztig coefficients by word positions and matching tests**  
   [PDF](../papers/wrs-p013718/v1.0/Counting%20ordinary%20and%20parabolic%20Kazhdan-Lusztig%20coefficients%20by%20word%20positions%20and%20matching%20tests.pdf) · v1.0 · 2026-12-28 · [WRS-P013718-v1](https://worldresearchstate.com/research/papers/WRS-P013718/v/1/)

@@ -53,6 +53,9 @@
 - **Two fixed size labels for sparse scheduling with intermediate tails**  
   [PDF](../papers/wrs-p013542/v1.0/Two%20fixed%20size%20labels%20for%20sparse%20scheduling%20with%20intermediate%20tails.pdf) · v1.0 · 2026-12-28 · [WRS-P013542-v1](https://worldresearchstate.com/research/papers/WRS-P013542/v/1/)
 
+- **Two ordinary pinnacle counts for forests beginning with two singletons**  
+  [PDF](../papers/wrs-p013744/v1.0/Two%20ordinary%20pinnacle%20counts%20for%20forests%20beginning%20with%20two%20singletons.pdf) · v1.0 · 2026-12-28 · [WRS-P013744-v1](https://worldresearchstate.com/research/papers/WRS-P013744/v/1/)
+
 - **Two radial steady states under one smooth attractive force**  
   [PDF](../papers/wrs-p013610/v1.0/Two%20radial%20steady%20states%20under%20one%20smooth%20attractive%20force.pdf) · v1.0 · 2026-12-28 · [WRS-P013610-v1](https://worldresearchstate.com/research/papers/WRS-P013610/v/1/)
 

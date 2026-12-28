@@ -14,6 +14,9 @@
 - **Distance multisets in graph coronas with complete, edgeless and star fibres**  
   [PDF](../papers/wrs-p013700/v1.0/Distance%20multisets%20in%20graph%20coronas%20with%20complete%2C%20edgeless%20and%20star%20fibres.pdf) · v1.0 · 2026-12-28 · [WRS-P013700-v1](https://worldresearchstate.com/research/papers/WRS-P013700/v/1/)
 
+- **Distance-edge monitoring in graphs requiring all but two probes**  
+  [PDF](../papers/wrs-p013737/v1.0/Distance-edge%20monitoring%20in%20graphs%20requiring%20all%20but%20two%20probes.pdf) · v1.0 · 2026-12-28 · [WRS-P013737-v1](https://worldresearchstate.com/research/papers/WRS-P013737/v/1/)
+
 - **Domination in explicitly listed triple designs is NP-complete**  
   [PDF](../papers/wrs-p013539/v1.0/Domination%20in%20explicitly%20listed%20triple%20designs%20is%20NP-complete.pdf) · v1.0 · 2026-12-28 · [WRS-P013539-v1](https://worldresearchstate.com/research/papers/WRS-P013539/v/1/)
 

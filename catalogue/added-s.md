@@ -44,6 +44,9 @@
 - **Sobolev regularity and the limits of integrability for anisotropic equilibria**  
   [PDF](../papers/wrs-p013611/v1.0/Sobolev%20regularity%20and%20the%20limits%20of%20integrability%20for%20anisotropic%20equilibria.pdf) · v1.0 · 2026-12-28 · [WRS-P013611-v1](https://worldresearchstate.com/research/papers/WRS-P013611/v/1/)
 
+- **Soft-edge expansions for orthogonal and symplectic ensembles at every order**  
+  [PDF](../papers/wrs-p013743/v1.0/Soft-edge%20expansions%20for%20orthogonal%20and%20symplectic%20ensembles%20at%20every%20order.pdf) · v1.0 · 2026-12-28 · [WRS-P013743-v1](https://worldresearchstate.com/research/papers/WRS-P013743/v/1/)
+
 - **Spanning times from line counts on the Hamming plane**  
   [PDF](../papers/wrs-p013624/v1.0/Spanning%20times%20from%20line%20counts%20on%20the%20Hamming%20plane.pdf) · v1.0 · 2026-12-28 · [WRS-P013624-v1](https://worldresearchstate.com/research/papers/WRS-P013624/v/1/)
 

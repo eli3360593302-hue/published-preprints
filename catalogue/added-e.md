@@ -20,6 +20,9 @@
 - **Every positive eternal domination gap on connected Cayley graphs**  
   [PDF](../papers/wrs-p013552/v1.0/Every%20positive%20eternal%20domination%20gap%20on%20connected%20Cayley%20graphs.pdf) · v1.0 · 2026-12-28 · [WRS-P013552-v1](https://worldresearchstate.com/research/papers/WRS-P013552/v/1/)
 
+- **Exact expected propagation times for probabilistic zero forcing on sun graphs**  
+  [PDF](../papers/wrs-p013742/v1.0/Exact%20expected%20propagation%20times%20for%20probabilistic%20zero%20forcing%20on%20sun%20graphs.pdf) · v1.0 · 2026-12-28 · [WRS-P013742-v1](https://worldresearchstate.com/research/papers/WRS-P013742/v/1/)
+
 - **Exact numerical supports of six partizan octal games**  
   [PDF](../papers/wrs-p013637/v1.0/Exact%20numerical%20supports%20of%20six%20partizan%20octal%20games.pdf) · v1.0 · 2026-12-28 · [WRS-P013637-v1](https://worldresearchstate.com/research/papers/WRS-P013637/v/1/)
 

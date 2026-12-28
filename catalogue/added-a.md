@@ -5,6 +5,9 @@
 - **A bounded random lag for the advancing front of rule 102222210**  
   [PDF](../papers/wrs-p013632/v1.0/A%20bounded%20random%20lag%20for%20the%20advancing%20front%20of%20rule%20102222210.pdf) · v1.0 · 2026-12-28 · [WRS-P013632-v1](https://worldresearchstate.com/research/papers/WRS-P013632/v/1/)
 
+- **A common degree and leafdegree hub in preferential attachment trees**  
+  [PDF](../papers/wrs-p013740/v1.0/A%20common%20degree%20and%20leafdegree%20hub%20in%20preferential%20attachment%20trees.pdf) · v1.0 · 2026-12-28 · [WRS-P013740-v1](https://worldresearchstate.com/research/papers/WRS-P013740/v/1/)
+
 - **A connected cut increases the rendezvous number of the Reuleaux triangle**  
   [PDF](../papers/wrs-p013732/v1.0/A%20connected%20cut%20increases%20the%20rendezvous%20number%20of%20the%20Reuleaux%20triangle.pdf) · v1.0 · 2026-12-28 · [WRS-P013732-v1](https://worldresearchstate.com/research/papers/WRS-P013732/v/1/) · [Supplement](../papers/wrs-p013732/v1.0/Contact-Certificates.zip)
 
@@ -20,8 +23,14 @@
 - **A cut formula for maximal spanning time in L-shaped neighbourhood growth**  
   [PDF](../papers/wrs-p013625/v1.0/A%20cut%20formula%20for%20maximal%20spanning%20time%20in%20L-shaped%20neighbourhood%20growth.pdf) · v1.0 · 2026-12-28 · [WRS-P013625-v1](https://worldresearchstate.com/research/papers/WRS-P013625/v/1/)
 
+- **A descent–excedance bijection for quasi-Stirling permutations**  
+  [PDF](../papers/wrs-p013745/v1.0/A%20descent%E2%80%93excedance%20bijection%20for%20quasi-Stirling%20permutations.pdf) · v1.0 · 2026-12-28 · [WRS-P013745-v1](https://worldresearchstate.com/research/papers/WRS-P013745/v/1/)
+
 - **A fluid guarantee for sparse fractional requests under conditional load bounds**  
   [PDF](../papers/wrs-p013569/v1.0/A%20fluid%20guarantee%20for%20sparse%20fractional%20requests%20under%20conditional%20load%20bounds.pdf) · v1.0 · 2026-12-28 · [WRS-P013569-v1](https://worldresearchstate.com/research/papers/WRS-P013569/v/1/)
+
+- **A global band decomposition for transfer maps on distributive polyhedra**  
+  [PDF](../papers/wrs-p013736/v1.0/A%20global%20band%20decomposition%20for%20transfer%20maps%20on%20distributive%20polyhedra.pdf) · v1.0 · 2026-12-28 · [WRS-P013736-v1](https://worldresearchstate.com/research/papers/WRS-P013736/v/1/)
 
 - **A lower moment condition for survival in a cone with vanishing drift**  
   [PDF](../papers/wrs-p013683/v1.0/A%20lower%20moment%20condition%20for%20survival%20in%20a%20cone%20with%20vanishing%20drift.pdf) · v1.0 · 2026-12-28 · [WRS-P013683-v1](https://worldresearchstate.com/research/papers/WRS-P013683/v/1/)
@@ -55,6 +64,9 @@
 
 - **A seven-vertex counterexample to a Staller winning-time bound**  
   [PDF](../papers/wrs-p013659/v1.0/A%20seven-vertex%20counterexample%20to%20a%20Staller%20winning-time%20bound.pdf) · v1.0 · 2026-12-28 · [WRS-P013659-v1](https://worldresearchstate.com/research/papers/WRS-P013659/v/1/)
+
+- **A sharp logarithmic rate for ordered urn draws without replacement**  
+  [PDF](../papers/wrs-p013741/v1.0/A%20sharp%20logarithmic%20rate%20for%20ordered%20urn%20draws%20without%20replacement.pdf) · v1.0 · 2026-12-28 · [WRS-P013741-v1](https://worldresearchstate.com/research/papers/WRS-P013741/v/1/)
 
 - **A two-column bound for random and optimal Pauli settings**  
   [PDF](../papers/wrs-p013656/v1.0/A%20two-column%20bound%20for%20random%20and%20optimal%20Pauli%20settings.pdf) · v1.0 · 2026-12-28 · [WRS-P013656-v1](https://worldresearchstate.com/research/papers/WRS-P013656/v/1/)
