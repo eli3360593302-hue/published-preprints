@@ -11,11 +11,17 @@
 - **A cubic graph with eviction number seven and independence number five**  
   [PDF](../papers/wrs-p013576/v1.0/A%20cubic%20graph%20with%20eviction%20number%20seven%20and%20independence%20number%20five.pdf) · v1.0 · 2026-12-28 · [WRS-P013576-v1](https://worldresearchstate.com/research/papers/WRS-P013576/v/1/)
 
+- **A cubic moment inequality for scores of real roots fails in degree fifteen**  
+  [PDF](../papers/wrs-p013677/v1.0/A%20cubic%20moment%20inequality%20for%20scores%20of%20real%20roots%20fails%20in%20degree%20fifteen.pdf) · v1.0 · 2026-12-28 · [WRS-P013677-v1](https://worldresearchstate.com/research/papers/WRS-P013677/v/1/)
+
 - **A cut formula for maximal spanning time in L-shaped neighbourhood growth**  
   [PDF](../papers/wrs-p013625/v1.0/A%20cut%20formula%20for%20maximal%20spanning%20time%20in%20L-shaped%20neighbourhood%20growth.pdf) · v1.0 · 2026-12-28 · [WRS-P013625-v1](https://worldresearchstate.com/research/papers/WRS-P013625/v/1/)
 
 - **A fluid guarantee for sparse fractional requests under conditional load bounds**  
   [PDF](../papers/wrs-p013569/v1.0/A%20fluid%20guarantee%20for%20sparse%20fractional%20requests%20under%20conditional%20load%20bounds.pdf) · v1.0 · 2026-12-28 · [WRS-P013569-v1](https://worldresearchstate.com/research/papers/WRS-P013569/v/1/)
+
+- **A lower moment condition for survival in a cone with vanishing drift**  
+  [PDF](../papers/wrs-p013683/v1.0/A%20lower%20moment%20condition%20for%20survival%20in%20a%20cone%20with%20vanishing%20drift.pdf) · v1.0 · 2026-12-28 · [WRS-P013683-v1](https://worldresearchstate.com/research/papers/WRS-P013683/v/1/)
 
 - **A one-sided initial trace obstruction for quartic aggregation**  
   [PDF](../papers/wrs-p013622/v1.0/A%20one-sided%20initial%20trace%20obstruction%20for%20quartic%20aggregation.pdf) · v1.0 · 2026-12-28 · [WRS-P013622-v1](https://worldresearchstate.com/research/papers/WRS-P013622/v/1/)
@@ -35,17 +41,32 @@
 - **A separator test for eternal domination with one undecorated core vertex**  
   [PDF](../papers/wrs-p013592/v1.0/A%20separator%20test%20for%20eternal%20domination%20with%20one%20undecorated%20core%20vertex.pdf) · v1.0 · 2026-12-28 · [WRS-P013592-v1](https://worldresearchstate.com/research/papers/WRS-P013592/v/1/)
 
+- **A seven-vertex counterexample to a Staller winning-time bound**  
+  [PDF](../papers/wrs-p013659/v1.0/A%20seven-vertex%20counterexample%20to%20a%20Staller%20winning-time%20bound.pdf) · v1.0 · 2026-12-28 · [WRS-P013659-v1](https://worldresearchstate.com/research/papers/WRS-P013659/v/1/)
+
+- **A two-column bound for random and optimal Pauli settings**  
+  [PDF](../papers/wrs-p013656/v1.0/A%20two-column%20bound%20for%20random%20and%20optimal%20Pauli%20settings.pdf) · v1.0 · 2026-12-28 · [WRS-P013656-v1](https://worldresearchstate.com/research/papers/WRS-P013656/v/1/)
+
 - **A uniform bound below two for the Stanley–Wilf to squared Füredi–Hajnal ratio**  
   [PDF](../papers/wrs-p013643/v1.0/A%20uniform%20bound%20below%20two%20for%20the%20Stanley%E2%80%93Wilf%20to%20squared%20F%C3%BCredi%E2%80%93Hajnal%20ratio.pdf) · v1.0 · 2026-12-28 · [WRS-P013643-v1](https://worldresearchstate.com/research/papers/WRS-P013643/v/1/) · [Supplement](../papers/wrs-p013643/v1.0/Pattern-Avoidance-Certificate.zip)
 
 - **Adaptive empty-queue probes and the cost of the first deployment**  
   [PDF](../papers/wrs-p013567/v1.0/Adaptive%20empty-queue%20probes%20and%20the%20cost%20of%20the%20first%20deployment.pdf) · v1.0 · 2026-12-28 · [WRS-P013567-v1](https://worldresearchstate.com/research/papers/WRS-P013567/v/1/)
 
+- **Adaptive estimation with uncertain quantum marker states**  
+  [PDF](../papers/wrs-p013657/v1.0/Adaptive%20estimation%20with%20uncertain%20quantum%20marker%20states.pdf) · v1.0 · 2026-12-28 · [WRS-P013657-v1](https://worldresearchstate.com/research/papers/WRS-P013657/v/1/)
+
+- **Adding a co-leaf to a line graph preserves weighted Pauli perfection**  
+  [PDF](../papers/wrs-p013663/v1.0/Adding%20a%20co-leaf%20to%20a%20line%20graph%20preserves%20weighted%20Pauli%20perfection.pdf) · v1.0 · 2026-12-28 · [WRS-P013663-v1](https://worldresearchstate.com/research/papers/WRS-P013663/v/1/)
+
 - **All-time load gaps for graphical allocation with a clipped linear bias**  
   [PDF](../papers/wrs-p013574/v1.0/All-time%20load%20gaps%20for%20graphical%20allocation%20with%20a%20clipped%20linear%20bias.pdf) · v1.0 · 2026-12-28 · [WRS-P013574-v1](https://worldresearchstate.com/research/papers/WRS-P013574/v/1/)
 
 - **Alternating contacts and sharp derivative bounds for analytic majorants**  
   [PDF](../papers/wrs-p013612/v1.0/Alternating%20contacts%20and%20sharp%20derivative%20bounds%20for%20analytic%20majorants.pdf) · v1.0 · 2026-12-28 · [WRS-P013612-v1](https://worldresearchstate.com/research/papers/WRS-P013612/v/1/)
+
+- **An exact bipartiteness threshold for large Pauli expectations**  
+  [PDF](../papers/wrs-p013654/v1.0/An%20exact%20bipartiteness%20threshold%20for%20large%20Pauli%20expectations.pdf) · v1.0 · 2026-12-28 · [WRS-P013654-v1](https://worldresearchstate.com/research/papers/WRS-P013654/v/1/)
 
 - **Annular support in the intermediate regime of quartic pair attraction**  
   [PDF](../papers/wrs-p013603/v1.0/Annular%20support%20in%20the%20intermediate%20regime%20of%20quartic%20pair%20attraction.pdf) · v1.0 · 2026-12-28 · [WRS-P013603-v1](https://worldresearchstate.com/research/papers/WRS-P013603/v/1/)

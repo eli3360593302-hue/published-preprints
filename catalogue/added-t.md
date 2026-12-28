@@ -14,11 +14,20 @@
 - **The radial Fredholm determinant for cubic–Newtonian interaction radii**  
   [PDF](../papers/wrs-p013604/v1.0/The%20radial%20Fredholm%20determinant%20for%20cubic%E2%80%93Newtonian%20interaction%20radii.pdf) · v1.0 · 2026-12-28 · [WRS-P013604-v1](https://worldresearchstate.com/research/papers/WRS-P013604/v/1/)
 
+- **The sharp asymmetric Khinchine-Kahane inequality in normed spaces**  
+  [PDF](../papers/wrs-p013682/v1.0/The%20sharp%20asymmetric%20Khinchine-Kahane%20inequality%20in%20normed%20spaces.pdf) · v1.0 · 2026-12-28 · [WRS-P013682-v1](https://worldresearchstate.com/research/papers/WRS-P013682/v/1/)
+
 - **The sharp domination envelope for prescribed guard responses**  
   [PDF](../papers/wrs-p013586/v1.0/The%20sharp%20domination%20envelope%20for%20prescribed%20guard%20responses.pdf) · v1.0 · 2026-12-28 · [WRS-P013586-v1](https://worldresearchstate.com/research/papers/WRS-P013586/v/1/)
 
 - **The shortest temporal period of a random left-permutative rule**  
   [PDF](../papers/wrs-p013633/v1.0/The%20shortest%20temporal%20period%20of%20a%20random%20left-permutative%20rule.pdf) · v1.0 · 2026-12-28 · [WRS-P013633-v1](https://worldresearchstate.com/research/papers/WRS-P013633/v/1/)
+
+- **The two-choice exception in affine preferential attachment**  
+  [PDF](../papers/wrs-p013660/v1.0/The%20two-choice%20exception%20in%20affine%20preferential%20attachment.pdf) · v1.0 · 2026-12-28 · [WRS-P013660-v1](https://worldresearchstate.com/research/papers/WRS-P013660/v/1/)
+
+- **Three stability scales for Gaussian rank sets**  
+  [PDF](../papers/wrs-p013647/v1.0/Three%20stability%20scales%20for%20Gaussian%20rank%20sets.pdf) · v1.0 · 2026-12-28 · [WRS-P013647-v1](https://worldresearchstate.com/research/papers/WRS-P013647/v/1/)
 
 - **Tree witnesses for equality of domination and clique partition**  
   [PDF](../papers/wrs-p013595/v1.0/Tree%20witnesses%20for%20equality%20of%20domination%20and%20clique%20partition.pdf) · v1.0 · 2026-12-28 · [WRS-P013595-v1](https://worldresearchstate.com/research/papers/WRS-P013595/v/1/)
@@ -37,6 +46,9 @@
 
 - **Two saturation thresholds for cyclically ordered hypergraphs**  
   [PDF](../papers/wrs-p013614/v1.0/Two%20saturation%20thresholds%20for%20cyclically%20ordered%20hypergraphs.pdf) · v1.0 · 2026-12-28 · [WRS-P013614-v1](https://worldresearchstate.com/research/papers/WRS-P013614/v/1/)
+
+- **Two states suffice for Adam in acyclic three-target reachability games**  
+  [PDF](../papers/wrs-p013658/v1.0/Two%20states%20suffice%20for%20Adam%20in%20acyclic%20three-target%20reachability%20games.pdf) · v1.0 · 2026-12-28 · [WRS-P013658-v1](https://worldresearchstate.com/research/papers/WRS-P013658/v/1/)
 
 - **Two-option pricing with adaptive values, simultaneous buyers and delayed strategic feedback**  
   [PDF](../papers/wrs-p013563/v1.0/Two-option%20pricing%20with%20adaptive%20values%2C%20simultaneous%20buyers%20and%20delayed%20strategic%20feedback.pdf) · v1.0 · 2026-12-28 · [WRS-P013563-v1](https://worldresearchstate.com/research/papers/WRS-P013563/v/1/)

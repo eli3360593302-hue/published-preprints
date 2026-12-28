@@ -6618,7 +6618,7 @@
   [PDF](../papers/wrs-p012948/v1.0/Short%20inversion%20orders%20from%20a%20single%20reduced%20word.pdf) · v1.0 · 2026-12-27 · [WRS-P012948-v1](https://worldresearchstate.com/research/papers/WRS-P012948/v/1/)
 
 - **Short obstructions and polynomial recognition for graph pairing**  
-  [PDF](../papers/wrs-p011840/v1.0/Short%20obstructions%20and%20polynomial%20recognition%20for%20graph%20pairing.pdf) · v1.0 · 2026-12-21 · [WRS-P011840-v1](https://worldresearchstate.com/research/papers/WRS-P011840/v/1/)
+  [PDF](../papers/wrs-p011840/v1.0/Short%20obstructions%20and%20polynomial%20recognition%20for%20graph%20pairing.pdf) · v1.0 · 2026-12-21 · [WRS-P011840-v1](https://worldresearchstate.com/research/papers/WRS-P011840/v/1/) · earlier version
 
 - **Short periodic orders for lost sales with setup charges and long lead times**  
   [PDF](../papers/wrs-p013206/v1.0/Short%20periodic%20orders%20for%20lost%20sales%20with%20setup%20charges%20and%20long%20lead%20times.pdf) · v1.0 · 2026-12-27 · [WRS-P013206-v1](https://worldresearchstate.com/research/papers/WRS-P013206/v/1/)

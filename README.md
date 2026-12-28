@@ -6,6 +6,8 @@
 
 Papers by Zixuan He. Open the files here or follow a WRS version number for the research summary and citation.
 
+[40 new preprints and 1 revised edition · 28 December 2026](catalogue/2026-12-28-41.md)
+
 [109 new preprints · 28 December 2026](catalogue/2026-12-28-109.md)
 
 [2 new preprints · 27 December 2026](catalogue/2026-12-27-2.md)

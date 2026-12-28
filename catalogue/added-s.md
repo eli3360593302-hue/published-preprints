@@ -5,6 +5,9 @@
 - **Saturation by triangle completion on product graphs and random initial graphs**  
   [PDF](../papers/wrs-p013628/v1.0/Saturation%20by%20triangle%20completion%20on%20product%20graphs%20and%20random%20initial%20graphs.pdf) · v1.0 · 2026-12-28 · [WRS-P013628-v1](https://worldresearchstate.com/research/papers/WRS-P013628/v/1/)
 
+- **Seed orbit count and variance in Pauli estimation**  
+  [PDF](../papers/wrs-p013655/v1.0/Seed%20orbit%20count%20and%20variance%20in%20Pauli%20estimation.pdf) · v1.0 · 2026-12-28 · [WRS-P013655-v1](https://worldresearchstate.com/research/papers/WRS-P013655/v/1/)
+
 - **Sharing spare guards in eternal vertex covers**  
   [PDF](../papers/wrs-p013554/v1.0/Sharing%20spare%20guards%20in%20eternal%20vertex%20covers.pdf) · v1.0 · 2026-12-28 · [WRS-P013554-v1](https://worldresearchstate.com/research/papers/WRS-P013554/v/1/)
 
@@ -16,6 +19,15 @@
 
 - **Sharp saturation on a path and the effect of directed return jumps**  
   [PDF](../papers/wrs-p013629/v1.0/Sharp%20saturation%20on%20a%20path%20and%20the%20effect%20of%20directed%20return%20jumps.pdf) · v1.0 · 2026-12-28 · [WRS-P013629-v1](https://worldresearchstate.com/research/papers/WRS-P013629/v/1/)
+
+- **Short obstructions and polynomial recognition for graph pairing**  
+  [PDF](../papers/wrs-p011840/v1.1/Short%20obstructions%20and%20polynomial%20recognition%20for%20graph%20pairing.pdf) · v1.1 · 2026-12-28 · [WRS-P011840-v2](https://worldresearchstate.com/research/papers/WRS-P011840/v/2/) · [Previous edition](../papers/wrs-p011840/v1.0/Short%20obstructions%20and%20polynomial%20recognition%20for%20graph%20pairing.pdf)
+
+- **Signed permutations and staircase configurations by path cancellation**  
+  [PDF](../papers/wrs-p013652/v1.0/Signed%20permutations%20and%20staircase%20configurations%20by%20path%20cancellation.pdf) · v1.0 · 2026-12-28 · [WRS-P013652-v1](https://worldresearchstate.com/research/papers/WRS-P013652/v/1/)
+
+- **Silent transitions and compressed words in vector addition systems of bounded ambiguity**  
+  [PDF](../papers/wrs-p013684/v1.0/Silent%20transitions%20and%20compressed%20words%20in%20vector%20addition%20systems%20of%20bounded%20ambiguity.pdf) · v1.0 · 2026-12-28 · [WRS-P013684-v1](https://worldresearchstate.com/research/papers/WRS-P013684/v/1/)
 
 - **Single heaps and doubled heaps in normal-play octal budget tests**  
   [PDF](../papers/wrs-p013639/v1.0/Single%20heaps%20and%20doubled%20heaps%20in%20normal-play%20octal%20budget%20tests.pdf) · v1.0 · 2026-12-28 · [WRS-P013639-v1](https://worldresearchstate.com/research/papers/WRS-P013639/v/1/)
@@ -32,10 +44,25 @@
 - **Stability, congestion and regeneration clocks in queue-based price learning**  
   [PDF](../papers/wrs-p013561/v1.0/Stability%2C%20congestion%20and%20regeneration%20clocks%20in%20queue-based%20price%20learning.pdf) · v1.0 · 2026-12-28 · [WRS-P013561-v1](https://worldresearchstate.com/research/papers/WRS-P013561/v/1/)
 
+- **Static repairs for alternating control with lost or expired instructions**  
+  [PDF](../papers/wrs-p013670/v1.0/Static%20repairs%20for%20alternating%20control%20with%20lost%20or%20expired%20instructions.pdf) · v1.0 · 2026-12-28 · [WRS-P013670-v1](https://worldresearchstate.com/research/papers/WRS-P013670/v/1/)
+
 - **Strictly more than one seventh selectability for random batches of six-item products**  
   [PDF](../papers/wrs-p013571/v1.0/Strictly%20more%20than%20one%20seventh%20selectability%20for%20random%20batches%20of%20six-item%20products.pdf) · v1.0 · 2026-12-28 · [WRS-P013571-v1](https://worldresearchstate.com/research/papers/WRS-P013571/v/1/)
 
+- **Strong and weak simulation between gap-order systems and finite automata**  
+  [PDF](../papers/wrs-p013664/v1.0/Strong%20and%20weak%20simulation%20between%20gap-order%20systems%20and%20finite%20automata.pdf) · v1.0 · 2026-12-28 · [WRS-P013664-v1](https://worldresearchstate.com/research/papers/WRS-P013664/v/1/)
+
+- **Structure and size of maximum classes in no-clash teaching**  
+  [PDF](../papers/wrs-p013678/v1.0/Structure%20and%20size%20of%20maximum%20classes%20in%20no-clash%20teaching.pdf) · v1.0 · 2026-12-28 · [WRS-P013678-v1](https://worldresearchstate.com/research/papers/WRS-P013678/v/1/)
+
+- **Subexponential colouring of large Pauli spectra**  
+  [PDF](../papers/wrs-p013662/v1.0/Subexponential%20colouring%20of%20large%20Pauli%20spectra.pdf) · v1.0 · 2026-12-28 · [WRS-P013662-v1](https://worldresearchstate.com/research/papers/WRS-P013662/v/1/)
+
 - **Substitution rules for single and simultaneous eternal domination**  
   [PDF](../papers/wrs-p013593/v1.0/Substitution%20rules%20for%20single%20and%20simultaneous%20eternal%20domination.pdf) · v1.0 · 2026-12-28 · [WRS-P013593-v1](https://worldresearchstate.com/research/papers/WRS-P013593/v/1/)
+
+- **Synchronizing leaf values in branching vector addition systems**  
+  [PDF](../papers/wrs-p013672/v1.0/Synchronizing%20leaf%20values%20in%20branching%20vector%20addition%20systems.pdf) · v1.0 · 2026-12-28 · [WRS-P013672-v1](https://worldresearchstate.com/research/papers/WRS-P013672/v/1/)
 
 [All titles](README.md)

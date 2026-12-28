@@ -2,6 +2,9 @@
 
 [All titles](README.md) · [Complete CSV](index.csv)
 
+- **Language equivalence for one-counter machines with regular exceptional branches**  
+  [PDF](../papers/wrs-p013671/v1.0/Language%20equivalence%20for%20one-counter%20machines%20with%20regular%20exceptional%20branches.pdf) · v1.0 · 2026-12-28 · [WRS-P013671-v1](https://worldresearchstate.com/research/papers/WRS-P013671/v/1/)
+
 - **Learning automation and human service under three capacity models**  
   [PDF](../papers/wrs-p013572/v1.0/Learning%20automation%20and%20human%20service%20under%20three%20capacity%20models.pdf) · v1.0 · 2026-12-28 · [WRS-P013572-v1](https://worldresearchstate.com/research/papers/WRS-P013572/v/1/)
 

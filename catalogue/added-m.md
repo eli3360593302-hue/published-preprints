@@ -5,11 +5,17 @@
 - **Macroscopic scales of discrete interaction minimisers with nonintegrable repulsion**  
   [PDF](../papers/wrs-p013609/v1.0/Macroscopic%20scales%20of%20discrete%20interaction%20minimisers%20with%20nonintegrable%20repulsion.pdf) · v1.0 · 2026-12-28 · [WRS-P013609-v1](https://worldresearchstate.com/research/papers/WRS-P013609/v/1/)
 
+- **Magnitude and bit bounds for exact reachability in one-counter automata**  
+  [PDF](../papers/wrs-p013668/v1.0/Magnitude%20and%20bit%20bounds%20for%20exact%20reachability%20in%20one-counter%20automata.pdf) · v1.0 · 2026-12-28 · [WRS-P013668-v1](https://worldresearchstate.com/research/papers/WRS-P013668/v/1/)
+
 - **Mass selection and concentration for fast diffusion in a ball**  
   [PDF](../papers/wrs-p013623/v1.0/Mass%20selection%20and%20concentration%20for%20fast%20diffusion%20in%20a%20ball.pdf) · v1.0 · 2026-12-28 · [WRS-P013623-v1](https://worldresearchstate.com/research/papers/WRS-P013623/v/1/)
 
 - **Maximal independent triples in clique-free graphs and the limits of vertex coverage**  
   [PDF](../papers/wrs-p013620/v1.0/Maximal%20independent%20triples%20in%20clique-free%20graphs%20and%20the%20limits%20of%20vertex%20coverage.pdf) · v1.0 · 2026-12-28 · [WRS-P013620-v1](https://worldresearchstate.com/research/papers/WRS-P013620/v/1/)
+
+- **Median degree for trees, cacti, block graphs and chordal graphs**  
+  [PDF](../papers/wrs-p013651/v1.0/Median%20degree%20for%20trees%2C%20cacti%2C%20block%20graphs%20and%20chordal%20graphs.pdf) · v1.0 · 2026-12-28 · [WRS-P013651-v1](https://worldresearchstate.com/research/papers/WRS-P013651/v/1/)
 
 - **Memory placement, fluctuations and recurrence in the tampered elephant walk**  
   [PDF](../papers/wrs-p013549/v1.0/Memory%20placement%2C%20fluctuations%20and%20recurrence%20in%20the%20tampered%20elephant%20walk.pdf) · v1.0 · 2026-12-28 · [WRS-P013549-v1](https://worldresearchstate.com/research/papers/WRS-P013549/v/1/)

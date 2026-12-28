@@ -5,8 +5,14 @@
 - **Weakly robust periodic tiles beyond the rank bound**  
   [PDF](../papers/wrs-p013631/v1.0/Weakly%20robust%20periodic%20tiles%20beyond%20the%20rank%20bound.pdf) · v1.0 · 2026-12-28 · [WRS-P013631-v1](https://worldresearchstate.com/research/papers/WRS-P013631/v/1/)
 
+- **Weighted Pauli compatibility on line graphs with forest row intersections**  
+  [PDF](../papers/wrs-p013666/v1.0/Weighted%20Pauli%20compatibility%20on%20line%20graphs%20with%20forest%20row%20intersections.pdf) · v1.0 · 2026-12-28 · [WRS-P013666-v1](https://worldresearchstate.com/research/papers/WRS-P013666/v/1/)
+
 - **When a prescribed responder costs no extra guard**  
   [PDF](../papers/wrs-p013589/v1.0/When%20a%20prescribed%20responder%20costs%20no%20extra%20guard.pdf) · v1.0 · 2026-12-28 · [WRS-P013589-v1](https://worldresearchstate.com/research/papers/WRS-P013589/v/1/)
+
+- **When are largest weighted states intersections of word columns?**  
+  [PDF](../papers/wrs-p013675/v1.0/When%20are%20largest%20weighted%20states%20intersections%20of%20word%20columns-.pdf) · v1.0 · 2026-12-28 · [WRS-P013675-v1](https://worldresearchstate.com/research/papers/WRS-P013675/v/1/)
 
 - **When atomic weights fail to predict cancellation in partizan octal games**  
   [PDF](../papers/wrs-p013638/v1.0/When%20atomic%20weights%20fail%20to%20predict%20cancellation%20in%20partizan%20octal%20games.pdf) · v1.0 · 2026-12-28 · [WRS-P013638-v1](https://worldresearchstate.com/research/papers/WRS-P013638/v/1/)

@@ -5,6 +5,9 @@
 - **Fast synchronisation and slow diffusion in forced network urns**  
   [PDF](../papers/wrs-p013581/v1.0/Fast%20synchronisation%20and%20slow%20diffusion%20in%20forced%20network%20urns.pdf) · v1.0 · 2026-12-28 · [WRS-P013581-v1](https://worldresearchstate.com/research/papers/WRS-P013581/v/1/)
 
+- **Final states and arrival times in two-stage bootstrap percolation**  
+  [PDF](../papers/wrs-p013648/v1.0/Final%20states%20and%20arrival%20times%20in%20two-stage%20bootstrap%20percolation.pdf) · v1.0 · 2026-12-28 · [WRS-P013648-v1](https://worldresearchstate.com/research/papers/WRS-P013648/v/1/)
+
 - **Finite approximation of the extremal rate ratio for growth on the Hamming plane**  
   [PDF](../papers/wrs-p013627/v1.0/Finite%20approximation%20of%20the%20extremal%20rate%20ratio%20for%20growth%20on%20the%20Hamming%20plane.pdf) · v1.0 · 2026-12-28 · [WRS-P013627-v1](https://worldresearchstate.com/research/papers/WRS-P013627/v/1/)
 
@@ -19,6 +22,9 @@
 
 - **Free boundaries for Riesz equilibrium in a weakly admissible two-charge field**  
   [PDF](../papers/wrs-p013613/v1.0/Free%20boundaries%20for%20Riesz%20equilibrium%20in%20a%20weakly%20admissible%20two-charge%20field.pdf) · v1.0 · 2026-12-28 · [WRS-P013613-v1](https://worldresearchstate.com/research/papers/WRS-P013613/v/1/)
+
+- **From monadic choice to a definable order on finite incidence structures**  
+  [PDF](../papers/wrs-p013673/v1.0/From%20monadic%20choice%20to%20a%20definable%20order%20on%20finite%20incidence%20structures.pdf) · v1.0 · 2026-12-28 · [WRS-P013673-v1](https://worldresearchstate.com/research/papers/WRS-P013673/v/1/)
 
 - **Full neighbourhood limits for concave preferential attachment**  
   [PDF](../papers/wrs-p013585/v1.0/Full%20neighbourhood%20limits%20for%20concave%20preferential%20attachment.pdf) · v1.0 · 2026-12-28 · [WRS-P013585-v1](https://worldresearchstate.com/research/papers/WRS-P013585/v/1/)

@@ -11,6 +11,9 @@
 - **Empirical distributions of adaptive values from one interval bit per round**  
   [PDF](../papers/wrs-p013564/v1.0/Empirical%20distributions%20of%20adaptive%20values%20from%20one%20interval%20bit%20per%20round.pdf) · v1.0 · 2026-12-28 · [WRS-P013564-v1](https://worldresearchstate.com/research/papers/WRS-P013564/v/1/)
 
+- **Even stopping thresholds for the semi-best random walk problem**  
+  [PDF](../papers/wrs-p013681/v1.0/Even%20stopping%20thresholds%20for%20the%20semi-best%20random%20walk%20problem.pdf) · v1.0 · 2026-12-28 · [WRS-P013681-v1](https://worldresearchstate.com/research/papers/WRS-P013681/v/1/)
+
 - **Every positive eternal domination gap on connected Cayley graphs**  
   [PDF](../papers/wrs-p013552/v1.0/Every%20positive%20eternal%20domination%20gap%20on%20connected%20Cayley%20graphs.pdf) · v1.0 · 2026-12-28 · [WRS-P013552-v1](https://worldresearchstate.com/research/papers/WRS-P013552/v/1/)
 
