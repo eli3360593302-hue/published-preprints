@@ -2,7 +2,7 @@
 
 Zixuan He · University of Glasgow
 
-Browse by title or [download the searchable CSV](index.csv). This catalogue lists 13,537 works and 13,730 versions mirrored here. Find the full [WRS Research archive](https://worldresearchstate.com/research/) online. Each file link opens a copy in this repository. Each WRS version number opens the corresponding research summary and citation.
+Browse by title or [download the searchable CSV](index.csv). This catalogue lists 13,646 works and 13,839 versions mirrored here. Find the full [WRS Research archive](https://worldresearchstate.com/research/) online. Each file link opens a copy in this repository. Each WRS version number opens the corresponding research summary and citation.
 
 [Research problems and answers](../problems/README.md)
 
@@ -39,6 +39,12 @@ Browse by title or [download the searchable CSV](index.csv). This catalogue list
 [185 new preprints · 27 December 2026](2026-12-27-185.md)
 
 [2 new preprints · 27 December 2026](2026-12-27-2.md)
+
+[109 new preprints · 28 December 2026](2026-12-28-109.md)
+
+## Additional titles by initial
+
+[A](added-a.md) · [C](added-c.md) · [D](added-d.md) · [E](added-e.md) · [F](added-f.md) · [G](added-g.md) · [H](added-h.md) · [I](added-i.md) · [J](added-j.md) · [L](added-l.md) · [M](added-m.md) · [O](added-o.md) · [P](added-p.md) · [R](added-r.md) · [S](added-s.md) · [T](added-t.md) · [U](added-u.md) · [V](added-v.md) · [W](added-w.md)
 
 ## Titles
 

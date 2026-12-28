@@ -1,0 +1,23 @@
+# Additional titles · L
+
+[All titles](README.md) · [Complete CSV](index.csv)
+
+- **Learning automation and human service under three capacity models**  
+  [PDF](../papers/wrs-p013572/v1.0/Learning%20automation%20and%20human%20service%20under%20three%20capacity%20models.pdf) · v1.0 · 2026-12-28 · [WRS-P013572-v1](https://worldresearchstate.com/research/papers/WRS-P013572/v/1/)
+
+- **Learning departure priorities from fresh arrivals in contextual queues**  
+  [PDF](../papers/wrs-p013568/v1.0/Learning%20departure%20priorities%20from%20fresh%20arrivals%20in%20contextual%20queues.pdf) · v1.0 · 2026-12-28 · [WRS-P013568-v1](https://worldresearchstate.com/research/papers/WRS-P013568/v/1/)
+
+- **Learning the exploration scale for Gaussian bandit inference**  
+  [PDF](../papers/wrs-p013598/v1.0/Learning%20the%20exploration%20scale%20for%20Gaussian%20bandit%20inference.pdf) · v1.0 · 2026-12-28 · [WRS-P013598-v1](https://worldresearchstate.com/research/papers/WRS-P013598/v/1/)
+
+- **Limiting traffic on cycles of series-parallel blocks with multiple nests**  
+  [PDF](../papers/wrs-p013588/v1.0/Limiting%20traffic%20on%20cycles%20of%20series-parallel%20blocks%20with%20multiple%20nests.pdf) · v1.0 · 2026-12-28 · [WRS-P013588-v1](https://worldresearchstate.com/research/papers/WRS-P013588/v/1/)
+
+- **Local finiteness in preferential attachment with random additive fitness**  
+  [PDF](../papers/wrs-p013594/v1.0/Local%20finiteness%20in%20preferential%20attachment%20with%20random%20additive%20fitness.pdf) · v1.0 · 2026-12-28 · [WRS-P013594-v1](https://worldresearchstate.com/research/papers/WRS-P013594/v/1/)
+
+- **Long directed edges at vanishing opening probabilities**  
+  [PDF](../papers/wrs-p013630/v1.0/Long%20directed%20edges%20at%20vanishing%20opening%20probabilities.pdf) · v1.0 · 2026-12-28 · [WRS-P013630-v1](https://worldresearchstate.com/research/papers/WRS-P013630/v/1/)
+
+[All titles](README.md)

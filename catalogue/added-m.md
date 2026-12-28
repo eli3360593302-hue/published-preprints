@@ -1,0 +1,23 @@
+# Additional titles · M
+
+[All titles](README.md) · [Complete CSV](index.csv)
+
+- **Macroscopic scales of discrete interaction minimisers with nonintegrable repulsion**  
+  [PDF](../papers/wrs-p013609/v1.0/Macroscopic%20scales%20of%20discrete%20interaction%20minimisers%20with%20nonintegrable%20repulsion.pdf) · v1.0 · 2026-12-28 · [WRS-P013609-v1](https://worldresearchstate.com/research/papers/WRS-P013609/v/1/)
+
+- **Mass selection and concentration for fast diffusion in a ball**  
+  [PDF](../papers/wrs-p013623/v1.0/Mass%20selection%20and%20concentration%20for%20fast%20diffusion%20in%20a%20ball.pdf) · v1.0 · 2026-12-28 · [WRS-P013623-v1](https://worldresearchstate.com/research/papers/WRS-P013623/v/1/)
+
+- **Maximal independent triples in clique-free graphs and the limits of vertex coverage**  
+  [PDF](../papers/wrs-p013620/v1.0/Maximal%20independent%20triples%20in%20clique-free%20graphs%20and%20the%20limits%20of%20vertex%20coverage.pdf) · v1.0 · 2026-12-28 · [WRS-P013620-v1](https://worldresearchstate.com/research/papers/WRS-P013620/v/1/)
+
+- **Memory placement, fluctuations and recurrence in the tampered elephant walk**  
+  [PDF](../papers/wrs-p013549/v1.0/Memory%20placement%2C%20fluctuations%20and%20recurrence%20in%20the%20tampered%20elephant%20walk.pdf) · v1.0 · 2026-12-28 · [WRS-P013549-v1](https://worldresearchstate.com/research/papers/WRS-P013549/v/1/)
+
+- **Minimal and isolated Roman-excellent graphs at low weights**  
+  [PDF](../papers/wrs-p013548/v1.0/Minimal%20and%20isolated%20Roman-excellent%20graphs%20at%20low%20weights.pdf) · v1.0 · 2026-12-28 · [WRS-P013548-v1](https://worldresearchstate.com/research/papers/WRS-P013548/v/1/)
+
+- **Mixed two-heap budgets under misère play and a missing octal rule**  
+  [PDF](../papers/wrs-p013636/v1.0/Mixed%20two-heap%20budgets%20under%20mis%C3%A8re%20play%20and%20a%20missing%20octal%20rule.pdf) · v1.0 · 2026-12-28 · [WRS-P013636-v1](https://worldresearchstate.com/research/papers/WRS-P013636/v/1/)
+
+[All titles](README.md)

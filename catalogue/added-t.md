@@ -1,0 +1,44 @@
+# Additional titles · T
+
+[All titles](README.md) · [Complete CSV](index.csv)
+
+- **The all-guards domination number of a Cartesian product with a leafed clique**  
+  [PDF](../papers/wrs-p013553/v1.0/The%20all-guards%20domination%20number%20of%20a%20Cartesian%20product%20with%20a%20leafed%20clique.pdf) · v1.0 · 2026-12-28 · [WRS-P013553-v1](https://worldresearchstate.com/research/papers/WRS-P013553/v/1/)
+
+- **The condensation profile and fitness sum under selection and mutation**  
+  [PDF](../papers/wrs-p013577/v1.0/The%20condensation%20profile%20and%20fitness%20sum%20under%20selection%20and%20mutation.pdf) · v1.0 · 2026-12-28 · [WRS-P013577-v1](https://worldresearchstate.com/research/papers/WRS-P013577/v/1/)
+
+- **The leading cost of cancellation for matroid prophets**  
+  [PDF](../papers/wrs-p013601/v1.0/The%20leading%20cost%20of%20cancellation%20for%20matroid%20prophets.pdf) · v1.0 · 2026-12-28 · [WRS-P013601-v1](https://worldresearchstate.com/research/papers/WRS-P013601/v/1/)
+
+- **The radial Fredholm determinant for cubic–Newtonian interaction radii**  
+  [PDF](../papers/wrs-p013604/v1.0/The%20radial%20Fredholm%20determinant%20for%20cubic%E2%80%93Newtonian%20interaction%20radii.pdf) · v1.0 · 2026-12-28 · [WRS-P013604-v1](https://worldresearchstate.com/research/papers/WRS-P013604/v/1/)
+
+- **The sharp domination envelope for prescribed guard responses**  
+  [PDF](../papers/wrs-p013586/v1.0/The%20sharp%20domination%20envelope%20for%20prescribed%20guard%20responses.pdf) · v1.0 · 2026-12-28 · [WRS-P013586-v1](https://worldresearchstate.com/research/papers/WRS-P013586/v/1/)
+
+- **The shortest temporal period of a random left-permutative rule**  
+  [PDF](../papers/wrs-p013633/v1.0/The%20shortest%20temporal%20period%20of%20a%20random%20left-permutative%20rule.pdf) · v1.0 · 2026-12-28 · [WRS-P013633-v1](https://worldresearchstate.com/research/papers/WRS-P013633/v/1/)
+
+- **Tree witnesses for equality of domination and clique partition**  
+  [PDF](../papers/wrs-p013595/v1.0/Tree%20witnesses%20for%20equality%20of%20domination%20and%20clique%20partition.pdf) · v1.0 · 2026-12-28 · [WRS-P013595-v1](https://worldresearchstate.com/research/papers/WRS-P013595/v/1/)
+
+- **Truthful priority scheduling for jobs with concave parallel speedup**  
+  [PDF](../papers/wrs-p013541/v1.0/Truthful%20priority%20scheduling%20for%20jobs%20with%20concave%20parallel%20speedup.pdf) · v1.0 · 2026-12-28 · [WRS-P013541-v1](https://worldresearchstate.com/research/papers/WRS-P013541/v/1/)
+
+- **Turns of a binary word race and persistent jumps at a fixed bias**  
+  [PDF](../papers/wrs-p013645/v1.0/Turns%20of%20a%20binary%20word%20race%20and%20persistent%20jumps%20at%20a%20fixed%20bias.pdf) · v1.0 · 2026-12-28 · [WRS-P013645-v1](https://worldresearchstate.com/research/papers/WRS-P013645/v/1/)
+
+- **Two fixed size labels for sparse scheduling with intermediate tails**  
+  [PDF](../papers/wrs-p013542/v1.0/Two%20fixed%20size%20labels%20for%20sparse%20scheduling%20with%20intermediate%20tails.pdf) · v1.0 · 2026-12-28 · [WRS-P013542-v1](https://worldresearchstate.com/research/papers/WRS-P013542/v/1/)
+
+- **Two radial steady states under one smooth attractive force**  
+  [PDF](../papers/wrs-p013610/v1.0/Two%20radial%20steady%20states%20under%20one%20smooth%20attractive%20force.pdf) · v1.0 · 2026-12-28 · [WRS-P013610-v1](https://worldresearchstate.com/research/papers/WRS-P013610/v/1/)
+
+- **Two saturation thresholds for cyclically ordered hypergraphs**  
+  [PDF](../papers/wrs-p013614/v1.0/Two%20saturation%20thresholds%20for%20cyclically%20ordered%20hypergraphs.pdf) · v1.0 · 2026-12-28 · [WRS-P013614-v1](https://worldresearchstate.com/research/papers/WRS-P013614/v/1/)
+
+- **Two-option pricing with adaptive values, simultaneous buyers and delayed strategic feedback**  
+  [PDF](../papers/wrs-p013563/v1.0/Two-option%20pricing%20with%20adaptive%20values%2C%20simultaneous%20buyers%20and%20delayed%20strategic%20feedback.pdf) · v1.0 · 2026-12-28 · [WRS-P013563-v1](https://worldresearchstate.com/research/papers/WRS-P013563/v/1/)
+
+[All titles](README.md)

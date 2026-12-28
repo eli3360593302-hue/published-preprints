@@ -1,0 +1,29 @@
+# Additional titles · W
+
+[All titles](README.md) · [Complete CSV](index.csv)
+
+- **Weakly robust periodic tiles beyond the rank bound**  
+  [PDF](../papers/wrs-p013631/v1.0/Weakly%20robust%20periodic%20tiles%20beyond%20the%20rank%20bound.pdf) · v1.0 · 2026-12-28 · [WRS-P013631-v1](https://worldresearchstate.com/research/papers/WRS-P013631/v/1/)
+
+- **When a prescribed responder costs no extra guard**  
+  [PDF](../papers/wrs-p013589/v1.0/When%20a%20prescribed%20responder%20costs%20no%20extra%20guard.pdf) · v1.0 · 2026-12-28 · [WRS-P013589-v1](https://worldresearchstate.com/research/papers/WRS-P013589/v/1/)
+
+- **When atomic weights fail to predict cancellation in partizan octal games**  
+  [PDF](../papers/wrs-p013638/v1.0/When%20atomic%20weights%20fail%20to%20predict%20cancellation%20in%20partizan%20octal%20games.pdf) · v1.0 · 2026-12-28 · [WRS-P013638-v1](https://worldresearchstate.com/research/papers/WRS-P013638/v/1/)
+
+- **When can strategic reports support full-information pricing?**  
+  [PDF](../papers/wrs-p013642/v1.0/When%20can%20strategic%20reports%20support%20full-information%20pricing-.pdf) · v1.0 · 2026-12-28 · [WRS-P013642-v1](https://worldresearchstate.com/research/papers/WRS-P013642/v/1/)
+
+- **When loop-erased ants reinforce a longer path**  
+  [PDF](../papers/wrs-p013587/v1.0/When%20loop-erased%20ants%20reinforce%20a%20longer%20path.pdf) · v1.0 · 2026-12-28 · [WRS-P013587-v1](https://worldresearchstate.com/research/papers/WRS-P013587/v/1/)
+
+- **When thin and unrestricted spanning costs agree on the Hamming plane**  
+  [PDF](../papers/wrs-p013626/v1.0/When%20thin%20and%20unrestricted%20spanning%20costs%20agree%20on%20the%20Hamming%20plane.pdf) · v1.0 · 2026-12-28 · [WRS-P013626-v1](https://worldresearchstate.com/research/papers/WRS-P013626/v/1/)
+
+- **Which diffusion errors are visible in steady-state queue length?**  
+  [PDF](../papers/wrs-p013562/v1.0/Which%20diffusion%20errors%20are%20visible%20in%20steady-state%20queue%20length-.pdf) · v1.0 · 2026-12-28 · [WRS-P013562-v1](https://worldresearchstate.com/research/papers/WRS-P013562/v/1/)
+
+- **Why highly correlated job estimates can defeat truthful priority scheduling**  
+  [PDF](../papers/wrs-p013540/v1.0/Why%20highly%20correlated%20job%20estimates%20can%20defeat%20truthful%20priority%20scheduling.pdf) · v1.0 · 2026-12-28 · [WRS-P013540-v1](https://worldresearchstate.com/research/papers/WRS-P013540/v/1/)
+
+[All titles](README.md)
