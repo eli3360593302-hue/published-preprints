@@ -8,6 +8,12 @@
 - **Reconfiguring eternal dominating sets and the limits of individual mobility**  
   [PDF](../papers/wrs-p013596/v1.0/Reconfiguring%20eternal%20dominating%20sets%20and%20the%20limits%20of%20individual%20mobility.pdf) · v1.0 · 2026-12-28 · [WRS-P013596-v1](https://worldresearchstate.com/research/papers/WRS-P013596/v/1/)
 
+- **Reconstructing permutations from identification minors**  
+  [PDF](../papers/wrs-p013696/v1.0/Reconstructing%20permutations%20from%20identification%20minors.pdf) · v1.0 · 2026-12-28 · [WRS-P013696-v1](https://worldresearchstate.com/research/papers/WRS-P013696/v/1/)
+
+- **Reduced reflection words in parabolic subgroups**  
+  [PDF](../papers/wrs-p013703/v1.0/Reduced%20reflection%20words%20in%20parabolic%20subgroups.pdf) · v1.0 · 2026-12-28 · [WRS-P013703-v1](https://worldresearchstate.com/research/papers/WRS-P013703/v/1/)
+
 - **Redundant moves and nonregular outcomes in splitting games**  
   [PDF](../papers/wrs-p013641/v1.0/Redundant%20moves%20and%20nonregular%20outcomes%20in%20splitting%20games.pdf) · v1.0 · 2026-12-28 · [WRS-P013641-v1](https://worldresearchstate.com/research/papers/WRS-P013641/v/1/)
 

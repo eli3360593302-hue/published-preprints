@@ -11,6 +11,12 @@
 - **The leading cost of cancellation for matroid prophets**  
   [PDF](../papers/wrs-p013601/v1.0/The%20leading%20cost%20of%20cancellation%20for%20matroid%20prophets.pdf) · v1.0 · 2026-12-28 · [WRS-P013601-v1](https://worldresearchstate.com/research/papers/WRS-P013601/v/1/)
 
+- **The maximum-degree threshold for saving three vertices against several robbers**  
+  [PDF](../papers/wrs-p013694/v1.0/The%20maximum-degree%20threshold%20for%20saving%20three%20vertices%20against%20several%20robbers.pdf) · v1.0 · 2026-12-28 · [WRS-P013694-v1](https://worldresearchstate.com/research/papers/WRS-P013694/v/1/)
+
+- **The Möbius function of intervals of reflection subgroups**  
+  [PDF](../papers/wrs-p013702/v1.0/The%20M%C3%B6bius%20function%20of%20intervals%20of%20reflection%20subgroups.pdf) · v1.0 · 2026-12-28 · [WRS-P013702-v1](https://worldresearchstate.com/research/papers/WRS-P013702/v/1/)
+
 - **The radial Fredholm determinant for cubic–Newtonian interaction radii**  
   [PDF](../papers/wrs-p013604/v1.0/The%20radial%20Fredholm%20determinant%20for%20cubic%E2%80%93Newtonian%20interaction%20radii.pdf) · v1.0 · 2026-12-28 · [WRS-P013604-v1](https://worldresearchstate.com/research/papers/WRS-P013604/v/1/)
 
@@ -26,6 +32,9 @@
 - **The two-choice exception in affine preferential attachment**  
   [PDF](../papers/wrs-p013660/v1.0/The%20two-choice%20exception%20in%20affine%20preferential%20attachment.pdf) · v1.0 · 2026-12-28 · [WRS-P013660-v1](https://worldresearchstate.com/research/papers/WRS-P013660/v/1/)
 
+- **Three distinct distance eigenvalues in tricyclic graphs**  
+  [PDF](../papers/wrs-p013729/v1.0/Three%20distinct%20distance%20eigenvalues%20in%20tricyclic%20graphs.pdf) · v1.0 · 2026-12-28 · [WRS-P013729-v1](https://worldresearchstate.com/research/papers/WRS-P013729/v/1/)
+
 - **Three stability scales for Gaussian rank sets**  
   [PDF](../papers/wrs-p013647/v1.0/Three%20stability%20scales%20for%20Gaussian%20rank%20sets.pdf) · v1.0 · 2026-12-28 · [WRS-P013647-v1](https://worldresearchstate.com/research/papers/WRS-P013647/v/1/)
 
@@ -37,6 +46,9 @@
 
 - **Turns of a binary word race and persistent jumps at a fixed bias**  
   [PDF](../papers/wrs-p013645/v1.0/Turns%20of%20a%20binary%20word%20race%20and%20persistent%20jumps%20at%20a%20fixed%20bias.pdf) · v1.0 · 2026-12-28 · [WRS-P013645-v1](https://worldresearchstate.com/research/papers/WRS-P013645/v/1/)
+
+- **Two counterexamples for a single reserved shipment**  
+  [PDF](../papers/wrs-p013690/v1.0/Two%20counterexamples%20for%20a%20single%20reserved%20shipment.pdf) · v1.0 · 2026-12-28 · [WRS-P013690-v1](https://worldresearchstate.com/research/papers/WRS-P013690/v/1/)
 
 - **Two fixed size labels for sparse scheduling with intermediate tails**  
   [PDF](../papers/wrs-p013542/v1.0/Two%20fixed%20size%20labels%20for%20sparse%20scheduling%20with%20intermediate%20tails.pdf) · v1.0 · 2026-12-28 · [WRS-P013542-v1](https://worldresearchstate.com/research/papers/WRS-P013542/v/1/)

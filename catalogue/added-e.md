@@ -11,6 +11,9 @@
 - **Empirical distributions of adaptive values from one interval bit per round**  
   [PDF](../papers/wrs-p013564/v1.0/Empirical%20distributions%20of%20adaptive%20values%20from%20one%20interval%20bit%20per%20round.pdf) · v1.0 · 2026-12-28 · [WRS-P013564-v1](https://worldresearchstate.com/research/papers/WRS-P013564/v/1/)
 
+- **Equal-speed pursuit on products of cycles with a large common divisor**  
+  [PDF](../papers/wrs-p013723/v1.0/Equal-speed%20pursuit%20on%20products%20of%20cycles%20with%20a%20large%20common%20divisor.pdf) · v1.0 · 2026-12-28 · [WRS-P013723-v1](https://worldresearchstate.com/research/papers/WRS-P013723/v/1/)
+
 - **Even stopping thresholds for the semi-best random walk problem**  
   [PDF](../papers/wrs-p013681/v1.0/Even%20stopping%20thresholds%20for%20the%20semi-best%20random%20walk%20problem.pdf) · v1.0 · 2026-12-28 · [WRS-P013681-v1](https://worldresearchstate.com/research/papers/WRS-P013681/v/1/)
 
@@ -22,5 +25,11 @@
 
 - **Exact witnesses and weight distributions in strongly forcing binary matrices**  
   [PDF](../papers/wrs-p013608/v1.0/Exact%20witnesses%20and%20weight%20distributions%20in%20strongly%20forcing%20binary%20matrices.pdf) · v1.0 · 2026-12-28 · [WRS-P013608-v1](https://worldresearchstate.com/research/papers/WRS-P013608/v/1/)
+
+- **Exactly two cyclic profile triples at the seventh arithmetic coin**  
+  [PDF](../papers/wrs-p013731/v1.0/Exactly%20two%20cyclic%20profile%20triples%20at%20the%20seventh%20arithmetic%20coin.pdf) · v1.0 · 2026-12-28 · [WRS-P013731-v1](https://worldresearchstate.com/research/papers/WRS-P013731/v/1/) · [Supplement](../papers/wrs-p013731/v1.0/Race-Certificates.zip)
+
+- **Expected synchronization time for random populations from probabilistic automata**  
+  [PDF](../papers/wrs-p013710/v1.0/Expected%20synchronization%20time%20for%20random%20populations%20from%20probabilistic%20automata.pdf) · v1.0 · 2026-12-28 · [WRS-P013710-v1](https://worldresearchstate.com/research/papers/WRS-P013710/v/1/)
 
 [All titles](README.md)

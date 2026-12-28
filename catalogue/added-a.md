@@ -5,6 +5,9 @@
 - **A bounded random lag for the advancing front of rule 102222210**  
   [PDF](../papers/wrs-p013632/v1.0/A%20bounded%20random%20lag%20for%20the%20advancing%20front%20of%20rule%20102222210.pdf) · v1.0 · 2026-12-28 · [WRS-P013632-v1](https://worldresearchstate.com/research/papers/WRS-P013632/v/1/)
 
+- **A connected cut increases the rendezvous number of the Reuleaux triangle**  
+  [PDF](../papers/wrs-p013732/v1.0/A%20connected%20cut%20increases%20the%20rendezvous%20number%20of%20the%20Reuleaux%20triangle.pdf) · v1.0 · 2026-12-28 · [WRS-P013732-v1](https://worldresearchstate.com/research/papers/WRS-P013732/v/1/) · [Supplement](../papers/wrs-p013732/v1.0/Contact-Certificates.zip)
+
 - **A connected eternal defence with four guards and arbitrarily large clique cover**  
   [PDF](../papers/wrs-p013582/v1.0/A%20connected%20eternal%20defence%20with%20four%20guards%20and%20arbitrarily%20large%20clique%20cover.pdf) · v1.0 · 2026-12-28 · [WRS-P013582-v1](https://worldresearchstate.com/research/papers/WRS-P013582/v/1/)
 
@@ -29,14 +32,23 @@
 - **A Pasch trade that changes domination in a Steiner triple system**  
   [PDF](../papers/wrs-p013538/v1.0/A%20Pasch%20trade%20that%20changes%20domination%20in%20a%20Steiner%20triple%20system.pdf) · v1.0 · 2026-12-28 · [WRS-P013538-v1](https://worldresearchstate.com/research/papers/WRS-P013538/v/1/)
 
+- **A peak correction for cyclic sieving at every path depth**  
+  [PDF](../papers/wrs-p013692/v1.0/A%20peak%20correction%20for%20cyclic%20sieving%20at%20every%20path%20depth.pdf) · v1.0 · 2026-12-28 · [WRS-P013692-v1](https://worldresearchstate.com/research/papers/WRS-P013692/v/1/)
+
 - **A persistent giant and changing degree leaders under uniform deletion**  
   [PDF](../papers/wrs-p013590/v1.0/A%20persistent%20giant%20and%20changing%20degree%20leaders%20under%20uniform%20deletion.pdf) · v1.0 · 2026-12-28 · [WRS-P013590-v1](https://worldresearchstate.com/research/papers/WRS-P013590/v/1/)
 
 - **A positive moment series for Riesz equilibrium on an annulus**  
   [PDF](../papers/wrs-p013615/v1.0/A%20positive%20moment%20series%20for%20Riesz%20equilibrium%20on%20an%20annulus.pdf) · v1.0 · 2026-12-28 · [WRS-P013615-v1](https://worldresearchstate.com/research/papers/WRS-P013615/v/1/)
 
+- **A random profile for distinct permutation patterns of all lengths**  
+  [PDF](../papers/wrs-p013734/v1.0/A%20random%20profile%20for%20distinct%20permutation%20patterns%20of%20all%20lengths.pdf) · v1.0 · 2026-12-28 · [WRS-P013734-v1](https://worldresearchstate.com/research/papers/WRS-P013734/v/1/)
+
 - **A rectangular grid that separates free and prescribed responses**  
   [PDF](../papers/wrs-p013579/v1.0/A%20rectangular%20grid%20that%20separates%20free%20and%20prescribed%20responses.pdf) · v1.0 · 2026-12-28 · [WRS-P013579-v1](https://worldresearchstate.com/research/papers/WRS-P013579/v/1/)
+
+- **A reversal in average-cost replacement for two components in series**  
+  [PDF](../papers/wrs-p013689/v1.0/A%20reversal%20in%20average-cost%20replacement%20for%20two%20components%20in%20series.pdf) · v1.0 · 2026-12-28 · [WRS-P013689-v1](https://worldresearchstate.com/research/papers/WRS-P013689/v/1/)
 
 - **A separator test for eternal domination with one undecorated core vertex**  
   [PDF](../papers/wrs-p013592/v1.0/A%20separator%20test%20for%20eternal%20domination%20with%20one%20undecorated%20core%20vertex.pdf) · v1.0 · 2026-12-28 · [WRS-P013592-v1](https://worldresearchstate.com/research/papers/WRS-P013592/v/1/)
@@ -64,6 +76,9 @@
 
 - **Alternating contacts and sharp derivative bounds for analytic majorants**  
   [PDF](../papers/wrs-p013612/v1.0/Alternating%20contacts%20and%20sharp%20derivative%20bounds%20for%20analytic%20majorants.pdf) · v1.0 · 2026-12-28 · [WRS-P013612-v1](https://worldresearchstate.com/research/papers/WRS-P013612/v/1/)
+
+- **An almost complete graph polynomial using only vertex sets**  
+  [PDF](../papers/wrs-p013722/v1.0/An%20almost%20complete%20graph%20polynomial%20using%20only%20vertex%20sets.pdf) · v1.0 · 2026-12-28 · [WRS-P013722-v1](https://worldresearchstate.com/research/papers/WRS-P013722/v/1/)
 
 - **An exact bipartiteness threshold for large Pauli expectations**  
   [PDF](../papers/wrs-p013654/v1.0/An%20exact%20bipartiteness%20threshold%20for%20large%20Pauli%20expectations.pdf) · v1.0 · 2026-12-28 · [WRS-P013654-v1](https://worldresearchstate.com/research/papers/WRS-P013654/v/1/)

@@ -11,6 +11,9 @@
 - **Good slopes of permutations that fail congruence preservation over prime-power rings**  
   [PDF](../papers/wrs-p013674/v1.0/Good%20slopes%20of%20permutations%20that%20fail%20congruence%20preservation%20over%20prime-power%20rings.pdf) · v1.0 · 2026-12-28 · [WRS-P013674-v1](https://worldresearchstate.com/research/papers/WRS-P013674/v/1/)
 
+- **Groupoids bounded by the spectra of the arithmetic mean**  
+  [PDF](../papers/wrs-p013693/v1.0/Groupoids%20bounded%20by%20the%20spectra%20of%20the%20arithmetic%20mean.pdf) · v1.0 · 2026-12-28 · [WRS-P013693-v1](https://worldresearchstate.com/research/papers/WRS-P013693/v/1/)
+
 - **Growth rates for reinforcement with unbounded fitness**  
   [PDF](../papers/wrs-p013580/v1.0/Growth%20rates%20for%20reinforcement%20with%20unbounded%20fitness.pdf) · v1.0 · 2026-12-28 · [WRS-P013580-v1](https://worldresearchstate.com/research/papers/WRS-P013580/v/1/)
 

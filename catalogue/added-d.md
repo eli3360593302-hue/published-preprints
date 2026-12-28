@@ -11,6 +11,9 @@
 - **Discrepancy scales for discrete dynamic balancing and the cost of limited transport**  
   [PDF](../papers/wrs-p013546/v1.0/Discrepancy%20scales%20for%20discrete%20dynamic%20balancing%20and%20the%20cost%20of%20limited%20transport.pdf) · v1.0 · 2026-12-28 · [WRS-P013546-v1](https://worldresearchstate.com/research/papers/WRS-P013546/v/1/)
 
+- **Distance multisets in graph coronas with complete, edgeless and star fibres**  
+  [PDF](../papers/wrs-p013700/v1.0/Distance%20multisets%20in%20graph%20coronas%20with%20complete%2C%20edgeless%20and%20star%20fibres.pdf) · v1.0 · 2026-12-28 · [WRS-P013700-v1](https://worldresearchstate.com/research/papers/WRS-P013700/v/1/)
+
 - **Domination in explicitly listed triple designs is NP-complete**  
   [PDF](../papers/wrs-p013539/v1.0/Domination%20in%20explicitly%20listed%20triple%20designs%20is%20NP-complete.pdf) · v1.0 · 2026-12-28 · [WRS-P013539-v1](https://worldresearchstate.com/research/papers/WRS-P013539/v/1/)
 

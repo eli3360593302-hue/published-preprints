@@ -20,6 +20,9 @@
 - **When can strategic reports support full-information pricing?**  
   [PDF](../papers/wrs-p013642/v1.0/When%20can%20strategic%20reports%20support%20full-information%20pricing-.pdf) · v1.0 · 2026-12-28 · [WRS-P013642-v1](https://worldresearchstate.com/research/papers/WRS-P013642/v/1/)
 
+- **When circular packing beats every linear rotation**  
+  [PDF](../papers/wrs-p013733/v1.0/When%20circular%20packing%20beats%20every%20linear%20rotation.pdf) · v1.0 · 2026-12-28 · [WRS-P013733-v1](https://worldresearchstate.com/research/papers/WRS-P013733/v/1/) · [Supplement](../papers/wrs-p013733/v1.0/Pattern-Density-Certificates.zip)
+
 - **When loop-erased ants reinforce a longer path**  
   [PDF](../papers/wrs-p013587/v1.0/When%20loop-erased%20ants%20reinforce%20a%20longer%20path.pdf) · v1.0 · 2026-12-28 · [WRS-P013587-v1](https://worldresearchstate.com/research/papers/WRS-P013587/v/1/)
 
@@ -28,6 +31,9 @@
 
 - **Which diffusion errors are visible in steady-state queue length?**  
   [PDF](../papers/wrs-p013562/v1.0/Which%20diffusion%20errors%20are%20visible%20in%20steady-state%20queue%20length-.pdf) · v1.0 · 2026-12-28 · [WRS-P013562-v1](https://worldresearchstate.com/research/papers/WRS-P013562/v/1/)
+
+- **Which new products should be explored together?**  
+  [PDF](../papers/wrs-p013698/v1.0/Which%20new%20products%20should%20be%20explored%20together-.pdf) · v1.0 · 2026-12-28 · [WRS-P013698-v1](https://worldresearchstate.com/research/papers/WRS-P013698/v/1/)
 
 - **Why highly correlated job estimates can defeat truthful priority scheduling**  
   [PDF](../papers/wrs-p013540/v1.0/Why%20highly%20correlated%20job%20estimates%20can%20defeat%20truthful%20priority%20scheduling.pdf) · v1.0 · 2026-12-28 · [WRS-P013540-v1](https://worldresearchstate.com/research/papers/WRS-P013540/v/1/)

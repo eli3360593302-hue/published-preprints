@@ -20,7 +20,13 @@
 - **Local finiteness in preferential attachment with random additive fitness**  
   [PDF](../papers/wrs-p013594/v1.0/Local%20finiteness%20in%20preferential%20attachment%20with%20random%20additive%20fitness.pdf) · v1.0 · 2026-12-28 · [WRS-P013594-v1](https://worldresearchstate.com/research/papers/WRS-P013594/v/1/)
 
+- **Local search and the cost of moving parcels in multi-size locker banks**  
+  [PDF](../papers/wrs-p013706/v1.0/Local%20search%20and%20the%20cost%20of%20moving%20parcels%20in%20multi-size%20locker%20banks.pdf) · v1.0 · 2026-12-28 · [WRS-P013706-v1](https://worldresearchstate.com/research/papers/WRS-P013706/v/1/)
+
 - **Long directed edges at vanishing opening probabilities**  
   [PDF](../papers/wrs-p013630/v1.0/Long%20directed%20edges%20at%20vanishing%20opening%20probabilities.pdf) · v1.0 · 2026-12-28 · [WRS-P013630-v1](https://worldresearchstate.com/research/papers/WRS-P013630/v/1/)
+
+- **Longest monotone subsequences of involutions and signed Bessel determinants**  
+  [PDF](../papers/wrs-p013708/v1.0/Longest%20monotone%20subsequences%20of%20involutions%20and%20signed%20Bessel%20determinants.pdf) · v1.0 · 2026-12-28 · [WRS-P013708-v1](https://worldresearchstate.com/research/papers/WRS-P013708/v/1/)
 
 [All titles](README.md)
