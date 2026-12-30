@@ -213,7 +213,7 @@
   [PDF](../papers/s6-r4-original-27484/v1.0/The%20second%20divisibility%20statement%20in%20Sun%20A42%28ii%29.pdf) · v1.0 · 2026-12-04 · [WRS-P003007-v1](https://worldresearchstate.com/research/papers/WRS-P003007/v/1/) · earlier version
 
 - **The second Laplace eigenvalue of real projective space and finite Veronese folds**  
-  [PDF](../papers/abc-p-9319/v1.0/The%20second%20Laplace%20eigenvalue%20of%20real%20projective%20space%20and%20finite%20Veronese%20folds.pdf) · v1.0 · 2026-12-04 · [WRS-P002947-v1](https://worldresearchstate.com/research/papers/WRS-P002947/v/1/)
+  [PDF](../papers/abc-p-9319/v1.0/The%20second%20Laplace%20eigenvalue%20of%20real%20projective%20space%20and%20finite%20Veronese%20folds.pdf) · v1.0 · 2026-12-04 · [WRS-P002947-v1](https://worldresearchstate.com/research/papers/WRS-P002947/v/1/) · earlier version
 
 - **The second-mode onset in the one-infective Reed–Frost law tends to criticality**  
   [PDF](../papers/n1208p2-b07-reed-frost-second-mode-onset/v1.0/The%20second-mode%20onset%20in%20the%20one-infective%20Reed%E2%80%93Frost%20law%20tends%20to%20criticality.pdf) · v1.0 · 2026-12-10 · [WRS-P006122-v1](https://worldresearchstate.com/research/papers/WRS-P006122/v/1/)

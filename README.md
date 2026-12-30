@@ -6,6 +6,8 @@
 
 Papers by Zixuan He. Open the files here or follow a WRS version number for the research summary and citation.
 
+[2 revised editions · 30 December 2026](catalogue/2026-12-30-2.md)
+
 [1 new preprint · 30 December 2026](catalogue/2026-12-30-1.md)
 
 [283 new preprints · 30 December 2026](catalogue/2026-12-30-283.md)
@@ -20859,6 +20861,7 @@ He, Zixuan. Version 1.0, published on 2026-12-04. License: cc-by-4.0.
 
 He, Zixuan. Version 1.0, published on 2026-12-04. License: cc-by-4.0.
 
+- [WRS-P002947-v2](https://worldresearchstate.com/research/papers/WRS-P002947/v/2/) · [Revised PDF](papers/abc-p-9319/v1.1/The%20second%20Laplace%20eigenvalue%20of%20real%20projective%20space%20and%20finite%20Veronese%20folds.pdf) · 2026-12-30
 - [WRS-P002947-v1](https://worldresearchstate.com/research/papers/WRS-P002947/v/1/)
 - [The second Laplace eigenvalue of real projective space and finite Veronese folds.pdf](papers/abc-p-9319/v1.0/The%20second%20Laplace%20eigenvalue%20of%20real%20projective%20space%20and%20finite%20Veronese%20folds.pdf)
 
@@ -38482,6 +38485,7 @@ He, Zixuan. Version 1.0, published on 2026-12-10. License: cc-by-4.0.
 
 He, Zixuan. Version 1.0, published on 2026-12-10. License: cc-by-4.0.
 
+- [WRS-P005442-v2](https://worldresearchstate.com/research/papers/WRS-P005442/v/2/) · [Revised PDF](papers/n1204b7-ga-all-index-crosscap-strict-monotonicity/v1.1/Strict%20cross-cap%20monotonicity%20of%20maximal%20normalized%20Laplace%20eigenvalues%20at%20every%20positive%20index.pdf) · 2026-12-30
 - [WRS-P005442-v1](https://worldresearchstate.com/research/papers/WRS-P005442/v/1/)
 - [Strict cross-cap monotonicity of maximal normalized Laplace eigenvalues at every positive index.pdf](papers/n1204b7-ga-all-index-crosscap-strict-monotonicity/v1.0/Strict%20cross-cap%20monotonicity%20of%20maximal%20normalized%20Laplace%20eigenvalues%20at%20every%20positive%20index.pdf)
 

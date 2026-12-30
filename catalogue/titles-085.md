@@ -180,7 +180,7 @@
   [PDF](../papers/a-spherical-polya-cutoff/v1.0/Strict%20counting%20inequalities%20for%20a%20magnetic%20pole%20in%20the%20disk.pdf) · v1.0 · 2026-12-10 · [WRS-P006332-v1](https://worldresearchstate.com/research/papers/WRS-P006332/v/1/)
 
 - **Strict cross-cap monotonicity of maximal normalized Laplace eigenvalues at every positive index**  
-  [PDF](../papers/n1204b7-ga-all-index-crosscap-strict-monotonicity/v1.0/Strict%20cross-cap%20monotonicity%20of%20maximal%20normalized%20Laplace%20eigenvalues%20at%20every%20positive%20index.pdf) · v1.0 · 2026-12-10 · [WRS-P005442-v1](https://worldresearchstate.com/research/papers/WRS-P005442/v/1/)
+  [PDF](../papers/n1204b7-ga-all-index-crosscap-strict-monotonicity/v1.0/Strict%20cross-cap%20monotonicity%20of%20maximal%20normalized%20Laplace%20eigenvalues%20at%20every%20positive%20index.pdf) · v1.0 · 2026-12-10 · [WRS-P005442-v1](https://worldresearchstate.com/research/papers/WRS-P005442/v/1/) · earlier version
 
 - **Strict cubical area laws for a gapless finite-range harmonic lattice**  
   [PDF](../papers/n1208p2-b07-critical-periodic-cube-area-laws/v1.0/Strict%20cubical%20area%20laws%20for%20a%20gapless%20finite-range%20harmonic%20lattice.pdf) · v1.0 · 2026-12-10 · [WRS-P006971-v1](https://worldresearchstate.com/research/papers/WRS-P006971/v/1/)

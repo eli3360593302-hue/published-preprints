@@ -158,6 +158,9 @@
 - **Stochastic ordering of stationary delays in Erlang queues**  
   [PDF](../papers/wrs-p013688/v1.0/Stochastic%20ordering%20of%20stationary%20delays%20in%20Erlang%20queues.pdf) · v1.0 · 2026-12-28 · [WRS-P013688-v1](https://worldresearchstate.com/research/papers/WRS-P013688/v/1/)
 
+- **Strict cross-cap monotonicity of maximal normalized Laplace eigenvalues at every positive index**  
+  [PDF](../papers/n1204b7-ga-all-index-crosscap-strict-monotonicity/v1.1/Strict%20cross-cap%20monotonicity%20of%20maximal%20normalized%20Laplace%20eigenvalues%20at%20every%20positive%20index.pdf) · v1.1 · 2026-12-30 · [WRS-P005442-v2](https://worldresearchstate.com/research/papers/WRS-P005442/v/2/) · [Previous edition](../papers/n1204b7-ga-all-index-crosscap-strict-monotonicity/v1.0/Strict%20cross-cap%20monotonicity%20of%20maximal%20normalized%20Laplace%20eigenvalues%20at%20every%20positive%20index.pdf)
+
 - **Strict log-concavity of short-chord counts in linear chord diagrams**  
   [PDF](../papers/wrs-p013848/v1.0/Strict%20log-concavity%20of%20short-chord%20counts%20in%20linear%20chord%20diagrams.pdf) · v1.0 · 2026-12-30 · [WRS-P013848-v1](https://worldresearchstate.com/research/papers/WRS-P013848/v/1/)
 

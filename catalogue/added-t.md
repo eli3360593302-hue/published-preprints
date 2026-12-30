@@ -68,6 +68,9 @@
 - **The radial Fredholm determinant for cubic–Newtonian interaction radii**  
   [PDF](../papers/wrs-p013604/v1.0/The%20radial%20Fredholm%20determinant%20for%20cubic%E2%80%93Newtonian%20interaction%20radii.pdf) · v1.0 · 2026-12-28 · [WRS-P013604-v1](https://worldresearchstate.com/research/papers/WRS-P013604/v/1/)
 
+- **The second Laplace eigenvalue of real projective space and finite Veronese folds**  
+  [PDF](../papers/abc-p-9319/v1.1/The%20second%20Laplace%20eigenvalue%20of%20real%20projective%20space%20and%20finite%20Veronese%20folds.pdf) · v1.1 · 2026-12-30 · [WRS-P002947-v2](https://worldresearchstate.com/research/papers/WRS-P002947/v/2/) · [Previous edition](../papers/abc-p-9319/v1.0/The%20second%20Laplace%20eigenvalue%20of%20real%20projective%20space%20and%20finite%20Veronese%20folds.pdf)
+
 - **The sharp asymmetric Khinchine-Kahane inequality in normed spaces**  
   [PDF](../papers/wrs-p013682/v1.0/The%20sharp%20asymmetric%20Khinchine-Kahane%20inequality%20in%20normed%20spaces.pdf) · v1.0 · 2026-12-28 · [WRS-P013682-v1](https://worldresearchstate.com/research/papers/WRS-P013682/v/1/)
 
