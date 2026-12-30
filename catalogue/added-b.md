@@ -8,6 +8,9 @@
 - **Bethe roots inside the convergence disk for periodic TASEP at zero tilt**  
   [PDF](../papers/wrs-p013941/v1.0/Bethe%20roots%20inside%20the%20convergence%20disk%20for%20periodic%20TASEP%20at%20zero%20tilt.pdf) · v1.0 · 2026-12-30 · [WRS-P013941-v1](https://worldresearchstate.com/research/papers/WRS-P013941/v/1/)
 
+- **Bi-infinite Gibbs measures for planar directed polymers are mixtures of straight lines**  
+  [PDF](../papers/wrs-p014045/v1.0/Bi-infinite%20Gibbs%20measures%20for%20planar%20directed%20polymers%20are%20mixtures%20of%20straight%20lines.pdf) · v1.0 · 2026-12-30 · [WRS-P014045-v1](https://worldresearchstate.com/research/papers/WRS-P014045/v/1/) · [Supplement](../papers/wrs-p014045/v1.0/polymer-companions.zip)
+
 - **Bi-Pfaffian laws on the circle with pair immigration or branching**  
   [PDF](../papers/wrs-p013944/v1.0/Bi-Pfaffian%20laws%20on%20the%20circle%20with%20pair%20immigration%20or%20branching.pdf) · v1.0 · 2026-12-30 · [WRS-P013944-v1](https://worldresearchstate.com/research/papers/WRS-P013944/v/1/)
 
