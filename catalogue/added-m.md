@@ -14,6 +14,18 @@
 - **Mass selection and concentration for fast diffusion in a ball**  
   [PDF](../papers/wrs-p013623/v1.0/Mass%20selection%20and%20concentration%20for%20fast%20diffusion%20in%20a%20ball.pdf) · v1.0 · 2026-12-28 · [WRS-P013623-v1](https://worldresearchstate.com/research/papers/WRS-P013623/v/1/)
 
+- **Matching Busemann jumps at zero temperature by polymer paths and geodesics**  
+  [PDF](../papers/wrs-p013778/v1.0/Matching%20Busemann%20jumps%20at%20zero%20temperature%20by%20polymer%20paths%20and%20geodesics.pdf) · v1.0 · 2026-12-30 · [WRS-P013778-v1](https://worldresearchstate.com/research/papers/WRS-P013778/v/1/)
+
+- **Matching cuts and disconnected perfect matchings in high-girth 4-regular bipartite graphs**  
+  [PDF](../papers/wrs-p014016/v1.0/Matching%20cuts%20and%20disconnected%20perfect%20matchings%20in%20high-girth%204-regular%20bipartite%20graphs.pdf) · v1.0 · 2026-12-30 · [WRS-P014016-v1](https://worldresearchstate.com/research/papers/WRS-P014016/v/1/)
+
+- **Matching cuts in bipartite graphs excluding a subdivided four-leaf star**  
+  [PDF](../papers/wrs-p014010/v1.0/Matching%20cuts%20in%20bipartite%20graphs%20excluding%20a%20subdivided%20four-leaf%20star.pdf) · v1.0 · 2026-12-30 · [WRS-P014010-v1](https://worldresearchstate.com/research/papers/WRS-P014010/v/1/)
+
+- **Maxima and persistence of a Brownian single-file tracer**  
+  [PDF](../papers/wrs-p013943/v1.0/Maxima%20and%20persistence%20of%20a%20Brownian%20single-file%20tracer.pdf) · v1.0 · 2026-12-30 · [WRS-P013943-v1](https://worldresearchstate.com/research/papers/WRS-P013943/v/1/)
+
 - **Maximal independent triples in clique-free graphs and the limits of vertex coverage**  
   [PDF](../papers/wrs-p013620/v1.0/Maximal%20independent%20triples%20in%20clique-free%20graphs%20and%20the%20limits%20of%20vertex%20coverage.pdf) · v1.0 · 2026-12-28 · [WRS-P013620-v1](https://worldresearchstate.com/research/papers/WRS-P013620/v/1/)
 
@@ -23,8 +35,23 @@
 - **Median degree for trees, cacti, block graphs and chordal graphs**  
   [PDF](../papers/wrs-p013651/v1.0/Median%20degree%20for%20trees%2C%20cacti%2C%20block%20graphs%20and%20chordal%20graphs.pdf) · v1.0 · 2026-12-28 · [WRS-P013651-v1](https://worldresearchstate.com/research/papers/WRS-P013651/v/1/)
 
+- **Membership domination above a star forest and on planar graphs**  
+  [PDF](../papers/wrs-p013932/v1.0/Membership%20domination%20above%20a%20star%20forest%20and%20on%20planar%20graphs.pdf) · v1.0 · 2026-12-30 · [WRS-P013932-v1](https://worldresearchstate.com/research/papers/WRS-P013932/v/1/)
+
 - **Memory placement, fluctuations and recurrence in the tampered elephant walk**  
   [PDF](../papers/wrs-p013549/v1.0/Memory%20placement%2C%20fluctuations%20and%20recurrence%20in%20the%20tampered%20elephant%20walk.pdf) · v1.0 · 2026-12-28 · [WRS-P013549-v1](https://worldresearchstate.com/research/papers/WRS-P013549/v/1/)
+
+- **Metric removability of a fixed vertical line in the directed landscape**  
+  [PDF](../papers/wrs-p013982/v1.0/Metric%20removability%20of%20a%20fixed%20vertical%20line%20in%20the%20directed%20landscape.pdf) · v1.0 · 2026-12-30 · [WRS-P013982-v1](https://worldresearchstate.com/research/papers/WRS-P013982/v/1/)
+
+- **Microscopic clocks and path convergence in Liouville dynamical percolation**  
+  [PDF](../papers/wrs-p013830/v1.0/Microscopic%20clocks%20and%20path%20convergence%20in%20Liouville%20dynamical%20percolation.pdf) · v1.0 · 2026-12-30 · [WRS-P013830-v1](https://worldresearchstate.com/research/papers/WRS-P013830/v/1/)
+
+- **Midpoint log-concavity of full configurations in step TASEP**  
+  [PDF](../papers/wrs-p013979/v1.0/Midpoint%20log-concavity%20of%20full%20configurations%20in%20step%20TASEP.pdf) · v1.0 · 2026-12-30 · [WRS-P013979-v1](https://worldresearchstate.com/research/papers/WRS-P013979/v/1/)
+
+- **Midpoint moments of a bound half-space continuum polymer with near-wall endpoints**  
+  [PDF](../papers/wrs-p013918/v1.0/Midpoint%20moments%20of%20a%20bound%20half-space%20continuum%20polymer%20with%20near-wall%20endpoints.pdf) · v1.0 · 2026-12-30 · [WRS-P013918-v1](https://worldresearchstate.com/research/papers/WRS-P013918/v/1/)
 
 - **Minimal and isolated Roman-excellent graphs at low weights**  
   [PDF](../papers/wrs-p013548/v1.0/Minimal%20and%20isolated%20Roman-excellent%20graphs%20at%20low%20weights.pdf) · v1.0 · 2026-12-28 · [WRS-P013548-v1](https://worldresearchstate.com/research/papers/WRS-P013548/v/1/)
@@ -32,8 +59,32 @@
 - **Minimax Gibbs regret for contextual bandits with a finite reward class**  
   [PDF](../papers/wrs-p013713/v1.0/Minimax%20Gibbs%20regret%20for%20contextual%20bandits%20with%20a%20finite%20reward%20class.pdf) · v1.0 · 2026-12-28 · [WRS-P013713-v1](https://worldresearchstate.com/research/papers/WRS-P013713/v/1/)
 
+- **Minimum membership domination is NP-complete at bounded linear mim-width**  
+  [PDF](../papers/wrs-p013805/v1.0/Minimum%20membership%20domination%20is%20NP-complete%20at%20bounded%20linear%20mim-width.pdf) · v1.0 · 2026-12-30 · [WRS-P013805-v1](https://worldresearchstate.com/research/papers/WRS-P013805/v/1/)
+
+- **Minimum Shannon entropy at fixed variance for discrete log-concave laws**  
+  [PDF](../papers/wrs-p013956/v1.0/Minimum%20Shannon%20entropy%20at%20fixed%20variance%20for%20discrete%20log-concave%20laws.pdf) · v1.0 · 2026-12-30 · [WRS-P013956-v1](https://worldresearchstate.com/research/papers/WRS-P013956/v/1/)
+
+- **Mixed initial gaps and two overtaking times in the two-species PushASEP**  
+  [PDF](../papers/wrs-p013987/v1.0/Mixed%20initial%20gaps%20and%20two%20overtaking%20times%20in%20the%20two-species%20PushASEP.pdf) · v1.0 · 2026-12-30 · [WRS-P013987-v1](https://worldresearchstate.com/research/papers/WRS-P013987/v/1/)
+
 - **Mixed two-heap budgets under misère play and a missing octal rule**  
   [PDF](../papers/wrs-p013636/v1.0/Mixed%20two-heap%20budgets%20under%20mis%C3%A8re%20play%20and%20a%20missing%20octal%20rule.pdf) · v1.0 · 2026-12-28 · [WRS-P013636-v1](https://worldresearchstate.com/research/papers/WRS-P013636/v/1/)
+
+- **Mixed wall-height cumulants and weak binding in the half-line continuum polymer**  
+  [PDF](../papers/wrs-p013850/v1.0/Mixed%20wall-height%20cumulants%20and%20weak%20binding%20in%20the%20half-line%20continuum%20polymer.pdf) · v1.0 · 2026-12-30 · [WRS-P013850-v1](https://worldresearchstate.com/research/papers/WRS-P013850/v/1/)
+
+- **Mixing times for random oriented paintbox shuffles**  
+  [PDF](../papers/wrs-p013973/v1.0/Mixing%20times%20for%20random%20oriented%20paintbox%20shuffles.pdf) · v1.0 · 2026-12-30 · [WRS-P013973-v1](https://worldresearchstate.com/research/papers/WRS-P013973/v/1/)
+
+- **Mixing times for repeated asymmetric one-shelf shuffles**  
+  [PDF](../papers/wrs-p013814/v1.0/Mixing%20times%20for%20repeated%20asymmetric%20one-shelf%20shuffles.pdf) · v1.0 · 2026-12-30 · [WRS-P013814-v1](https://worldresearchstate.com/research/papers/WRS-P013814/v/1/)
+
+- **Moving both endpoints in the ASEP landscape**  
+  [PDF](../papers/wrs-p013886/v1.0/Moving%20both%20endpoints%20in%20the%20ASEP%20landscape.pdf) · v1.0 · 2026-12-30 · [WRS-P013886-v1](https://worldresearchstate.com/research/papers/WRS-P013886/v/1/)
+
+- **Multi-time current statistics for Brownian hard rods and symmetric exclusion**  
+  [PDF](../papers/wrs-p014000/v1.0/Multi-time%20current%20statistics%20for%20Brownian%20hard%20rods%20and%20symmetric%20exclusion.pdf) · v1.0 · 2026-12-30 · [WRS-P014000-v1](https://worldresearchstate.com/research/papers/WRS-P014000/v/1/)
 
 - **Multiset dimension and identification spectra of trees with a fixed number of leaves**  
   [PDF](../papers/wrs-p013701/v1.0/Multiset%20dimension%20and%20identification%20spectra%20of%20trees%20with%20a%20fixed%20number%20of%20leaves.pdf) · v1.0 · 2026-12-28 · [WRS-P013701-v1](https://worldresearchstate.com/research/papers/WRS-P013701/v/1/)
