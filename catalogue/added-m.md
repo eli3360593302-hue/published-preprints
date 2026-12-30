@@ -8,6 +8,9 @@
 - **Magnitude and bit bounds for exact reachability in one-counter automata**  
   [PDF](../papers/wrs-p013668/v1.0/Magnitude%20and%20bit%20bounds%20for%20exact%20reachability%20in%20one-counter%20automata.pdf) · v1.0 · 2026-12-28 · [WRS-P013668-v1](https://worldresearchstate.com/research/papers/WRS-P013668/v/1/)
 
+- **Mass and position at a coalescing Brownian front**  
+  [PDF](../papers/wrs-p013758/v1.0/Mass%20and%20position%20at%20a%20coalescing%20Brownian%20front.pdf) · v1.0 · 2026-12-30 · [WRS-P013758-v1](https://worldresearchstate.com/research/papers/WRS-P013758/v/1/)
+
 - **Mass selection and concentration for fast diffusion in a ball**  
   [PDF](../papers/wrs-p013623/v1.0/Mass%20selection%20and%20concentration%20for%20fast%20diffusion%20in%20a%20ball.pdf) · v1.0 · 2026-12-28 · [WRS-P013623-v1](https://worldresearchstate.com/research/papers/WRS-P013623/v/1/)
 

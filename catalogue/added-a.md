@@ -5,6 +5,9 @@
 - **A bounded random lag for the advancing front of rule 102222210**  
   [PDF](../papers/wrs-p013632/v1.0/A%20bounded%20random%20lag%20for%20the%20advancing%20front%20of%20rule%20102222210.pdf) · v1.0 · 2026-12-28 · [WRS-P013632-v1](https://worldresearchstate.com/research/papers/WRS-P013632/v/1/)
 
+- **A common Brownian limit for the supercritical half-space directed landscape**  
+  [PDF](../papers/wrs-p013753/v1.0/A%20common%20Brownian%20limit%20for%20the%20supercritical%20half-space%20directed%20landscape.pdf) · v1.0 · 2026-12-30 · [WRS-P013753-v1](https://worldresearchstate.com/research/papers/WRS-P013753/v/1/)
+
 - **A common degree and leafdegree hub in preferential attachment trees**  
   [PDF](../papers/wrs-p013740/v1.0/A%20common%20degree%20and%20leafdegree%20hub%20in%20preferential%20attachment%20trees.pdf) · v1.0 · 2026-12-28 · [WRS-P013740-v1](https://worldresearchstate.com/research/papers/WRS-P013740/v/1/)
 

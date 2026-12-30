@@ -11,6 +11,9 @@
 - **Reconstructing permutations from identification minors**  
   [PDF](../papers/wrs-p013696/v1.0/Reconstructing%20permutations%20from%20identification%20minors.pdf) · v1.0 · 2026-12-28 · [WRS-P013696-v1](https://worldresearchstate.com/research/papers/WRS-P013696/v/1/)
 
+- **Rectangular characters, stable coefficients and reciprocity for shifted Narayana Hankel determinants**  
+  [PDF](../papers/wrs-p013756/v1.0/Rectangular%20characters%2C%20stable%20coefficients%20and%20reciprocity%20for%20shifted%20Narayana%20Hankel%20determinants.pdf) · v1.0 · 2026-12-30 · [WRS-P013756-v1](https://worldresearchstate.com/research/papers/WRS-P013756/v/1/)
+
 - **Reduced reflection words in parabolic subgroups**  
   [PDF](../papers/wrs-p013703/v1.0/Reduced%20reflection%20words%20in%20parabolic%20subgroups.pdf) · v1.0 · 2026-12-28 · [WRS-P013703-v1](https://worldresearchstate.com/research/papers/WRS-P013703/v/1/)
 

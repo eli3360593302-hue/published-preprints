@@ -11,6 +11,9 @@
 - **Clusters and entropy in random sequential covering of the integer line**  
   [PDF](../papers/wrs-p013653/v1.0/Clusters%20and%20entropy%20in%20random%20sequential%20covering%20of%20the%20integer%20line.pdf) · v1.0 · 2026-12-28 · [WRS-P013653-v1](https://worldresearchstate.com/research/papers/WRS-P013653/v/1/)
 
+- **Coefficients and reciprocity of shifted Hankel determinants for weighted returns**  
+  [PDF](../papers/wrs-p013754/v1.0/Coefficients%20and%20reciprocity%20of%20shifted%20Hankel%20determinants%20for%20weighted%20returns.pdf) · v1.0 · 2026-12-30 · [WRS-P013754-v1](https://worldresearchstate.com/research/papers/WRS-P013754/v/1/)
+
 - **Coefficientwise comparison of rational q-Catalan polynomials and fixed lattice statistics**  
   [PDF](../papers/wrs-p013720/v1.0/Coefficientwise%20comparison%20of%20rational%20q-Catalan%20polynomials%20and%20fixed%20lattice%20statistics.pdf) · v1.0 · 2026-12-28 · [WRS-P013720-v1](https://worldresearchstate.com/research/papers/WRS-P013720/v/1/)
 

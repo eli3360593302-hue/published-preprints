@@ -2,6 +2,9 @@
 
 [All titles](README.md) · [Complete CSV](index.csv)
 
+- **Temporal correlations and large counts in Brownian escape from a step**  
+  [PDF](../papers/wrs-p013759/v1.0/Temporal%20correlations%20and%20large%20counts%20in%20Brownian%20escape%20from%20a%20step.pdf) · v1.0 · 2026-12-30 · [WRS-P013759-v1](https://worldresearchstate.com/research/papers/WRS-P013759/v/1/)
+
 - **The all-guards domination number of a Cartesian product with a leafed clique**  
   [PDF](../papers/wrs-p013553/v1.0/The%20all-guards%20domination%20number%20of%20a%20Cartesian%20product%20with%20a%20leafed%20clique.pdf) · v1.0 · 2026-12-28 · [WRS-P013553-v1](https://worldresearchstate.com/research/papers/WRS-P013553/v/1/)
 

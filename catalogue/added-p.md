@@ -8,6 +8,9 @@
 - **Perfect coalition partitions and equality with the ordinary coalition number**  
   [PDF](../papers/wrs-p013697/v1.0/Perfect%20coalition%20partitions%20and%20equality%20with%20the%20ordinary%20coalition%20number.pdf) · v1.0 · 2026-12-28 · [WRS-P013697-v1](https://worldresearchstate.com/research/papers/WRS-P013697/v/1/)
 
+- **Persistence of an annihilating Brownian front below a square-root boundary**  
+  [PDF](../papers/wrs-p013760/v1.0/Persistence%20of%20an%20annihilating%20Brownian%20front%20below%20a%20square-root%20boundary.pdf) · v1.0 · 2026-12-30 · [WRS-P013760-v1](https://worldresearchstate.com/research/papers/WRS-P013760/v/1/)
+
 - **Polynomial kernel corrections and gap operators at the unitary hard edge**  
   [PDF](../papers/wrs-p013707/v1.0/Polynomial%20kernel%20corrections%20and%20gap%20operators%20at%20the%20unitary%20hard%20edge.pdf) · v1.0 · 2026-12-28 · [WRS-P013707-v1](https://worldresearchstate.com/research/papers/WRS-P013707/v/1/)
 

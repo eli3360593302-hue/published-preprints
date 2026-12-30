@@ -17,6 +17,9 @@
 - **Sharp complementary sums and maximum product for eternal vertex cover**  
   [PDF](../papers/wrs-p013584/v1.0/Sharp%20complementary%20sums%20and%20maximum%20product%20for%20eternal%20vertex%20cover.pdf) · v1.0 · 2026-12-28 · [WRS-P013584-v1](https://worldresearchstate.com/research/papers/WRS-P013584/v/1/)
 
+- **Sharp residue degrees and paired evaluations of shifted middle binomial Hankel determinants**  
+  [PDF](../papers/wrs-p013757/v1.0/Sharp%20residue%20degrees%20and%20paired%20evaluations%20of%20shifted%20middle%20binomial%20Hankel%20determinants.pdf) · v1.0 · 2026-12-30 · [WRS-P013757-v1](https://worldresearchstate.com/research/papers/WRS-P013757/v/1/)
+
 - **Sharp saturation on a path and the effect of directed return jumps**  
   [PDF](../papers/wrs-p013629/v1.0/Sharp%20saturation%20on%20a%20path%20and%20the%20effect%20of%20directed%20return%20jumps.pdf) · v1.0 · 2026-12-28 · [WRS-P013629-v1](https://worldresearchstate.com/research/papers/WRS-P013629/v/1/)
 
@@ -91,6 +94,9 @@
 
 - **Sun's prime-square congruences for a Catalan Hankel determinant**  
   [PDF](../papers/wrs-p013721/v1.0/Sun%27s%20prime-square%20congruences%20for%20a%20Catalan%20Hankel%20determinant.pdf) · v1.0 · 2026-12-28 · [WRS-P013721-v1](https://worldresearchstate.com/research/papers/WRS-P013721/v/1/)
+
+- **Survival exponents for initial labels and a mobile impurity in annihilating Brownian gases**  
+  [PDF](../papers/wrs-p013761/v1.0/Survival%20exponents%20for%20initial%20labels%20and%20a%20mobile%20impurity%20in%20annihilating%20Brownian%20gases.pdf) · v1.0 · 2026-12-30 · [WRS-P013761-v1](https://worldresearchstate.com/research/papers/WRS-P013761/v/1/)
 
 - **Synchronizing leaf values in branching vector addition systems**  
   [PDF](../papers/wrs-p013672/v1.0/Synchronizing%20leaf%20values%20in%20branching%20vector%20addition%20systems.pdf) · v1.0 · 2026-12-28 · [WRS-P013672-v1](https://worldresearchstate.com/research/papers/WRS-P013672/v/1/)

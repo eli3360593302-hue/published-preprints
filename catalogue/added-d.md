@@ -8,6 +8,9 @@
 - **Dimension loss beyond spherical support in power-confined Riesz equilibrium**  
   [PDF](../papers/wrs-p013602/v1.0/Dimension%20loss%20beyond%20spherical%20support%20in%20power-confined%20Riesz%20equilibrium.pdf) · v1.0 · 2026-12-28 · [WRS-P013602-v1](https://worldresearchstate.com/research/papers/WRS-P013602/v/1/)
 
+- **Directional limits, path angles and stationary laws for the extended half-space log-gamma polymer**  
+  [PDF](../papers/wrs-p013752/v1.0/Directional%20limits%2C%20path%20angles%20and%20stationary%20laws%20for%20the%20extended%20half-space%20log-gamma%20polymer.pdf) · v1.0 · 2026-12-30 · [WRS-P013752-v1](https://worldresearchstate.com/research/papers/WRS-P013752/v/1/)
+
 - **Discrepancy scales for discrete dynamic balancing and the cost of limited transport**  
   [PDF](../papers/wrs-p013546/v1.0/Discrepancy%20scales%20for%20discrete%20dynamic%20balancing%20and%20the%20cost%20of%20limited%20transport.pdf) · v1.0 · 2026-12-28 · [WRS-P013546-v1](https://worldresearchstate.com/research/papers/WRS-P013546/v/1/)
 
