@@ -2,6 +2,9 @@
 
 [All titles](README.md) · [Complete CSV](index.csv)
 
+- **Weak Gaussian Reset Response and Photon-Number Moment Thresholds**  
+  [PDF](../papers/weak-gaussian-reset-response-and-photon-number-moment-thresholds-1f6e009b/v1.1/Weak%20Gaussian%20Reset%20Response%20and%20Photon-Number%20Moment%20Thresholds.pdf) · v1.1 · 2026-12-31 · [WRS-P003713-v2](https://worldresearchstate.com/research/papers/WRS-P003713/v/2/) · [Previous edition](../papers/weak-gaussian-reset-response-and-photon-number-moment-thresholds-1f6e009b/v1.0/Weak%20Gaussian%20Reset%20Response%20and%20Photon-Number%20Moment%20Thresholds.pdf)
+
 - **Weakly robust periodic tiles beyond the rank bound**  
   [PDF](../papers/wrs-p013631/v1.0/Weakly%20robust%20periodic%20tiles%20beyond%20the%20rank%20bound.pdf) · v1.0 · 2026-12-28 · [WRS-P013631-v1](https://worldresearchstate.com/research/papers/WRS-P013631/v/1/)
 
@@ -10,6 +13,9 @@
 
 - **Weighted returns of parking functions with a fixed diagonal word**  
   [PDF](../papers/wrs-p013784/v1.0/Weighted%20returns%20of%20parking%20functions%20with%20a%20fixed%20diagonal%20word.pdf) · v1.0 · 2026-12-30 · [WRS-P013784-v1](https://worldresearchstate.com/research/papers/WRS-P013784/v/1/)
+
+- **Weighted tropical signs and preservation of real roots**  
+  [PDF](../papers/s6-r2-tropical-zero-theorems/v1.1/Weighted%20tropical%20signs%20and%20preservation%20of%20real%20roots.pdf) · v1.1 · 2026-12-31 · [WRS-P003424-v2](https://worldresearchstate.com/research/papers/WRS-P003424/v/2/) · [Previous edition](../papers/s6-r2-tropical-zero-theorems/v1.0/Weighted%20tropical%20signs%20and%20preservation%20of%20real%20roots.pdf)
 
 - **When a prescribed responder costs no extra guard**  
   [PDF](../papers/wrs-p013589/v1.0/When%20a%20prescribed%20responder%20costs%20no%20extra%20guard.pdf) · v1.0 · 2026-12-28 · [WRS-P013589-v1](https://worldresearchstate.com/research/papers/WRS-P013589/v/1/)
@@ -44,6 +50,9 @@
 - **When stacking helps in eternal domination. Replacement paths, forced stacks and recognition**  
   [PDF](../papers/wrs-p013994/v1.0/When%20stacking%20helps%20in%20eternal%20domination.%20Replacement%20paths%2C%20forced%20stacks%20and%20recognition.pdf) · v1.0 · 2026-12-30 · [WRS-P013994-v1](https://worldresearchstate.com/research/papers/WRS-P013994/v/1/)
 
+- **When the two reset orientations agree at a fixed rate**  
+  [PDF](../papers/when-the-two-reset-orientations-agree-at-a-fixed-rate-d869f109/v1.1/When%20the%20two%20reset%20orientations%20agree%20at%20a%20fixed%20rate.pdf) · v1.1 · 2026-12-31 · [WRS-P003857-v2](https://worldresearchstate.com/research/papers/WRS-P003857/v/2/) · [Previous edition](../papers/when-the-two-reset-orientations-agree-at-a-fixed-rate-d869f109/v1.0/When%20the%20two%20reset%20orientations%20agree%20at%20a%20fixed%20rate.pdf)
+
 - **When thin and unrestricted spanning costs agree on the Hamming plane**  
   [PDF](../papers/wrs-p013626/v1.0/When%20thin%20and%20unrestricted%20spanning%20costs%20agree%20on%20the%20Hamming%20plane.pdf) · v1.0 · 2026-12-28 · [WRS-P013626-v1](https://worldresearchstate.com/research/papers/WRS-P013626/v/1/)
 
@@ -53,8 +62,20 @@
 - **Which new products should be explored together?**  
   [PDF](../papers/wrs-p013698/v1.0/Which%20new%20products%20should%20be%20explored%20together-.pdf) · v1.0 · 2026-12-28 · [WRS-P013698-v1](https://worldresearchstate.com/research/papers/WRS-P013698/v/1/)
 
+- **Which queue lengths govern strategic jockeying?**  
+  [PDF](../papers/wrs-p011832/v1.1/Which%20queue%20lengths%20govern%20strategic%20jockeying-.pdf) · [Supplement](../papers/wrs-p011832/v1.1/Reproduction-0807c5baefdd.zip) · v1.1 · 2026-12-31 · [WRS-P011832-v2](https://worldresearchstate.com/research/papers/WRS-P011832/v/2/) · [Previous edition](../papers/wrs-p011832/v1.0/Which%20queue%20lengths%20govern%20strategic%20jockeying-.pdf)
+
+- **Which size errors can control shortest-job performance?**  
+  [PDF](../papers/n1512-40507/v1.1/Which%20size%20errors%20can%20control%20shortest-job%20performance.pdf) · v1.1 · 2026-12-31 · [WRS-P010008-v2](https://worldresearchstate.com/research/papers/WRS-P010008/v/2/) · [Previous edition](../papers/n1512-40507/v1.0/Which%20size%20errors%20can%20control%20shortest-job%20performance.pdf)
+
 - **Why highly correlated job estimates can defeat truthful priority scheduling**  
   [PDF](../papers/wrs-p013540/v1.0/Why%20highly%20correlated%20job%20estimates%20can%20defeat%20truthful%20priority%20scheduling.pdf) · v1.0 · 2026-12-28 · [WRS-P013540-v1](https://worldresearchstate.com/research/papers/WRS-P013540/v/1/)
+
+- **Width stabilization and exact strip laws under absolute diagonal stress**  
+  [PDF](../papers/s6-hardin-diagonal-stress/v1.1/Width%20stabilization%20and%20exact%20strip%20laws%20under%20absolute%20diagonal%20stress.pdf) · v1.1 · 2026-12-31 · [WRS-P002329-v2](https://worldresearchstate.com/research/papers/WRS-P002329/v/2/) · [Previous edition](../papers/s6-hardin-diagonal-stress/v1.0/Width%20stabilization%20and%20exact%20strip%20laws%20under%20absolute%20diagonal%20stress.pdf)
+
+- **Wigner entropy below vacuum: physical counterexamples and stability limits**  
+  [PDF](../papers/wrs-p000006/v1.1/Wigner_entropy_below_vacuum.pdf) · v1.1 · 2026-12-31 · [WRS-P000006-v2](https://worldresearchstate.com/research/papers/WRS-P000006/v/2/) · [Previous edition](../papers/zenodo-22941098/record-22941099/Wigner_entropy_below_vacuum.pdf)
 
 - **Winding sums and queue-inversion weights for repeated colors**  
   [PDF](../papers/wrs-p013990/v1.0/Winding%20sums%20and%20queue-inversion%20weights%20for%20repeated%20colors.pdf) · v1.0 · 2026-12-30 · [WRS-P013990-v1](https://worldresearchstate.com/research/papers/WRS-P013990/v/1/)

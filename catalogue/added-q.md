@@ -2,6 +2,15 @@
 
 [All titles](README.md) · [Complete CSV](index.csv)
 
+- **Quantitative compact-gasket spectral limits from one heat-kernel comparison**  
+  [PDF](../papers/o386-b03-gasket-spectral-rate/v1.1/Quantitative%20compact-gasket%20spectral%20limits%20from%20one%20heat-kernel%20comparison.pdf) · v1.1 · 2026-12-31 · [WRS-P006849-v2](https://worldresearchstate.com/research/papers/WRS-P006849/v/2/) · [Previous edition](../papers/o386-b03-gasket-spectral-rate/v1.0/Quantitative%20compact-gasket%20spectral%20limits%20from%20one%20heat-kernel%20comparison.pdf)
+
+- **Quantum memory separates group information combining from its classical limit**  
+  [PDF](../papers/wrs-p000058/v1.1/Finite_group_information_combining.pdf) · v1.1 · 2026-12-31 · [WRS-P000058-v2](https://worldresearchstate.com/research/papers/WRS-P000058/v/2/) · [Previous edition](../papers/zenodo-24484661/record-24484662/Finite_group_information_combining.pdf)
+
+- **Quartic stability of the Gaussian lower bound for exponential sums**  
+  [PDF](../papers/d13-p04-p-38052/v1.2/Quartic%20stability%20of%20the%20Gaussian%20lower%20bound%20for%20exponential%20sums.pdf) · v1.2 · 2026-12-31 · [WRS-P009125-v3](https://worldresearchstate.com/research/papers/WRS-P009125/v/3/) · [Previous edition](../papers/d13-p04-p-38052/v1.1/Quartic%20stability%20of%20the%20Gaussian%20lower%20bound%20for%20exponential%20sums.pdf)
+
 - **Quenched ballistic macroscopic fluctuation theory for hard-rod tracers**  
   [PDF](../papers/wrs-p013945/v1.0/Quenched%20ballistic%20macroscopic%20fluctuation%20theory%20for%20hard-rod%20tracers.pdf) · v1.0 · 2026-12-30 · [WRS-P013945-v1](https://worldresearchstate.com/research/papers/WRS-P013945/v/1/)
 

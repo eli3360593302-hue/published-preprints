@@ -2,6 +2,9 @@
 
 [All titles](README.md) · [Complete CSV](index.csv)
 
+- **Laminar prefix states for all-length enumeration of weakly dotted 123**  
+  [PDF](../papers/laminar-prefix-states-for-all-length-enumeration-of-weakly-dotted-123-f4db5dbf/v1.1/Laminar%20prefix%20states%20for%20all-length%20enumeration%20of%20weakly%20dotted%20123.pdf) · v1.1 · 2026-12-31 · [WRS-P003605-v2](https://worldresearchstate.com/research/papers/WRS-P003605/v/2/) · [Previous edition](../papers/laminar-prefix-states-for-all-length-enumeration-of-weakly-dotted-123-f4db5dbf/v1.0/Laminar%20prefix%20states%20for%20all-length%20enumeration%20of%20weakly%20dotted%20123.pdf)
+
 - **Language equivalence for one-counter machines with regular exceptional branches**  
   [PDF](../papers/wrs-p013671/v1.0/Language%20equivalence%20for%20one-counter%20machines%20with%20regular%20exceptional%20branches.pdf) · v1.0 · 2026-12-28 · [WRS-P013671-v1](https://worldresearchstate.com/research/papers/WRS-P013671/v/1/)
 
@@ -13,6 +16,12 @@
 
 - **Large orders of tree-tubing coefficients for distinct weights and for two equal weights**  
   [PDF](../papers/wrs-p013879/v1.0/Large%20orders%20of%20tree-tubing%20coefficients%20for%20distinct%20weights%20and%20for%20two%20equal%20weights.pdf) · v1.0 · 2026-12-30 · [WRS-P013879-v1](https://worldresearchstate.com/research/papers/WRS-P013879/v/1/)
+
+- **Lattice operations and induced paw obstructions for generalised flip orders on windmill graphs**  
+  [PDF](../papers/d13-p05-geo-37674/v1.1/Lattice%20operations%20and%20induced%20paw%20obstructions%20for%20generalised%20flip%20orders%20on%20windmill%20graphs.pdf) · v1.1 · 2026-12-31 · [WRS-P008919-v2](https://worldresearchstate.com/research/papers/WRS-P008919/v/2/) · [Previous edition](../papers/d13-p05-geo-37674/v1.0/Lattice%20operations%20and%20induced%20paw%20obstructions%20for%20generalised%20flip%20orders%20on%20windmill%20graphs.pdf)
+
+- **Lattice tetrahedra and quadrilaterals in unit perimeter shells**  
+  [PDF](../papers/n1212-lattice-perimeter-shells/v1.1/Lattice%20tetrahedra%20and%20quadrilaterals%20in%20unit%20perimeter%20shells.pdf) · v1.1 · 2026-12-31 · [WRS-P007515-v2](https://worldresearchstate.com/research/papers/WRS-P007515/v/2/) · [Previous edition](../papers/n1212-lattice-perimeter-shells/v1.0/Lattice%20tetrahedra%20and%20quadrilaterals%20in%20unit%20perimeter%20shells.pdf)
 
 - **Laurent reflection and rectangular Schur formulas for shifted binomial Hankel determinants**  
   [PDF](../papers/wrs-p013755/v1.0/Laurent%20reflection%20and%20rectangular%20Schur%20formulas%20for%20shifted%20binomial%20Hankel%20determinants.pdf) · v1.0 · 2026-12-30 · [WRS-P013755-v1](https://worldresearchstate.com/research/papers/WRS-P013755/v/1/)
@@ -32,14 +41,23 @@
 - **Limiting traffic on cycles of series-parallel blocks with multiple nests**  
   [PDF](../papers/wrs-p013588/v1.0/Limiting%20traffic%20on%20cycles%20of%20series-parallel%20blocks%20with%20multiple%20nests.pdf) · v1.0 · 2026-12-28 · [WRS-P013588-v1](https://worldresearchstate.com/research/papers/WRS-P013588/v/1/)
 
+- **Linear intrinsic rigidity for arbitrary maps and dense correspondences**  
+  [PDF](../papers/n1207-p-31843-intrinsic-rigidity/v1.1/Linear%20intrinsic%20rigidity%20for%20arbitrary%20maps%20and%20dense%20correspondences.pdf) · v1.1 · 2026-12-31 · [WRS-P006793-v2](https://worldresearchstate.com/research/papers/WRS-P006793/v/2/) · [Previous edition](../papers/n1207-p-31843-intrinsic-rigidity/v1.0/Linear%20intrinsic%20rigidity%20for%20arbitrary%20maps%20and%20dense%20correspondences.pdf)
+
 - **Linear mim-width and polynomial covering algorithms for directed path graphs**  
   [PDF](../papers/wrs-p014001/v1.0/Linear%20mim-width%20and%20polynomial%20covering%20algorithms%20for%20directed%20path%20graphs.pdf) · v1.0 · 2026-12-30 · [WRS-P014001-v1](https://worldresearchstate.com/research/papers/WRS-P014001/v/1/)
 
 - **Local correlation rates and boundary windows for the two-species TASEP with semipermeable ends**  
   [PDF](../papers/wrs-p013815/v1.0/Local%20correlation%20rates%20and%20boundary%20windows%20for%20the%20two-species%20TASEP%20with%20semipermeable%20ends.pdf) · v1.0 · 2026-12-30 · [WRS-P013815-v1](https://worldresearchstate.com/research/papers/WRS-P013815/v/1/)
 
+- **Local dimensions of the Elegant Joint Measurement phase manifolds**  
+  [PDF](../papers/n1206n2-q-ejm-local-phase-manifolds/v1.1/Local%20dimensions%20of%20the%20Elegant%20Joint%20Measurement%20phase%20manifolds.pdf) · v1.1 · 2026-12-31 · [WRS-P004153-v2](https://worldresearchstate.com/research/papers/WRS-P004153/v/2/) · [Previous edition](../papers/n1206n2-q-ejm-local-phase-manifolds/v1.0/Local%20dimensions%20of%20the%20Elegant%20Joint%20Measurement%20phase%20manifolds.pdf)
+
 - **Local finiteness in preferential attachment with random additive fitness**  
   [PDF](../papers/wrs-p013594/v1.0/Local%20finiteness%20in%20preferential%20attachment%20with%20random%20additive%20fitness.pdf) · v1.0 · 2026-12-28 · [WRS-P013594-v1](https://worldresearchstate.com/research/papers/WRS-P013594/v/1/)
+
+- **Local fluctuation laws beyond conjugation-invariant permutations**  
+  [PDF](../papers/d15-g04-b03/v1.1/Local%20fluctuation%20laws%20beyond%20conjugation-invariant%20permutations.pdf) · v1.1 · 2026-12-31 · [WRS-P009826-v2](https://worldresearchstate.com/research/papers/WRS-P009826/v/2/) · [Previous edition](../papers/d15-g04-b03/v1.0/Local%20fluctuation%20laws%20beyond%20conjugation-invariant%20permutations.pdf)
 
 - **Local search and the cost of moving parcels in multi-size locker banks**  
   [PDF](../papers/wrs-p013706/v1.0/Local%20search%20and%20the%20cost%20of%20moving%20parcels%20in%20multi-size%20locker%20banks.pdf) · v1.0 · 2026-12-28 · [WRS-P013706-v1](https://worldresearchstate.com/research/papers/WRS-P013706/v/1/)

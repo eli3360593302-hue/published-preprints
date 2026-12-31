@@ -20,6 +20,9 @@
 - **Independent sets on graphs of bounded cham-width**  
   [PDF](../papers/wrs-p014021/v1.0/Independent%20sets%20on%20graphs%20of%20bounded%20cham-width.pdf) · v1.0 · 2026-12-30 · [WRS-P014021-v1](https://worldresearchstate.com/research/papers/WRS-P014021/v/1/)
 
+- **Index-shifted singular-value bounds for crossed Heinz sums**  
+  [PDF](../papers/d13-p02r-crossed-heinz/v1.1/Index-shifted%20singular-value%20bounds%20for%20crossed%20Heinz%20sums.pdf) · v1.1 · 2026-12-31 · [WRS-P008589-v2](https://worldresearchstate.com/research/papers/WRS-P008589/v/2/) · [Previous edition](../papers/d13-p02r-crossed-heinz/v1.0/Index-shifted%20singular-value%20bounds%20for%20crossed%20Heinz%20sums.pdf)
+
 - **Induced triangle-free subgraphs and a logic for graphs of mim-width one**  
   [PDF](../papers/wrs-p014033/v1.0/Induced%20triangle-free%20subgraphs%20and%20a%20logic%20for%20graphs%20of%20mim-width%20one.pdf) · v1.0 · 2026-12-30 · [WRS-P014033-v1](https://worldresearchstate.com/research/papers/WRS-P014033/v/1/)
 
@@ -28,6 +31,9 @@
 
 - **Inequivalent segment matchings with the same endpoint visibility graph**  
   [PDF](../papers/wrs-p013735/v1.0/Inequivalent%20segment%20matchings%20with%20the%20same%20endpoint%20visibility%20graph.pdf) · v1.0 · 2026-12-28 · [WRS-P013735-v1](https://worldresearchstate.com/research/papers/WRS-P013735/v/1/)
+
+- **Infinite coherence degrees with minimal failing states**  
+  [PDF](../papers/late-39659/v1.1/Infinite%20coherence%20degrees%20with%20minimal%20failing%20states.pdf) · v1.1 · 2026-12-31 · [WRS-P009960-v2](https://worldresearchstate.com/research/papers/WRS-P009960/v/2/) · [Previous edition](../papers/late-39659/v1.0/Infinite%20coherence%20degrees%20with%20minimal%20failing%20states.pdf)
 
 - **Infinite-time concentration and failure of local attraction under quartic aggregation**  
   [PDF](../papers/wrs-p013621/v1.0/Infinite-time%20concentration%20and%20failure%20of%20local%20attraction%20under%20quartic%20aggregation.pdf) · v1.0 · 2026-12-28 · [WRS-P013621-v1](https://worldresearchstate.com/research/papers/WRS-P013621/v/1/)

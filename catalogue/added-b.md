@@ -20,11 +20,17 @@
 - **Bipartite Fast-Strategy and online matching under a deadline**  
   [PDF](../papers/wrs-p014008/v1.0/Bipartite%20Fast-Strategy%20and%20online%20matching%20under%20a%20deadline.pdf) · v1.0 · 2026-12-30 · [WRS-P014008-v1](https://worldresearchstate.com/research/papers/WRS-P014008/v/1/)
 
+- **Block size and displacement in energy-independent Gaussian tomography**  
+  [PDF](../papers/wrs-p010937/v1.1/Block%20size%20and%20displacement%20in%20energy-independent%20Gaussian%20tomography.pdf) · v1.1 · 2026-12-31 · [WRS-P010937-v2](https://worldresearchstate.com/research/papers/WRS-P010937/v/2/) · [Previous edition](../papers/wrs-p010937/v1.0/Block%20size%20and%20displacement%20in%20energy-independent%20Gaussian%20tomography.pdf)
+
 - **Boundary cancellation and total variation rates for stationary open exclusion**  
   [PDF](../papers/wrs-p013898/v1.0/Boundary%20cancellation%20and%20total%20variation%20rates%20for%20stationary%20open%20exclusion.pdf) · v1.0 · 2026-12-30 · [WRS-P013898-v1](https://worldresearchstate.com/research/papers/WRS-P013898/v/1/)
 
 - **Boundary contacts and the limiting path of a trapezoidal log-gamma polymer**  
   [PDF](../papers/wrs-p013933/v1.0/Boundary%20contacts%20and%20the%20limiting%20path%20of%20a%20trapezoidal%20log-gamma%20polymer.pdf) · v1.0 · 2026-12-30 · [WRS-P013933-v1](https://worldresearchstate.com/research/papers/WRS-P013933/v/1/)
+
+- **Boundary mean distance can increase under strict convex containment**  
+  [PDF](../papers/n1207-p-31951-boundary-distance-inclusion-failure/v1.1/Boundary%20mean%20distance%20can%20increase%20under%20strict%20convex%20containment.pdf) · v1.1 · 2026-12-31 · [WRS-P006396-v2](https://worldresearchstate.com/research/papers/WRS-P006396/v/2/) · [Previous edition](../papers/n1207-p-31951-boundary-distance-inclusion-failure/v1.0/Boundary%20mean%20distance%20can%20increase%20under%20strict%20convex%20containment.pdf)
 
 - **Boundary resampling, reconstruction and uniqueness for half-space directed landscapes**  
   [PDF](../papers/wrs-p013751/v1.0/Boundary%20resampling%2C%20reconstruction%20and%20uniqueness%20for%20half-space%20directed%20landscapes.pdf) · v1.0 · 2026-12-30 · [WRS-P013751-v1](https://worldresearchstate.com/research/papers/WRS-P013751/v/1/)
@@ -43,6 +49,9 @@
 
 - **Bounded outside domination on interval, cocomparability and AT-free graphs**  
   [PDF](../papers/wrs-p013991/v1.0/Bounded%20outside%20domination%20on%20interval%2C%20cocomparability%20and%20AT-free%20graphs.pdf) · v1.0 · 2026-12-30 · [WRS-P013991-v1](https://worldresearchstate.com/research/papers/WRS-P013991/v/1/)
+
+- **Bounded regular representatives and a filiform obstruction**  
+  [PDF](../papers/late-18163/v1.1/Bounded%20regular%20representatives%20and%20a%20filiform%20obstruction.pdf) · v1.1 · 2026-12-31 · [WRS-P009956-v2](https://worldresearchstate.com/research/papers/WRS-P009956/v/2/) · [Previous edition](../papers/late-18163/v1.0/Bounded%20regular%20representatives%20and%20a%20filiform%20obstruction.pdf)
 
 - **Burgers slopes, shock mass and finite envelopes of planted networks**  
   [PDF](../papers/wrs-p013856/v1.0/Burgers%20slopes%2C%20shock%20mass%20and%20finite%20envelopes%20of%20planted%20networks.pdf) · v1.0 · 2026-12-30 · [WRS-P013856-v1](https://worldresearchstate.com/research/papers/WRS-P013856/v/1/)

@@ -32,6 +32,9 @@
 - **Maximizing the mean time for online permutation embedding**  
   [PDF](../papers/wrs-p013705/v1.0/Maximizing%20the%20mean%20time%20for%20online%20permutation%20embedding.pdf) · v1.0 · 2026-12-28 · [WRS-P013705-v1](https://worldresearchstate.com/research/papers/WRS-P013705/v/1/)
 
+- **Maximum output purity under correlated non-Gaussian optical noise**  
+  [PDF](../papers/wrs-p000051/v1.1/Maximum_output_purity_under_correlated_non_Gaussian_optical_noise.pdf) · v1.1 · 2026-12-31 · [WRS-P000051-v2](https://worldresearchstate.com/research/papers/WRS-P000051/v/2/) · [Previous edition](../papers/zenodo-24064899/record-24064900/Maximum_output_purity_under_correlated_non_Gaussian_optical_noise.pdf)
+
 - **Median degree for trees, cacti, block graphs and chordal graphs**  
   [PDF](../papers/wrs-p013651/v1.0/Median%20degree%20for%20trees%2C%20cacti%2C%20block%20graphs%20and%20chordal%20graphs.pdf) · v1.0 · 2026-12-28 · [WRS-P013651-v1](https://worldresearchstate.com/research/papers/WRS-P013651/v/1/)
 
@@ -40,6 +43,9 @@
 
 - **Memory placement, fluctuations and recurrence in the tampered elephant walk**  
   [PDF](../papers/wrs-p013549/v1.0/Memory%20placement%2C%20fluctuations%20and%20recurrence%20in%20the%20tampered%20elephant%20walk.pdf) · v1.0 · 2026-12-28 · [WRS-P013549-v1](https://worldresearchstate.com/research/papers/WRS-P013549/v/1/)
+
+- **Metric obstructions and small cores for graph burning games**  
+  [PDF](../papers/wrs-p011924/v1.1/Metric%20obstructions%20and%20small%20cores%20for%20graph%20burning%20games.pdf) · v1.1 · 2026-12-31 · [WRS-P011924-v2](https://worldresearchstate.com/research/papers/WRS-P011924/v/2/) · [Previous edition](../papers/wrs-p011924/v1.0/Metric%20obstructions%20and%20small%20cores%20for%20graph%20burning%20games.pdf)
 
 - **Metric removability of a fixed vertical line in the directed landscape**  
   [PDF](../papers/wrs-p013982/v1.0/Metric%20removability%20of%20a%20fixed%20vertical%20line%20in%20the%20directed%20landscape.pdf) · v1.0 · 2026-12-30 · [WRS-P013982-v1](https://worldresearchstate.com/research/papers/WRS-P013982/v/1/)
@@ -55,6 +61,9 @@
 
 - **Minimal and isolated Roman-excellent graphs at low weights**  
   [PDF](../papers/wrs-p013548/v1.0/Minimal%20and%20isolated%20Roman-excellent%20graphs%20at%20low%20weights.pdf) · v1.0 · 2026-12-28 · [WRS-P013548-v1](https://worldresearchstate.com/research/papers/WRS-P013548/v/1/)
+
+- **Minimal differential order and parameter degeneracy for polynomial boundaries**  
+  [PDF](../papers/n1512-40545/v1.1/Minimal%20differential%20order%20and%20parameter%20degeneracy%20for%20polynomial%20boundaries.pdf) · v1.1 · 2026-12-31 · [WRS-P010154-v2](https://worldresearchstate.com/research/papers/WRS-P010154/v/2/) · [Previous edition](../papers/n1512-40545/v1.0/Minimal%20differential%20order%20and%20parameter%20degeneracy%20for%20polynomial%20boundaries.pdf)
 
 - **Minimax Gibbs regret for contextual bandits with a finite reward class**  
   [PDF](../papers/wrs-p013713/v1.0/Minimax%20Gibbs%20regret%20for%20contextual%20bandits%20with%20a%20finite%20reward%20class.pdf) · v1.0 · 2026-12-28 · [WRS-P013713-v1](https://worldresearchstate.com/research/papers/WRS-P013713/v/1/)
@@ -79,6 +88,18 @@
 
 - **Mixing times for repeated asymmetric one-shelf shuffles**  
   [PDF](../papers/wrs-p013814/v1.0/Mixing%20times%20for%20repeated%20asymmetric%20one-shelf%20shuffles.pdf) · v1.0 · 2026-12-30 · [WRS-P013814-v1](https://worldresearchstate.com/research/papers/WRS-P013814/v/1/)
+
+- **Mode-spectrum reconstruction from multicopy optical interference**  
+  [PDF](../papers/wrs-p000046/v1.1/Mode_spectrum_reconstruction_from_multicopy_optical_interference.pdf) · v1.1 · 2026-12-31 · [WRS-P000046-v2](https://worldresearchstate.com/research/papers/WRS-P000046/v/2/) · [Previous edition](../papers/zenodo-23828768/record-23828769/Mode_spectrum_reconstruction_from_multicopy_optical_interference.pdf)
+
+- **Moment quadratures and signed energy flux for a squared-OU trap**  
+  [PDF](../papers/o386-b01-ou-square/v1.1/Moment%20quadratures%20and%20signed%20energy%20flux%20for%20a%20squared-OU%20trap.pdf) · v1.1 · 2026-12-31 · [WRS-P006814-v2](https://worldresearchstate.com/research/papers/WRS-P006814/v/2/) · [Previous edition](../papers/o386-b01-ou-square/v1.0/Moment%20quadratures%20and%20signed%20energy%20flux%20for%20a%20squared-OU%20trap.pdf)
+
+- **Moment thresholds for vertex averaging with two update schedules**  
+  [PDF](../papers/wrs-p011782/v1.1/Moment%20thresholds%20for%20vertex%20averaging%20with%20two%20update%20schedules.pdf) · v1.1 · 2026-12-31 · [WRS-P011782-v2](https://worldresearchstate.com/research/papers/WRS-P011782/v/2/) · [Previous edition](../papers/wrs-p011782/v1.0/Moment%20thresholds%20for%20vertex%20averaging%20with%20two%20update%20schedules.pdf)
+
+- **Monomial relaxation errors from the stationary point to two endpoint tangents**  
+  [PDF](../papers/s6-r2-original-21852/v1.2/Monomial%20relaxation%20errors%20from%20the%20stationary%20point%20to%20two%20endpoint%20tangents.pdf) · v1.2 · 2026-12-31 · [WRS-P001574-v3](https://worldresearchstate.com/research/papers/WRS-P001574/v/3/) · [Previous edition](../papers/s6-r2-original-21852/v1.1/Monomial%20relaxation%20errors%20from%20the%20stationary%20point%20to%20two%20endpoint%20tangents.pdf)
 
 - **Moving both endpoints in the ASEP landscape**  
   [PDF](../papers/wrs-p013886/v1.0/Moving%20both%20endpoints%20in%20the%20ASEP%20landscape.pdf) · v1.0 · 2026-12-30 · [WRS-P013886-v1](https://worldresearchstate.com/research/papers/WRS-P013886/v/1/)
