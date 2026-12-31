@@ -6,6 +6,8 @@
 
 Papers by Zixuan He. Open the files here or follow a WRS version number for the research summary and citation.
 
+[5 revised editions · 31 December 2026](catalogue/2026-12-31-5.md)
+
 [213 revised editions · 31 December 2026](catalogue/2026-12-31-213.md)
 
 [2 revised editions · 30 December 2026](catalogue/2026-12-30-2.md)

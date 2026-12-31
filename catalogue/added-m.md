@@ -89,6 +89,9 @@
 - **Mixing times for repeated asymmetric one-shelf shuffles**  
   [PDF](../papers/wrs-p013814/v1.0/Mixing%20times%20for%20repeated%20asymmetric%20one-shelf%20shuffles.pdf) · v1.0 · 2026-12-30 · [WRS-P013814-v1](https://worldresearchstate.com/research/papers/WRS-P013814/v/1/)
 
+- **Mode Counts and Energy Budgets for Gaussian Dilations**  
+  [PDF](../papers/mode-counts-and-energy-budgets-for-gaussian-dilations-1940ae87/v1.1/Mode%20Counts%20and%20Energy%20Budgets%20for%20Gaussian%20Dilations.pdf) · v1.1 · 2026-12-31 · [WRS-P003755-v2](https://worldresearchstate.com/research/papers/WRS-P003755/v/2/) · [Previous edition](../papers/mode-counts-and-energy-budgets-for-gaussian-dilations-1940ae87/v1.0/Mode%20Counts%20and%20Energy%20Budgets%20for%20Gaussian%20Dilations.pdf)
+
 - **Mode-spectrum reconstruction from multicopy optical interference**  
   [PDF](../papers/wrs-p000046/v1.1/Mode_spectrum_reconstruction_from_multicopy_optical_interference.pdf) · v1.1 · 2026-12-31 · [WRS-P000046-v2](https://worldresearchstate.com/research/papers/WRS-P000046/v/2/) · [Previous edition](../papers/zenodo-23828768/record-23828769/Mode_spectrum_reconstruction_from_multicopy_optical_interference.pdf)
 

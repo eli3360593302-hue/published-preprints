@@ -35,6 +35,9 @@
 - **Equidistributed adjacent products and jointly uniform ratio phases with periodic residues**  
   [PDF](../papers/abc-p-29682/v1.2/Equidistributed%20adjacent%20products%20and%20jointly%20uniform%20ratio%20phases%20with%20periodic%20residues.pdf) · v1.2 · 2026-12-31 · [WRS-P001860-v3](https://worldresearchstate.com/research/papers/WRS-P001860/v/3/) · [Previous edition](../papers/abc-p-29682/v1.1/Equidistributed%20adjacent%20products%20and%20jointly%20uniform%20ratio%20phases%20with%20periodic%20residues.pdf)
 
+- **Erasure extremality and rigidity for binary information combining with quantum side information**  
+  [PDF](../papers/wrs-p000056/v1.2/Erasure%20extremality%20and%20rigidity%20for%20binary%20information%20combining%20with%20quantum%20side%20information.pdf) · [Supplement](../papers/wrs-p000056/v1.2/Binary%20information%20combining%20verifier%20FGH.zip) · v1.2 · 2026-12-31 · [WRS-P000056-v3](https://worldresearchstate.com/research/papers/WRS-P000056/v/3/) · [Previous edition](../papers/zenodo-24377764/record-24732781/ERASUR~1.PDF)
+
 - **Euclidean shape of ordinary Cassinian balls: an exact half-plane threshold and a starlike-domain obstruction**  
   [PDF](../papers/o386-b01-cassinian-threshold/v1.1/Euclidean%20shape%20of%20ordinary%20Cassinian%20balls%20-%20an%20exact%20half-plane%20threshold%20and%20a%20starlike-domain%20obstruction.pdf) · v1.1 · 2026-12-31 · [WRS-P004985-v2](https://worldresearchstate.com/research/papers/WRS-P004985/v/2/) · [Previous edition](../papers/o386-b01-cassinian-threshold/v1.0/Euclidean%20shape%20of%20ordinary%20Cassinian%20balls%20-%20an%20exact%20half-plane%20threshold%20and%20a%20starlike-domain%20obstruction.pdf)
 
@@ -97,6 +100,9 @@
 
 - **Exact relaxation for free regulator control under either spatial or temporal coercivity**  
   [PDF](../papers/n1207-p-31890-free-regulator-relaxation/v1.1/Exact%20relaxation%20for%20free%20regulator%20control%20under%20either%20spatial%20or%20temporal%20coercivity.pdf) · v1.1 · 2026-12-31 · [WRS-P007172-v2](https://worldresearchstate.com/research/papers/WRS-P007172/v/2/) · [Previous edition](../papers/n1207-p-31890-free-regulator-relaxation/v1.0/Exact%20relaxation%20for%20free%20regulator%20control%20under%20either%20spatial%20or%20temporal%20coercivity.pdf)
+
+- **Exact risk and acquisition time for qubit readout with relaxation and excitation**  
+  [PDF](../papers/n1206b2-qo-finite-window-spectral-risk/v1.3/Exact%20risk%20and%20acquisition%20time%20for%20qubit%20readout%20with%20relaxation%20and%20excitation.pdf) · v1.3 · 2026-12-31 · [WRS-P003999-v4](https://worldresearchstate.com/research/papers/WRS-P003999/v/4/) · [Previous edition](../papers/n1206b2-qo-finite-window-spectral-risk/v1.2/Exact%20risk%20and%20acquisition%20time%20for%20qubit%20readout%20with%20relaxation%20and%20excitation.pdf)
 
 - **Exact spatial ranks and gap crossover laws for persistent random walks**  
   [PDF](../papers/d14-g1-a01-07/v1.1/Exact%20spatial%20ranks%20and%20gap%20crossover%20laws%20for%20persistent%20random%20walks.pdf) · v1.1 · 2026-12-31 · [WRS-P009241-v2](https://worldresearchstate.com/research/papers/WRS-P009241/v/2/) · [Previous edition](../papers/d14-g1-a01-07/v1.0/Exact%20spatial%20ranks%20and%20gap%20crossover%20laws%20for%20persistent%20random%20walks.pdf)

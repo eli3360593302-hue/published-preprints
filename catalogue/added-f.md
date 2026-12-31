@@ -11,6 +11,9 @@
 - **Fibonacci record growth and Lucas uniqueness in sum-constrained permutations**  
   [PDF](../papers/d13-p01-a-33748-37746/v1.1/Fibonacci%20record%20growth%20and%20Lucas%20uniqueness%20in%20sum-constrained%20permutations.pdf) · [Supplement](../papers/d13-p01-a-33748-37746/v1.1/Fibonacci-record-checks.zip) · v1.1 · 2026-12-31 · [WRS-P008575-v2](https://worldresearchstate.com/research/papers/WRS-P008575/v/2/) · [Previous edition](../papers/d13-p01-a-33748-37746/v1.0/Fibonacci%20record%20growth%20and%20Lucas%20uniqueness%20in%20sum-constrained%20permutations.pdf)
 
+- **FIFO path pairings and exact rational series at fixed defect in 321-avoiders**  
+  [PDF](../papers/fifo-path-pairings-and-exact-rational-series-at-fixed-defect-in-321-avoiders-f53533d2/v1.1/FIFO%20path%20pairings%20and%20exact%20rational%20series%20at%20fixed%20defect%20in%20321-avoiders.pdf) · v1.1 · 2026-12-31 · [WRS-P003572-v2](https://worldresearchstate.com/research/papers/WRS-P003572/v/2/) · [Previous edition](../papers/fifo-path-pairings-and-exact-rational-series-at-fixed-defect-in-321-avoiders-f53533d2/v1.0/FIFO%20path%20pairings%20and%20exact%20rational%20series%20at%20fixed%20defect%20in%20321-avoiders.pdf)
+
 - **Final states and arrival times in two-stage bootstrap percolation**  
   [PDF](../papers/wrs-p013648/v1.0/Final%20states%20and%20arrival%20times%20in%20two-stage%20bootstrap%20percolation.pdf) · v1.0 · 2026-12-28 · [WRS-P013648-v1](https://worldresearchstate.com/research/papers/WRS-P013648/v/1/)
 

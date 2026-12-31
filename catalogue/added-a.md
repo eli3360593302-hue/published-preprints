@@ -146,6 +146,9 @@
 - **A physical five-party state violates the stabilizer entropy inequality**  
   [PDF](../papers/n1207-q-32753-five-party-star-counterexample/v1.1/A%20physical%20five-party%20state%20violates%20the%20stabilizer%20entropy%20inequality.pdf) · v1.1 · 2026-12-31 · [WRS-P005214-v2](https://worldresearchstate.com/research/papers/WRS-P005214/v/2/) · [Previous edition](../papers/n1207-q-32753-five-party-star-counterexample/v1.0/A%20physical%20five-party%20state%20violates%20the%20stabilizer%20entropy%20inequality.pdf)
 
+- **A polarised symbol test for linear operators preserving complex sectors**  
+  [PDF](../papers/a-polarised-symbol-test-for-linear-operators-preserving-complex-sectors-d3a30e4e/v1.1/A%20polarised%20symbol%20test%20for%20linear%20operators%20preserving%20complex%20sectors.pdf) · v1.1 · 2026-12-31 · [WRS-P003787-v2](https://worldresearchstate.com/research/papers/WRS-P003787/v/2/) · [Previous edition](../papers/a-polarised-symbol-test-for-linear-operators-preserving-complex-sectors-d3a30e4e/v1.0/A%20polarised%20symbol%20test%20for%20linear%20operators%20preserving%20complex%20sectors.pdf)
+
 - **A positive covariance for the conditional Crofton chord length**  
   [PDF](../papers/n1207-p-31947-crofton-covariance-hexagon/v1.1/A%20positive%20covariance%20for%20the%20conditional%20Crofton%20chord%20length.pdf) · v1.1 · 2026-12-31 · [WRS-P006395-v2](https://worldresearchstate.com/research/papers/WRS-P006395/v/2/) · [Previous edition](../papers/n1207-p-31947-crofton-covariance-hexagon/v1.0/A%20positive%20covariance%20for%20the%20conditional%20Crofton%20chord%20length.pdf)
 
